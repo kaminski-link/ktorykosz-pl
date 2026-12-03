@@ -6,3 +6,5 @@ export const UPDATED = '2026-12-03';
 export const UPDATED_PL = '3 grudnia 2026';
 export const PREVIEW = import.meta.env.PREVIEW === '1' || process.env.PREVIEW === '1';
 export const GOV = 'https://www.gov.pl/web/klimat/segregacjaodpadow';
+export const GOV_KAUCJA = 'https://www.gov.pl/web/klimat/system-kaucyjny';
+export const GOV_OPERATORZY = 'https://www.gov.pl/web/klimat/system-kaucyjny-operatorzy';

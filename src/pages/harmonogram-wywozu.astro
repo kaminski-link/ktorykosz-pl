@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Ico from '../components/Ico.astro';
+import { cities } from '../data/cities';
+import { UPDATED_PL, SITE } from '../data/site';
+const ld = [
+  { '@type': 'WebPage', '@id': `${SITE}/harmonogram-wywozu/#strona`, url: `${SITE}/harmonogram-wywozu/`, name: 'Harmonogramy wywozu odpadów', inLanguage: 'pl-PL', isPartOf: { '@id': `${SITE}/#serwis` } },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Harmonogramy wywozu' }] },
+];
+---
+<Base title="Harmonogram wywozu odpadów w 17 miastach | Który kosz" description="Oficjalne źródła harmonogramów odbioru odpadów w stolicach województw i w Tomaszowie Mazowieckim. Terminy sprawdzamy w źródle miasta, bez przepisywania dat." path="/harmonogram-wywozu/" active="Harmonogramy" ld={ld}>
+  <section class="section"><div class="container">
+    <p class="eyebrow">{cities.length} miast</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Harmonogram wywozu odpadów</h1>
+    <p class="lead">Terminy odbioru zależą od adresu, sektora i typu zabudowy, a w ciągu roku bywają zmieniane. Nie przepisujemy dat na tej stronie. Harmonogram sprawdzisz w oficjalnym źródle miasta lub spółki komunalnej.</p>
+    <div class="split" style="margin-top:var(--sp-8)">
+      {cities.map((c) => (
+        <div class="panel">
+          <h2 style="margin-bottom:var(--sp-2);font-size:var(--fs-lg)">{c.name}</h2>
+          <p class="meta" style="margin-bottom:var(--sp-4)">woj. {c.voivodeship}</p>
+          <p style="display:flex;flex-wrap:wrap;gap:var(--sp-3)">
+            <a class="btn" href={c.harmonogram ?? c.links[0].url} rel="noopener">{c.harmonogramLabel ?? 'Strona urzędu'}<Ico n="external" /></a>
+            <a class="btn btn--secondary" href={`/miasto/${c.slug}/`}>Karta miasta</a>
+          </p>
+        </div>
+      ))}
+    </div>
+    <p class="meta" style="margin-top:var(--sp-6)">Linki sprawdzone {UPDATED_PL}. Jeśli strona miasta zmieni adres, daj nam znać przez <a href="/kontakt/">kontakt</a>.</p>
+  </div></section>
+</Base>
