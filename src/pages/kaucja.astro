@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ico from '../components/Ico.astro';
+import KaucjaCalc from '../components/KaucjaCalc.astro';
 import { GOV_KAUCJA, GOV_OPERATORZY, UPDATED_PL } from '../data/site';
 const maps = [
   {
@@ -34,6 +35,11 @@ const maps = [
       ))}
     </div>
     <p class="meta" style="margin-top:var(--sp-6)">Źródło opisu modelu wielooperatorowego: <a href={GOV_OPERATORZY} rel="noopener">gov.pl, operatorzy systemu kaucyjnego</a>. Zasady systemu: <a href={GOV_KAUCJA} rel="noopener">gov.pl, system kaucyjny</a>.</p>
+    <div id="kalkulator" class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-10)">
+      <h2>Kalkulator zwrotu kaucji</h2>
+      <p>Policz, ile kaucji odzyskasz za oddane opakowania. Wynik to zwrot kwoty zapłaconej przy zakupie, nie zarobek. Osobna strona: <a href="/kalkulator-kaucji/">kalkulator kaucji</a>.</p>
+    </div>
+    <div style="margin-top:var(--sp-5)"><KaucjaCalc /></div>
     <div class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-10)">
       <h2>Jak rozpoznać opakowanie z kaucją</h2>
       <p>Szukaj na opakowaniu specjalnego znaku systemu kaucyjnego. Opakowanie z tym znakiem odnosisz do sklepu, nie wrzucasz do żółtego ani zielonego pojemnika.</p>
