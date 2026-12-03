@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import KaucjaCalc from '../components/KaucjaCalc.astro';
+import { SITE, UPDATED_PL } from '../data/site';
+const ld = [
+  {
+    '@type': 'WebApplication',
+    '@id': `${SITE}/kalkulator-kaucji/#aplikacja`,
+    name: 'Kalkulator zwrotu kaucji',
+    url: `${SITE}/kalkulator-kaucji/`,
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    inLanguage: 'pl-PL',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'PLN' },
+    isPartOf: { '@id': `${SITE}/#serwis` },
+    publisher: { '@id': `${SITE}/#wydawca` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Kaucjomaty', item: SITE + '/kaucja/' },
+      { '@type': 'ListItem', position: 3, name: 'Kalkulator kaucji' },
+    ],
+  },
+];
+---
+<Base title="Kalkulator kaucji: ile odzyskasz za butelki i puszki | Który kosz" description="Policz zwrot kaucji za butelki PET, puszki i szklane butelki wielokrotnego użytku. Stawki z rozporządzenia i gov.pl. To zwrot kaucji, nie zarobek." path="/kalkulator-kaucji/" active="Kalkulator" ld={ld}>
+  <section class="section"><div class="container container--narrow">
+    <ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li aria-current="page">Kalkulator kaucji</li></ol>
+    <p class="eyebrow">System kaucyjny</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-5)">Kalkulator zwrotu kaucji</h1>
+    <p class="lead">Podaj liczbę opakowań ze znakiem systemu kaucyjnego. Wynik pokazuje, ile kaucji odzyskasz przy zwrocie. To nie jest zarobek ze sprzedaży, tylko zwrot kwoty doliczonej przy zakupie.</p>
+    <div style="margin-top:var(--sp-8)"><KaucjaCalc /></div>
+    <p class="meta" style="margin-top:var(--sp-8)">Ostatnia aktualizacja: {UPDATED_PL}. <a href="/kaucja/">Gdzie oddać opakowanie</a></p>
+  </div></section>
+</Base>

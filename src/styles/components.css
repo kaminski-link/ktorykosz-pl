@@ -303,3 +303,20 @@ a:hover { color: var(--c-link-hover); text-decoration-thickness: 2px; }
 .hero:has(.search--filled) h1 { margin-bottom: var(--sp-4); }
 @media (max-width: 639px) { .cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cards--4 .card { padding: var(--sp-4); gap: var(--sp-2); } .cards--4 .card__text, .cards--4 .card__more { display: none; } .cards--4 .card__title { font-size: var(--fs-base); } .cards--4 .bin-badge { white-space: normal; } }
 @media (max-width: 559px) { .accordion summary { flex-wrap: wrap; } .accordion__tag { order: 3; margin-left: 0; } }
+
+.calc { display: grid; gap: var(--sp-6); }
+.calc__fields { margin: 0; padding: 0; border: 0; display: grid; gap: var(--sp-1); }
+.calc__legend { padding: 0; margin: 0 0 var(--sp-3); font-size: var(--fs-lg); font-weight: var(--fw-bold); letter-spacing: var(--ls-snug); }
+.calc__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--sp-3) var(--sp-4); align-items: center; padding: var(--sp-3) 0; border-bottom: 1px solid var(--c-line); }
+.calc__name { display: block; font-weight: var(--fw-semibold); }
+.calc__hint { display: block; margin-top: var(--sp-1); color: var(--c-ink-3); font-size: var(--fs-sm); }
+.calc__input { box-sizing: border-box; width: 5.75rem; min-height: var(--tap); padding: 0 var(--sp-3); border: 2px solid var(--c-line-strong); border-radius: var(--r-sm); background: var(--c-surface); color: var(--c-ink); font: inherit; font-weight: var(--fw-semibold); text-align: right; }
+.calc__input:focus-visible { outline: none; border-color: var(--c-focus); box-shadow: var(--focus-ring); }
+.calc__week { display: flex; gap: var(--sp-3); align-items: flex-start; }
+.calc__check { flex: none; width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--c-brand); }
+.calc__check:focus-visible { outline: none; box-shadow: var(--focus-ring); border-radius: 4px; }
+.calc__out { margin: 0; }
+.calc__sum, .calc__list { margin: 0; }
+.calc__sum { font-size: var(--fs-lg); }
+.calc__list { padding-left: 1.2em; display: grid; gap: var(--sp-2); }
+.calc__note { margin: 0; font-weight: var(--fw-semibold); }
