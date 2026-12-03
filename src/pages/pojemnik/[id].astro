@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import BinIcon from '../../components/BinIcon.astro';
+import { bins, binById } from '../../data/bins';
+import { items } from '../../data/items';
+import { GOV, UPDATED_PL } from '../../data/site';
+export function getStaticPaths() { return bins.map((b) => ({ params: { id: b.id }, props: { b } })); }
+const { b } = Astro.props;
+const list = items.filter((i) => i.bin === b.id);
+---
+<Base title={`${b.name}: co wrzucać (${b.short}) | Który kosz`} description={`Co wrzucać do pojemnika „${b.name}” (${b.short}) i czego nie. Przykłady i typowe pomyłki.`} path={`/pojemnik/${b.id}/`}>
+  <p class="crumbs"><a href="/">Start</a> / <a href="/jak-segregowac/">Jak segregować</a> / {b.name}</p>
+  <h1 style="display:flex;gap:12px;align-items:center"><BinIcon color={b.color} lid={b.lid} size={56} label={b.short} />{b.name}</h1>
+  <p class="lead">To {b.short}. {b.note}</p>
+  <div class="two"><div><h2>Wrzucaj</h2><ul>{b.yes.map((y) => <li>{y}</li>)}</ul></div><div><h2>Nie wrzucaj</h2><ul>{b.no.map((y) => <li>{y}</li>)}</ul></div></div>
+  {list.length > 0 && <><h2>Przedmioty z tego pojemnika</h2><ul class="grid">{list.map((i) => <li><a class="card" href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}</a></li>)}</ul></>}
+  <p class="meta">Źródło zasad ogólnych: <a href={GOV} rel="noopener">gov.pl</a>. Ostatnia aktualizacja: {UPDATED_PL}. Gmina może mieć własne zasady.</p>
+</Base>

@@ -1,0 +1,33 @@
+:root{--g:#14532d;--g2:#166534;--bg:#f7faf7;--ink:#14201a;--mut:#4b5b52;--line:#d8e3da;--card:#fff;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:#0b5a2b;text-underline-offset:2px}a:hover{color:#052e16}
+h1,h2,h3{line-height:1.2;color:#0b2a17}h1{font-size:clamp(1.9rem,4.5vw,2.8rem);margin:.4em 0 .3em}h2{font-size:1.5rem;margin:1.6em 0 .5em}h3{font-size:1.15rem}
+.preview{background:#fde68a;color:#3f2d00;text-align:center;font-size:14px;padding:6px 12px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.top{background:var(--g);color:#fff}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:1.2rem}
+.top nav{display:flex;gap:4px 16px;flex-wrap:wrap}.top nav a{color:#e7f7ea;text-decoration:none;font-size:15px;padding:4px 0}.top nav a:hover{text-decoration:underline;color:#fff}
+.hero{padding:28px 0 8px}.lead{font-size:1.15rem;color:var(--mut);max-width:60ch}
+.search{position:relative;margin:18px 0}.search-label{display:block;font-weight:600;margin-bottom:6px}
+.search input{width:100%;font:inherit;font-size:1.15rem;padding:14px 16px;border:2px solid var(--g2);border-radius:var(--r);background:#fff}
+.search input:focus{outline:3px solid #86efac}
+.results{list-style:none;margin:6px 0 0;padding:0;background:#fff;border-radius:var(--r);border:1px solid var(--line)}.results:empty{display:none}
+.results li a{display:flex;gap:10px;align-items:center;padding:12px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}.results li:last-child a{border:0}.results a:hover{background:#f0f7f1}
+.results .none{padding:12px 14px;color:var(--mut)}.dot{width:14px;height:14px;border-radius:50%;flex:none}.rn{font-weight:600}.rb{margin-left:auto;color:var(--mut);font-size:14px}
+.bins{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}
+.bin{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:14px 8px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}.bin:hover{border-color:var(--g2)}
+.bin b{font-size:15px}.bin small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;padding:0;list-style:none}
+.card{display:block;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:var(--ink)}.card:hover{border-color:var(--g2)}.card small{display:block;color:var(--mut)}
+.answer{display:flex;gap:16px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-left-width:10px;border-radius:var(--r);padding:16px 18px;margin:12px 0}.answer p{margin:0;font-size:1.2rem;font-weight:600}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:14px;font-weight:600;color:#fff}
+.note{background:#fff8e1;border:1px solid #f3dc8a;border-radius:var(--r);padding:12px 16px;margin:16px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two>div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:4px 18px 10px}
+.crumbs{font-size:14px;color:var(--mut);margin-top:16px}.crumbs a{color:var(--mut)}
+.meta{font-size:14px;color:var(--mut)}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px 16px;margin:8px 0}summary{cursor:pointer;font-weight:600}
+.foot{margin-top:56px;background:#0b2a17;color:#cfe6d4;padding:28px 0 20px}.foot a{color:#e7f7ea}.foot .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}.foot ul{list-style:none;padding:0;margin:6px 0}.foot p{margin:.4em 0}.small{font-size:14px;margin-top:18px}
+@media (max-width:700px){body{font-size:16px}.bins{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.foot .cols{grid-template-columns:1fr}.rb{display:none}.top nav{gap:2px 12px}}

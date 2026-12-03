@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { GOV, UPDATED_PL } from '../data/site';
+---
+<Base title="O serwisie Który kosz | ktorykosz.pl" description="Kto prowadzi serwis Który kosz, skąd bierzemy zasady segregacji i jak sprawdzamy treści." path="/o-serwisie/">
+  <h1>O serwisie</h1>
+  <p>Który kosz to bezpłatny serwis informacyjny o segregacji odpadów komunalnych w Polsce. Pomaga odpowiedzieć na jedno pytanie: do którego kosza to wrzucić.</p>
+  <h2>Kto za tym stoi</h2>
+  <p>Wydawcą jest <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, autorem Konrad Kamiński z Tomaszowa Mazowieckiego.</p>
+  <h2>Skąd bierzemy zasady</h2>
+  <p>Zasady ogólne opieramy na Jednolitym Systemie Segregacji Odpadów opisanym przez <a href={GOV} rel="noopener">Ministerstwo Klimatu i Środowiska</a>. Zasady lokalne (PSZOK, harmonogramy) podajemy tylko z linkiem do oficjalnego źródła i datą sprawdzenia. Jeśli nie mamy sprawdzonych danych, piszemy o tym wprost.</p>
+  <h2>Ograniczenia</h2>
+  <p>Gmina może mieć własne zasady, które mają pierwszeństwo przed tym, co piszemy tutaj. Serwis nie jest oficjalną stroną żadnego urzędu. Nie zamieszczamy reklam.</p>
+  <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
+</Base>

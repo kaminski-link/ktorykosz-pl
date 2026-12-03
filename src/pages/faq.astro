@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { faq } from '../data/faq';
+import { SITE } from '../data/site';
+const ld = [{ '@type': 'FAQPage', '@id': SITE + '/faq/#faq', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<Base title="Segregacja odpadów: najczęstsze pytania | Który kosz" description="Odpowiedzi na najczęstsze pytania o segregację: mycie opakowań, karton po mleku, szkło, ubrania, leki, kaucja." path="/faq/" ld={ld}>
+  <h1>Najczęstsze pytania</h1>
+  {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+</Base>

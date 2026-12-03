@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import BinIcon from '../components/BinIcon.astro';
+import { bins } from '../data/bins';
+import { GOV, UPDATED_PL } from '../data/site';
+---
+<Base title="Jak segregować odpady: pięć pojemników | Który kosz" description="Zasady Jednolitego Systemu Segregacji Odpadów: papier, metale i tworzywa, szkło, bio i zmieszane. Co wrzucać, czego nie." path="/jak-segregowac/">
+  <h1>Jak segregować odpady</h1>
+  <p class="lead">W całej Polsce obowiązuje pięć podstawowych pojemników. Opróżnij opakowanie, rozdziel elementy i wrzuć do właściwego koloru.</p>
+  {bins.map((b) => <section>
+    <h2 style="display:flex;gap:10px;align-items:center"><BinIcon color={b.color} lid={b.lid} size={40} />{b.name} <span class="pill" style={`background:${b.color}`}>{b.short}</span></h2>
+    <div class="two"><div><h3>Wrzucaj</h3><ul>{b.yes.map((y) => <li>{y}</li>)}</ul></div><div><h3>Nie wrzucaj</h3><ul>{b.no.map((y) => <li>{y}</li>)}</ul></div></div>
+    <p>{b.note} <a href={`/pojemnik/${b.id}/`}>Więcej o tym pojemniku</a></p>
+  </section>)}
+  <div class="note"><strong>Zawsze sprawdź swoją gminę.</strong> Gminy mogą na przykład rozdzielać szkło białe i kolorowe. Źródło zasad ogólnych: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>.</div>
+  <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
+</Base>

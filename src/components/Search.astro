@@ -1,0 +1,39 @@
+---
+import { items } from '../data/items';
+import { binById, pszokBin, otherBin } from '../data/bins';
+const data = items.map((i) => {
+  const b = binById(i.bin) ?? (i.bin === 'pszok' ? pszokBin : otherBin);
+  return { s: i.slug, n: i.name, a: i.aliases.join(' '), b: b.name, c: b.color };
+});
+---
+<form class="search" role="search" action="/" method="get" id="search-form">
+  <label for="q" class="search-label">Wpisz, co chcesz wyrzucić</label>
+  <input id="q" name="q" type="search" autocomplete="off" placeholder="np. karton po mleku, paragon, baterie" />
+  <ul id="results" class="results" aria-live="polite"></ul>
+</form>
+<script type="application/json" id="search-data" set:html={JSON.stringify(data)}></script>
+<script is:inline>
+(function () {
+  var data = JSON.parse(document.getElementById('search-data').textContent);
+  var q = document.getElementById('q'), out = document.getElementById('results');
+  function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l'); }
+  var idx = data.map(function (d) { d.k = norm(d.n + ' ' + d.a); return d; });
+  function render() {
+    var v = norm(q.value.trim());
+    out.innerHTML = '';
+    if (v.length < 2) return;
+    var hits = idx.filter(function (d) { return v.split(/\s+/).every(function (t) { var st = t.length >= 5 ? t.slice(0, t.length - 2) : t; return d.k.indexOf(st) > -1; }); }).slice(0, 8);
+    if (!hits.length) { var li = document.createElement('li'); li.className = 'none'; li.textContent = 'Nie mamy jeszcze tego hasła. Sprawdź listę wszystkich przedmiotów lub zasady swojej gminy.'; out.appendChild(li); return; }
+    hits.forEach(function (d) {
+      var li = document.createElement('li'); var a = document.createElement('a'); a.href = '/gdzie-wyrzucic/' + d.s + '/';
+      var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = d.c;
+      var t = document.createElement('span'); t.className = 'rn'; t.textContent = d.n;
+      var b = document.createElement('span'); b.className = 'rb'; b.textContent = d.b;
+      a.appendChild(dot); a.appendChild(t); a.appendChild(b); li.appendChild(a); out.appendChild(li);
+    });
+  }
+  q.addEventListener('input', render);
+  document.getElementById('search-form').addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  var p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; render(); }
+})();
+</script>

@@ -1,0 +1,19 @@
+{
+  "name": "ktorykosz",
+  "type": "module",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts-headers.mjs",
+    "build:preview": "PREVIEW=1 astro build && PREVIEW=1 node scripts-headers.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}

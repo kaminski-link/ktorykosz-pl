@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
+import BinIcon from '../components/BinIcon.astro';
+import { bins } from '../data/bins';
+import { items } from '../data/items';
+import { cities } from '../data/cities';
+import { UPDATED_PL } from '../data/site';
+const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'ubrania', 'leki', 'baterie', 'kaucja-butelka'].map((s) => items.find((i) => i.slug === s)!);
+---
+<Base title="Który kosz? Do jakiego pojemnika to wrzucić | ktorykosz.pl" description="Wpisz, co chcesz wyrzucić, i zobacz, do którego pojemnika lub punktu to trafia. Pięć frakcji, karty przedmiotów i miasta. Bez reklam." path="/">
+  <section class="hero">
+    <h1>Który kosz? Wpisz, co chcesz wyrzucić</h1>
+    <p class="lead">Krótka odpowiedź: do którego pojemnika albo punktu to trafia. Zasady ogólnopolskie, z ostrzeżeniem tam, gdzie gminy się różnią.</p>
+    <Search />
+  </section>
+  <h2>Pięć pojemników</h2>
+  <div class="bins">
+    {bins.map((b) => <a class="bin" href={`/pojemnik/${b.id}/`}><BinIcon color={b.color} lid={b.lid} /><b>{b.name}</b><small>{b.short}</small></a>)}
+  </div>
+  <h2>Najczęstsze pytania</h2>
+  <ul class="grid">
+    {top.map((i) => <li><a class="card" href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}<small>{i.answer.split(/\.(?=\s+[A-ZŁŚŻŹĆŃÓĄĘ])/)[0].replace(/\.$/, '')}.</small></a></li>)}
+  </ul>
+  <p><a href="/gdzie-wyrzucic/">Zobacz wszystkie przedmioty</a></p>
+  <h2>Twoja gmina może mieć własne zasady</h2>
+  <p>System segregacji jest wspólny dla całego kraju, ale gminy ustalają szczegóły: szkło białe i kolorowe, resztki gotowane, punkty zbiórki tekstyliów, PSZOK. Wybierz miasto, aby zobaczyć, gdzie szukać zasad.</p>
+  <p>{cities.map((c, i) => <><a href={`/miasto/${c.slug}/`}>{c.name}</a>{i < cities.length - 1 ? ' · ' : ''}</>)}</p>
+  <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}. Serwis prowadzi Kaminski.link, autor: Konrad Kamiński.</p>
+</Base>

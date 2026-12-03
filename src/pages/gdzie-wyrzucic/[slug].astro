@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import BinIcon from '../../components/BinIcon.astro';
+import { items, itemBySlug } from '../../data/items';
+import { binById, pszokBin, otherBin } from '../../data/bins';
+import { GOV, UPDATED, UPDATED_PL, SITE } from '../../data/site';
+export function getStaticPaths() { return items.map((i) => ({ params: { slug: i.slug }, props: { i } })); }
+const { i } = Astro.props;
+const info = (id: string) => binById(id as any) ?? (id === 'pszok' ? pszokBin : otherBin);
+const b = info(i.bin);
+const lid = (b as any).lid ?? b.color;
+const rel = (i.related ?? []).map((s) => itemBySlug(s)).filter(Boolean) as typeof items;
+const ld = [
+  { '@type': 'WebPage', '@id': `${SITE}/gdzie-wyrzucic/${i.slug}/#strona`, url: `${SITE}/gdzie-wyrzucic/${i.slug}/`, name: i.name, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Gdzie wyrzucić', item: SITE + '/gdzie-wyrzucic/' }, { '@type': 'ListItem', position: 3, name: i.name }] },
+];
+---
+<Base title={`${i.name}: do którego kosza? | Który kosz`} description={i.answer.slice(0, 155)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld}>
+  <p class="crumbs"><a href="/">Start</a> / <a href="/gdzie-wyrzucic/">Gdzie wyrzucić</a> / {i.name}</p>
+  <h1>{i.name}: do którego kosza?</h1>
+  <div class="answer" style={`border-left-color:${b.color}`}>
+    <BinIcon color={b.color} lid={lid} size={56} label={b.name} />
+    <div><span class="pill" style={`background:${b.color}`}>{b.name}</span><p>{i.answer}</p></div>
+  </div>
+  <p>{i.details}</p>
+  {i.variants && <><h2>Warianty</h2><ul>{i.variants.map((v) => <li><strong>{v.when}:</strong> {v.text}</li>)}</ul></>}
+  {i.local && <div class="note"><strong>Uwaga: zasady zależą od gminy.</strong> Sprawdź regulamin swojej gminy lub stronę odbiorcy odpadów. Zobacz <a href="/miasta/">miasta</a> i linki do urzędów.</div>}
+  {rel.length > 0 && <><h2>Zobacz też</h2><ul class="grid">{rel.map((r) => <li><a class="card" href={`/gdzie-wyrzucic/${r.slug}/`}>{r.name}</a></li>)}</ul></>}
+  <p class="meta">Źródło zasad ogólnych: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+</Base>
