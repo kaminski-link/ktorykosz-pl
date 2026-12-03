@@ -1,0 +1,12 @@
+# Baza przedmiotów: źródła i zasady
+
+Każdy plik JSON to lista kart (osobne strony /gdzie-wyrzucic/{slug}/). Pole `aliases` to inne nazwy i odmiany: trafiają tylko do wyszukiwarki (/search-index.json) i do sekcji „Ta odpowiedź dotyczy też” na karcie, bez osobnych stron.
+
+Źródła (sprawdzone 3 grudnia 2026):
+- Rozporządzenie Ministra Klimatu i Środowiska z 10 maja 2021 r. w sprawie sposobu selektywnego zbierania wybranych frakcji odpadów, Dz.U. 2021 poz. 906 (zastąpiło rozporządzenie z 29 grudnia 2016 r. w sprawie szczegółowego sposobu…).
+- Ustawa o utrzymaniu czystości i porządku w gminach, art. 3 ust. 2 pkt 6, t.j. Dz.U. 2025 poz. 733 (co przyjmuje PSZOK).
+- gov.pl/web/klimat/segregacjaodpadow i podstrony pojemników oraz #SegregujeMYtekstylia (adres gov.pl/web/naszesmieci przekierowuje na stronę główną gov.pl).
+- Warszawa, segregujna5.um.warszawa.pl (porównanie przypisań nazw z oficjalną wyszukiwarką miasta).
+- MPO Kraków, mpo.krakow.pl (listy pojemników i ulotka zasad).
+
+Gdy zasady miasta różnią się od zasad ministerstwa, karta ma `local: true` i wariant opisujący różnicę. Pozycji wątpliwych nie dodawano.

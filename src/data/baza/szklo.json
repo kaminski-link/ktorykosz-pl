@@ -1,0 +1,38 @@
+[
+ {
+  "slug": "szklane-opakowanie-po-kosmetykach",
+  "name": "Szklane opakowanie po kosmetykach",
+  "bin": "szklo",
+  "answer": "Pusty szklany słoiczek po kremie lub szklaną buteleczkę po kosmetyku wyrzucasz do zielonego pojemnika.",
+  "details": "Ministerstwo dopuszcza w szkle opakowania po kosmetykach, o ile nie są wykonane z trwale połączonych kilku surowców. Flakon z wbudowanym atomizerem, którego nie da się odkręcić, nie jest czystym szkłem.",
+  "aliases": [
+   "słoiczek po kremie szklany",
+   "butelka po perfumach",
+   "flakon po perfumach",
+   "buteleczka po olejku",
+   "butelka po toniku szklana",
+   "szklane opakowanie po serum",
+   "dezodorant w kulce szklany",
+   "buteleczka po olejku zapachowym",
+   "słoik po świeczce"
+  ],
+  "local": true,
+  "prep": [
+   "Zdejmij plastikową lub metalową nakrętkę i wrzuć ją do żółtego.",
+   "Opróżnij opakowanie z resztek kremu."
+  ],
+  "mistakes": [
+   "Wrzucanie do szkła flakonu z trwale wbudowanym atomizerem."
+  ],
+  "variants": [
+   {
+    "when": "Szkło trwale połączone z innym materiałem, na przykład atomizer nie do odkręcenia",
+    "bin": "zmieszane",
+    "text": "Nie do zielonego pojemnika. Jeśli gmina nie wskazuje inaczej, wyrzuć do zmieszanych."
+   }
+  ],
+  "src": [
+   "mkis"
+  ]
+ }
+]

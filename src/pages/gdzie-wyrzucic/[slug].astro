@@ -5,7 +5,7 @@ import Ico from '../../components/Ico.astro';
 import BinBadge from '../../components/BinBadge.astro';
 import ItemCard from '../../components/ItemCard.astro';
 import CityGrid from '../../components/CityGrid.astro';
-import { items } from '../../data/items';
+import { items, SOURCES } from '../../data/items';
 import { bins } from '../../data/bins';
 import { KIND, BIN_KINDS, kindOf, labelOf, binKind } from '../../lib/kind';
 import { UPDATED, UPDATED_PL, SITE } from '../../data/site';
@@ -20,6 +20,7 @@ const ld = [
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Gdzie wyrzucić', item: SITE + '/gdzie-wyrzucic/' }, { '@type': 'ListItem', position: 3, name: i.name }] },
 ];
 const hasBinLists = isBin;
+const srcs = (i.src ?? []).map((s) => SOURCES[s]).filter(Boolean);
 ---
 <Base title={`${h1} | Który kosz`} description={i.answer.replace(/\s+\S*$/, '').slice(0, 155)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld} active="Przedmioty">
   <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/gdzie-wyrzucic/">Gdzie wyrzucić</a></li><li aria-current="page">{i.name}</li></ol></div>
@@ -40,6 +41,10 @@ const hasBinLists = isBin;
     {i.mistakes && <div class="panel panel--no"><h2><Ico n="x" />Częste błędy</h2><ul class="checklist checklist--no">{i.mistakes.map((s) => <li><Ico n="x" /><span>{s}</span></li>)}</ul></div>}
   </div></div></section>}
   {i.variants && <section class="section section--tight"><div class="container"><div class="section__head"><h2>To zależy od rodzaju</h2></div><div class="cards">{i.variants.map((v) => { const vk = binKind(v.bin); return <div class="panel" data-bin={vk}><p style="margin:0 0 var(--sp-2);font-weight:var(--fw-bold)">{v.when}</p><BinBadge kind={vk} text={KIND[vk].label} /><p style="margin:var(--sp-3) 0 0;color:var(--c-ink-2)">{v.text}</p></div>; })}</div></div></section>}
+  {i.aliases.length > 0 && <section class="section section--tight"><div class="container">
+    <div class="section__head"><h2>Ta odpowiedź dotyczy też</h2><p>Inne nazwy i odmiany, które wyszukiwarka kieruje na tę kartę.</p></div>
+    <ul class="aliases">{i.aliases.map((a) => <li>{a}</li>)}</ul>
+  </div></section>}
   {hasBinLists && <section class="section section--tight"><div class="container">
     <div class="section__head"><h2>Co jeszcze trafia do tego pojemnika</h2></div>
     <div class="accordion split" style="align-items:start" data-bin={k}>
@@ -52,6 +57,6 @@ const hasBinLists = isBin;
   </div></section>
   <section class="section"><div class="container">
     {i.related && <><div class="section__head"><h2>Podobne przedmioty</h2></div><div class="cards">{i.related.map((s) => <ItemCard slug={s} />)}</div></>}
-    <p class="meta" style="margin-top:var(--sp-8)">Źródło zasad ogólnych: <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+    <p class="meta" style="margin-top:var(--sp-8)">Źródło zasad ogólnych: <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a> i <a href="https://dziennikustaw.gov.pl/DU/2021/906" rel="noopener">rozporządzenie MKiŚ (Dz.U. 2021 poz. 906)</a>.{srcs.length > 0 && <> Dla tej karty sprawdzono też: {srcs.map((s, n) => <>{n > 0 && ', '}<a href={s.url} rel="noopener">{s.label}</a></>)}.</>} Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: {UPDATED_PL}.</p>
   </div></section>
 </Base>

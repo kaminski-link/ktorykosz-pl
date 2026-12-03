@@ -1,12 +1,12 @@
 ---
 import Ico from './Ico.astro';
-import { items, itemBySlug } from '../data/items';
-import { kindOf, labelOf } from '../lib/kind';
+import { itemBySlug } from '../data/items';
+import { INDEX_VERSION } from '../lib/search-index';
+import { kindOf } from '../lib/kind';
 const { sm = false, hint = true, labelText = 'Wpisz, co chcesz wyrzucić' } = Astro.props;
-const data = items.map((i) => ({ s: i.slug, n: i.name, a: i.aliases.join(' '), k: kindOf(i), l: labelOf(i), ans: i.answer, loc: !!i.local }));
 const CHIPS = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'baterie', 'leki', 'ubrania'].map((s) => itemBySlug(s)!);
 ---
-<form class:list={['search', sm && 'search--sm']} id="search" role="search" action="/" method="get">
+<form class:list={['search', sm && 'search--sm']} id="search" role="search" data-index={`/search-index.json?v=${INDEX_VERSION}`} action="/" method="get">
   <label class="search__label" for="q">{labelText}</label>
   <div class="search__field"><Ico n="search" cls="icon search__icon" /><input class="search__input" id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="np. karton po mleku" aria-describedby="search-msg" />
     <button class="search__clear" type="button" aria-label="Wyczyść pole"><Ico n="x" /></button>
@@ -15,5 +15,4 @@ const CHIPS = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'bate
   <div class="search__panel" id="search-panel" aria-live="polite" hidden></div>
   {hint && !sm && <div class="search__try"><span>Na przykład:</span><div class="chips">{CHIPS.map((i) => <a class="chip" href={`/?q=${encodeURIComponent(i.name)}`} data-q={i.name} data-bin={kindOf(i)}><span class="chip__dot" aria-hidden="true"></span>{i.name.split(' lub ')[0].split(' i ')[0]}</a>)}</div></div>}
 </form>
-<script type="application/json" id="search-data" set:html={JSON.stringify(data)}></script>
 <script is:inline src="/search.js" defer></script>

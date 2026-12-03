@@ -1,0 +1,254 @@
+[
+ {
+  "slug": "zepsute-owoce-i-warzywa",
+  "name": "Owoce i warzywa, także zepsute",
+  "bin": "bio",
+  "answer": "Zepsute, nadgniłe owoce i warzywa wyrzucasz do brązowego pojemnika na bioodpady, bez opakowania.",
+  "details": "Odpadki warzywne i owocowe to podstawowe bioodpady według ministerstwa. Opakowanie, w którym leżały, wyrzuć osobno: tackę i folię do żółtego.",
+  "aliases": [
+   "zgniłe jabłka",
+   "spleśniałe owoce",
+   "zepsute pomidory",
+   "zwiędła sałata",
+   "przejrzałe banany",
+   "nadpsute ziemniaki",
+   "spleśniałe warzywa",
+   "stare owoce",
+   "gnijące warzywa",
+   "jabłko",
+   "gruszka",
+   "banan",
+   "pomarańcza",
+   "mandarynka",
+   "cytryna",
+   "grejpfrut",
+   "kiwi",
+   "mango",
+   "ananas",
+   "melon",
+   "arbuz",
+   "skórka arbuza",
+   "winogrona",
+   "truskawki",
+   "maliny",
+   "jagody",
+   "wiśnie",
+   "śliwki",
+   "morele",
+   "brzoskwinie",
+   "porzeczki",
+   "awokado",
+   "ziemniak",
+   "marchew",
+   "pietruszka",
+   "seler",
+   "por",
+   "cebula",
+   "czosnek",
+   "kapusta",
+   "kalafior",
+   "brokuł",
+   "cukinia",
+   "ogórek",
+   "pomidor",
+   "papryka",
+   "sałata",
+   "szpinak",
+   "rukola",
+   "rzodkiewka",
+   "burak",
+   "dynia",
+   "kukurydza",
+   "grzyby",
+   "imbir",
+   "szczypiorek",
+   "koper",
+   "szparagi",
+   "owoce suszone",
+   "owoce z kompotu",
+   "tofu",
+   "jemioła",
+   "kasztany",
+   "żołędzie",
+   "szypułki truskawek"
+  ],
+  "prep": [
+   "Wyjmij owoce z siatki, tacki lub folii.",
+   "Wrzuć luzem albo w papierowej torbie."
+  ],
+  "mistakes": [
+   "Wyrzucanie zepsutych owoców razem z foliową tacką do bio."
+  ],
+  "src": [
+   "mkis",
+   "krakow",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "ogryzki-i-pestki",
+  "name": "Ogryzki, pestki i łupiny orzechów",
+  "bin": "bio",
+  "answer": "Ogryzki, pestki owoców oraz łupiny orzechów i słonecznika wyrzucasz do brązowego pojemnika.",
+  "details": "Te resztki roślinne ulegają biodegradacji. MPO w Krakowie wymienia je wprost na liście bioodpadów.",
+  "aliases": [
+   "ogryzek",
+   "ogryzek jabłka",
+   "pestki śliwek",
+   "pestka brzoskwini",
+   "pestki wiśni",
+   "łupiny orzechów",
+   "skorupki orzechów włoskich",
+   "łuski słonecznika",
+   "łupiny pistacji",
+   "pestka awokado",
+   "pestki dyni"
+  ],
+  "prep": [
+   "Wrzucaj bez opakowań."
+  ],
+  "mistakes": [
+   "Wrzucanie łupin razem z foliowym opakowaniem po orzechach."
+  ],
+  "src": [
+   "mkis",
+   "krakow"
+  ]
+ },
+ {
+  "slug": "kwiaty-i-rosliny",
+  "name": "Kwiaty cięte i rośliny doniczkowe",
+  "bin": "bio",
+  "answer": "Zwiędłe kwiaty cięte i rośliny doniczkowe bez ziemi wyrzucasz do brązowego pojemnika.",
+  "details": "Kwiaty należą do bioodpadów według ministerstwa. Ziemi i kamieni do bio wrzucać nie wolno, dlatego otrząśnij korzenie, a doniczkę wyrzuć osobno.",
+  "aliases": [
+   "zwiędłe kwiaty",
+   "bukiet kwiatów",
+   "kwiaty cięte",
+   "roślina doniczkowa",
+   "uschnięta roślina",
+   "wieniec z żywych kwiatów",
+   "tulipany",
+   "róże zwiędłe",
+   "zioła z doniczki",
+   "rośliny uschnięte",
+   "korzenie od roślin doniczkowych"
+  ],
+  "prep": [
+   "Wyjmij roślinę z doniczki i otrząśnij ziemię.",
+   "Usuń wstążki, drut florystyczny i folię z bukietu."
+  ],
+  "mistakes": [
+   "Wrzucanie rośliny razem z ziemią i doniczką.",
+   "Wrzucanie bukietu w celofanie."
+  ],
+  "src": [
+   "mkis",
+   "krakow",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "trociny-i-kora",
+  "name": "Trociny i kora",
+  "bin": "bio",
+  "answer": "Trociny i korę z drewna nieimpregnowanego wyrzucasz do brązowego pojemnika.",
+  "details": "Ministerstwo wymienia trociny i korę drzew na liście bioodpadów. Trociny z płyt meblowych, drewna malowanego lub impregnowanego tam nie trafiają.",
+  "aliases": [
+   "trociny",
+   "kora drzewna",
+   "wióry drewniane",
+   "zrębki",
+   "kora sosnowa"
+  ],
+  "local": true,
+  "prep": [
+   "Upewnij się, że pochodzą z surowego drewna."
+  ],
+  "mistakes": [
+   "Wrzucanie do bio trocin z płyt MDF lub drewna lakierowanego."
+  ],
+  "src": [
+   "mkis"
+  ]
+ },
+ {
+  "slug": "pieczywo",
+  "name": "Pieczywo i resztki chleba",
+  "bin": "bio",
+  "answer": "Czerstwe pieczywo bez dodatków wyrzucasz do brązowego pojemnika.",
+  "details": "Resztki pieczywa wymienia MPO w Krakowie wśród bioodpadów. W Warszawie do bio nie trafia pieczywo z masłem, wędliną czy serem, dlatego kanapki z dodatkami wyrzuć do zmieszanych.",
+  "aliases": [
+   "chleb",
+   "czerstwy chleb",
+   "bułka",
+   "skórki od chleba",
+   "spleśniały chleb",
+   "rogal",
+   "bagietka",
+   "okruchy chleba"
+  ],
+  "local": true,
+  "prep": [
+   "Oddziel pieczywo od foliowej torby.",
+   "Rozważ oddanie świeżego chleba do jadłodzielni."
+  ],
+  "mistakes": [
+   "Wrzucanie do bio kanapek z masłem i wędliną."
+  ],
+  "variants": [
+   {
+    "when": "Kanapka z masłem, wędliną lub serem",
+    "bin": "zmieszane",
+    "text": "Tłuszcz i produkty zwierzęce nie trafiają do bio w Warszawie i wielu innych gminach."
+   }
+  ],
+  "src": [
+   "krakow",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "suche-produkty-spozywcze",
+  "name": "Mąka, kasza, ryż i makaron",
+  "bin": "bio",
+  "answer": "W Warszawie przeterminowaną mąkę, kaszę, ryż, płatki i suchy makaron wyrzucasz do bio, bez opakowania.",
+  "details": "Ministerstwo zalicza resztki jedzenia do bioodpadów, a Warszawa wymienia wprost suche produkty zbożowe. Sól i cukier Warszawa kieruje jednak do zmieszanych.",
+  "aliases": [
+   "mąka",
+   "kasza",
+   "ryż",
+   "makaron suchy",
+   "płatki owsiane",
+   "płatki kukurydziane",
+   "kasza manna",
+   "otręby",
+   "przyprawy",
+   "nasiona",
+   "mak",
+   "sezam",
+   "groch suchy",
+   "fasola sucha",
+   "soczewica"
+  ],
+  "local": true,
+  "prep": [
+   "Wysyp produkt z opakowania.",
+   "Opakowanie papierowe wrzuć do papieru, foliowe do żółtego."
+  ],
+  "mistakes": [
+   "Wyrzucanie produktów razem z opakowaniem do bio."
+  ],
+  "variants": [
+   {
+    "when": "Sól lub cukier",
+    "bin": "zmieszane",
+    "text": "W Warszawie do zmieszanych."
+   }
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ]
+ }
+]
