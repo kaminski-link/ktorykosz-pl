@@ -1,0 +1,231 @@
+{
+  "comment": "Notowania Pink Sheet i kurs NBP odświeża scripts/update-ceny.mjs. Przykłady skupów wpisujemy ręcznie, bez własnej średniej krajowej.",
+  "kaucja": {
+    "puszkaZl": 0.5,
+    "sourceName": "Ministerstwo Klimatu i Środowiska, system kaucyjny",
+    "sourceUrl": "https://www.gov.pl/web/klimat/system-kaucyjny",
+    "since": "2025-10"
+  },
+  "pinkSheet": {
+    "sourceName": "World Bank, Commodity Price Data (The Pink Sheet), monthly prices",
+    "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets",
+    "fileUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "published": "2026-12-02",
+    "unit": "USD/t",
+    "disclaimer": "To średnie miesięczne ceny metalu pierwotnego, nie ceny skupu złomu ani puszek.",
+    "metals": {
+      "aluminum": {
+        "id": "aluminum",
+        "namePl": "Aluminium",
+        "spec": "LME, wlewki pierwotne bez stopu, czystość min. 99,7%, cena settlement",
+        "months": [
+          {
+            "period": "2026-10",
+            "usdPerT": 3061
+          },
+          {
+            "period": "2026-11",
+            "usdPerT": 3093
+          }
+        ]
+      },
+      "copper": {
+        "id": "copper",
+        "namePl": "Miedź",
+        "spec": "LME, katody i walcówka gatunku A, czystość min. 99,9935%, cena settlement",
+        "months": [
+          {
+            "period": "2026-10",
+            "usdPerT": 14508
+          },
+          {
+            "period": "2026-11",
+            "usdPerT": 13109
+          }
+        ]
+      }
+    }
+  },
+  "nbp": {
+    "sourceName": "Narodowy Bank Polski, kurs średni tabela A",
+    "sourceUrl": "https://api.nbp.pl/api/exchangerates/rates/a/usd/?format=json",
+    "table": "A",
+    "no": "235/A/NBP/2026",
+    "date": "2026-12-03",
+    "code": "USD",
+    "mid": 4.1002
+  },
+  "yardsCollected": "2026-12-03",
+  "yards": [
+    {
+      "name": "Miliomet",
+      "city": "Grodzisk Mazowiecki",
+      "url": "https://miliomet.pl/cennik/",
+      "priceListDate": "2026-11-30",
+      "items": [
+        {
+          "key": "puszki",
+          "label": "Aluminium puszki",
+          "plnPerKg": 4.6
+        },
+        {
+          "key": "aluminium",
+          "label": "Aluminium plastyka",
+          "plnPerKg": 6
+        },
+        {
+          "key": "miedz",
+          "label": "Miedź millbera",
+          "plnPerKg": 42
+        },
+        {
+          "key": "mosiadz",
+          "label": "Mosiądz żółty",
+          "plnPerKg": 25
+        },
+        {
+          "key": "stal",
+          "label": "Stal mieszana",
+          "plnPerKg": 0.75
+        }
+      ]
+    },
+    {
+      "name": "PW ALFA",
+      "city": "Poznań",
+      "url": "https://zlom.poznan.pl/cennik-skupu-zlomu/",
+      "priceListDate": "2026-11-30",
+      "items": [
+        {
+          "key": "puszki",
+          "label": "Aluminium puszka",
+          "plnPerKg": 5
+        },
+        {
+          "key": "aluminium",
+          "label": "Aluminium mix",
+          "plnPerKg": 5
+        },
+        {
+          "key": "miedz",
+          "label": "Miedź milberry",
+          "plnPerKg": 38
+        },
+        {
+          "key": "mosiadz",
+          "label": "Mosiądz odlewniczy gruby, żółty",
+          "plnPerKg": 23
+        },
+        {
+          "key": "stal",
+          "label": "Złom stalowy wsad",
+          "plnPerKg": 0.8
+        }
+      ]
+    },
+    {
+      "name": "JAX",
+      "city": "Kielce",
+      "url": "https://zlomjax.pl/",
+      "priceListDate": "2026-11-25",
+      "note": "Od puszki aluminiowej odliczane jest 5% zanieczyszczenia.",
+      "items": [
+        {
+          "key": "puszki",
+          "label": "Aluminium puszka",
+          "plnPerKg": 6,
+          "deduction": "odliczenie 5% od wagi"
+        },
+        {
+          "key": "aluminium",
+          "label": "Aluminium plastyka",
+          "plnPerKg": 7
+        },
+        {
+          "key": "miedz",
+          "label": "Miedź milbera",
+          "plnPerKg": 43
+        },
+        {
+          "key": "mosiadz",
+          "label": "Mosiądz żółty",
+          "plnPerKg": 28
+        },
+        {
+          "key": "stal",
+          "label": "Złom stalowy niewsadowy n-10 (blachy do 4 mm)",
+          "plnPerKg": 0.82
+        }
+      ]
+    },
+    {
+      "name": "Skup złomu Warszawa",
+      "city": "Warszawa",
+      "url": "https://scrapskupzlomu.pl/cennik/",
+      "priceListDate": "2026-12-01",
+      "items": [
+        {
+          "key": "puszki",
+          "label": "Aluminium puszka",
+          "plnPerKg": 5
+        },
+        {
+          "key": "aluminium",
+          "label": "Aluminium",
+          "plnPerKg": 5.5
+        },
+        {
+          "key": "miedz",
+          "label": "Miedź milbera",
+          "plnPerKg": 42
+        },
+        {
+          "key": "mosiadz",
+          "label": "Mosiądz",
+          "plnPerKg": 21
+        },
+        {
+          "key": "stal",
+          "label": "Złom stalowy gruby",
+          "plnPerKg": 0.75
+        }
+      ]
+    },
+    {
+      "name": "P.P.H.U. Grzegorz Stawiski",
+      "city": "Poniatowo",
+      "url": "https://skupzlomustawiski.pl/",
+      "priceListDate": "2026-11-21",
+      "note": "Ceny detaliczne do 100 kg. W cenniku jest też osobna pozycja bonus za puszkę, 6,00 zł/kg.",
+      "items": [
+        {
+          "key": "puszki",
+          "label": "Aluminium puszka",
+          "plnPerKg": 5.5
+        },
+        {
+          "key": "aluminium",
+          "label": "Aluminium plastyka wsadowa",
+          "plnPerKg": 6.5
+        },
+        {
+          "key": "miedz",
+          "label": "Miedź millbery",
+          "plnPerKg": 40
+        },
+        {
+          "key": "mosiadz",
+          "label": "Mosiądz żółty",
+          "plnPerKg": 25.5
+        },
+        {
+          "key": "stal",
+          "label": "Złom stalowy gruby",
+          "plnPerKg": 0.9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+---
+import Base from '../layouts/Base.astro';
+import Ico from '../components/Ico.astro';
+import ceny from '../data/ceny.json';
+import { SITE } from '../data/site';
+import { formatDayPl, formatMonthPl, plNumber, zlPerKg } from '../lib/ceny';
+
+const path = '/ceny-zlomu/';
+const mid = ceny.nbp.mid;
+const metals = [ceny.pinkSheet.metals.aluminum, ceny.pinkSheet.metals.copper];
+const puszki = ceny.yards
+  .map((y) => y.items.find((i) => i.key === 'puszki')?.plnPerKg)
+  .filter((n): n is number => typeof n === 'number');
+const puszkiMin = Math.min(...puszki);
+const puszkiMax = Math.max(...puszki);
+const kaucjaGr = Math.round(ceny.kaucja.puszkaZl * 100);
+const kgForKaucja = ceny.kaucja.puszkaZl / 5;
+
+const ld = [
+  {
+    '@type': 'WebPage',
+    '@id': `${SITE}${path}#strona`,
+    url: `${SITE}${path}`,
+    name: 'Ceny puszek i złomu',
+    inLanguage: 'pl-PL',
+    isPartOf: { '@id': `${SITE}/#serwis` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Ceny puszek i złomu', item: SITE + path },
+    ],
+  },
+];
+---
+<Base title="Ceny puszek aluminiowych i złomu | Który kosz" description="Kaucja 50 groszy za puszkę ze znakiem systemu, miesięczne notowania aluminium i miedzi Banku Światowego oraz przykładowe cenniki skupów. Bez reklam." path={path} active="Ceny złomu" ld={ld}>
+  <section class="section"><div class="container container--narrow">
+    <p class="eyebrow">Notowania i przykłady skupów</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-5)">Ceny puszek i złomu</h1>
+    <div class="prose" style="display:grid;gap:var(--sp-4)">
+      <p class="lead">Puszka ze znakiem kaucji wraca do automatu lub sklepu za {kaucjaGr} groszy. Notowania aluminium i miedzi bierzemy z Banku Światowego. Ceny skupu podajemy tylko jako przykłady z imiennych cenników, bo każdy skup ustala stawki sam.</p>
+
+      <h2>Kaucja i skup puszek</h2>
+      <p>Od października 2025 puszka metalowa o pojemności do 1 litra ze znakiem systemu kaucyjnego zwraca {kaucjaGr} groszy w sklepie lub automacie. Źródło: <a href={ceny.kaucja.sourceUrl} rel="noopener">{ceny.kaucja.sourceName}</a>.</p>
+      <p>W przykładowych cennikach z tej strony kilogram puszek wyceniano od {plNumber(puszkiMin, 2)} do {plNumber(puszkiMax, 2)} zł. Przy 5 zł za kilogram puszka musiałaby ważyć {plNumber(kgForKaucja * 1000, 0)} gramów, żeby jej wartość złomowa zrównała się z kaucją {kaucjaGr} groszy. Puszka po napoju waży znacznie mniej. Dlatego puszki ze znakiem kaucji oddajesz do <a href="/kaucja/">systemu kaucyjnego</a>, nie do skupu.</p>
+      <p>Puszkę bez znaku kaucji wrzucasz do <a href="/gdzie-wyrzucic/puszka/">żółtego pojemnika</a> albo możesz sprzedać w skupie.</p>
+
+      <h2>Notowania aluminium i miedzi</h2>
+      <p>{ceny.pinkSheet.disclaimer} Przeliczenie na złote jest orientacyjne i używa kursu średniego NBP z dnia {formatDayPl(ceny.nbp.date)}, nie średniej z miesiąca notowania.</p>
+    </div>
+
+    <div class="table-wrap" style="margin-top:var(--sp-5)">
+      <table class="cennik">
+        <thead>
+          <tr>
+            <th scope="col">Metal</th>
+            <th scope="col">Miesiąc</th>
+            <th scope="col">USD za tonę</th>
+            <th scope="col">zł za kg</th>
+          </tr>
+        </thead>
+        <tbody>
+          {metals.map((metal) => {
+            const months = [...metal.months].reverse();
+            return months.map((row, i) => (
+              <tr>
+                {i === 0 && <th scope="row" rowspan={months.length}>{metal.namePl}<span class="meta" style="display:block;font-weight:var(--fw-normal);margin-top:var(--sp-1)">{metal.spec}</span></th>}
+                <td>{formatMonthPl(row.period)}{i === 0 ? ' (ostatni)' : ''}</td>
+                <td class="num">{plNumber(row.usdPerT, 0)}</td>
+                <td class="num">{plNumber(zlPerKg(row.usdPerT, mid), 2)}</td>
+              </tr>
+            ));
+          })}
+        </tbody>
+      </table>
+    </div>
+    <p class="meta" style="margin-top:var(--sp-4)">Źródło: {ceny.pinkSheet.sourceName}, aktualizacja {formatDayPl(ceny.pinkSheet.published)}. <a href={ceny.pinkSheet.sourceUrl} rel="noopener">Commodity Markets, Bank Światowy</a>. Licencja <a href={ceny.pinkSheet.licenseUrl} rel="noopener">{ceny.pinkSheet.license}</a>. Przeliczenie kursem średnim NBP, tabela {ceny.nbp.table}, nr {ceny.nbp.no}, z dnia {formatDayPl(ceny.nbp.date)}, kurs USD {plNumber(ceny.nbp.mid, 4)}. To nasza zmiana względem danych Banku Światowego. <a href={ceny.nbp.sourceUrl} rel="noopener">API NBP</a>.</p>
+
+    <div class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-10)">
+      <h2>Przykładowe cenniki skupów</h2>
+      <p>Nie liczymy średniej krajowej. Poniższe stawki pochodzą z publicznych cenników konkretnych firm, spisanych {formatDayPl(ceny.yardsCollected)}. Ceny różnią się miastem, ilością i czystością surowca. Skup często odlicza zanieczyszczenia od wagi. Przed oddaniem potwierdź stawkę na miejscu. Te przykłady nie są ofertą w rozumieniu kodeksu cywilnego.</p>
+    </div>
+
+    <div class="split" style="margin-top:var(--sp-6)">
+      {ceny.yards.map((y) => (
+        <div class="panel yard">
+          <h2 style="font-size:var(--fs-xl);margin-bottom:var(--sp-2)">{y.name}</h2>
+          <p class="meta" style="margin-bottom:var(--sp-4)">{y.city}. Cennik z {formatDayPl(y.priceListDate)}.</p>
+          <table class="cennik cennik--compact">
+            <thead><tr><th scope="col">Sort</th><th scope="col">zł za kg</th></tr></thead>
+            <tbody>
+              {y.items.map((item) => (
+                <tr>
+                  <th scope="row">{item.label}{'deduction' in item && item.deduction ? ` (${item.deduction})` : ''}</th>
+                  <td class="num">{plNumber(item.plnPerKg, 2)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {y.note && <p class="meta" style="margin-top:var(--sp-3)">{y.note}</p>}
+          <p style="margin-top:var(--sp-5)"><a class="btn btn--secondary" href={y.url} rel="noopener">Cennik na stronie skupu<Ico n="external" /></a></p>
+        </div>
+      ))}
+    </div>
+    <p class="meta" style="margin-top:var(--sp-6)">Szukasz legalnego odbiorcy odpadu? Możesz sprawdzić wpis w <a href="https://rejestr-bdo.mos.gov.pl/Registry/Index" rel="noopener">rejestrze BDO</a>. Pytania i poprawki: <a href="/kontakt/">kontakt</a>.</p>
+  </div></section>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; margin-inline: calc(var(--gutter) * -0.25); padding-inline: calc(var(--gutter) * 0.25); }
+  .cennik { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+  .cennik th, .cennik td { text-align: left; vertical-align: top; padding: var(--sp-3) var(--sp-3); border-bottom: 1px solid var(--c-line); }
+  .cennik thead th { font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--c-ink-2); border-bottom: 2px solid var(--c-ink); }
+  .cennik tbody th { font-weight: var(--fw-semibold); }
+  .cennik td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .yard { display: flex; flex-direction: column; }
+  .yard .btn { align-self: start; }
+  @media (min-width: 880px) {
+    .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  }
+</style>
