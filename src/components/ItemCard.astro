@@ -1,0 +1,10 @@
+---
+import BinBadge from './BinBadge.astro';
+import Ico from './Ico.astro';
+import { itemBySlug } from '../data/items';
+import { kindOf, labelOf, first } from '../lib/kind';
+const { slug, flat = false } = Astro.props;
+const i = itemBySlug(slug)!;
+const k = kindOf(i);
+---
+<a class:list={['card', flat && 'card--flat']} data-bin={k} href={`/gdzie-wyrzucic/${i.slug}/`}><BinBadge kind={k} text={labelOf(i)} sm soft /><h3 class="card__title">{i.name}</h3><p class="card__text">{first(i.answer)}</p><span class="card__more">Zobacz <Ico n="arrow" /></span></a>

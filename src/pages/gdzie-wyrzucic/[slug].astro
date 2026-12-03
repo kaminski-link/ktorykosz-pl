@@ -1,30 +1,57 @@
 ---
 import Base from '../../layouts/Base.astro';
-import BinIcon from '../../components/BinIcon.astro';
-import { items, itemBySlug } from '../../data/items';
-import { binById, pszokBin, otherBin } from '../../data/bins';
-import { GOV, UPDATED, UPDATED_PL, SITE } from '../../data/site';
+import Search from '../../components/Search.astro';
+import Ico from '../../components/Ico.astro';
+import BinBadge from '../../components/BinBadge.astro';
+import ItemCard from '../../components/ItemCard.astro';
+import CityGrid from '../../components/CityGrid.astro';
+import { items } from '../../data/items';
+import { bins } from '../../data/bins';
+import { KIND, BIN_KINDS, kindOf, labelOf, binKind } from '../../lib/kind';
+import { UPDATED, UPDATED_PL, SITE } from '../../data/site';
 export function getStaticPaths() { return items.map((i) => ({ params: { slug: i.slug }, props: { i } })); }
 const { i } = Astro.props;
-const info = (id: string) => binById(id as any) ?? (id === 'pszok' ? pszokBin : otherBin);
-const b = info(i.bin);
-const lid = (b as any).lid ?? b.color;
-const rel = (i.related ?? []).map((s) => itemBySlug(s)).filter(Boolean) as typeof items;
+const k = kindOf(i);
+const isBin = BIN_KINDS.includes(k);
+const b = bins.find((x) => binKind(x.id) === (isBin ? k : binKind(i.bin))) ?? bins[1];
+const h1 = `${i.name}: do którego kosza?`;
 const ld = [
   { '@type': 'WebPage', '@id': `${SITE}/gdzie-wyrzucic/${i.slug}/#strona`, url: `${SITE}/gdzie-wyrzucic/${i.slug}/`, name: i.name, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Gdzie wyrzucić', item: SITE + '/gdzie-wyrzucic/' }, { '@type': 'ListItem', position: 3, name: i.name }] },
 ];
+const hasBinLists = isBin;
 ---
-<Base title={`${i.name}: do którego kosza? | Który kosz`} description={i.answer.slice(0, 155)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld}>
-  <p class="crumbs"><a href="/">Start</a> / <a href="/gdzie-wyrzucic/">Gdzie wyrzucić</a> / {i.name}</p>
-  <h1>{i.name}: do którego kosza?</h1>
-  <div class="answer" style={`border-left-color:${b.color}`}>
-    <BinIcon color={b.color} lid={lid} size={56} label={b.name} />
-    <div><span class="pill" style={`background:${b.color}`}>{b.name}</span><p>{i.answer}</p></div>
-  </div>
-  <p>{i.details}</p>
-  {i.variants && <><h2>Warianty</h2><ul>{i.variants.map((v) => <li><strong>{v.when}:</strong> {v.text}</li>)}</ul></>}
-  {i.local && <div class="note"><strong>Uwaga: zasady zależą od gminy.</strong> Sprawdź regulamin swojej gminy lub stronę odbiorcy odpadów. Zobacz <a href="/miasta/">miasta</a> i linki do urzędów.</div>}
-  {rel.length > 0 && <><h2>Zobacz też</h2><ul class="grid">{rel.map((r) => <li><a class="card" href={`/gdzie-wyrzucic/${r.slug}/`}>{r.name}</a></li>)}</ul></>}
-  <p class="meta">Źródło zasad ogólnych: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+<Base title={`${h1} | Który kosz`} description={i.answer.replace(/\s+\S*$/, '').slice(0, 155)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld} active="Przedmioty">
+  <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/gdzie-wyrzucic/">Gdzie wyrzucić</a></li><li aria-current="page">{i.name}</li></ol></div>
+  <section class="section section--tight" style="padding-top:var(--sp-6)"><div class="container">
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6);max-width:20ch">{h1}</h1>
+    <div class="bin-hero" data-bin={k} role="group" aria-label={`Odpowiedź: ${labelOf(i)}`}>
+      {isBin ? <svg class="bin-hero__art" aria-hidden="true"><use href={`#bin-${k}`} /></svg> : <svg class="bin-hero__art bin-hero__art--glyph" aria-hidden="true"><use href={`#g-${k}`} /></svg>}
+      <div><p class="bin-hero__label">Wyrzucasz do</p><p class="bin-hero__name">{labelOf(i)}</p><p class="bin-hero__sub">{KIND[k].name}</p></div>
+    </div>
+    <div class="split split--wide" style="margin-top:var(--sp-8);align-items:start">
+      <div><p class="lead" style="color:var(--c-ink);max-width:none">{i.answer}</p><p style="max-width:64ch">{i.details}</p>
+        {i.local && <div class="note" style="margin-bottom:var(--sp-6)"><Ico n="warn" /><p><strong>Zasady bywają różne w gminach.</strong> Wybierz miasto, żeby zobaczyć, gdzie szukać lokalnych reguł i PSZOK.</p></div>}</div>
+      <div><Search sm hint={false} labelText="Sprawdź inny przedmiot" /></div>
+    </div>
+  </div></section>
+  {(i.prep || i.mistakes) && <section class="section section--tight"><div class="container"><div class="split">
+    {i.prep && <div class="panel"><h2><Ico n="list" />Jak przygotować</h2><ol class="steps">{i.prep.map((s) => <li><span>{s}</span></li>)}</ol></div>}
+    {i.mistakes && <div class="panel panel--no"><h2><Ico n="x" />Częste błędy</h2><ul class="checklist checklist--no">{i.mistakes.map((s) => <li><Ico n="x" /><span>{s}</span></li>)}</ul></div>}
+  </div></div></section>}
+  {i.variants && <section class="section section--tight"><div class="container"><div class="section__head"><h2>To zależy od rodzaju</h2></div><div class="cards">{i.variants.map((v) => { const vk = binKind(v.bin); return <div class="panel" data-bin={vk}><p style="margin:0 0 var(--sp-2);font-weight:var(--fw-bold)">{v.when}</p><BinBadge kind={vk} text={KIND[vk].label} /><p style="margin:var(--sp-3) 0 0;color:var(--c-ink-2)">{v.text}</p></div>; })}</div></div></section>}
+  {hasBinLists && <section class="section section--tight"><div class="container">
+    <div class="section__head"><h2>Co jeszcze trafia do tego pojemnika</h2></div>
+    <div class="accordion split" style="align-items:start" data-bin={k}>
+      <details open><summary>Wrzucaj</summary><div class="accordion__body"><ul class="checklist checklist--yes">{b.yes.map((y) => <li><Ico n="check" /><span>{y}</span></li>)}</ul></div></details>
+      <details><summary>Nie wrzucaj</summary><div class="accordion__body"><ul class="checklist checklist--no">{b.no.map((y) => <li><Ico n="x" /><span>{y}</span></li>)}</ul></div></details>
+    </div></div></section>}
+  <section class="section section--alt"><div class="container">
+    <div class="section__head"><h2>Wyjątki w miastach</h2><p>{i.local ? 'Dla tej pozycji gminy bywają różne.' : 'Dla tej pozycji nie mamy odnotowanych lokalnych różnic, ale gmina może mieć własny regulamin.'} Wybierz swoje miasto.</p></div>
+    <CityGrid />
+  </div></section>
+  <section class="section"><div class="container">
+    {i.related && <><div class="section__head"><h2>Podobne przedmioty</h2></div><div class="cards">{i.related.map((s) => <ItemCard slug={s} />)}</div></>}
+    <p class="meta" style="margin-top:var(--sp-8)">Źródło zasad ogólnych: <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+  </div></section>
 </Base>

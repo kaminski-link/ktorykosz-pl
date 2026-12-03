@@ -1,0 +1,8 @@
+---
+const { eyebrow, title } = Astro.props;
+---
+<section class="section"><div class="container container--narrow">
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-5)">{title}</h1>
+  <div class="prose" style="display:grid;gap:var(--sp-4)"><slot /></div>
+</div></section>

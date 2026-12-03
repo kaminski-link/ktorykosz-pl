@@ -1,9 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { cities } from '../data/cities';
+import CityGrid from '../components/CityGrid.astro';
 ---
-<Base title="Segregacja odpadów w miastach: 16 miast wojewódzkich i Tomaszów | Który kosz" description="Gdzie szukać lokalnych zasad segregacji w stolicach województw i w Tomaszowie Mazowieckim: oficjalne strony urzędów i operatorów." path="/miasta/">
-  <h1>Miasta</h1>
-  <p class="lead">Zasady segregacji są wspólne w całym kraju, ale gminy ustalają szczegóły. Dla każdego miasta zebraliśmy oficjalne źródła, gdzie sprawdzisz harmonogramy, PSZOK i zasady dla szkła czy tekstyliów.</p>
-  <ul class="grid">{cities.map((c) => <li><a class="card" href={`/miasto/${c.slug}/`}>{c.name}<small>woj. {c.voivodeship}</small></a></li>)}</ul>
+<Base title="Segregacja odpadów w miastach: 16 miast wojewódzkich i Tomaszów | Który kosz" description="Gdzie szukać lokalnych zasad segregacji w stolicach województw i w Tomaszowie Mazowieckim: oficjalne strony urzędów i operatorów." path="/miasta/" active="Miasta">
+  <section class="section"><div class="container">
+    <p class="eyebrow">{cities.length} miast</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Miasta</h1>
+    <p class="lead">Zasady segregacji są wspólne w całym kraju, ale gminy ustalają szczegóły. Dla każdego miasta zebraliśmy oficjalne źródła, gdzie sprawdzisz harmonogramy, PSZOK i zasady dla szkła czy tekstyliów.</p>
+    <div style="margin-top:var(--sp-6)"><CityGrid /></div>
+  </div></section>
 </Base>

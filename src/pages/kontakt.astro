@@ -1,8 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import Prose from '../components/Prose.astro';
 ---
 <Base title="Kontakt | Który kosz" description="Jak skontaktować się z autorem serwisu Który kosz: zgłoszenie błędu lub brakującego przedmiotu." path="/kontakt/">
-  <h1>Kontakt</h1>
-  <p>Znalazłeś błąd albo brakuje przedmiotu? Napisz do wydawcy przez stronę <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>.</p>
-  <p>Serwis nie ma formularza i nie zbiera danych osobowych.</p>
+  <Prose title="Kontakt">
+    <p>Znalazłeś błąd albo brakuje przedmiotu? Napisz do wydawcy przez stronę <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>.</p>
+    <p>Serwis nie ma formularza i nie zbiera danych osobowych.</p>
+  </Prose>
 </Base>

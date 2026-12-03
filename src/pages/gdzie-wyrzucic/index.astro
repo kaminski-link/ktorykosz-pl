@@ -1,15 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
+import ItemCard from '../../components/ItemCard.astro';
 import { items } from '../../data/items';
-import { binById, pszokBin, otherBin } from '../../data/bins';
 const sorted = [...items].sort((a, b) => a.name.localeCompare(b.name, 'pl'));
-const info = (id: string) => binById(id as any) ?? (id === 'pszok' ? pszokBin : otherBin);
 ---
-<Base title="Gdzie wyrzucić: lista przedmiotów | Który kosz" description="Alfabetyczna lista przedmiotów z odpowiedzią, do którego pojemnika lub punktu je wyrzucić." path="/gdzie-wyrzucic/">
-  <h1>Gdzie wyrzucić: wszystkie przedmioty</h1>
-  <Search />
-  <ul class="grid">
-    {sorted.map((i) => <li><a class="card" href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}<small><span class="pill" style={`background:${info(i.bin).color}`}>{info(i.bin).name}</span></small></a></li>)}
-  </ul>
+<Base title="Gdzie wyrzucić: lista przedmiotów | Który kosz" description="Alfabetyczna lista przedmiotów z odpowiedzią, do którego pojemnika lub punktu je wyrzucić." path="/gdzie-wyrzucic/" active="Przedmioty">
+  <section class="section"><div class="container">
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6)">Gdzie wyrzucić: wszystkie przedmioty</h1>
+    <Search />
+  </div></section>
+  <section class="section section--alt"><div class="container"><div class="cards cards--4">{sorted.map((i) => <ItemCard slug={i.slug} />)}</div></div></section>
 </Base>

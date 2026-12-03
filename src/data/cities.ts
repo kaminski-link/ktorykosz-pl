@@ -1,5 +1,7 @@
 export interface Link { label: string; url: string }
-export interface City { slug: string; name: string; loc: string; voivodeship: string; role: string; links: Link[]; note?: string }
+/** Dane PSZOK wpisujemy dopiero po sprawdzeniu na stronie urzędu (adres, godziny, limity, źródło, data). Do tego czasu pole zostaje puste. */
+export interface PszokInfo { adres: string; godziny: string; limity: string; zrodlo: string; sprawdzono: string }
+export interface City { slug: string; name: string; loc: string; voivodeship: string; role: string; links: Link[]; note?: string; pszok?: PszokInfo; harmonogram?: string }
 // Wszystkie adresy sprawdzone żywym zapytaniem HTTP 3.12.2026 (odpowiedź 200).
 // Dane lokalne (PSZOK, harmonogramy) NIE są tu wpisane: wejdą dopiero po zweryfikowaniu na stronie urzędu, z datą.
 export const cities: City[] = [

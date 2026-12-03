@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import Prose from '../components/Prose.astro';
 import { GOV, UPDATED_PL } from '../data/site';
 ---
 <Base title="Tekstylia i stare ubrania: gdzie je oddać | Który kosz" description="Od 2025 roku gminy organizują zbiórkę tekstyliów. Gdzie oddać stare ubrania i buty i czego nie wolno przekazywać." path="/tekstylia/">
-  <h1>Tekstylia i stare ubrania</h1>
-  <p class="lead">Od początku 2025 roku gminy prowadzą selektywną zbiórkę odzieży, obuwia i tekstyliów. Osobnego koloru pojemnika nie ma.</p>
-  <h2>Gdzie oddać</h2>
-  <p>W punkcie zbiórki tekstyliów wskazanym przez gminę albo w PSZOK. Lokalizacje różnią się między gminami, więc sprawdź je w urzędzie. <a href="/miasta/">Miasta i linki</a>.</p>
-  <h2>Czego nie oddawać</h2>
-  <p>Tekstylia mokre, zaolejone lub z pleśnią wyrzuć do odpadów zmieszanych. Szczegóły: <a href="/gdzie-wyrzucic/ubrania/">stare ubrania</a>.</p>
-  <p>Źródło: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+  <Prose eyebrow="Od 1 stycznia 2025" title="Tekstylia i stare ubrania">
+    <p class="lead">Gminy prowadzą selektywną zbiórkę odzieży, obuwia i tekstyliów. Osobnego koloru pojemnika nie ma.</p>
+    <h2>Gdzie oddać</h2>
+    <p>W punkcie zbiórki tekstyliów wskazanym przez gminę albo w PSZOK. Lokalizacje różnią się między gminami, więc sprawdź je w urzędzie. <a href="/miasta/">Miasta i linki</a>.</p>
+    <h2>Czego nie oddawać</h2>
+    <p>Tekstylia mokre, zaolejone lub z pleśnią wyrzuć do odpadów zmieszanych. Szczegóły: <a href="/gdzie-wyrzucic/ubrania/">stare ubrania</a>.</p>
+    <p class="meta">Źródło: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+  </Prose>
 </Base>

@@ -1,0 +1,5 @@
+---
+// Ikona z ręcznie rysowanego sprite'u (i-* = interfejs, g-* = glif typu pojemnika).
+const { n, g = false, cls = 'icon' } = Astro.props;
+---
+<svg class={cls} aria-hidden="true"><use href={`#${g ? 'g' : 'i'}-${n}`} /></svg>

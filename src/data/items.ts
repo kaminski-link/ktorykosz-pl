@@ -1,19 +1,24 @@
 import type { BinId } from './bins';
+/** Typ plakietki (kolor + glif). Domyślnie wyliczany z `bin`; jawny `kind` tylko tam, gdzie makieta wymaga innego. */
+export type Kind = 'papier' | 'metale' | 'szklo' | 'bio' | 'zmieszane' | 'pszok' | 'elektro' | 'baterie' | 'leki' | 'odziez';
 export interface Variant { when: string; bin: BinId; text: string }
 export interface Item {
   slug: string; name: string; aliases: string[]; bin: BinId; answer: string; details: string; variants?: Variant[]; related?: string[]; local?: boolean;
+  /** Typ plakietki; gdy brak, wylicza go kindOf() z `bin`. */ kind?: Kind;
+  /** Kroki „Jak przygotować”. Opcjonalne: sekcja pokazuje się tylko, gdy są dane. */ prep?: string[];
+  /** „Częste błędy”. Opcjonalne, jak `prep`. */ mistakes?: string[];
 }
 // Zasady ogólne wg Jednolitego Systemu Segregacji Odpadów (gov.pl/web/klimat/segregacjaodpadow).
 // Pole `local: true` = zasady bywają różne w gminach; strona pokazuje ostrzeżenie.
 export const items: Item[] = [
-  { slug: 'karton-po-mleku', name: 'Karton po mleku lub soku', aliases: ['tetrapak', 'karton po soku', 'opakowanie wielomateriałowe'], bin: 'metale-i-tworzywa',
+  { slug: 'karton-po-mleku', prep: ['Opróżnij opakowanie z zawartości.', 'Spłaszcz je, żeby zajmowało mniej miejsca.', 'Nie musisz myć dokładnie, ale resztki jedzenia zostaw poza pojemnikiem.'], mistakes: ['Wrzucenie do niebieskiego pojemnika na papier, bo opakowanie wygląda jak karton.', 'Wrzucenie z dużą ilością resztek zawartości.'], name: 'Karton po mleku lub soku', aliases: ['tetrapak', 'karton po soku', 'opakowanie wielomateriałowe'], bin: 'metale-i-tworzywa',
     answer: 'Karton po mleku lub soku wyrzucasz do żółtego pojemnika na metale i tworzywa sztuczne.',
     details: 'To opakowanie wielomateriałowe (papier, folia, czasem aluminium), więc mimo „kartonowego” wyglądu nie trafia do niebieskiego pojemnika na papier. Opróżnij je i spłaszcz, żeby zajmowało mniej miejsca.', related: ['butelka-pet', 'puszka'] },
   { slug: 'paragon', name: 'Paragon', aliases: ['paragon termiczny', 'kwit', 'rachunek'], bin: 'zmieszane',
     answer: 'Paragon z papieru termicznego wyrzucasz do odpadów zmieszanych.',
     details: 'Większość paragonów jest drukowana na papierze termicznym z powłoką, która utrudnia recykling papieru. Zwykła kartka z drukarki lub faktura na zwykłym papierze to już papier.',
     variants: [{ when: 'Faktura lub potwierdzenie na zwykłym papierze', bin: 'papier', text: 'Papier bez błyszczącej powłoki, który nie ciemnieje od ciepła, idzie do niebieskiego pojemnika.' }], related: ['gazeta', 'karton-po-pizzy'] },
-  { slug: 'styropian', name: 'Styropian', aliases: ['styropian opakowaniowy', 'styropian budowlany', 'pianka'], bin: 'metale-i-tworzywa',
+  { slug: 'styropian', prep: ['Odróżnij styropian opakowaniowy (np. po sprzęcie AGD) od budowlanego.', 'Opakowaniowy czysty pokrusz, żeby zajmował mniej miejsca.', 'Budowlany zabrudzony zaprawą lub klejem zawieź do PSZOK. Sprawdź limit ilości w gminie.'], mistakes: ['Oddawanie płyt ocieplających z budowy do żółtego pojemnika.', 'Wrzucanie zabrudzonego zaprawą lub klejem.'], name: 'Styropian', aliases: ['styropian opakowaniowy', 'styropian budowlany', 'pianka'], bin: 'metale-i-tworzywa',
     answer: 'Czysty styropian opakowaniowy (np. po sprzęcie AGD) wyrzucasz do żółtego pojemnika, a styropian budowlany oddajesz do PSZOK.',
     details: 'Styropian opakowaniowy to tworzywo sztuczne, ale zajmuje dużo miejsca, więc pokrusz go lub oddaj w zasadach gminy. Płyty ocieplające z budowy to odpad budowlany i trafia do punktu selektywnej zbiórki, zwykle z limitem ilości.',
     variants: [{ when: 'Styropian budowlany, zabrudzony zaprawą lub klejem', bin: 'pszok', text: 'Oddaj do PSZOK. Zasady i limity ustala gmina.' }], local: true, related: ['gruz'] },
@@ -26,17 +31,17 @@ export const items: Item[] = [
   { slug: 'olej-kuchenny', name: 'Olej kuchenny', aliases: ['zużyty olej', 'tłuszcz do smażenia', 'olej po frytkach'], bin: 'pszok',
     answer: 'Zużytego oleju kuchennego nie wylewasz do zlewu. Zlej go do zakręconej butelki i sprawdź w gminie, czy przyjmuje go PSZOK, czy wolno go wyrzucić do zmieszanych.',
     details: 'Tłuszcz zatyka kanalizację. Zasady dla oleju z gospodarstw domowych są lokalne: niektóre gminy przyjmują go w PSZOK, inne wskazują odpady zmieszane lub bio. Pustą butelkę po oleju roślinnym wrzuć do szkła, jeśli jest szklana, albo do żółtego, jeśli jest plastikowa.', local: true, related: ['butelka-pet'] },
-  { slug: 'leki', name: 'Leki', aliases: ['przeterminowane leki', 'tabletki', 'syrop'], bin: 'inne',
+  { slug: 'leki', kind: 'leki', name: 'Leki', aliases: ['przeterminowane leki', 'tabletki', 'syrop'], bin: 'inne',
     answer: 'Przeterminowane leki oddaj do specjalnego pojemnika w aptece lub do punktu wskazanego przez gminę.',
     details: 'Leki to odpady niebezpieczne i nie wolno ich wyrzucać do żadnego pojemnika w domu ani spłukiwać. Opakowanie kartonowe i ulotkę oddziel i wyrzuć jak papier.', local: true, related: ['baterie'] },
-  { slug: 'baterie', name: 'Baterie i akumulatory', aliases: ['bateria', 'paluszki', 'akumulator'], bin: 'inne',
+  { slug: 'baterie', kind: 'baterie', name: 'Baterie i akumulatory', aliases: ['bateria', 'paluszki', 'akumulator'], bin: 'inne',
     answer: 'Zużyte baterie oddaj do pojemnika w sklepie, szkole, urzędzie lub do PSZOK.',
     details: 'Baterie zawierają metale ciężkie i nie mogą trafić do żadnego pojemnika na odpady z domu. Sklepy, które je sprzedają, mają obowiązek przyjąć zużyte.', related: ['elektrosmieci', 'zarowki'] },
   { slug: 'zarowki', name: 'Żarówki i świetlówki', aliases: ['żarówka LED', 'świetlówka', 'lampa'], bin: 'pszok',
     answer: 'Świetlówki i żarówki LED oddaj do PSZOK lub sklepu, a zwykłe żarówki żarowe wyrzuć do odpadów zmieszanych.',
     details: 'Świetlówki zawierają rtęć, więc nie wolno ich tłuc ani wrzucać do szkła. Żarówka żarowa (tradycyjna) nie nadaje się do recyklingu szkła i trafia do zmieszanych.',
     variants: [{ when: 'Tradycyjna żarówka żarowa lub halogen', bin: 'zmieszane', text: 'Do odpadów zmieszanych.' }], local: true, related: ['baterie', 'elektrosmieci'] },
-  { slug: 'ubrania', name: 'Stare ubrania i tekstylia', aliases: ['odzież', 'buty', 'obuwie', 'tekstylia', 'pościel', 'ręcznik'], bin: 'pszok',
+  { slug: 'ubrania', kind: 'odziez', name: 'Stare ubrania i tekstylia', aliases: ['odzież', 'buty', 'obuwie', 'tekstylia', 'pościel', 'ręcznik'], bin: 'pszok',
     answer: 'Stare ubrania, obuwie i tekstylia oddajesz do punktu zbiórki tekstyliów lub PSZOK, nie do zmieszanych.',
     details: 'Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Nie ma na nią osobnego koloru pojemnika. Ubrania zniszczone i dziurawe też oddaj do tej zbiórki, o ile nie są mokre ani zaolejone.', variants: [{ when: 'Tekstylia mokre, zaolejone lub z pleśnią', bin: 'zmieszane', text: 'Takich nie przyjmuje zbiórka, wyrzuć do zmieszanych.' }], local: true, related: ['elektrosmieci'] },
   { slug: 'karton-po-pizzy', name: 'Karton po pizzy', aliases: ['pudełko po pizzy', 'tłusty karton'], bin: 'zmieszane',
@@ -85,7 +90,7 @@ export const items: Item[] = [
   { slug: 'pieluchy', name: 'Pieluchy i chusteczki higieniczne', aliases: ['pielucha', 'chusteczki', 'środki higieniczne', 'wata'], bin: 'zmieszane',
     answer: 'Pieluchy, chusteczki higieniczne i wata trafiają do odpadów zmieszanych.',
     details: 'Nie wrzucaj ich do papieru ani do kanalizacji. Chusteczki nawilżane tworzą zatory w rurach.', related: ['zwirek'] },
-  { slug: 'elektrosmieci', name: 'Elektrośmieci i sprzęt elektryczny', aliases: ['stary telewizor', 'pralka', 'telefon', 'ładowarka', 'kabel', 'sprzęt AGD'], bin: 'pszok',
+  { slug: 'elektrosmieci', kind: 'elektro', name: 'Elektrośmieci i sprzęt elektryczny', aliases: ['stary telewizor', 'pralka', 'telefon', 'ładowarka', 'kabel', 'sprzęt AGD'], bin: 'pszok',
     answer: 'Zużyty sprzęt elektryczny i elektroniczny oddaj do PSZOK, do sklepu przy zakupie nowego lub do punktu zbiórki.',
     details: 'W sklepie możesz oddać stary sprzęt przy zakupie podobnego nowego. Małe urządzenia można oddać w wielu sklepach elektronicznych bez zakupu. Nie wrzucaj ich do żadnego pojemnika.', local: true, related: ['baterie', 'zarowki'] },
   { slug: 'meble', name: 'Meble i odpady wielkogabarytowe', aliases: ['kanapa', 'materac', 'szafa', 'gabaryty', 'dywan'], bin: 'pszok',

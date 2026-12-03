@@ -4,7 +4,9 @@ import { faq } from '../data/faq';
 import { SITE } from '../data/site';
 const ld = [{ '@type': 'FAQPage', '@id': SITE + '/faq/#faq', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<Base title="Segregacja odpadów: najczęstsze pytania | Który kosz" description="Odpowiedzi na najczęstsze pytania o segregację: mycie opakowań, karton po mleku, szkło, ubrania, leki, kaucja." path="/faq/" ld={ld}>
-  <h1>Najczęstsze pytania</h1>
-  {faq.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+<Base title="Segregacja odpadów: najczęstsze pytania | Który kosz" description="Odpowiedzi na najczęstsze pytania o segregację: mycie opakowań, karton po mleku, szkło, ubrania, leki, kaucja." path="/faq/" ld={ld} active="FAQ">
+  <section class="section"><div class="container container--narrow">
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6)">Najczęstsze pytania</h1>
+    <div class="accordion">{faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}</div>
+  </div></section>
 </Base>
