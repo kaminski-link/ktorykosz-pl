@@ -1,0 +1,90 @@
+---
+import { DEPOSIT_KINDS, DEPOSIT_SOURCE } from '../data/deposit';
+---
+<form class="calc" data-calc="" novalidate>
+  <fieldset class="calc__fields">
+    <legend class="calc__legend">Liczba opakowań ze znakiem kaucji</legend>
+    {DEPOSIT_KINDS.map((k) => (
+      <div class="calc__row">
+        <label for={`calc-${k.id}`}>
+          <span class="calc__name">{k.label}</span>
+          <span class="calc__hint">{k.hint}</span>
+        </label>
+        <input
+          id={`calc-${k.id}`}
+          class="calc__input"
+          name={k.id}
+          type="number"
+          inputmode="numeric"
+          min="0"
+          max="99999"
+          step="1"
+          value="0"
+          data-grosze={String(k.grosze)}
+        />
+      </div>
+    ))}
+  </fieldset>
+  <div class="calc__week">
+    <input id="calc-tydzien" class="calc__check" type="checkbox" name="tydzien" value="1" />
+    <label for="calc-tydzien">To moja typowa liczba z jednego tygodnia. Pokaż też szacunek na miesiąc i rok (rok liczymy jako 52 tygodnie).</label>
+  </div>
+  <div class="calc__out panel fact" data-result="" aria-live="polite">
+    <p class="calc__sum">Zwrot kaucji: <strong>0,00&nbsp;zł</strong></p>
+  </div>
+  <p class="calc__note">To zwrot kaucji zapłaconej przy zakupie, nie zarobek. Liczymy wyłącznie opakowania z oznaczeniem systemu kaucyjnego.</p>
+  <p class="meta">Stawki z <a href={DEPOSIT_SOURCE.actUrl} rel="noopener">{DEPOSIT_SOURCE.act}</a>. Potwierdzenie dla konsumentów: <a href={DEPOSIT_SOURCE.govUrl} rel="noopener">{DEPOSIT_SOURCE.gov}</a>. Sprawdzono 3 grudnia 2026.</p>
+</form>
+
+<script>
+  const money = (grosze: number) =>
+    (grosze / 100).toLocaleString('pl-PL', { style: 'currency', currency: 'PLN' });
+
+  const readCount = (input: HTMLInputElement) => {
+    const n = Number.parseInt(input.value, 10);
+    if (!Number.isFinite(n) || n < 0) return 0;
+    return Math.min(n, 99999);
+  };
+
+  const render = (form: HTMLFormElement) => {
+    const inputs = [...form.querySelectorAll<HTMLInputElement>('input[data-grosze]')];
+    const weekly = form.querySelector<HTMLInputElement>('input[name="tydzien"]')?.checked === true;
+    const out = form.querySelector<HTMLElement>('[data-result]');
+    if (!out) return;
+    let week = 0;
+    for (const input of inputs) {
+      week += readCount(input) * Number(input.dataset.grosze || 0);
+    }
+    if (!weekly) {
+      out.innerHTML = `<p class="calc__sum">Zwrot kaucji za podane opakowania: <strong>${money(week)}</strong></p>`;
+      return;
+    }
+    const year = week * 52;
+    const month = Math.round(year / 12);
+    out.innerHTML =
+      `<p class="calc__sum">Przy takim tygodniowym zwrocie:</p>` +
+      `<ul class="calc__list">` +
+      `<li>tydzień: <strong>${money(week)}</strong></li>` +
+      `<li>miesiąc (52 tygodnie podzielone na 12): <strong>${money(month)}</strong></li>` +
+      `<li>rok (52 tygodnie): <strong>${money(year)}</strong></li>` +
+      `</ul>`;
+  };
+
+  const boot = (form: HTMLFormElement) => {
+    const params = new URLSearchParams(window.location.search);
+    for (const input of form.querySelectorAll<HTMLInputElement>('input[data-grosze]')) {
+      const q = params.get(input.name);
+      if (q === null || q === '') continue;
+      const n = Number.parseInt(q, 10);
+      input.value = String(!Number.isFinite(n) || n < 0 ? 0 : Math.min(n, 99999));
+    }
+    const weekBox = form.querySelector<HTMLInputElement>('input[name="tydzien"]');
+    if (weekBox && (params.get('tydzien') === '1' || params.get('tydzien') === 'tak')) weekBox.checked = true;
+    const onChange = () => render(form);
+    form.addEventListener('input', onChange);
+    form.addEventListener('change', onChange);
+    render(form);
+  };
+
+  document.querySelectorAll<HTMLFormElement>('form[data-calc]').forEach(boot);
+</script>
