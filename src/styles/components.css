@@ -273,6 +273,8 @@ a:hover { color: var(--c-link-hover); text-decoration-thickness: 2px; }
 /* ---------- Hero: dwie kolumny od lg, dekoracyjne pojemniki (ręczny SVG, aria-hidden) ---------- */
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); align-items: center; }
 .hero__art { display: none; }
+/* Wariant C: pasy z kolorami frakcji mają być widoczne także pod wyszukiwarką na telefonie. */
+.hero__art.hero__art--variant { display: block; width: 100%; padding-top: 0; }
 @media (min-width: 1024px) {
   .hero__grid { grid-template-columns: minmax(0, 1fr) 380px; gap: var(--sp-10); }
   .hero h1 { max-width: 16ch; }

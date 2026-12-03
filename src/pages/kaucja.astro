@@ -1,16 +1,46 @@
 ---
 import Base from '../layouts/Base.astro';
-import Prose from '../components/Prose.astro';
-import { GOV, UPDATED_PL } from '../data/site';
+import Ico from '../components/Ico.astro';
+import { GOV_KAUCJA, GOV_OPERATORZY, UPDATED_PL } from '../data/site';
+const maps = [
+  {
+    href: 'https://mapa.edukaucja.pl/',
+    title: 'Mapa Kaucja.pl',
+    text: 'Punkty zbiórki i recyklomaty obsługiwane przez operatora Kaucja.pl. To mapa jednej sieci, nie wszystkich punktów w Polsce.',
+  },
+  {
+    href: 'https://zwrotomat.pl/',
+    title: 'Mapa zwrotomat.pl',
+    text: 'Zbiorcza mapa edukacyjna Fundacji Odzyskaj Środowisko. Lokalizacje są podawane według najlepszej wiedzy fundacji na dany moment, bez gwarancji dostępności punktu.',
+  },
+];
 ---
-<Base title="System kaucyjny: co zwracać, a co do żółtego kosza | Który kosz" description="System kaucyjny działa w Polsce od października 2025. Jakie opakowania zwracać do sklepu i czym różni się to od żółtego pojemnika." path="/kaucja/" active="Kaucja">
-  <Prose eyebrow="Od października 2025" title="System kaucyjny: co oddać do sklepu">
-    <p class="lead">Wybrane opakowania po napojach zwracasz do sklepu lub automatu i odzyskujesz kaucję. Według ministerstwa wynosi ona od 50 groszy do 1 zł.</p>
-    <h2>Jak rozpoznać opakowanie z kaucją</h2>
-    <p>Szukaj na opakowaniu specjalnego znaku systemu kaucyjnego. Opakowanie z tym znakiem odnosisz do sklepu, nie wrzucasz do żółtego ani zielonego pojemnika.</p>
-    <h2>Opakowania bez znaku</h2>
-    <ul><li>Plastikowa butelka bez znaku: <a href="/gdzie-wyrzucic/butelka-pet/">żółty pojemnik</a>.</li><li>Puszka bez znaku: <a href="/gdzie-wyrzucic/puszka/">żółty pojemnik</a>.</li><li>Szklana butelka bez znaku: <a href="/gdzie-wyrzucic/butelka-szklana/">zielony pojemnik</a>.</li><li>Karton po mleku: <a href="/gdzie-wyrzucic/karton-po-mleku/">żółty pojemnik</a>.</li></ul>
-    <p>Aktualne szczegóły (rodzaje opakowań, punkty zwrotu) podaje <a href={GOV} rel="noopener">serwis Ministerstwa Klimatu i Środowiska</a>.</p>
-    <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
-  </Prose>
+<Base title="Kaucjomaty i system kaucyjny: gdzie oddać opakowanie | Który kosz" description="Gdzie oddać butelkę lub puszkę z kaucją: linki do map punktów zwrotu oraz zasady systemu kaucyjnego. Bez reklam." path="/kaucja/" active="Kaucjomaty">
+  <section class="section"><div class="container container--narrow">
+    <p class="eyebrow">Od października 2025</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-5)">Kaucjomaty i system kaucyjny</h1>
+    <div class="prose" style="display:grid;gap:var(--sp-4)">
+      <p class="lead">Wybrane opakowania po napojach zwracasz do sklepu lub automatu i odzyskujesz kaucję. Według ministerstwa wynosi ona od 50 groszy do 1 zł.</p>
+      <h2>Gdzie oddać opakowanie</h2>
+      <p>Nie ma jednej państwowej mapy wszystkich punktów zwrotu. System kaucyjny w Polsce prowadzą różni operatorzy (podmioty reprezentujące). Ich listę publikuje <a href={GOV_OPERATORZY} rel="noopener">Ministerstwo Klimatu i Środowiska</a>. Poniżej są publiczne mapy, które można otworzyć od razu. Nie kopiujemy list punktów i nie osadzamy cudzych map w ramce.</p>
+    </div>
+    <div class="split" style="margin-top:var(--sp-6)">
+      {maps.map((m) => (
+        <div class="panel">
+          <h2 style="font-size:var(--fs-xl)">{m.title}</h2>
+          <p>{m.text}</p>
+          <p style="margin-top:var(--sp-5)"><a class="btn" href={m.href} rel="noopener">Otwórz mapę<Ico n="external" /></a></p>
+        </div>
+      ))}
+    </div>
+    <p class="meta" style="margin-top:var(--sp-6)">Źródło opisu modelu wielooperatorowego: <a href={GOV_OPERATORZY} rel="noopener">gov.pl, operatorzy systemu kaucyjnego</a>. Zasady systemu: <a href={GOV_KAUCJA} rel="noopener">gov.pl, system kaucyjny</a>.</p>
+    <div class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-10)">
+      <h2>Jak rozpoznać opakowanie z kaucją</h2>
+      <p>Szukaj na opakowaniu specjalnego znaku systemu kaucyjnego. Opakowanie z tym znakiem odnosisz do sklepu, nie wrzucasz do żółtego ani zielonego pojemnika.</p>
+      <h2>Opakowania bez znaku</h2>
+      <ul><li>Plastikowa butelka bez znaku: <a href="/gdzie-wyrzucic/butelka-pet/">żółty pojemnik</a>.</li><li>Puszka bez znaku: <a href="/gdzie-wyrzucic/puszka/">żółty pojemnik</a>.</li><li>Szklana butelka bez znaku: <a href="/gdzie-wyrzucic/butelka-szklana/">zielony pojemnik</a>.</li><li>Karton po mleku: <a href="/gdzie-wyrzucic/karton-po-mleku/">żółty pojemnik</a>.</li></ul>
+      <p>Aktualne szczegóły (rodzaje opakowań, punkty zwrotu) podaje <a href={GOV_KAUCJA} rel="noopener">serwis Ministerstwa Klimatu i Środowiska</a>.</p>
+      <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
+    </div>
+  </div></section>
 </Base>

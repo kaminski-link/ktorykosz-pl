@@ -37,7 +37,7 @@ const ld = [
   </div></section>
   <section class="section section--tight"><div class="container"><div class="quick">
     <a class="quick__item" href="#pszok"><Ico n="pin" /><div><h3>PSZOK</h3><p>Adres, godziny i limity</p></div></a>
-    <a class="quick__item" href="#harmonogram"><Ico n="calendar" /><div><h3>Harmonogram odbioru</h3><p>Oficjalny link urzędu</p></div></a>
+    <a class="quick__item" href="#harmonogram"><Ico n="calendar" /><div><h3>Harmonogram odbioru</h3><p>Oficjalne źródło miasta</p></div></a>
     <a class="quick__item" href="#roznice"><Ico n="book" /><div><h3>Lokalne różnice</h3><p>Szkło, bio, tekstylia</p></div></a>
   </div></div></section>
   <section class="section section--tight"><div class="container"><div class="split split--wide">
@@ -58,9 +58,14 @@ const ld = [
         <p style="margin-top:var(--sp-4)">Adresy PSZOK, godziny i limity dopiszemy dopiero po sprawdzeniu ich na stronie urzędu, z datą weryfikacji. Do tego czasu korzystaj z oficjalnych linków.</p>
         <a class="btn btn--secondary" href={main.url} rel="noopener">{main.label}<Ico n="external" /></a></div>
     )}
-    <div class="panel" id="harmonogram"><h2 style="font-size:var(--fs-xl)"><Ico n="calendar" />Harmonogram odbioru</h2><span class="pending">Link do urzędu</span>
-      <p style="margin-top:var(--sp-4)">Terminy zależą od adresu. Sprawdź harmonogram na stronie urzędu.</p>
-      <a class="btn" href={c.harmonogram ?? main.url} rel="noopener">Otwórz stronę urzędu<Ico n="external" /></a></div>
+    <div class="panel" id="harmonogram"><h2 style="font-size:var(--fs-xl)"><Ico n="calendar" />Harmonogram odbioru</h2>
+      {c.harmonogram ? <span class="verified">Oficjalne źródło</span> : <span class="pending">Link do urzędu</span>}
+      <p style="margin-top:var(--sp-4)">Terminy zależą od adresu i bywają zmieniane. Nie przepisujemy dat: harmonogram sprawdzisz w oficjalnym źródle miasta.</p>
+      <p style="display:flex;flex-wrap:wrap;gap:var(--sp-3);margin-top:var(--sp-4)">
+        <a class="btn" href={c.harmonogram ?? main.url} rel="noopener">{c.harmonogramLabel ?? 'Otwórz stronę urzędu'}<Ico n="external" /></a>
+        <a class="btn btn--secondary" href="/harmonogram-wywozu/">Wszystkie miasta</a>
+      </p>
+    </div>
   </div>
   {PREVIEW && <div style="margin-top:var(--sp-10);padding:var(--sp-5);border:2px dashed var(--c-line-strong);border-radius:var(--r-lg)">
     <p class="meta" style="margin-bottom:var(--sp-4)"><strong>Wzór stanu po weryfikacji (tylko układ, nawiasy to miejsca na dane; nie publikować):</strong></p>
@@ -68,7 +73,7 @@ const ld = [
   </div>}</div></section>
   <section class="section section--tight"><div class="container container--narrow">
     <div class="section__head"><h2>Oficjalne źródła</h2></div>
-    <div class="linklist">{c.links.map((l) => <a href={l.url} rel="noopener">{l.label}<Ico n="external" /></a>)}<a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">Ministerstwo Klimatu i Środowiska: segregacja odpadów<Ico n="external" /></a></div>
+    <div class="linklist">{c.harmonogram && <a href={c.harmonogram} rel="noopener">{c.harmonogramLabel ?? 'Oficjalny harmonogram'}<Ico n="external" /></a>}{c.links.map((l) => <a href={l.url} rel="noopener">{l.label}<Ico n="external" /></a>)}<a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">Ministerstwo Klimatu i Środowiska: segregacja odpadów<Ico n="external" /></a></div>
   </div></section>
   <section class="section section--alt"><div class="container">
     <div class="section__head"><h2>Inne miasta</h2></div><CityGrid cur={c.slug} />
