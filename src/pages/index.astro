@@ -8,6 +8,11 @@ import { bins } from '../data/bins';
 import { faq } from '../data/faq';
 import { binKind } from '../lib/kind';
 import { UPDATED_PL } from '../data/site';
+import '../styles/hero-variant.css';
+import heroDesk from '../assets/hero-c.svg?raw';
+import heroPhone from '../assets/hero-c-390.svg?raw';
+const heroDeskSvg = heroDesk.replace('<svg ', '<svg class="hero-illu hero-illu--desk" ');
+const heroPhoneSvg = heroPhone.replace('<svg ', '<svg class="hero-illu hero-illu--phone" ');
 const SHORT: Record<string, string> = { papier: 'Niebieski', metale: 'Żółty', szklo: 'Zielony', bio: 'Brązowy', zmieszane: 'Czarny lub szary' };
 const OTHER = [['pszok', 'PSZOK', 'Punkt selektywnej zbiórki'], ['elektro', 'Elektrośmieci', 'Zbiórka sprzętu'], ['baterie', 'Baterie', 'Sklep, szkoła, urząd'], ['leki', 'Leki', 'Pojemnik w aptece'], ['odziez', 'Ubrania i tekstylia', 'Punkt zbiórki']];
 const OTHER_HREF: Record<string, string> = { pszok: '/gdzie-wyrzucic/meble/', elektro: '/gdzie-wyrzucic/elektrosmieci/', baterie: '/gdzie-wyrzucic/baterie/', leki: '/gdzie-wyrzucic/leki/', odziez: '/tekstylia/' };
@@ -20,7 +25,7 @@ const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'ubrani
       <p class="lead">Krótka odpowiedź: do którego pojemnika albo punktu to trafia. Zasady ogólnopolskie, z ostrzeżeniem tam, gdzie gminy się różnią.</p>
       <Search />
       <p class="meta" style="margin-top:var(--sp-5)">Bez reklam. Źródło zasad: gov.pl. Ostatnia aktualizacja: {UPDATED_PL}.</p>
-    </div><div class="hero__art" aria-hidden="true">{['papier', 'metale', 'szklo', 'bio', 'zmieszane'].map((k) => <svg data-bin={k}><use href={`#bin-${k}`} /></svg>)}</div></div>
+    </div><div class="hero__art hero__art--variant" aria-hidden="true"><Fragment set:html={heroDeskSvg} /><Fragment set:html={heroPhoneSvg} /></div></div>
   </div></section>
   <section class="section"><div class="container">
     <div class="section__head"><h2>Pięć pojemników, jeden kolor na frakcję</h2><p>Kolor zawsze idzie w parze z nazwą, więc odczytasz go też bez rozróżniania barw.</p></div>
