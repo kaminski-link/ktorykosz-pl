@@ -1,0 +1,896 @@
+[
+ {
+  "slug": "mieso-i-kosci",
+  "name": "Mięso, wędliny, kości i ości",
+  "bin": "zmieszane",
+  "answer": "Resztki mięsa, wędlin, kości i ości wyrzucasz do odpadów zmieszanych, nie do bio.",
+  "details": "Ministerstwo wyklucza kości z brązowego pojemnika, a Warszawa i Kraków kierują do zmieszanych także mięso, wędliny i ości. Produkty zwierzęce psują kompost i przyciągają zwierzęta.",
+  "aliases": [
+   "kości",
+   "kość",
+   "kości kurczaka",
+   "ości",
+   "resztki mięsa",
+   "wędlina",
+   "kiełbasa",
+   "skórka z kurczaka",
+   "resztki ryby",
+   "głowa ryby",
+   "surowe mięso",
+   "gotowane mięso",
+   "kotlet",
+   "parówki",
+   "boczek",
+   "smalec",
+   "skórki od szynki",
+   "podroby",
+   "owoce morza",
+   "krewetki",
+   "małże",
+   "paluszki krabowe",
+   "słonina",
+   "konserwa rybna przeterminowana",
+   "resztki karmy dla psa"
+  ],
+  "local": true,
+  "prep": [
+   "Zawiń resztki w gazetę lub woreczek, żeby nie śmierdziały.",
+   "Nie spłukuj kości w toalecie."
+  ],
+  "mistakes": [
+   "Wrzucanie kości i mięsa do bio.",
+   "Wyrzucanie resztek do toalety."
+  ],
+  "src": [
+   "mkis",
+   "warszawa",
+   "krakow"
+  ]
+ },
+ {
+  "slug": "nabial",
+  "name": "Nabiał i jego resztki",
+  "bin": "zmieszane",
+  "answer": "Resztki serów, jogurtu, masła i innego nabiału wyrzucasz do zmieszanych, a puste opakowanie do żółtego.",
+  "details": "W Warszawie bioodpady nie mogą zawierać nabiału ani tłuszczów zwierzęcych. Inne gminy mogą mieć łagodniejsze zasady, więc sprawdź swój regulamin.",
+  "aliases": [
+   "ser",
+   "spleśniały ser",
+   "zepsuty jogurt",
+   "masło",
+   "twaróg",
+   "śmietana",
+   "zsiadłe mleko",
+   "zepsute mleko",
+   "serek",
+   "jogurt",
+   "ser biały",
+   "ser żółty",
+   "margaryna"
+  ],
+  "local": true,
+  "prep": [
+   "Wyskrob resztki z kubka do zmieszanych.",
+   "Pusty kubek wrzuć do żółtego."
+  ],
+  "mistakes": [
+   "Wrzucanie zepsutego sera lub jogurtu do bio.",
+   "Wylewanie zepsutego mleka razem z kartonem do żółtego."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "artykuly-higieniczne",
+  "name": "Podpaski, tampony i patyczki higieniczne",
+  "bin": "zmieszane",
+  "answer": "Podpaski, tampony, wkładki, patyczki do uszu i płatki kosmetyczne wyrzucasz do zmieszanych.",
+  "details": "Zużyte artykuły higieny osobistej nie nadają się do recyklingu i Warszawa wymienia je wprost wśród odpadów zmieszanych. Nie wolno ich wrzucać do toalety, bo zatykają kanalizację.",
+  "aliases": [
+   "podpaska",
+   "tampon",
+   "wkładka higieniczna",
+   "patyczki do uszu",
+   "płatki kosmetyczne",
+   "waciki",
+   "chusteczki nawilżane",
+   "podkład higieniczny",
+   "pieluchomajtki",
+   "wkładki laktacyjne",
+   "płatki pod oczy",
+   "nić dentystyczna",
+   "wykałaczki do zębów",
+   "pieluchy tetrowe",
+   "podkłady do przewijania",
+   "prezerwatywa",
+   "papier toaletowy nawilżany",
+   "wacik do twarzy",
+   "maszynka do golenia jednorazowa",
+   "żyletka",
+   "nożyk do maszynki"
+  ],
+  "prep": [
+   "Zawiń zużyty artykuł w papier lub jego opakowanie."
+  ],
+  "mistakes": [
+   "Spłukiwanie podpasek, tamponów i patyczków w toalecie.",
+   "Wrzucanie płatków kosmetycznych do papieru."
+  ],
+  "src": [
+   "warszawa",
+   "krakow"
+  ]
+ },
+ {
+  "slug": "papier-powlekany",
+  "name": "Papier foliowany, lakierowany i do pieczenia",
+  "bin": "zmieszane",
+  "answer": "Papier powlekany folią lub lakierem, w tym papier do pieczenia, wyrzucasz do zmieszanych.",
+  "details": "Ministerstwo wyklucza z niebieskiego pojemnika papier lakierowany i powleczony folią. Powłoka nie oddziela się w recyklingu i psuje partię papieru.",
+  "aliases": [
+   "papier do pieczenia",
+   "zaproszenie foliowane",
+   "okładka foliowana",
+   "laminowana kartka",
+   "papier woskowany",
+   "pergamin",
+   "zdjęcie",
+   "fotografia",
+   "papier fotograficzny",
+   "papier foliowany",
+   "papier po maśle",
+   "tektura pokryta folią",
+   "torebka papierowo foliowa",
+   "podkładka pod tort",
+   "torebka po budyniu",
+   "opakowanie po maśle",
+   "papier śniadaniowy",
+   "papier po wędlinie"
+  ],
+  "prep": [
+   "Jeśli da się oderwać folię od papieru, papier wrzuć do niebieskiego, a folię do żółtego."
+  ],
+  "mistakes": [
+   "Wrzucanie zdjęć, foliowanych zaproszeń i papieru do pieczenia do papieru."
+  ],
+  "src": [
+   "mkis",
+   "krakow",
+   "warszawa"
+  ],
+  "variants": [
+   {
+    "when": "Papier lakierowany w Warszawie",
+    "bin": "papier",
+    "text": "Warszawa przyjmuje papier lakierowany w papierze, choć ministerstwo go wyklucza. Sprawdź regulamin swojej gminy."
+   }
+  ],
+  "local": true
+ },
+ {
+  "slug": "naczynia-jednorazowe-papierowe",
+  "name": "Papierowe kubki i talerze jednorazowe",
+  "bin": "zmieszane",
+  "answer": "Używane papierowe kubki, talerzyki i tacki jednorazowe nie trafiają do papieru. Jeśli gmina nie wskazuje inaczej, wyrzuć je do zmieszanych.",
+  "details": "Ministerstwo wyklucza z niebieskiego pojemnika naczynia jednorazowe i zatłuszczone opakowania papierowe. Często mają też cienką warstwę tworzywa od środka.",
+  "aliases": [
+   "kubek papierowy",
+   "kubek po kawie na wynos",
+   "talerzyk papierowy",
+   "tacka papierowa",
+   "papierowa miska jednorazowa",
+   "kubek po napoju z fast foodu",
+   "pudełko po frytkach",
+   "opakowanie po hamburgerze",
+   "papierowy rożek po lodach"
+  ],
+  "local": true,
+  "prep": [
+   "Wylej resztki napoju.",
+   "Plastikowe wieczko od kubka wrzuć do żółtego."
+  ],
+  "mistakes": [
+   "Wrzucanie kubka po kawie na wynos do papieru."
+  ],
+  "src": [
+   "mkis"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-lekach",
+  "name": "Puste opakowanie po lekach i blister",
+  "bin": "zmieszane",
+  "answer": "Pusty blister po tabletkach i plastikową buteleczkę po leku wyrzucasz do zmieszanych, a kartonik i ulotkę do papieru.",
+  "details": "Ministerstwo nie pozwala wrzucać opakowań po lekach ani do żółtego, ani do zielonego pojemnika. Same leki, także niezużyte tabletki z blistra, oddajesz do apteki lub PSZOK.",
+  "aliases": [
+   "blister",
+   "blister po tabletkach",
+   "opakowanie po tabletkach",
+   "buteleczka po syropie",
+   "butelka po syropie",
+   "opakowanie po maści",
+   "tubka po maści",
+   "listek po tabletkach",
+   "ampułka pusta"
+  ],
+  "local": true,
+  "prep": [
+   "Wyjmij z blistra wszystkie tabletki i oddaj je z lekami.",
+   "Kartonik i ulotkę wrzuć do papieru."
+  ],
+  "mistakes": [
+   "Wrzucanie blistrów do żółtego pojemnika.",
+   "Wyrzucanie blistra z niezużytymi tabletkami."
+  ],
+  "variants": [
+   {
+    "when": "Opakowanie z resztkami leku",
+    "bin": "inne",
+    "text": "Oddaj razem z lekami do apteki lub PSZOK."
+   },
+   {
+    "when": "Pusta plastikowa butelka po syropie w Warszawie",
+    "bin": "metale-i-tworzywa",
+    "text": "Warszawa przyjmuje ją w żółtym."
+   },
+   {
+    "when": "Pusta szklana butelka po leku w Warszawie",
+    "bin": "szklo",
+    "text": "Warszawa przyjmuje ją w zielonym."
+   }
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "zabawki-plastikowe",
+  "name": "Plastikowe zabawki bez elektroniki",
+  "bin": "zmieszane",
+  "answer": "Zepsute plastikowe zabawki bez baterii i elektroniki wyrzucasz do zmieszanych, a duże oddajesz do PSZOK.",
+  "details": "Ministerstwo wymienia plastikowe zabawki wśród rzeczy, których nie wrzuca się do żółtego pojemnika, bo to nie opakowania. Zabawki z baterią lub kablem to elektrośmieci, a pluszaki trafiają do zbiórki tekstyliów.",
+  "aliases": [
+   "zabawka plastikowa",
+   "klocki plastikowe",
+   "figurka",
+   "samochodzik plastikowy",
+   "lalka",
+   "piłka plastikowa",
+   "wiaderko do piasku",
+   "łopatka do piasku",
+   "foremki do piasku",
+   "zabawki do kąpieli"
+  ],
+  "prep": [
+   "Sprawne zabawki oddaj dalej.",
+   "Wyjmij baterie i oddaj je osobno."
+  ],
+  "mistakes": [
+   "Wrzucanie zabawek do żółtego pojemnika.",
+   "Wyrzucanie zabawek grających i świecących do zmieszanych."
+  ],
+  "variants": [
+   {
+    "when": "Twarda plastikowa zabawka bez elektroniki w Warszawie",
+    "bin": "metale-i-tworzywa",
+    "text": "Warszawa przyjmuje ją w żółtym pojemniku, choć ministerstwo tego nie zaleca."
+   },
+   {
+    "when": "Zabawka z baterią, kablem lub dźwiękiem",
+    "bin": "pszok",
+    "text": "To elektrośmieci, oddaj do zbiórki sprzętu."
+   },
+   {
+    "when": "Pluszowa zabawka",
+    "bin": "pszok",
+    "text": "Oddaj do zbiórki tekstyliów."
+   }
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "local": true
+ },
+ {
+  "slug": "znicz",
+  "name": "Znicz",
+  "bin": "zmieszane",
+  "answer": "Znicza z resztkami wosku nie wrzucasz do szkła. Jeśli gmina nie wskazuje inaczej, wyrzuć go do zmieszanych.",
+  "details": "Ministerstwo wyklucza z zielonego pojemnika znicze z zawartością wosku. Gminy różnią się w tym, czy czysty szklany klosz bez wosku może trafić do szkła.",
+  "aliases": [
+   "znicz szklany",
+   "wkład do znicza",
+   "lampion",
+   "znicz plastikowy"
+  ],
+  "local": true,
+  "prep": [
+   "Oddziel metalową pokrywkę i plastikową podstawkę, trafiają do żółtego.",
+   "Sprawdź w regulaminie gminy, czy przyjmuje czyste szklane klosze w szkle."
+  ],
+  "mistakes": [
+   "Wrzucanie znicza z woskiem do zielonego pojemnika."
+  ],
+  "src": [
+   "mkis"
+  ]
+ },
+ {
+  "slug": "szczoteczka-do-zebow",
+  "name": "Szczoteczka do zębów",
+  "bin": "zmieszane",
+  "answer": "Zwykłą szczoteczkę do zębów, także bambusową, wyrzucasz do zmieszanych. Elektryczną oddajesz do zbiórki elektrośmieci.",
+  "details": "Szczoteczka to nie opakowanie, tylko przedmiot z kilku materiałów, więc w Warszawie trafia do zmieszanych. Plastikowe opakowanie po nowej szczoteczce wrzuć do żółtego.",
+  "aliases": [
+   "szczoteczka plastikowa",
+   "szczoteczka bambusowa",
+   "końcówka do szczoteczki elektrycznej",
+   "szczoteczka do zębów dla dzieci",
+   "szczoteczka biodegradowalna"
+  ],
+  "prep": [
+   "Opakowanie po nowej szczoteczce wrzuć do żółtego, a kartonik do papieru."
+  ],
+  "mistakes": [
+   "Wrzucanie szczoteczki do żółtego pojemnika.",
+   "Wyrzucanie szczoteczki elektrycznej do zmieszanych."
+  ],
+  "variants": [
+   {
+    "when": "Szczoteczka elektryczna lub soniczna",
+    "bin": "pszok",
+    "text": "To elektrośmieci, oddaj do PSZOK lub sklepu."
+   }
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "kapsulka-po-kawie",
+  "name": "Kapsułka po kawie",
+  "bin": "zmieszane",
+  "answer": "Zużytą kapsułkę z kawą wyrzucasz do zmieszanych, chyba że producent lub gmina prowadzi dla niej osobną zbiórkę.",
+  "details": "Kapsułka łączy plastik lub aluminium z fusami, więc w Warszawie trafia do zmieszanych. Niektórzy producenci zbierają kapsułki w sklepach, co pozwala odzyskać aluminium.",
+  "aliases": [
+   "kapsułki z kawą",
+   "kapsułka do ekspresu",
+   "kapsułka aluminiowa po kawie",
+   "kapsułka plastikowa po kawie",
+   "saszetka do ekspresu"
+  ],
+  "local": true,
+  "prep": [
+   "Sprawdź, czy producent ma program zwrotu kapsułek."
+  ],
+  "mistakes": [
+   "Wrzucanie pełnych kapsułek do żółtego pojemnika.",
+   "Wrzucanie kapsułek do bio razem z fusami."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "gabki-i-scierki",
+  "name": "Gąbka, zmywak i ścierka",
+  "bin": "zmieszane",
+  "answer": "Zużytą gąbkę, zmywak do naczyń i brudną ścierkę wyrzucasz do zmieszanych.",
+  "details": "To przedmioty z pianki lub mieszanych włókien, zabrudzone resztkami i detergentem. Warszawa kieruje je do zmieszanych. Czyste tkaniny możesz oddać do zbiórki tekstyliów.",
+  "aliases": [
+   "gąbka do naczyń",
+   "zmywak",
+   "zmywak kuchenny",
+   "gąbka kąpielowa",
+   "gąbka do podłóg",
+   "brudna ścierka",
+   "szmata",
+   "mop końcówka",
+   "druciak",
+   "myjka do ciała"
+  ],
+  "prep": [
+   "Wyciśnij wodę przed wyrzuceniem."
+  ],
+  "mistakes": [
+   "Wrzucanie gąbek do żółtego, bo wyglądają na plastik.",
+   "Oddawanie brudnych, mokrych ścierek do zbiórki tekstyliów."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "przybory-do-pisania",
+  "name": "Długopis, ołówek i kredki",
+  "bin": "zmieszane",
+  "answer": "Zużyty długopis, flamaster, ołówek, kredki i gumkę do ścierania wyrzucasz do zmieszanych.",
+  "details": "Przybory piśmiennicze to małe przedmioty z kilku materiałów i resztkami tuszu. Warszawa wskazuje dla nich pojemnik na zmieszane.",
+  "aliases": [
+   "długopis",
+   "ołówek",
+   "kredki",
+   "kredka",
+   "flamaster",
+   "mazak",
+   "zakreślacz",
+   "gumka do ścierania",
+   "temperówka",
+   "wkład do długopisu",
+   "pióro",
+   "marker",
+   "korektor w taśmie",
+   "cyrkiel",
+   "plastelina"
+  ],
+  "prep": [
+   "Sprawne przybory oddaj do szkoły lub świetlicy."
+  ],
+  "mistakes": [
+   "Wrzucanie długopisów do żółtego pojemnika."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "przedmioty-z-gumy",
+  "name": "Przedmioty z gumy i silikonu",
+  "bin": "zmieszane",
+  "answer": "Gumowe i silikonowe przedmioty, na przykład balony, gumki recepturki, kalosze czy silikonowe foremki, wyrzucasz do zmieszanych.",
+  "details": "Guma i silikon to nie są opakowania z tworzyw, więc nie trafiają do żółtego. Warszawa kieruje je do zmieszanych.",
+  "aliases": [
+   "balon",
+   "gumka recepturka",
+   "kalosze",
+   "klapki gumowe",
+   "zabawka gumowa",
+   "kaczuszka gumowa",
+   "piłka gumowa",
+   "foremka silikonowa",
+   "uszczelka",
+   "wąż prysznicowy",
+   "smoczek",
+   "dywanik samochodowy gumowy",
+   "czepek pływacki",
+   "okulary pływackie",
+   "pianka do nurkowania"
+  ],
+  "local": true,
+  "prep": [
+   "Większe przedmioty z gumy, na przykład wycieraczki samochodowe, oddaj w PSZOK, jeśli gmina tak wskazuje."
+  ],
+  "mistakes": [
+   "Wrzucanie gumowych przedmiotów do żółtego."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "rekawiczki-jednorazowe",
+  "name": "Rękawiczki jednorazowe i maseczki",
+  "bin": "zmieszane",
+  "answer": "Zużyte rękawiczki jednorazowe, lateksowe, nitrylowe i foliowe oraz maseczki wyrzucasz do zmieszanych.",
+  "details": "To artykuły ochronne i higieniczne, często zabrudzone. Warszawa wymienia je wśród odpadów zmieszanych.",
+  "aliases": [
+   "rękawiczki lateksowe",
+   "rękawiczki nitrylowe",
+   "rękawiczka foliowa",
+   "rękawiczki winylowe",
+   "rękawice gumowe",
+   "maseczka",
+   "maseczka ochronna",
+   "maska na twarz w płachcie",
+   "test na covid",
+   "test ciążowy"
+  ],
+  "prep": [
+   "Zdejmij rękawiczki na lewą stronę i wyrzuć od razu."
+  ],
+  "mistakes": [
+   "Wrzucanie rękawiczek foliowych do żółtego razem z opakowaniami."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "kosmetyki-przeterminowane",
+  "name": "Przeterminowane kosmetyki i ich resztki",
+  "bin": "zmieszane",
+  "answer": "Przeterminowane kosmetyki, szminki, pudry i resztki kremów wyrzucasz do zmieszanych, a puste opakowania segregujesz.",
+  "details": "Warszawa kieruje do zmieszanych przeterminowane kosmetyki i zmywacz do paznokci w małych ilościach. Gdy opakowanie da się opróżnić, wrzuć je pustym do żółtego lub zielonego.",
+  "aliases": [
+   "przeterminowany krem",
+   "szminka",
+   "puder",
+   "podkład do twarzy",
+   "kredka do oczu",
+   "lakier do paznokci",
+   "zmywacz do paznokci",
+   "farba do włosów",
+   "próbka kosmetyku",
+   "mydło w kostce",
+   "cień do powiek",
+   "róż do policzków"
+  ],
+  "local": true,
+  "prep": [
+   "Jeśli się da, opróżnij opakowanie, a kosmetyk wyrzuć osobno.",
+   "Puste plastikowe opakowanie wrzuć do żółtego, szklane do zielonego."
+  ],
+  "mistakes": [
+   "Wrzucanie pełnych tubek i słoiczków do żółtego lub zielonego."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "plyty-i-kasety",
+  "name": "Płyty CD, DVD i kasety",
+  "bin": "zmieszane",
+  "answer": "Porysowane płyty CD i DVD, kasety magnetofonowe i wideo oraz dyskietki wyrzucasz do zmieszanych, a ich pudełka segregujesz.",
+  "details": "Płyta i kaseta to przedmioty z kilku tworzyw i warstwy metalu, nie opakowania. Warszawa wskazuje dla nich zmieszane. Papierową okładkę wrzuć do papieru.",
+  "aliases": [
+   "płyta CD",
+   "płyta DVD",
+   "kaseta magnetofonowa",
+   "kaseta wideo",
+   "kaseta VHS",
+   "płyta winylowa",
+   "taśma magnetofonowa",
+   "klisza fotograficzna",
+   "negatyw",
+   "slajdy"
+  ],
+  "prep": [
+   "Wyjmij papierową okładkę i wrzuć ją do papieru."
+  ],
+  "mistakes": [
+   "Wrzucanie płyt do żółtego pojemnika."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "niedopalki",
+  "name": "Niedopałki i zapałki",
+  "bin": "zmieszane",
+  "answer": "Wystudzone niedopałki papierosów i zużyte zapałki wyrzucasz do zmieszanych.",
+  "details": "Filtr papierosowy zawiera tworzywo i toksyczne resztki, więc nie trafia do bio ani do papieru. Warszawa wymienia niedopałki wśród odpadów zmieszanych.",
+  "aliases": [
+   "niedopałek",
+   "pety",
+   "filtr papierosowy",
+   "zapałki",
+   "zużyta zapałka",
+   "popiół z papierosów",
+   "wkład do podgrzewacza tytoniu"
+  ],
+  "prep": [
+   "Upewnij się, że niedopałek jest zgaszony i zimny.",
+   "Papierowe pudełko po papierosach wrzuć do papieru, a folię do żółtego."
+  ],
+  "mistakes": [
+   "Wyrzucanie niedopałków na chodnik lub do studzienki.",
+   "Wrzucanie tlącego się niedopałka do pojemnika."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "swieczki-i-wosk",
+  "name": "Świeczki, podgrzewacze i wosk",
+  "bin": "zmieszane",
+  "answer": "Ogarki świeczek, podgrzewacze tealight i resztki wosku lub parafiny wyrzucasz do zmieszanych.",
+  "details": "Wosk nie jest bioodpadem ani tworzywem do recyklingu. Aluminiową osłonkę z podgrzewacza wrzuć osobno do żółtego, a szklany słoik po świecy do zielonego.",
+  "aliases": [
+   "świeczka",
+   "ogarek",
+   "tealight",
+   "podgrzewacz",
+   "parafina",
+   "wosk",
+   "świeca zapachowa",
+   "wosk do kominka zapachowego"
+  ],
+  "prep": [
+   "Wyjmij wosk z aluminiowej osłonki.",
+   "Słoik po świecy oczyść z wosku i wrzuć do szkła."
+  ],
+  "mistakes": [
+   "Wrzucanie słoika z resztką wosku do szkła."
+  ],
+  "src": [
+   "warszawa",
+   "mkis"
+  ]
+ },
+ {
+  "slug": "ozdoby-i-dekoracje",
+  "name": "Ozdoby choinkowe i dekoracje",
+  "bin": "zmieszane",
+  "answer": "Stłuczone bombki, łańcuchy, girlandy i sztuczne kwiaty wyrzucasz do zmieszanych. Lampki choinkowe oddajesz do elektrośmieci.",
+  "details": "Ozdoby to nie opakowania, a szklane bombki mają powłoki, których nie przyjmuje pojemnik na szkło. Warszawa kieruje je do zmieszanych.",
+  "aliases": [
+   "bombka",
+   "bombka szklana",
+   "łańcuch choinkowy",
+   "girlanda",
+   "sztuczne kwiaty",
+   "sztuczna choinka mała",
+   "dekoracja szklana",
+   "brokat",
+   "konfetti",
+   "wianek dekoracyjny",
+   "stroik świąteczny"
+  ],
+  "prep": [
+   "Zawiń stłuczone szkło w papier, żeby nikt się nie skaleczył."
+  ],
+  "mistakes": [
+   "Wrzucanie bombek do szkła.",
+   "Wyrzucanie lampek choinkowych do zmieszanych."
+  ],
+  "variants": [
+   {
+    "when": "Duża sztuczna choinka",
+    "bin": "pszok",
+    "text": "W Warszawie to odpad wielkogabarytowy."
+   }
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "ziemia-z-doniczki",
+  "name": "Ziemia z doniczki",
+  "bin": "zmieszane",
+  "answer": "Ziemi z doniczek nie wrzucasz do bio. W Warszawie niewielką ilość ziemi z domowych doniczek wyrzucasz do zmieszanych.",
+  "details": "Ministerstwo wyklucza ziemię i kamienie z brązowego pojemnika. Warszawa kieruje do zmieszanych ziemię z doniczek, a większe ilości ziemi z ogrodu każe przekazać uprawnionej firmie. Inne gminy mogą przyjmować ziemię w PSZOK.",
+  "aliases": [
+   "ziemia z kwiatów",
+   "podłoże z doniczki",
+   "keramzyt",
+   "piasek",
+   "kamienie z doniczki"
+  ],
+  "local": true,
+  "prep": [
+   "Wysusz ziemię, żeby nie ważyła dużo.",
+   "Roślinę wyrzuć do bio, a doniczkę osobno."
+  ],
+  "mistakes": [
+   "Wsypywanie ziemi do brązowego pojemnika.",
+   "Wyrzucanie worków ziemi z ogrodu do zmieszanych."
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "worek-z-odkurzacza",
+  "name": "Worek z odkurzacza i filtry",
+  "bin": "zmieszane",
+  "answer": "Pełny worek z odkurzacza, kurz, filtry do okapu, wody czy oczyszczacza powietrza wyrzucasz do zmieszanych.",
+  "details": "Kurz i zużyte filtry to mieszanina, której nie da się odzyskać. Warszawa wskazuje dla nich zmieszane. Sam odkurzacz to elektrośmieci.",
+  "aliases": [
+   "worek do odkurzacza",
+   "kurz",
+   "filtr do okapu",
+   "filtr do dzbanka",
+   "filtr węglowy",
+   "filtr do oczyszczacza powietrza",
+   "filtr do odkurzacza",
+   "wkład filtrujący do wody"
+  ],
+  "prep": [
+   "Zamknij worek, żeby kurz się nie wysypał."
+  ],
+  "mistakes": [
+   "Wysypywanie zawartości worka do bio."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "wlosy-i-siersc",
+  "name": "Włosy, sierść i paznokcie",
+  "bin": "zmieszane",
+  "answer": "Obcięte włosy, sierść zwierząt i paznokcie wyrzucasz do zmieszanych.",
+  "details": "Warszawa kieruje do zmieszanych włosy ze szczotki, sierść psa i kota oraz obcięte paznokcie. To nie są bioodpady w rozumieniu gminnej zbiórki.",
+  "aliases": [
+   "włosy",
+   "obcięte włosy",
+   "sierść",
+   "sierść psa",
+   "sierść kota",
+   "paznokcie",
+   "pióra",
+   "pierze"
+  ],
+  "prep": [
+   "Zbierz je do małego woreczka lub chusteczki."
+  ],
+  "mistakes": [
+   "Wrzucanie sierści i włosów do bio.",
+   "Spłukiwanie włosów w umywalce."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "artykuly-medyczne-drobne",
+  "name": "Plastry, bandaże i drobne artykuły medyczne",
+  "bin": "zmieszane",
+  "answer": "Zużyte plastry, bandaże, opatrunki, soczewki kontaktowe i testy wyrzucasz do zmieszanych. Igły i strzykawki oddajesz do PSZOK.",
+  "details": "Ministerstwo wyklucza zużyte artykuły medyczne z żółtego pojemnika, a Warszawa kieruje drobne opatrunki do zmieszanych. Inaczej jest z igłami i strzykawkami, które według ustawy przyjmuje PSZOK.",
+  "aliases": [
+   "plaster",
+   "bandaż",
+   "opatrunek",
+   "gaza",
+   "soczewki kontaktowe",
+   "nakładki ortodontyczne",
+   "proteza zębowa",
+   "stopery do uszu",
+   "kubeczek menstruacyjny",
+   "okład żelowy"
+  ],
+  "prep": [
+   "Zawiń zużyty opatrunek w papier."
+  ],
+  "mistakes": [
+   "Wrzucanie igieł razem z plastrami do zmieszanych."
+  ],
+  "src": [
+   "mkis",
+   "warszawa",
+   "ustawa"
+  ]
+ },
+ {
+  "slug": "koperta-z-okienkiem",
+  "name": "Koperta z okienkiem i koperta bąbelkowa",
+  "bin": "zmieszane",
+  "answer": "W Warszawie kopertę z foliowym okienkiem i kopertę bąbelkową wyrzucasz do zmieszanych, a zwykłą papierową kopertę do papieru.",
+  "details": "Koperta bąbelkowa łączy papier z folią na stałe. Kopertę z okienkiem Warszawa kieruje do zmieszanych, choć część gmin przyjmuje ją w papierze, dlatego sprawdź swój regulamin.",
+  "aliases": [
+   "koperta bąbelkowa",
+   "koperta z okienkiem",
+   "koperta foliowa",
+   "koperta wyściełana folią"
+  ],
+  "local": true,
+  "prep": [
+   "Zwykłą papierową kopertę bez okienka wrzuć do papieru."
+  ],
+  "mistakes": [
+   "Wrzucanie koperty bąbelkowej do papieru."
+  ],
+  "variants": [
+   {
+    "when": "Zwykła papierowa koperta",
+    "bin": "papier",
+    "text": "Do niebieskiego pojemnika."
+   }
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "tasma-i-naklejki",
+  "name": "Taśma klejąca, naklejki i metki",
+  "bin": "zmieszane",
+  "answer": "Taśmę klejącą, naklejki, arkusze po naklejkach i metki wyrzucasz do zmieszanych.",
+  "details": "Klej i śliska warstwa uniemożliwiają recykling papieru. Warszawa kieruje taśmę, naklejki i metki do zmieszanych.",
+  "aliases": [
+   "taśma klejąca",
+   "naklejka",
+   "naklejki",
+   "arkusz po naklejkach",
+   "metka",
+   "metka z ubrania",
+   "etykieta samoprzylepna",
+   "taśma pakowa",
+   "folia samoprzylepna"
+  ],
+  "prep": [
+   "Oderwij taśmę od kartonu przed wrzuceniem kartonu do papieru."
+  ],
+  "mistakes": [
+   "Wrzucanie arkuszy po naklejkach do papieru."
+  ],
+  "src": [
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "drobne-przedmioty-drewniane",
+  "name": "Drobne przedmioty z drewna",
+  "bin": "zmieszane",
+  "answer": "W Warszawie deskę do krojenia, patyczki po lodach, pałeczki i wykałaczki wyrzucasz do zmieszanych. Inne gminy mogą przyjmować surowe drewno w bio.",
+  "details": "Ministerstwo dopuszcza w bio niezaimpregnowane drewno, ale Warszawa kieruje drobne drewniane przedmioty kuchenne do zmieszanych. Większe drewno z remontu oddaj do PSZOK.",
+  "aliases": [
+   "deska do krojenia",
+   "patyczek po lodach",
+   "patyczek od lizaka",
+   "pałeczki do jedzenia",
+   "wykałaczka",
+   "wałek do ciasta",
+   "szpatułka drewniana",
+   "łubianka",
+   "koszyk wiklinowy",
+   "korek po winie",
+   "mieszadełko drewniane",
+   "wieszak drewniany"
+  ],
+  "local": true,
+  "prep": [
+   "Sprawdź regulamin gminy, jeśli drewno jest surowe i nielakierowane."
+  ],
+  "mistakes": [
+   "Wrzucanie lakierowanego lub malowanego drewna do bio."
+  ],
+  "variants": [
+   {
+    "when": "Surowe, niezaimpregnowane drewno w gminie, która je przyjmuje w bio",
+    "bin": "bio",
+    "text": "Według zasad ministerstwa może trafić do brązowego pojemnika."
+   }
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ]
+ },
+ {
+  "slug": "potrawy-z-miesem-i-tluszczem",
+  "name": "Pizza, pierogi i potrawy z mięsem lub tłuszczem",
+  "bin": "zmieszane",
+  "answer": "Resztki pizzy, pierogów z mięsem, bigosu, sałatek z majonezem i innych potraw z mięsem, jajkiem, nabiałem lub tłuszczem wyrzucasz do zmieszanych.",
+  "details": "Warszawa przyjmuje w bio tylko resztki bez produktów zwierzęcych i tłuszczu. Kraków wyklucza z bio mięso, kości i ości. Inne gminy mogą mieć łagodniejsze zasady.",
+  "aliases": [
+   "pizza",
+   "pierogi z mięsem",
+   "bigos",
+   "naleśnik",
+   "jajecznica",
+   "majonez",
+   "sałatka z majonezem",
+   "zupa z mięsem",
+   "frytki",
+   "placki ziemniaczane",
+   "gołąbki",
+   "resztki z grilla",
+   "kebab",
+   "hamburger",
+   "owsianka na mleku",
+   "ciasto z kremem",
+   "tłusty sos"
+  ],
+  "local": true,
+  "prep": [
+   "Wyrzuć resztki bez opakowania, opakowanie segreguj osobno."
+  ],
+  "mistakes": [
+   "Wrzucanie resztek pizzy i sałatek z majonezem do bio."
+  ],
+  "src": [
+   "warszawa",
+   "krakow"
+  ]
+ }
+]

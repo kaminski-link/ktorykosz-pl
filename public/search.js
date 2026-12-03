@@ -1,28 +1,44 @@
-/* Wyszukiwarka "Który kosz": ~2 KB, bez bibliotek. Dane z <script type="application/json" id="search-data">. */
+/* Wyszukiwarka "Który kosz": bez bibliotek. Indeks /search-index.json ładowany leniwie (data-index formularza). */
 (function () {
   var f = document.getElementById('search'); if (!f) return;
   var q = f.querySelector('input[type=search]'), p = document.getElementById('search-panel'), m = document.getElementById('search-msg');
-  var d;
-  try { d = JSON.parse(document.getElementById('search-data').textContent); } catch (e) { d = null; }
-  if (!d) {
-    // Stan 8 z makiet: błąd danych. Formularz GET /?q= i link do listy działają bez skryptów.
-    f.addEventListener('submit', function () { /* pozwól na zwykły GET */ });
-    p.innerHTML = '<div class="search__state search__state--error"><svg class="illu" aria-hidden="true"><use href="#illu-none"/></svg><div><h3>Wyszukiwarka nie działa</h3><p>Nie udało się wczytać listy przedmiotów. Przejdź do pełnej listy, jest dostępna bez skryptów.</p><a class="btn btn--secondary btn--sm" href="/gdzie-wyrzucic/">Wszystkie przedmioty</a></div></div>'; p.hidden = false; return;
-  }
+  var d = null, loading = null, failed = false;
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l'); }
-  d.forEach(function (x) { x.t = norm(x.n + ' ' + x.a); });
+  function showError() {
+    // Stan 8 z makiet: błąd danych. Formularz GET /?q= i link do listy działają bez skryptów.
+    p.innerHTML = '<div class="search__state search__state--error"><svg class="illu" aria-hidden="true"><use href="#illu-none"/></svg><div><h3>Wyszukiwarka nie działa</h3><p>Nie udało się wczytać listy przedmiotów. Przejdź do pełnej listy, jest dostępna bez skryptów.</p><a class="btn btn--secondary btn--sm" href="/gdzie-wyrzucic/">Wszystkie przedmioty</a></div></div>'; p.hidden = false;
+  }
+  // Indeks ładowany leniwie: dopiero przy pierwszym kontakcie z polem albo gdy w adresie jest ?q=.
+  function load() {
+    if (d || loading) return loading;
+    loading = fetch(f.getAttribute('data-index') || '/search-index.json').then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (j) {
+      var e = [];
+      j.c.forEach(function (c, n) { e.push({ c: n, t: norm(c[1]), al: null }); });
+      j.a.forEach(function (a) { e.push({ c: a[1], t: norm(a[0]), al: a[0] }); });
+      d = { c: j.c, e: e };
+      if (q.value.trim()) render();
+    }).catch(function () { failed = true; if (q.value.trim()) showError(); });
+    return loading;
+  }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function badge(x, sm) { return '<span class="bin-badge' + (sm ? ' bin-badge--sm' : '') + '"><svg class="icon" aria-hidden="true"><use href="#g-' + x.k + '"/></svg>' + esc(x.l) + '</span>'; }
   function find(v) {
-    var ts = v.split(/\s+/);
-    return d.filter(function (x) { return ts.every(function (t) { return x.t.indexOf(t.length >= 5 ? t.slice(0, -2) : t) > -1; }); })
-      .sort(function (a, b) { return (norm(a.n).indexOf(v) === 0 ? 0 : 1) - (norm(b.n).indexOf(v) === 0 ? 0 : 1); }).slice(0, 5);
+    var ts = v.split(/\s+/).map(function (t) { return t.length >= 5 ? t.slice(0, -2) : t; }), best = {};
+    d.e.forEach(function (x) {
+      for (var i = 0; i < ts.length; i++) if (x.t.indexOf(ts[i]) < 0) return;
+      var s = (x.t === v ? 0 : x.t.indexOf(v) === 0 ? 1 : 2) + (x.al ? 0.5 : 0) + x.t.length / 1000;
+      if (!(x.c in best) || s < best[x.c].s) best[x.c] = { s: s, al: x.al };
+    });
+    return Object.keys(best).map(function (k) { var c = d.c[k]; return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], al: best[k].al, sc: best[k].s }; })
+      .sort(function (a, b) { return a.sc - b.sc; }).slice(0, 5);
   }
   function render() {
     var raw = q.value.trim(), v = norm(raw);
     f.classList.toggle('search--filled', q.value.length > 0);
     f.classList.remove('search--invalid'); m.hidden = true;
     if (v.length < 2) { p.hidden = true; p.innerHTML = ''; delete f.dataset.sc; return; }
+    if (failed) { showError(); return; }
+    if (!d) { load(); return; }
     var h = find(v), o = '';
     if (!h.length) {
       o = '<div class="search__state"><svg class="illu" aria-hidden="true"><use href="#illu-none"/></svg><div><h3>Nie mamy jeszcze hasła „' + esc(raw) + '”</h3><p>Spróbuj innego słowa albo sprawdź pełną listę. Gdy to coś niebezpiecznego lub dużego, zapytaj gminę o PSZOK.</p><a class="btn btn--secondary btn--sm" href="/gdzie-wyrzucic/">Wszystkie przedmioty</a></div></div>';
@@ -35,6 +51,8 @@
     if (window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }
   q.addEventListener('input', render);
+  q.addEventListener('focus', load);
+  f.addEventListener('pointerover', load, { once: true });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     if (norm(q.value.trim()).length < 2) { f.classList.add('search--invalid'); m.hidden = false; q.focus(); return; }
@@ -49,7 +67,7 @@
     var n = e.key === 'ArrowDown' ? i + 1 : i - 1; if (n < 0) q.focus(); else if (n < l.length) l[n].focus();
   });
   Array.prototype.forEach.call(document.querySelectorAll('[data-q]'), function (c) {
-    c.addEventListener('click', function (e) { e.preventDefault(); q.value = c.getAttribute('data-q'); render(); q.focus(); });
+    c.addEventListener('click', function (e) { e.preventDefault(); q.value = c.getAttribute('data-q'); load(); render(); q.focus(); });
   });
-  var u = new URLSearchParams(location.search).get('q'); if (u) { q.value = u; render(); }
+  var u = new URLSearchParams(location.search).get('q'); if (u) { q.value = u; load(); render(); }
 })();

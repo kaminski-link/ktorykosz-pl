@@ -320,3 +320,6 @@ a:hover { color: var(--c-link-hover); text-decoration-thickness: 2px; }
 .calc__sum { font-size: var(--fs-lg); }
 .calc__list { padding-left: 1.2em; display: grid; gap: var(--sp-2); }
 .calc__note { margin: 0; font-weight: var(--fw-semibold); }
+.result__alias { margin: var(--sp-1) 0 var(--sp-2); color: var(--c-ink-3); font-size: var(--fs-sm); }
+.aliases { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0; padding: 0; list-style: none; }
+.aliases li { padding: var(--sp-1) var(--sp-3); border: 1px solid var(--c-line-strong); border-radius: var(--r-pill); background: var(--c-surface); font-size: var(--fs-sm); }
