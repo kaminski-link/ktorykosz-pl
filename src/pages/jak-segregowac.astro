@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import BinBadge from '../components/BinBadge.astro';
+import Ico from '../components/Ico.astro';
+import { bins } from '../data/bins';
+import { binKind, KIND } from '../lib/kind';
+import { GOV, UPDATED_PL } from '../data/site';
+---
+<Base title="Jak segregować odpady: pięć pojemników | Który kosz" description="Zasady Jednolitego Systemu Segregacji Odpadów: papier, metale i tworzywa, szkło, bio i zmieszane. Co wrzucać, czego nie." path="/jak-segregowac/" active="Jak segregować">
+  <section class="section"><div class="container">
+    <p class="eyebrow">Zasady ogólnopolskie</p>
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Jak segregować odpady</h1>
+    <p class="lead">W całej Polsce obowiązuje pięć podstawowych pojemników. Opróżnij opakowanie, rozdziel elementy i wrzuć do właściwego koloru.</p>
+  </div></section>
+  {bins.map((b) => { const k = binKind(b.id); return <section class="section section--tight" data-bin={k}><div class="container">
+    <div class="section__head"><h2 style="display:flex;gap:var(--sp-3);align-items:center;flex-wrap:wrap">{b.name} <BinBadge kind={k} text={KIND[k].label} /></h2></div>
+    <div class="split"><div class="panel"><h3>Wrzucaj</h3><ul class="checklist checklist--yes">{b.yes.map((y) => <li><Ico n="check" /><span>{y}</span></li>)}</ul></div><div class="panel panel--no"><h3>Nie wrzucaj</h3><ul class="checklist checklist--no">{b.no.map((y) => <li><Ico n="x" /><span>{y}</span></li>)}</ul></div></div>
+    <p style="margin-top:var(--sp-4)">{b.note} <a href={`/pojemnik/${b.id}/`}>Więcej o tym pojemniku</a></p>
+  </div></section>; })}
+  <section class="section section--tight"><div class="container"><div class="note"><Ico n="warn" /><p><strong>Zawsze sprawdź swoją gminę.</strong> Gminy mogą na przykład rozdzielać szkło białe i kolorowe. Źródło zasad ogólnych: <a href={GOV} rel="noopener">gov.pl, Ministerstwo Klimatu i Środowiska</a>.</p></div>
+  <p class="meta" style="margin-top:var(--sp-4)">Ostatnia aktualizacja: {UPDATED_PL}.</p></div></section>
+</Base>

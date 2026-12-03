@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Który kosz: tokens.css
+   Jedyne źródło wartości. Komponenty (components.css) nie używają surowych hexów.
+   Kontrasty liczone wg WCAG 2.2 (luminancja względna), wartości w komentarzach.
+   Cel: tekst >= 4.5:1, duży tekst i elementy interfejsu >= 3:1.
+   ========================================================================== */
+:root {
+  /* ---------- Kolory neutralne (powierzchnie, tekst) ---------- */
+  --c-bg:          #FAFAF7;  /* tło strony; z --c-ink 17.0:1 */
+  --c-surface:     #FFFFFF;  /* karty, pola; z --c-ink 17.8:1 */
+  --c-surface-2:   #F0F1EE;  /* wyciszone panele; z --c-ink-2 6.9:1 */
+  --c-line:        #E3E5E8;  /* dekoracyjne ramki kart (nie granica kontrolki) */
+  --c-line-strong: #767E8C;  /* granica pól i kontrolek; z bielą 4.0:1 (wymóg 3:1) */
+  --c-ink:         #14181F;  /* tekst główny; z bielą 17.8:1 */
+  --c-ink-2:       #4A5260;  /* tekst drugorzędny; z bielą 7.9:1, z --c-bg 7.5:1 */
+  --c-ink-3:       #5B6472;  /* meta, podpisy; z --c-bg 5.7:1, z --c-surface-2 5.3:1 */
+  --c-on-ink:      #FFFFFF;  /* tekst na --c-ink; 17.8:1 */
+
+  /* ---------- Marka i akcje ---------- */
+  --c-brand:       #14181F;  /* przycisk główny (grafit); tekst biały 17.8:1 */
+  --c-brand-hover: #2B323D;  /* hover przycisku; biały 12.9:1 */
+  --c-accent:      #D5F24B;  /* limonka: podkreślenia, znaczniki; --c-ink na niej 14.1:1. Nigdy jako kolor pojemnika */
+  --c-link:        #0B57D0;  /* linki w treści; z bielą 6.4:1, z --c-bg 6.1:1 */
+  --c-link-hover:  #08409C;  /* 9.1:1 z bielą */
+  --c-focus:       #14181F;  /* pierścień focus 3 px + biała poświata; 17:1 */
+  --c-focus-halo:  #FFFFFF;
+  --c-focus-on-dark: #D5F24B; /* focus w stopce i na ciemnych tłach; 14.1:1 na --c-ink */
+
+  /* ---------- Stany ---------- */
+  --c-ok:    #0E6B3A; --c-ok-bg:   #E4F4EA;  /* tekst na tle 5.8:1 */
+  --c-warn:  #7A4B00; --c-warn-bg: #FFF1CC;  /* tekst na tle 6.6:1 */
+  --c-err:   #A8201A; --c-err-bg:  #FDECEA;  /* tekst na tle 6.4:1 */
+  --c-disabled-bg: #E8EAED; --c-disabled-ink: #5F6773; /* 4.6:1, wyłączony element i tak ma tekst */
+
+  /* ---------- Pojemniki: solid (plakietka, kafel), on (tekst na solid),
+       tint (jasne tło), ink (tekst na tint), border, lid (wieko ilustracji) ----------
+       Kontrasty: solid/on, tint/ink: wszystkie >= 5.3:1 (AA dla zwykłego tekstu).
+       border/biel >= 3.7:1 (AA dla elementów interfejsu).
+       Tekst pojemnika jest ZAWSZE podany słowami (nazwa + kolor), kolor jest dodatkiem. */
+
+  /* papier: niebieski */
+  --bin-papier-solid:#1D5FA8; --bin-papier-on:#FFFFFF;  /* 6.5:1 */
+  --bin-papier-tint:#E7F0FB;  --bin-papier-ink:#103F73; /* 9.2:1 */
+  --bin-papier-border:#1D5FA8; --bin-papier-lid:#164B88;
+  /* metale i tworzywa: żółty (ciemny tekst, bo żółty z białym ma tylko 1.6:1) */
+  --bin-metale-solid:#F5C400; --bin-metale-on:#1C1600;  /* 11.0:1 */
+  --bin-metale-tint:#FFF4C2;  --bin-metale-ink:#463500; /* 10.7:1 */
+  --bin-metale-border:#A67F00; --bin-metale-lid:#D4A800; /* border z bielą 3.7:1 */
+  /* szkło: zielony */
+  --bin-szklo-solid:#1B7A43; --bin-szklo-on:#FFFFFF;    /* 5.4:1 */
+  --bin-szklo-tint:#E3F4EA;  --bin-szklo-ink:#0E4727;   /* 9.4:1 */
+  --bin-szklo-border:#1B7A43; --bin-szklo-lid:#14602F;
+  /* bio: brązowy */
+  --bin-bio-solid:#7B4A26; --bin-bio-on:#FFFFFF;        /* 7.4:1 */
+  --bin-bio-tint:#F5EBE2;  --bin-bio-ink:#4A2B14;       /* 10.9:1 */
+  --bin-bio-border:#7B4A26; --bin-bio-lid:#5A3517;
+  /* zmieszane: czarny / grafitowy */
+  --bin-zmieszane-solid:#30353B; --bin-zmieszane-on:#FFFFFF; /* 12.4:1 */
+  --bin-zmieszane-tint:#ECEEF0;  --bin-zmieszane-ink:#20242A; /* 13.4:1 */
+  --bin-zmieszane-border:#30353B; --bin-zmieszane-lid:#1E2227;
+  /* poza pojemnikiem: PSZOK (fiolet), elektro (morski), baterie (czerwony), leki (magenta), odzież (pomarańcz) */
+  --bin-pszok-solid:#6B3FBF; --bin-pszok-on:#FFFFFF;    /* 6.8:1 */
+  --bin-pszok-tint:#F0EAFB;  --bin-pszok-ink:#40227C;   /* 10.3:1 */
+  --bin-pszok-border:#6B3FBF; --bin-pszok-lid:#4F2C94;
+  --bin-elektro-solid:#0B6E85; --bin-elektro-on:#FFFFFF; /* 5.9:1 */
+  --bin-elektro-tint:#E0F3F7;  --bin-elektro-ink:#07475A;/* 8.9:1 */
+  --bin-elektro-border:#0B6E85; --bin-elektro-lid:#08566A;
+  --bin-baterie-solid:#B3261E; --bin-baterie-on:#FFFFFF; /* 6.5:1 */
+  --bin-baterie-tint:#FCE9E7;  --bin-baterie-ink:#7A130D;/* 9.3:1 */
+  --bin-baterie-border:#B3261E; --bin-baterie-lid:#8E1C16;
+  --bin-leki-solid:#A3196A; --bin-leki-on:#FFFFFF;       /* 7.2:1 */
+  --bin-leki-tint:#FBE8F3;  --bin-leki-ink:#701048;      /* 9.7:1 */
+  --bin-leki-border:#A3196A; --bin-leki-lid:#7F1252;
+  --bin-odziez-solid:#B04A00; --bin-odziez-on:#FFFFFF;   /* 5.5:1 */
+  --bin-odziez-tint:#FDEBDD;  --bin-odziez-ink:#6E2E00;  /* 8.8:1 */
+  --bin-odziez-border:#B04A00; --bin-odziez-lid:#8A3A00;
+
+  /* ---------- Typografia ---------- */
+  /* Brak webfontów: zero requestów, zero CLS. Jeśli Konrad zdecyduje o foncie, jedyny wariant: Inter variable (opcja w raporcie). */
+  --font-sans: system-ui, -apple-system, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: system-ui, -apple-system, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fw-regular: 400; --fw-medium: 560; --fw-semibold: 650; --fw-bold: 800;
+  /* skala płynna (clamp: 360 px -> 1280 px) */
+  --fs-xs:   clamp(0.8125rem, 0.79rem + 0.10vw, 0.875rem);  /* 13 -> 14 */
+  --fs-sm:   clamp(0.9rem,    0.87rem + 0.15vw, 0.9375rem); /* 14.4 -> 15 */
+  --fs-base: clamp(1rem,      0.96rem + 0.20vw, 1.0625rem); /* 16 -> 17 */
+  --fs-lg:   clamp(1.125rem,  1.05rem + 0.35vw, 1.3125rem); /* 18 -> 21 */
+  --fs-xl:   clamp(1.375rem,  1.20rem + 0.85vw, 1.875rem);  /* 22 -> 30 */
+  --fs-2xl:  clamp(1.75rem,   1.40rem + 1.75vw, 2.75rem);   /* 28 -> 44 */
+  --fs-3xl:  clamp(2.125rem,  1.55rem + 2.90vw, 3.75rem);   /* 34 -> 60 */
+  --fs-hero: clamp(2.5rem,    1.70rem + 4.00vw, 4.75rem);   /* 40 -> 76 */
+  --lh-tight: 1.08; --lh-snug: 1.25; --lh-body: 1.6;
+  --ls-tight: -0.03em; --ls-snug: -0.015em; --ls-caps: 0.08em;
+
+  /* ---------- Odstępy: siatka 4 px ---------- */
+  --sp-0: 0;     --sp-1: 4px;   --sp-2: 8px;   --sp-3: 12px;  --sp-4: 16px;
+  --sp-5: 20px;  --sp-6: 24px;  --sp-8: 32px;  --sp-10: 40px; --sp-12: 48px;
+  --sp-16: 64px; --sp-20: 80px; --sp-24: 96px;
+  --section-y: clamp(var(--sp-10), 6vw, var(--sp-24)); /* rytm pionowy sekcji */
+  --gutter: clamp(var(--sp-4), 4vw, var(--sp-8));
+  --container: 1160px; --container-narrow: 760px;
+
+  /* ---------- Promienie ---------- */
+  --r-xs: 6px; --r-sm: 10px; --r-md: 16px; --r-lg: 24px; --r-xl: 32px; --r-pill: 999px;
+
+  /* ---------- Cienie (miękkie, jedna warstwa kolorowa nie jest używana) ---------- */
+  --sh-xs: 0 1px 2px rgba(20,24,31,.06);
+  --sh-sm: 0 2px 6px rgba(20,24,31,.06), 0 1px 2px rgba(20,24,31,.05);
+  --sh-md: 0 8px 24px rgba(20,24,31,.08), 0 2px 6px rgba(20,24,31,.05);
+  --sh-lg: 0 20px 48px rgba(20,24,31,.12), 0 4px 12px rgba(20,24,31,.06);
+
+  /* ---------- Rozmiary celów dotyku i kontrolek ---------- */
+  --tap: 48px;          /* minimum celu dotyku (WCAG 2.2 AA wymaga 24 px, my dajemy 48) */
+  --field-h: 72px;      /* wyszukiwarka-bohater na mobile; 80 px od lg */
+  --focus-ring: 0 0 0 2px var(--c-focus-halo), 0 0 0 5px var(--c-focus);
+
+  /* ---------- Ruch ---------- */
+  --t-fast: 120ms; --t-base: 200ms; --ease: cubic-bezier(.2,.7,.2,1);
+
+  /* ---------- Breakpointy (media query nie przyjmuje var(), wartości do zsynchronizowania ręcznie) ---------- */
+  --bp-sm: 480px; --bp-md: 720px; --bp-lg: 1024px; --bp-xl: 1280px;
+}
+@media (min-width: 1024px) { :root { --field-h: 80px; } }
+@media (prefers-reduced-motion: reduce) { :root { --t-fast: 0ms; --t-base: 0ms; } }
+
+/* Mapowanie typu pojemnika -> zmienne robocze. Użycie: <x data-bin="papier"> */
+[data-bin="papier"]    { --b-solid:var(--bin-papier-solid);    --b-on:var(--bin-papier-on);    --b-tint:var(--bin-papier-tint);    --b-ink:var(--bin-papier-ink);    --b-border:var(--bin-papier-border);    --b-lid:var(--bin-papier-lid); }
+[data-bin="metale"]    { --b-solid:var(--bin-metale-solid);    --b-on:var(--bin-metale-on);    --b-tint:var(--bin-metale-tint);    --b-ink:var(--bin-metale-ink);    --b-border:var(--bin-metale-border);    --b-lid:var(--bin-metale-lid); }
+[data-bin="szklo"]     { --b-solid:var(--bin-szklo-solid);     --b-on:var(--bin-szklo-on);     --b-tint:var(--bin-szklo-tint);     --b-ink:var(--bin-szklo-ink);     --b-border:var(--bin-szklo-border);     --b-lid:var(--bin-szklo-lid); }
+[data-bin="bio"]       { --b-solid:var(--bin-bio-solid);       --b-on:var(--bin-bio-on);       --b-tint:var(--bin-bio-tint);       --b-ink:var(--bin-bio-ink);       --b-border:var(--bin-bio-border);       --b-lid:var(--bin-bio-lid); }
+[data-bin="zmieszane"] { --b-solid:var(--bin-zmieszane-solid); --b-on:var(--bin-zmieszane-on); --b-tint:var(--bin-zmieszane-tint); --b-ink:var(--bin-zmieszane-ink); --b-border:var(--bin-zmieszane-border); --b-lid:var(--bin-zmieszane-lid); }
+[data-bin="pszok"]     { --b-solid:var(--bin-pszok-solid);     --b-on:var(--bin-pszok-on);     --b-tint:var(--bin-pszok-tint);     --b-ink:var(--bin-pszok-ink);     --b-border:var(--bin-pszok-border);     --b-lid:var(--bin-pszok-lid); }
+[data-bin="elektro"]   { --b-solid:var(--bin-elektro-solid);   --b-on:var(--bin-elektro-on);   --b-tint:var(--bin-elektro-tint);   --b-ink:var(--bin-elektro-ink);   --b-border:var(--bin-elektro-border);   --b-lid:var(--bin-elektro-lid); }
+[data-bin="baterie"]   { --b-solid:var(--bin-baterie-solid);   --b-on:var(--bin-baterie-on);   --b-tint:var(--bin-baterie-tint);   --b-ink:var(--bin-baterie-ink);   --b-border:var(--bin-baterie-border);   --b-lid:var(--bin-baterie-lid); }
+[data-bin="leki"]      { --b-solid:var(--bin-leki-solid);      --b-on:var(--bin-leki-on);      --b-tint:var(--bin-leki-tint);      --b-ink:var(--bin-leki-ink);      --b-border:var(--bin-leki-border);      --b-lid:var(--bin-leki-lid); }
+[data-bin="odziez"]    { --b-solid:var(--bin-odziez-solid);    --b-on:var(--bin-odziez-on);    --b-tint:var(--bin-odziez-tint);    --b-ink:var(--bin-odziez-ink);    --b-border:var(--bin-odziez-border);    --b-lid:var(--bin-odziez-lid); }

@@ -1,0 +1,51 @@
+/* Nadpisuje .hero__art z podglądu: jeden rysunek zamiast rzędu pięciu pojemników.
+   Na telefonie grafika jest pod wyszukiwarką (kolejność w DOM), więc pole zostaje na pierwszym ekranie. */
+.hero__art.hero__art--variant {
+  display: block;
+  width: 100%;
+  padding-top: 0;
+  filter: none;
+}
+.hero__art.hero__art--variant .hero-illu {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  filter: none;
+  transform: none;
+  color: inherit;
+}
+.hero__art.hero__art--variant .hero-illu--phone { display: none; }
+.hero__art.hero__art--variant .hero-illu--desk { display: block; }
+
+@media (max-width: 1023px) {
+  .hero__art.hero__art--variant {
+    display: block;
+    max-width: 520px;
+    margin: var(--sp-6, 24px) auto 0;
+    padding-top: 0;
+  }
+  .hero__art.hero__art--variant .hero-illu--desk { display: none; }
+  .hero__art.hero__art--variant .hero-illu--phone { display: block; }
+  /* kasuje stare transformacje z rzędu pojemników */
+  .hero__art.hero__art--variant svg:nth-child(odd),
+  .hero__art.hero__art--variant svg:nth-child(3) {
+    transform: none;
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero__art.hero__art--variant {
+    display: block;
+    align-self: center;
+  }
+  .hero__art.hero__art--variant svg,
+  .hero__art.hero__art--variant svg:nth-child(odd),
+  .hero__art.hero__art--variant svg:nth-child(3) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    filter: none;
+    transform: none;
+  }
+}

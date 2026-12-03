@@ -1,0 +1,11 @@
+{
+  "name": "ktorykosz-podglad",
+  "compatibility_date": "2026-12-01",
+  "main": "worker.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  }
+}

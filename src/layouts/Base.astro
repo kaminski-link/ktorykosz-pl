@@ -1,0 +1,61 @@
+---
+import '../styles/tokens.css';
+import '../styles/components.css';
+import sprite from '../assets/sprite.svg?raw';
+import logo from '../assets/logo.svg?raw';
+import { SITE, NAME, PUBLISHER, AUTHOR, PREVIEW } from '../data/site';
+import { cities } from '../data/cities';
+interface Props { title: string; description: string; path: string; ld?: object[]; active?: string; }
+const { title, description, path, ld = [], active } = Astro.props;
+const canonical = SITE + path;
+const org = { '@type': 'Organization', '@id': SITE + '/#wydawca', name: PUBLISHER.name, url: PUBLISHER.url };
+const person = { '@type': 'Person', '@id': SITE + '/#autor', name: AUTHOR.name, url: AUTHOR.url, worksFor: { '@id': SITE + '/#wydawca' }, homeLocation: { '@type': 'Place', name: 'Tomaszów Mazowiecki' } };
+const website = { '@type': 'WebSite', '@id': SITE + '/#serwis', name: NAME, url: SITE + '/', inLanguage: 'pl-PL', publisher: { '@id': SITE + '/#wydawca' }, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + '/?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } };
+const graph = { '@context': 'https://schema.org', '@graph': [org, person, website, ...ld] };
+const mark = logo.replace('width="64" height="64"', 'width="34" height="34"');
+const mark2 = logo.replace(/id="lm"/g, 'id="lm2"').replace(/url\(#lm\)/g, 'url(#lm2)').replace('width="64" height="64"', 'width="30" height="30"');
+const NAV = [['Jak segregować', '/jak-segregowac/'], ['Przedmioty', '/gdzie-wyrzucic/'], ['Miasta', '/miasta/'], ['Kaucja', '/kaucja/'], ['FAQ', '/faq/']];
+const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
+---
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {PREVIEW && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="theme-color" content="#14181F" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={NAME} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content="pl_PL" />
+  <script type="application/ld+json" set:html={JSON.stringify(graph)}></script>
+</head>
+<body>
+  <div style="position:absolute;width:0;height:0" aria-hidden="true" set:html={sprite}></div>
+  {PREVIEW && <div class="preview-bar">Podgląd roboczy: strona nie jest opublikowana i nie jest indeksowana.</div>}
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <div class="binstripe" aria-hidden="true">{stripe.map((k) => <i data-bin={k}></i>)}</div>
+  <header class="site-header"><div class="container site-header__bar">
+    <a class="brand" href="/"><Fragment set:html={mark} />Który kosz</a>
+    <nav class="nav" aria-label="Główna">{NAV.map(([n, h]) => <a href={h} aria-current={active === n ? 'page' : undefined}>{n}</a>)}</nav>
+  </div></header>
+  <main id="tresc"><slot /></main>
+  <footer class="site-footer"><div class="container">
+    <div class="site-footer__cols">
+      <div><a class="brand" href="/"><Fragment set:html={mark2} />Który kosz</a><p style="margin-top:var(--sp-3);max-width:44ch">Bezpłatny serwis informacyjny o segregacji odpadów. Bez reklam.</p><p>Wydawca: <a href={PUBLISHER.url} rel="noopener">{PUBLISHER.name}</a>. Autor: {AUTHOR.name}, Tomaszów Mazowiecki.</p></div>
+      <div><h2>Serwis</h2><ul><li><a href="/o-serwisie/">O serwisie</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/tekstylia/">Tekstylia</a></li><li><a href="/jak-segregowac/">Pojemniki</a></li></ul></div>
+      <div><h2>Miasta</h2><ul>{cities.slice(0, 5).map((c) => <li><a href={`/miasto/${c.slug}/`}>{c.name}</a></li>)}<li><a href="/miasta/">Wszystkie miasta</a></li></ul></div>
+      <div><h2>Pojemniki</h2><ul><li><a href="/pojemnik/papier/">Papier</a></li><li><a href="/pojemnik/metale-i-tworzywa/">Metale i tworzywa</a></li><li><a href="/pojemnik/szklo/">Szkło</a></li><li><a href="/pojemnik/bio/">Bioodpady</a></li><li><a href="/pojemnik/zmieszane/">Zmieszane</a></li></ul></div>
+    </div>
+    <p class="site-footer__legal">Zasady ogólne opieramy na <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>. Twoja gmina może mieć własne zasady: zawsze sprawdź jej regulamin.</p>
+  </div></footer>
+</body>
+</html>
+
+<style is:global>.preview-bar{background:#FDE68A;color:#3F2D00;text-align:center;font-size:14px;padding:6px 12px}</style>

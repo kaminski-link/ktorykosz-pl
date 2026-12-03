@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
+import ItemCard from '../../components/ItemCard.astro';
+import { items } from '../../data/items';
+const sorted = [...items].sort((a, b) => a.name.localeCompare(b.name, 'pl'));
+---
+<Base title="Gdzie wyrzucić: lista przedmiotów | Który kosz" description="Alfabetyczna lista przedmiotów z odpowiedzią, do którego pojemnika lub punktu je wyrzucić." path="/gdzie-wyrzucic/" active="Przedmioty">
+  <section class="section"><div class="container">
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6)">Gdzie wyrzucić: wszystkie przedmioty</h1>
+    <Search />
+  </div></section>
+  <section class="section section--alt"><div class="container"><div class="cards cards--4">{sorted.map((i) => <ItemCard slug={i.slug} />)}</div></div></section>
+</Base>

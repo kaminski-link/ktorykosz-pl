@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import Search from '../../components/Search.astro';
+import Ico from '../../components/Ico.astro';
+import BinBadge from '../../components/BinBadge.astro';
+import CityGrid from '../../components/CityGrid.astro';
+import { cities } from '../../data/cities';
+import { itemBySlug } from '../../data/items';
+import { KIND } from '../../lib/kind';
+import { UPDATED, UPDATED_PL, SITE, PREVIEW } from '../../data/site';
+export function getStaticPaths() { return cities.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const tomaszow = c.slug === 'tomaszow-mazowiecki';
+const rules = [['papier', 'Papier'], ['metale', 'Metale i tworzywa, także kartony po napojach'], ['szklo', 'Szkło opakowaniowe'], ['bio', 'Bioodpady'], ['zmieszane', 'Reszta odpadów']] as const;
+const checks = [
+  ['Czy szkło trzeba rozdzielać na bezbarwne i kolorowe?', 'Część gmin każe oddzielać szkło białe od kolorowego. Zasadę dla miasta potwierdzimy po sprawdzeniu regulaminu.'],
+  ['Czy resztki gotowanego jedzenia wolno wrzucać do bio?', 'Zasady dla resztek gotowanych i mięsa różnią się między gminami. Zapytaj w urzędzie lub u odbiorcy odpadów.'],
+  ['Gdzie jest najbliższy PSZOK i jaki jest limit ilości?', 'Sprawdź adres, godziny i limity (gruz, opony, meble) na stronie urzędu.'],
+  ['Gdzie oddać tekstylia i kiedy jest zbiórka wielkogabarytów?', 'Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Punkty i terminy wpiszemy po weryfikacji.'],
+  ['Harmonogram odbioru dla mojego adresu', 'Harmonogram zależy od adresu, więc najpewniejszy jest oficjalny link poniżej.'],
+];
+const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'baterie', 'ubrania'].map((s) => itemBySlug(s)!);
+const main = c.links[0];
+const ld = [
+  { '@type': 'WebPage', '@id': `${SITE}/miasto/${c.slug}/#strona`, url: `${SITE}/miasto/${c.slug}/`, name: `Segregacja odpadów w ${c.loc}`, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
+  { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Miasta', item: SITE + '/miasta/' }, { '@type': 'ListItem', position: 3, name: c.name }] },
+];
+---
+<Base title={`Segregacja odpadów w ${c.loc}: gdzie sprawdzić zasady | Który kosz`} description={`Jak segregować odpady w ${c.loc}: pięć pojemników, na co uważać w gminie i oficjalne źródła (urząd, harmonogramy, PSZOK).`} path={`/miasto/${c.slug}/`} ld={ld} active="Miasta">
+  <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/miasta/">Miasta</a></li><li aria-current="page">{c.name}</li></ol></div>
+  <section class="city-hero"><div class="container">
+    <p class="eyebrow">Segregacja w mieście</p>
+    <h1>Segregacja odpadów w {c.loc}</h1>
+    <p class="lead">{c.name} ({tomaszow ? 'miasto, z którego pochodzi autor serwisu' : c.role}, woj. {c.voivodeship}) stosuje te same pięć podstawowych pojemników co cała Polska. Lokalne szczegóły ustala gmina.</p>
+    <div class="city-hero__facts"><span class="pending">Dane lokalne w przygotowaniu</span><span class="bin-badge bin-badge--soft" data-bin="zmieszane">Zasady ogólne: gotowe</span></div>
+    <div style="margin-top:var(--sp-8)"><Search sm hint={false} labelText={`Wyszukaj przedmiot w ${c.loc}`} /></div>
+  </div></section>
+  <section class="section section--tight"><div class="container"><div class="quick">
+    <a class="quick__item" href="#pszok"><Ico n="pin" /><div><h3>PSZOK</h3><p>Adres, godziny i limity</p></div></a>
+    <a class="quick__item" href="#harmonogram"><Ico n="calendar" /><div><h3>Harmonogram odbioru</h3><p>Oficjalny link urzędu</p></div></a>
+    <a class="quick__item" href="#roznice"><Ico n="book" /><div><h3>Lokalne różnice</h3><p>Szkło, bio, tekstylia</p></div></a>
+  </div></div></section>
+  <section class="section section--tight"><div class="container"><div class="split split--wide">
+    <div><div class="section__head"><h2>Zasady, które obowiązują wszędzie</h2></div>
+      <ul style="display:grid;gap:var(--sp-3)">{rules.map(([k, t]) => <li data-bin={k} style="display:flex;gap:var(--sp-3);align-items:center;flex-wrap:wrap"><BinBadge kind={k} text={KIND[k].label} /><span>{t}</span></li>)}</ul>
+      <p style="margin-top:var(--sp-5)"><a href="/jak-segregowac/">Szczegóły: jak segregować</a></p></div>
+    <div class="panel"><h2 style="font-size:var(--fs-lg)">Najczęściej pytane przedmioty</h2><div class="linklist">{top.map((i) => <a href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}<Ico n="arrow" /></a>)}</div></div>
+  </div></div></section>
+  <section class="section section--alt" id="roznice"><div class="container container--narrow">
+    <div class="section__head"><h2>Co sprawdzić w {c.loc}</h2><p>Tu gminy różnią się najczęściej. Każdy punkt dostanie datę weryfikacji.</p></div>
+    <div class="accordion">{checks.map(([q, a], n) => <details open={n === 0}><summary>{q}<span class="accordion__tag">Do sprawdzenia</span></summary><div class="accordion__body"><p>{a}</p><p><a href={main.url} rel="noopener">{main.label} <Ico n="external" /></a></p></div></details>)}</div>
+  </div></section>
+  <section class="section" id="pszok"><div class="container"><div class="split">
+    {c.pszok ? (
+      <div class="panel fact"><h2 style="font-size:var(--fs-xl)"><Ico n="pin" />PSZOK <span class="verified">Sprawdzono {c.pszok.sprawdzono}</span></h2><dl><dt>Adres</dt><dd>{c.pszok.adres}</dd><dt>Godziny</dt><dd>{c.pszok.godziny}</dd><dt>Limity</dt><dd>{c.pszok.limity}</dd><dt>Źródło</dt><dd><a href={c.pszok.zrodlo} rel="noopener">strona urzędu</a></dd></dl></div>
+    ) : (
+      <div class="panel"><h2 style="font-size:var(--fs-xl)"><Ico n="pin" />PSZOK</h2><span class="pending">Dane w przygotowaniu</span>
+        <p style="margin-top:var(--sp-4)">Adresy PSZOK, godziny i limity dopiszemy dopiero po sprawdzeniu ich na stronie urzędu, z datą weryfikacji. Do tego czasu korzystaj z oficjalnych linków.</p>
+        <a class="btn btn--secondary" href={main.url} rel="noopener">{main.label}<Ico n="external" /></a></div>
+    )}
+    <div class="panel" id="harmonogram"><h2 style="font-size:var(--fs-xl)"><Ico n="calendar" />Harmonogram odbioru</h2><span class="pending">Link do urzędu</span>
+      <p style="margin-top:var(--sp-4)">Terminy zależą od adresu. Sprawdź harmonogram na stronie urzędu.</p>
+      <a class="btn" href={c.harmonogram ?? main.url} rel="noopener">Otwórz stronę urzędu<Ico n="external" /></a></div>
+  </div>
+  {PREVIEW && <div style="margin-top:var(--sp-10);padding:var(--sp-5);border:2px dashed var(--c-line-strong);border-radius:var(--r-lg)">
+    <p class="meta" style="margin-bottom:var(--sp-4)"><strong>Wzór stanu po weryfikacji (tylko układ, nawiasy to miejsca na dane; nie publikować):</strong></p>
+    <div class="panel fact"><h3 style="font-size:var(--fs-lg)"><Ico n="pin" />PSZOK <span class="verified">Sprawdzono <span class="placeholder">[data]</span></span></h3><dl><dt>Adres</dt><dd><span class="placeholder">[ulica, numer]</span></dd><dt>Godziny</dt><dd><span class="placeholder">[dni i godziny]</span></dd><dt>Limity</dt><dd><span class="placeholder">[gruz, opony, meble]</span></dd><dt>Źródło</dt><dd><a href={main.url} rel="noopener">strona urzędu</a></dd></dl></div>
+  </div>}</div></section>
+  <section class="section section--tight"><div class="container container--narrow">
+    <div class="section__head"><h2>Oficjalne źródła</h2></div>
+    <div class="linklist">{c.links.map((l) => <a href={l.url} rel="noopener">{l.label}<Ico n="external" /></a>)}<a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">Ministerstwo Klimatu i Środowiska: segregacja odpadów<Ico n="external" /></a></div>
+  </div></section>
+  <section class="section section--alt"><div class="container">
+    <div class="section__head"><h2>Inne miasta</h2></div><CityGrid cur={c.slug} />
+    <p class="meta" style="margin-top:var(--sp-6)">Ostatnia aktualizacja strony: {UPDATED_PL}. Linki do urzędów sprawdzono 3.12.2026.</p>
+  </div></section>
+</Base>

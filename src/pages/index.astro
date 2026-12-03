@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
+import Ico from '../components/Ico.astro';
+import ItemCard from '../components/ItemCard.astro';
+import CityGrid from '../components/CityGrid.astro';
+import { bins } from '../data/bins';
+import { faq } from '../data/faq';
+import { binKind } from '../lib/kind';
+import { UPDATED_PL } from '../data/site';
+import '../styles/hero-variant.css';
+import heroDesk from '../assets/hero-c.svg?raw';
+import heroPhone from '../assets/hero-c-390.svg?raw';
+const heroDeskSvg = heroDesk.replace('<svg ', '<svg class="hero-illu hero-illu--desk" ');
+const heroPhoneSvg = heroPhone.replace('<svg ', '<svg class="hero-illu hero-illu--phone" ');
+const SHORT: Record<string, string> = { papier: 'Niebieski', metale: 'Żółty', szklo: 'Zielony', bio: 'Brązowy', zmieszane: 'Czarny lub szary' };
+const OTHER = [['pszok', 'PSZOK', 'Punkt selektywnej zbiórki'], ['elektro', 'Elektrośmieci', 'Zbiórka sprzętu'], ['baterie', 'Baterie', 'Sklep, szkoła, urząd'], ['leki', 'Leki', 'Pojemnik w aptece'], ['odziez', 'Ubrania i tekstylia', 'Punkt zbiórki']];
+const OTHER_HREF: Record<string, string> = { pszok: '/gdzie-wyrzucic/meble/', elektro: '/gdzie-wyrzucic/elektrosmieci/', baterie: '/gdzie-wyrzucic/baterie/', leki: '/gdzie-wyrzucic/leki/', odziez: '/tekstylia/' };
+const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'ubrania', 'leki', 'baterie', 'kaucja-butelka'];
+---
+<Base title="Który kosz? Do jakiego pojemnika to wrzucić | ktorykosz.pl" description="Wpisz, co chcesz wyrzucić, i zobacz, do którego pojemnika lub punktu to trafia. Pięć frakcji, karty przedmiotów i miasta. Bez reklam." path="/">
+  <section class="hero"><div class="container">
+    <p class="eyebrow">Segregacja odpadów w Polsce</p>
+    <div class="hero__grid"><div class="hero__main"><h1>Który kosz? Wpisz, co <mark>wyrzucasz</mark></h1>
+      <p class="lead">Krótka odpowiedź: do którego pojemnika albo punktu to trafia. Zasady ogólnopolskie, z ostrzeżeniem tam, gdzie gminy się różnią.</p>
+      <Search />
+      <p class="meta" style="margin-top:var(--sp-5)">Bez reklam. Źródło zasad: gov.pl. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+    </div><div class="hero__art hero__art--variant" aria-hidden="true"><Fragment set:html={heroDeskSvg} /><Fragment set:html={heroPhoneSvg} /></div></div>
+  </div></section>
+  <section class="section"><div class="container">
+    <div class="section__head"><h2>Pięć pojemników, jeden kolor na frakcję</h2><p>Kolor zawsze idzie w parze z nazwą, więc odczytasz go też bez rozróżniania barw.</p></div>
+    <div class="tiles">{bins.map((b) => { const k = binKind(b.id); return <a class="tile" data-bin={k} href={`/pojemnik/${b.id}/`}><svg class="tile__art tile__art--bin" aria-hidden="true"><use href={`#bin-${k}`} /></svg><span><p class="tile__color">{SHORT[k]} pojemnik</p><p class="tile__name">{b.name}</p></span></a>; })}</div>
+    <h3 style="margin:var(--sp-8) 0 var(--sp-3);font-size:var(--fs-lg)">Poza pojemnikiem przy domu</h3>
+    <div class="tiles tiles--other">{OTHER.map(([k, nm, sub]) => <a class="tile tile--soft" data-bin={k} href={OTHER_HREF[k]}><Ico g n={k} cls="tile__art" /><span><p class="tile__color">{sub}</p><p class="tile__name">{nm}</p></span></a>)}</div>
+  </div></section>
+  <section class="section section--alt"><div class="container">
+    <div class="section__head"><h2>Najczęstsze pytania</h2><p>Rzeczy, przy których błądzi najwięcej osób.</p></div>
+    <div class="cards cards--4">{top.map((s) => <ItemCard slug={s} />)}</div>
+    <p style="margin-top:var(--sp-6)"><a class="btn btn--secondary" href="/gdzie-wyrzucic/">Zobacz wszystkie przedmioty <Ico n="arrow" /></a></p>
+  </div></section>
+  <section class="section"><div class="container">
+    <div class="cta"><div><h2>Twoja gmina może mieć własne zasady</h2><p style="margin-top:var(--sp-3)">System jest wspólny dla całego kraju, ale gminy ustalają szczegóły: szkło białe i kolorowe, resztki gotowane, punkty zbiórki tekstyliów, PSZOK.</p></div><a class="btn" href="/miasta/"><Ico n="pin" />Wybierz miasto</a></div>
+    <div style="margin-top:var(--sp-6)"><CityGrid /></div>
+  </div></section>
+  <section class="section section--tight"><div class="container container--narrow">
+    <div class="section__head"><h2>Szybkie odpowiedzi</h2></div>
+    <div class="accordion">{faq.slice(0, 4).map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}</div>
+    <p style="margin-top:var(--sp-5)"><a href="/faq/">Wszystkie pytania i odpowiedzi</a></p>
+  </div></section>
+</Base>

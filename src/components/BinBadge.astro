@@ -1,0 +1,5 @@
+---
+import Ico from './Ico.astro';
+const { kind, text, sm = false, soft = false } = Astro.props;
+---
+<span class:list={['bin-badge', sm && 'bin-badge--sm', soft && 'bin-badge--soft']} data-bin={kind}><Ico g n={kind} />{text}</span>

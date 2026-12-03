@@ -1,0 +1,5 @@
+---
+import { cities } from '../data/cities';
+const { cur } = Astro.props;
+---
+<div class="citygrid">{cities.map((c) => <a href={`/miasto/${c.slug}/`} aria-current={c.slug === cur ? 'page' : undefined}>{c.name}</a>)}</div>
