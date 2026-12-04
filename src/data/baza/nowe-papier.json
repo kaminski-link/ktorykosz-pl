@@ -1,0 +1,1007 @@
+[
+ {
+  "slug": "kalendarz-w-twardej-okladce",
+  "name": "Kalendarz w twardej okładce",
+  "bin": "papier",
+  "answer": "Kalendarz w twardej okładce wyrzucasz do niebieskiego pojemnika na papier, po zdjęciu spirali i plastikowych elementów.",
+  "details": "Ministerstwo zalicza papier szkolny i biurowy do papieru. Okładka z tworzywa, spirala metalowa i zawieszka idą osobno.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wyrwij kartki z okładki."
+  ],
+  "mistakes": [
+   "Wrzucanie kalendarza ze spiralą do papieru."
+  ],
+  "related": [
+   "kalendarz-papierowy",
+   "kartka-z-kalendarza"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-kostce-mydla",
+  "name": "Papierowe opakowanie po kostce mydła",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po kostce mydła wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Jeśli papier jest powlekany folią lub tłusty, idzie do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Sprawdź, czy w środku nie ma foliowej warstwy."
+  ],
+  "mistakes": [
+   "Wrzucanie foliowanego opakowania do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "kartonik-po-pascie-do-zebow",
+   "pudelko-po-prezerwatywach",
+   "opakowanie-po-ciescie-w-proszku"
+  ]
+ },
+ {
+  "slug": "duzy-karton-po-meblach",
+  "name": "Duży karton po meblach",
+  "bin": "papier",
+  "answer": "Duży karton po meblach wyrzucasz do niebieskiego pojemnika na papier, po złożeniu na płasko.",
+  "details": "Karton i tektura falista są na liście niebieskiego pojemnika. Karton mokry lub zabrudzony idzie do zmieszanych, a taśmę i styropian oddziel.",
+  "aliases": [],
+  "prep": [
+   "Usuń taśmę i zszywki, jeśli się da. Złóż karton."
+  ],
+  "mistakes": [
+   "Wrzucanie kartonu ze styropianem w środku."
+  ],
+  "related": [
+   "karton",
+   "karton-oklejony-tasma",
+   "pudelko-po-butach",
+   "pudelko-tekturowe"
+  ]
+ },
+ {
+  "slug": "kartonik-po-pascie-do-zebow",
+  "name": "Kartonik po paście do zębów",
+  "bin": "papier",
+  "answer": "Kartonik po paście do zębów wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Tubkę po paście wrzuć do żółtego.",
+  "aliases": [],
+  "mistakes": [
+   "Wyrzucanie kartonika razem z tubką."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "pudelko-po-prezerwatywach",
+   "opakowanie-po-ciescie-w-proszku",
+   "opakowanie-po-kawie-papierowe"
+  ]
+ },
+ {
+  "slug": "karta-do-gry",
+  "name": "Karty do gry",
+  "bin": "papier",
+  "answer": "Karty do gry wyrzucasz do niebieskiego pojemnika na papier, jeśli są z kartonu bez folii.",
+  "details": "Kartonowe karty to papier. Karty foliowane lub plastikowe idą do zmieszanych.",
+  "aliases": [
+   "karta do gry"
+  ],
+  "mistakes": [
+   "Wrzucanie plastikowych kart do papieru."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "origami",
+   "kolorowanka",
+   "kartka-z-rysunkiem"
+  ]
+ },
+ {
+  "slug": "pudelko-po-prezerwatywach",
+  "name": "Tekturowe pudełko po prezerwatywach",
+  "bin": "papier",
+  "answer": "Tekturowe pudełko po prezerwatywach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Opakowanie po pojedynczej prezerwatywie idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie foliowego opakowania do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "opakowanie-po-ciescie-w-proszku",
+   "opakowanie-po-kawie-papierowe",
+   "paczka-po-papierosach"
+  ]
+ },
+ {
+  "slug": "bibula",
+  "name": "Bibuła",
+  "bin": "papier",
+  "answer": "Bibułę wyrzucasz do niebieskiego pojemnika na papier, jeśli jest czysta.",
+  "details": "Papier pakowy jest na liście niebieskiego pojemnika. Bibuła zabrudzona lub z brokatem idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie mokrej bibuły do papieru."
+  ],
+  "related": [
+   "papier-pakowy",
+   "opakowanie-po-czekoladzie-papierowe",
+   "papier-do-pakowania-prezentow",
+   "torebka-po-przyprawach-papierowa"
+  ]
+ },
+ {
+  "slug": "karton-oklejony-tasma",
+  "name": "Karton oklejony taśmą",
+  "bin": "papier",
+  "answer": "Karton oklejony taśmą wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Karton jest na liście niebieskiego pojemnika. Taśma w małej ilości nie przeszkadza, ale lepiej ją oderwać.",
+  "aliases": [],
+  "prep": [
+   "Oderwij taśmę, jeśli się da."
+  ],
+  "mistakes": [
+   "Wrzucanie mokrego kartonu do papieru."
+  ],
+  "related": [
+   "karton",
+   "pudelko-po-butach",
+   "pudelko-tekturowe",
+   "karton-po-klockach"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-ciescie-w-proszku",
+  "name": "Papierowe opakowanie po cieście w proszku",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po cieście w proszku wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Jeśli torebka jest powlekana folią, idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie laminowanej torebki do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "opakowanie-po-kawie-papierowe",
+   "paczka-po-papierosach",
+   "pudelko-po-herbacie"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-kawie-papierowe",
+  "name": "Papierowe opakowanie po kawie",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po kawie wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Torebka po kawie z folią lub aluminium idzie do żółtego lub zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie torebki z aluminium do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "paczka-po-papierosach",
+   "pudelko-po-herbacie",
+   "kartonik-po-ryzu"
+  ]
+ },
+ {
+  "slug": "paczka-po-papierosach",
+  "name": "Papierowa paczka po papierosach",
+  "bin": "papier",
+  "answer": "Papierową paczkę po papierosach wyrzucasz do niebieskiego pojemnika na papier, po wyjęciu folii.",
+  "details": "Tekturowe opakowania są na liście niebieskiego pojemnika. Folię z opakowania wyrzuć do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij folię i sreberko."
+  ],
+  "mistakes": [
+   "Wrzucanie paczki z folią do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "pudelko-po-herbacie",
+   "kartonik-po-ryzu",
+   "kartonik-po-syropie"
+  ]
+ },
+ {
+  "slug": "torebka-prezentowa",
+  "name": "Torebka prezentowa",
+  "bin": "papier",
+  "answer": "Torebkę prezentową wyrzucasz do niebieskiego pojemnika na papier, po zdjęciu sznurków i folii.",
+  "details": "Torby papierowe są na liście niebieskiego pojemnika. Torebka foliowana lub z brokatem idzie do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij uchwyty ze sznurka."
+  ],
+  "mistakes": [
+   "Wrzucanie torebki z brokatem do papieru."
+  ],
+  "related": [
+   "torba-papierowa",
+   "torba-z-piekarni"
+  ]
+ },
+ {
+  "slug": "pudelko-po-herbacie",
+  "name": "Tekturowe pudełko po herbacie",
+  "bin": "papier",
+  "answer": "Tekturowe pudełko po herbacie wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Torebki herbaty w środku sprawdź: papierowe do bio, z tworzywa do zmieszanych.",
+  "aliases": [],
+  "local": true,
+  "prep": [
+   "Wyjmij torebki herbaty."
+  ],
+  "mistakes": [
+   "Wrzucanie pudełka z folią w środku bez jej wyjęcia."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "kartonik-po-ryzu",
+   "kartonik-po-syropie",
+   "opakowanie-po-makaronie-papierowe"
+  ]
+ },
+ {
+  "slug": "kartonik-po-ryzu",
+  "name": "Kartonik po ryżu i kaszy",
+  "bin": "papier",
+  "answer": "Kartonik po ryżu i kaszy wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Foliowy woreczek z wnętrza wyrzuć do żółtego.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij foliowy woreczek."
+  ],
+  "mistakes": [
+   "Wrzucanie kartonika z folią do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "kartonik-po-syropie",
+   "opakowanie-po-makaronie-papierowe",
+   "pudelko-po-papierosach"
+  ]
+ },
+ {
+  "slug": "kartonik-po-syropie",
+  "name": "Kartonik po syropie na kaszel",
+  "bin": "papier",
+  "answer": "Kartonik po syropie na kaszel wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Butelkę po syropie segreguj według materiału.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij butelkę i ulotkę zostaw."
+  ],
+  "mistakes": [
+   "Wyrzucanie butelki razem z kartonikiem do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "opakowanie-po-makaronie-papierowe",
+   "pudelko-po-papierosach",
+   "ulotka-od-lekow"
+  ]
+ },
+ {
+  "slug": "pudelko-po-butach",
+  "name": "Tekturowe pudełko po butach",
+  "bin": "papier",
+  "answer": "Tekturowe pudełko po butach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Karton i tektura są na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Złóż pudełko na płasko."
+  ],
+  "mistakes": [
+   "Wrzucanie pudełka z bibułką z tworzywa."
+  ],
+  "related": [
+   "karton",
+   "pudelko-tekturowe",
+   "karton-po-klockach",
+   "pudelko-po-proszku-do-prania"
+  ]
+ },
+ {
+  "slug": "origami",
+  "name": "Papierowe origami",
+  "bin": "papier",
+  "answer": "Papierowe origami, statek lub samolot z papieru, wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Czysty papier jest na liście niebieskiego pojemnika. Origami z papieru foliowanego idzie do zmieszanych.",
+  "aliases": [
+   "statek z papieru",
+   "samolot z papieru"
+  ],
+  "mistakes": [
+   "Wrzucanie origami do zmieszanych."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "kolorowanka",
+   "kartka-z-rysunkiem",
+   "pocztowka"
+  ]
+ },
+ {
+  "slug": "kolorowanka",
+  "name": "Kolorowanka",
+  "bin": "papier",
+  "answer": "Kolorowankę wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier szkolny jest na liście niebieskiego pojemnika. Kolorowanka pomalowana farbami lub kredkami też może iść do papieru, jeśli nie jest foliowana.",
+  "aliases": [],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "kartka-z-rysunkiem",
+   "pocztowka",
+   "koperta-papierowa"
+  ]
+ },
+ {
+  "slug": "pudelko-tekturowe",
+  "name": "Pudełko tekturowe",
+  "bin": "papier",
+  "answer": "Pudełko tekturowe wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Karton i tektura są na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Złóż na płasko."
+  ],
+  "mistakes": [
+   "Wrzucanie mokrego pudełka do papieru."
+  ],
+  "related": [
+   "karton",
+   "karton-po-klockach",
+   "pudelko-po-proszku-do-prania",
+   "karton-tekturowy-czysty"
+  ]
+ },
+ {
+  "slug": "kartka-z-kalendarza",
+  "name": "Kartka z kalendarza",
+  "bin": "papier",
+  "answer": "Kartkę z kalendarza wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier jest na liście niebieskiego pojemnika. Kartka z kalendarza z błyszczącą powłoką idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie foliowanej kartki do papieru."
+  ],
+  "related": [
+   "kalendarz-papierowy",
+   "kalendarz-w-twardej-okladce"
+  ]
+ },
+ {
+  "slug": "kartka-z-rysunkiem",
+  "name": "Kartka z rysunkiem",
+  "bin": "papier",
+  "answer": "Kartkę z rysunkiem wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Zadrukowane kartki i papier szkolny są na liście niebieskiego pojemnika.",
+  "aliases": [
+   "rysunek dziecka"
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "pocztowka",
+   "koperta-papierowa",
+   "kartka-papieru"
+  ]
+ },
+ {
+  "slug": "karton-po-klockach",
+  "name": "Tekturowy karton po klockach",
+  "bin": "papier",
+  "answer": "Tekturowy karton po klockach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Karton jest na liście niebieskiego pojemnika. Plastikowe okienko wytnij i wrzuć do żółtego.",
+  "aliases": [],
+  "prep": [
+   "Wytnij plastikowe okienko."
+  ],
+  "mistakes": [
+   "Wrzucanie kartonu z okienkiem do papieru."
+  ],
+  "related": [
+   "karton",
+   "pudelko-po-proszku-do-prania",
+   "karton-tekturowy-czysty",
+   "grzebien-tekturowy"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-makaronie-papierowe",
+  "name": "Papierowe opakowanie po makaronie",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po makaronie wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Foliowe opakowanie po makaronie idzie do żółtego.",
+  "aliases": [],
+  "mistakes": [
+   "Mylenie papierowego i foliowego opakowania."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "pudelko-po-papierosach",
+   "ulotka-od-lekow",
+   "pudelko-po-platkach"
+  ]
+ },
+ {
+  "slug": "pocztowka",
+  "name": "Pocztówka",
+  "bin": "papier",
+  "answer": "Pocztówkę i widokówkę wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier jest na liście niebieskiego pojemnika. Pocztówka z błyszczącą powłoką lub zdjęciem idzie do zmieszanych.",
+  "aliases": [
+   "widokówka"
+  ],
+  "mistakes": [
+   "Wrzucanie foliowanej pocztówki do papieru."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "koperta-papierowa",
+   "kartka-papieru",
+   "papier-z-niszczarki"
+  ]
+ },
+ {
+  "slug": "papier-lakierowany",
+  "name": "Papier lakierowany",
+  "bin": "papier",
+  "answer": "Papier lakierowany, na przykład kartonik po perfumach, w Warszawie możesz wrzucić do papieru, ale ministerstwo wyklucza papier lakierowany z niebieskiego pojemnika.",
+  "details": "Ministerstwo wymienia papier lakierowany i powleczony folią wśród rzeczy, których nie wrzuca się do papieru. Warszawa przyjmuje papier lakierowany w niebieskim pojemniku. Sprawdź zasady gminy.",
+  "aliases": [
+   "kartonik po perfumach"
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "local": true,
+  "mistakes": [
+   "Wrzucanie papieru lakierowanego do papieru bez sprawdzenia zasad."
+  ],
+  "related": [
+   "papier-powlekany",
+   "papier-pomalowany",
+   "papier-woskowany",
+   "kalka"
+  ]
+ },
+ {
+  "slug": "torba-po-cukrze",
+  "name": "Papierowa torba po cukrze",
+  "bin": "papier",
+  "answer": "Papierową torbę po cukrze wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Torby papierowe są na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Wytrzep resztki cukru."
+  ],
+  "mistakes": [
+   "Wrzucanie torby z foliową wkładką do papieru."
+  ],
+  "related": [
+   "torebka-po-mace",
+   "torba-po-mace",
+   "opakowanie-po-cukrze-papierowe"
+  ]
+ },
+ {
+  "slug": "torba-po-mace",
+  "name": "Papierowa torba po mące",
+  "bin": "papier",
+  "answer": "Papierową torbę po mące wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Torby papierowe są na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Wytrzep mąkę."
+  ],
+  "related": [
+   "torebka-po-mace",
+   "opakowanie-po-cukrze-papierowe",
+   "torba-po-cukrze"
+  ]
+ },
+ {
+  "slug": "koperta-papierowa",
+  "name": "Koperta papierowa",
+  "bin": "papier",
+  "answer": "Kopertę papierową bez okienka wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier jest na liście niebieskiego pojemnika. Koperta z okienkiem w Warszawie idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie koperty z okienkiem do papieru."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "kartka-papieru",
+   "papier-z-niszczarki",
+   "wydruk"
+  ]
+ },
+ {
+  "slug": "kartka-papieru",
+  "name": "Kartka papieru",
+  "bin": "papier",
+  "answer": "Kartkę papieru i papier z drukarki wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier szkolny i biurowy jest na liście niebieskiego pojemnika.",
+  "aliases": [
+   "papier z drukarki"
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "papier-z-niszczarki",
+   "wydruk",
+   "list"
+  ]
+ },
+ {
+  "slug": "pudelko-po-proszku-do-prania",
+  "name": "Tekturowe pudełko po proszku do prania",
+  "bin": "papier",
+  "answer": "Tekturowe pudełko po proszku do prania wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Plastikowy worek ze środka wrzuć do żółtego.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij foliowy worek."
+  ],
+  "related": [
+   "karton",
+   "karton-tekturowy-czysty",
+   "grzebien-tekturowy",
+   "duzy-karton-po-meblach"
+  ]
+ },
+ {
+  "slug": "papier-z-niszczarki",
+  "name": "Papier z niszczarki",
+  "bin": "papier",
+  "answer": "Papier z niszczarki wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier biurowy jest na liście niebieskiego pojemnika. Włóż ścinki do papierowej torby, żeby się nie rozsypały.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie ścinków luzem, które wiatr rozwiewa."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "wydruk",
+   "list",
+   "faktura-papierowa"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-czekoladzie-papierowe",
+  "name": "Papierowe opakowanie po czekoladzie",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po czekoladzie wyrzucasz do niebieskiego pojemnika na papier, jeśli nie jest foliowane.",
+  "details": "Papier jest na liście niebieskiego pojemnika. Sreberko i folia po czekoladzie idą do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie sreberka do papieru."
+  ],
+  "related": [
+   "papier-pakowy",
+   "papier-do-pakowania-prezentow",
+   "torebka-po-przyprawach-papierowa",
+   "szary-papier"
+  ]
+ },
+ {
+  "slug": "ksiazka",
+  "name": "Książka",
+  "bin": "papier",
+  "answer": "Książkę wyrzucasz do niebieskiego pojemnika na papier, po zdjęciu twardej okładki, jeśli jest z innego materiału.",
+  "details": "Książki są na liście niebieskiego pojemnika. Dobre książki warto oddać do biblioteki lub bookcrossingu.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie książki z plastikową okładką."
+  ],
+  "related": [
+   "ksiazki-i-zeszyty",
+   "notes",
+   "podrecznik",
+   "kolo-zeszyt"
+  ]
+ },
+ {
+  "slug": "papier-do-pakowania-prezentow",
+  "name": "Papier do pakowania prezentów",
+  "bin": "papier",
+  "answer": "Papier do pakowania prezentów wyrzucasz do niebieskiego pojemnika na papier, jeśli nie jest foliowany.",
+  "details": "Papier pakowy jest na liście niebieskiego pojemnika. Papier z brokatem lub folią idzie do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij wstążki."
+  ],
+  "mistakes": [
+   "Wrzucanie papieru z brokatem do papieru."
+  ],
+  "related": [
+   "papier-pakowy",
+   "torebka-po-przyprawach-papierowa",
+   "szary-papier",
+   "wypelniacz-papierowy"
+  ]
+ },
+ {
+  "slug": "gazeta-codzienna",
+  "name": "Gazeta",
+  "bin": "papier",
+  "answer": "Gazetę i czasopismo wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Gazety i czasopisma są na liście niebieskiego pojemnika. Gazeta mokra lub tłusta idzie do zmieszanych.",
+  "aliases": [
+   "czasopismo"
+  ],
+  "prep": [
+   "Zdejmij folię, jeśli gazeta była w folii."
+  ],
+  "mistakes": [
+   "Wrzucanie gazety w folii do papieru."
+  ],
+  "related": [
+   "gazeta"
+  ]
+ },
+ {
+  "slug": "pudelko-po-papierosach",
+  "name": "Tekturowe pudełko po papierosach",
+  "bin": "papier",
+  "answer": "Tekturowe pudełko po papierosach wyrzucasz do niebieskiego pojemnika na papier, po wyjęciu folii.",
+  "details": "Tektura jest na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij folię."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "ulotka-od-lekow",
+   "pudelko-po-platkach",
+   "kartonik-po-lekach"
+  ]
+ },
+ {
+  "slug": "rolka-po-reczniku",
+  "name": "Rolka po ręczniku papierowym",
+  "bin": "papier",
+  "answer": "Rolkę po ręczniku papierowym wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Kartonowa tuleja należy do papieru. Zużyty ręcznik papierowy idzie do zmieszanych.",
+  "aliases": [],
+  "related": [
+   "tuleja-kartonowa",
+   "rolka-po-papierze-toaletowym",
+   "tuba-kartonowa"
+  ]
+ },
+ {
+  "slug": "karton-tekturowy-czysty",
+  "name": "Czysty karton tekturowy",
+  "bin": "papier",
+  "answer": "Czysty karton tekturowy wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Karton i tektura, także falista, są na liście niebieskiego pojemnika. Mokry lub tłusty karton idzie do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij taśmę i spłaszcz karton."
+  ],
+  "related": [
+   "karton",
+   "grzebien-tekturowy",
+   "duzy-karton-po-meblach",
+   "karton-oklejony-tasma"
+  ]
+ },
+ {
+  "slug": "rolka-po-papierze-toaletowym",
+  "name": "Rolka po papierze toaletowym",
+  "bin": "papier",
+  "answer": "Rolkę po papierze toaletowym wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Tuleja to czysta tektura. Sam zużyty papier toaletowy idzie do zmieszanych.",
+  "aliases": [],
+  "related": [
+   "tuleja-kartonowa",
+   "tuba-kartonowa",
+   "rolka-po-reczniku"
+  ]
+ },
+ {
+  "slug": "opakowanie-po-cukrze-papierowe",
+  "name": "Papierowe opakowanie po cukrze",
+  "bin": "papier",
+  "answer": "Papierowe opakowanie po cukrze wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Torby i worki papierowe są na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "prep": [
+   "Wytrzep resztki cukru."
+  ],
+  "related": [
+   "torebka-po-mace",
+   "torba-po-cukrze",
+   "torba-po-mace"
+  ]
+ },
+ {
+  "slug": "grzebien-tekturowy",
+  "name": "Tekturowy grzebień z kartonu",
+  "bin": "papier",
+  "answer": "Tekturowy grzebień, czyli tekturową przekładkę z kartonu, wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Tektura, także falista, jest na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "related": [
+   "karton",
+   "duzy-karton-po-meblach",
+   "karton-oklejony-tasma",
+   "pudelko-po-butach"
+  ]
+ },
+ {
+  "slug": "pojemnik-po-jajkach-czysty",
+  "name": "Czysty papierowy pojemnik po jajkach",
+  "bin": "papier",
+  "answer": "Czysty papierowy pojemnik po jajkach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Wytłaczanka z masy papierowej to opakowanie z papieru. Zabrudzony pojemnik po rozbitym jajku idzie do zmieszanych.",
+  "aliases": [],
+  "related": [
+   "wytlaczanka-po-jajkach",
+   "pojemnik-po-jajkach-zabrudzony"
+  ]
+ },
+ {
+  "slug": "ulotka-od-lekow",
+  "name": "Ulotka od leków",
+  "bin": "papier",
+  "answer": "Ulotkę od leków wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Ulotki są na liście niebieskiego pojemnika. Same leki oddaj do apteki.",
+  "aliases": [],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "pudelko-po-platkach",
+   "kartonik-po-lekach",
+   "opakowanie-po-kostce-mydla"
+  ]
+ },
+ {
+  "slug": "zeszyt",
+  "name": "Zeszyt",
+  "bin": "papier",
+  "answer": "Zeszyt wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Ministerstwo wymienia zeszyty i książki wprost wśród odpadów papierowych.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wyjmij plastikową okładkę, jeśli jest."
+  ],
+  "related": [
+   "ksiazki-i-zeszyty",
+   "podrecznik",
+   "kolo-zeszyt",
+   "segregator"
+  ]
+ },
+ {
+  "slug": "torebka-po-przyprawach-papierowa",
+  "name": "Papierowa torebka po przyprawach",
+  "bin": "papier",
+  "answer": "Papierową torebkę po przyprawach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Torebka z okienkiem z folii: wytnij folię.",
+  "aliases": [],
+  "related": [
+   "papier-pakowy",
+   "szary-papier",
+   "wypelniacz-papierowy",
+   "bibula"
+  ]
+ },
+ {
+  "slug": "notes",
+  "name": "Notes",
+  "bin": "papier",
+  "answer": "Notes wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Zeszyty i książki są na liście niebieskiego pojemnika. Notes z plastikową okładką rozdziel.",
+  "aliases": [
+   "notatnik"
+  ],
+  "prep": [
+   "Wyjmij plastikową okładkę."
+  ],
+  "related": [
+   "ksiazki-i-zeszyty",
+   "kolo-zeszyt",
+   "segregator",
+   "ksiazka"
+  ]
+ },
+ {
+  "slug": "podrecznik",
+  "name": "Podręcznik",
+  "bin": "papier",
+  "answer": "Podręcznik wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Książki są na liście niebieskiego pojemnika. Podręcznik w dobrym stanie warto oddać młodszym uczniom lub do biblioteki.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij foliową okładkę."
+  ],
+  "related": [
+   "ksiazki-i-zeszyty",
+   "segregator",
+   "ksiazka",
+   "zeszyt"
+  ]
+ },
+ {
+  "slug": "kolo-zeszyt",
+  "name": "Kołozeszyt",
+  "bin": "papier",
+  "answer": "Kołozeszyt wyrzucasz do niebieskiego pojemnika na papier, po wyjęciu metalowej lub plastikowej spirali.",
+  "details": "Zeszyty i książki są na liście niebieskiego pojemnika. Spirala z tworzywa idzie do żółtego, metalowa też może trafić do żółtego.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij spiralę."
+  ],
+  "mistakes": [
+   "Wrzucanie kołozeszytu ze spiralą do papieru."
+  ],
+  "related": [
+   "ksiazki-i-zeszyty",
+   "ksiazka",
+   "zeszyt",
+   "notes"
+  ]
+ },
+ {
+  "slug": "wydruk",
+  "name": "Wydruk",
+  "bin": "papier",
+  "answer": "Wydruk z drukarki wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier biurowy i zadrukowane kartki są na liście niebieskiego pojemnika.",
+  "aliases": [
+   "kserokopia"
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "list",
+   "faktura-papierowa",
+   "karta-do-gry"
+  ]
+ },
+ {
+  "slug": "list",
+  "name": "List",
+  "bin": "papier",
+  "answer": "List wyrzucasz do niebieskiego pojemnika na papier, jeśli koperta nie ma okienka z folii.",
+  "details": "Papier biurowy jest na liście niebieskiego pojemnika. Koperta z okienkiem w Warszawie idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "faktura-papierowa",
+   "karta-do-gry",
+   "origami"
+  ]
+ },
+ {
+  "slug": "faktura-papierowa",
+  "name": "Faktura na zwykłym papierze",
+  "bin": "papier",
+  "answer": "Fakturę na zwykłym papierze wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier biurowy i zadrukowane kartki są na liście niebieskiego pojemnika. Fakturę z danymi osobowymi najpierw zniszcz w niszczarce.",
+  "aliases": [],
+  "mistakes": [
+   "Wyrzucanie faktury na papierze termicznym do papieru."
+  ],
+  "related": [
+   "kartki-i-papier-biurowy",
+   "karta-do-gry",
+   "origami",
+   "kolorowanka"
+  ]
+ },
+ {
+  "slug": "torba-z-piekarni",
+  "name": "Papierowa torba z piekarni",
+  "bin": "papier",
+  "answer": "Papierową torbę z piekarni wyrzucasz do niebieskiego pojemnika na papier, jeśli nie jest tłusta.",
+  "details": "Torby papierowe są na liście niebieskiego pojemnika. Tłusta torba po pączkach idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie tłustej torby do papieru."
+  ],
+  "related": [
+   "torba-papierowa",
+   "torebka-prezentowa"
+  ]
+ },
+ {
+  "slug": "szary-papier",
+  "name": "Szary papier pakowy",
+  "bin": "papier",
+  "answer": "Szary papier pakowy wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier pakowy wymienia ministerstwo jako odpad papierowy.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zdejmij taśmę."
+  ],
+  "related": [
+   "papier-pakowy",
+   "wypelniacz-papierowy",
+   "bibula",
+   "opakowanie-po-czekoladzie-papierowe"
+  ]
+ },
+ {
+  "slug": "wypelniacz-papierowy",
+  "name": "Papierowy wypełniacz paczki",
+  "bin": "papier",
+  "answer": "Papierowy wypełniacz paczki wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Papier pakowy wymienia ministerstwo jako odpad papierowy. Wypełniacz z folii idzie do żółtego.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "papier-pakowy",
+   "bibula",
+   "opakowanie-po-czekoladzie-papierowe",
+   "papier-do-pakowania-prezentow"
+  ]
+ },
+ {
+  "slug": "tuba-kartonowa",
+  "name": "Tuba kartonowa",
+  "bin": "papier",
+  "answer": "Tubę kartonową, na przykład po plakacie lub folii, wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Tektura jest na liście niebieskiego pojemnika.",
+  "aliases": [],
+  "related": [
+   "tuleja-kartonowa",
+   "rolka-po-reczniku",
+   "rolka-po-papierze-toaletowym"
+  ]
+ },
+ {
+  "slug": "pudelko-po-platkach",
+  "name": "Pudełko po płatkach",
+  "bin": "papier",
+  "answer": "Pudełko po płatkach śniadaniowych wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Foliowy worek ze środka wrzuć do żółtego.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij foliowy worek."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "kartonik-po-lekach",
+   "opakowanie-po-kostce-mydla",
+   "kartonik-po-pascie-do-zebow"
+  ]
+ },
+ {
+  "slug": "kartonik-po-lekach",
+  "name": "Kartonik po lekach",
+  "bin": "papier",
+  "answer": "Kartonik po lekach wyrzucasz do niebieskiego pojemnika na papier.",
+  "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Blister z tabletkami oddaj do apteki, pusty blister do zmieszanych.",
+  "aliases": [],
+  "prep": [
+   "Wyjmij blister i ulotkę zostaw."
+  ],
+  "mistakes": [
+   "Wyrzucanie leków w kartoniku do papieru."
+  ],
+  "related": [
+   "pudelko-kartonowe-po-zywnosci",
+   "opakowanie-po-kostce-mydla",
+   "kartonik-po-pascie-do-zebow",
+   "pudelko-po-prezerwatywach"
+  ]
+ }
+]

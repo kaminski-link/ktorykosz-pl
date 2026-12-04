@@ -1,0 +1,53 @@
+[
+ {
+  "slug": "suplementy-diety",
+  "name": "Przeterminowane suplementy diety",
+  "bin": "inne",
+  "answer": "Przeterminowane suplementy diety oddajesz do pojemnika w aptece.",
+  "details": "Warszawa przyjmuje suplementy w aptekach, tak jak leki. Nie wyrzucaj ich do pojemników domowych.",
+  "aliases": [],
+  "kind": "leki",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie suplementów do zmieszanych."
+  ],
+  "related": [
+   "leki",
+   "syrop-przeterminowany",
+   "masc-przeterminowana"
+  ]
+ },
+ {
+  "slug": "syrop-przeterminowany",
+  "name": "Przeterminowany syrop",
+  "bin": "inne",
+  "answer": "Przeterminowany syrop oddajesz do pojemnika na leki w aptece.",
+  "details": "Leki w płynie też oddaje się do apteki.",
+  "aliases": [],
+  "kind": "leki",
+  "mistakes": [
+   "Wylewanie syropu do zlewu."
+  ],
+  "related": [
+   "leki",
+   "masc-przeterminowana",
+   "suplementy-diety"
+  ]
+ },
+ {
+  "slug": "masc-przeterminowana",
+  "name": "Przeterminowana maść",
+  "bin": "inne",
+  "answer": "Przeterminowaną maść oddajesz do pojemnika na leki w aptece.",
+  "details": "Leki, także maści, to odpady niebezpieczne. Nie wyrzucaj ich do pojemników domowych.",
+  "aliases": [],
+  "kind": "leki",
+  "related": [
+   "leki",
+   "suplementy-diety",
+   "syrop-przeterminowany"
+  ]
+ }
+]

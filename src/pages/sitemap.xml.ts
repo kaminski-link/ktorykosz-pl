@@ -1,10 +1,10 @@
 import { items } from '../data/items';
-import { cities } from '../data/cities';
+import { cities, MIASTA_SZABLONOWE_NOINDEX } from '../data/cities';
 import { bins } from '../data/bins';
 import { SITE, UPDATED } from '../data/site';
 export function GET() {
   const paths = ['/', '/jak-segregowac/', '/gdzie-wyrzucic/', '/miasta/', '/kaucja/', '/kalkulator-kaucji/', '/harmonogram-wywozu/', '/ceny-zlomu/', '/tekstylia/', '/faq/', '/o-serwisie/', '/kontakt/',
-    ...bins.map((b) => `/pojemnik/${b.id}/`), ...items.map((i) => `/gdzie-wyrzucic/${i.slug}/`), ...cities.map((c) => `/miasto/${c.slug}/`)];
+    ...bins.map((b) => `/pojemnik/${b.id}/`), ...items.map((i) => `/gdzie-wyrzucic/${i.slug}/`), ...(MIASTA_SZABLONOWE_NOINDEX ? [] : cities.map((c) => `/miasto/${c.slug}/`))];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${UPDATED}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

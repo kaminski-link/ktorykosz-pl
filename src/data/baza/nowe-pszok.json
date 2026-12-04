@@ -1,0 +1,2478 @@
+[
+ {
+  "slug": "krzewy-wyciete",
+  "name": "Krzewy wycięte",
+  "bin": "pszok",
+  "answer": "Wycięte krzewy i ich grube części oddajesz do PSZOK lub na gminną zbiórkę odpadów zielonych.",
+  "details": "Drobne, rozdrobnione gałązki po cięciu mogą trafić do pojemnika na bio lub na odpady zielone, ale całe krzewy z grubymi pniami są za duże. Warszawa przyjmuje wycięte krzewy w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Usuń druty, sznurki i doniczki."
+  ],
+  "mistakes": [
+   "Wystawianie dużych krzewów przy zwykłych pojemnikach poza terminem odbioru zielonych."
+  ],
+  "related": [
+   "liscie-trawa",
+   "konary-drzew",
+   "agrowloknina",
+   "odpady-po-wycince"
+  ]
+ },
+ {
+  "slug": "konary-drzew",
+  "name": "Konary drzew",
+  "bin": "pszok",
+  "answer": "Rozdrobnione konary drzew oddajesz do PSZOK albo na zbiórkę odpadów zielonych w gminie.",
+  "details": "Cienkie gałązki można wrzucić do bio, ale konary są duże i ciężkie. Warszawa przyjmuje rozdrobnione konary w PSZOK.",
+  "aliases": [
+   "konary"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie konarów luzem przy pojemnikach."
+  ],
+  "related": [
+   "liscie-trawa",
+   "odpady-po-wycince",
+   "galezie-rozdrobnione",
+   "szyszka"
+  ]
+ },
+ {
+  "slug": "plyta-mdf",
+  "name": "Płyta MDF",
+  "bin": "pszok",
+  "answer": "Płytę MDF oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Ministerstwo wyklucza z bio płyty wiórowe i pilśniowe MDF. Warszawa przyjmuje płytę MDF jako odpad wielkogabarytowy.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie kawałków MDF do bio razem z trocinami."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "lawka-drewniana",
+   "plyta-meblowa",
+   "boazeria-pcv"
+  ]
+ },
+ {
+  "slug": "stol-plastikowy",
+  "name": "Stół plastikowy",
+  "bin": "pszok",
+  "answer": "Plastikowy stół ogrodowy oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Duże przedmioty nie mieszczą się w pojemnikach przy domu. Warszawa zalicza plastikowy stół do odpadów wielkogabarytowych.",
+  "aliases": [
+   "stolik plastikowy"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Rozkręć blat i nogi, jeśli się da."
+  ],
+  "mistakes": [
+   "Zostawianie mebli ogrodowych przy śmietniku poza terminem zbiórki."
+  ],
+  "related": [
+   "meble",
+   "basen-rozporowy",
+   "pianino",
+   "wozek-dzieciecy"
+  ]
+ },
+ {
+  "slug": "lawka-drewniana",
+  "name": "Ławka drewniana",
+  "bin": "pszok",
+  "answer": "Drewnianą ławkę oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Drewno impregnowane i malowane ministerstwo wyklucza z bio. Warszawa przyjmuje drewnianą ławkę w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Odkręć metalowe elementy, jeśli się da."
+  ],
+  "mistakes": [
+   "Palenie malowanego drewna w piecu."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "plyta-meblowa",
+   "boazeria-pcv",
+   "blat-kuchenny"
+  ]
+ },
+ {
+  "slug": "grill-gazowy",
+  "name": "Grill gazowy",
+  "bin": "pszok",
+  "answer": "Grill gazowy oddajesz do PSZOK, po odłączeniu butli z gazem.",
+  "details": "Duże metalowe przedmioty i sprzęt z instalacją gazową przyjmuje PSZOK. Butli z gazem nie wolno zostawiać przy odpadach.",
+  "aliases": [],
+  "prep": [
+   "Oddaj butlę do punktu wymiany butli."
+  ],
+  "mistakes": [
+   "Wyrzucanie grilla z podłączoną butlą."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "kijki-trekkingowe",
+   "karnisz",
+   "zlewozmywak-stalowy"
+  ]
+ },
+ {
+  "slug": "oscieznica",
+  "name": "Futryna i ościeżnica",
+  "bin": "pszok",
+  "answer": "Futrynę i ościeżnicę oddajesz do PSZOK.",
+  "details": "To odpady po remoncie, często z farbą lub lakierem. Warszawa przyjmuje ościeżnice w PSZOK, a gminy mogą ograniczać ilość odpadów remontowych od jednego mieszkańca.",
+  "aliases": [
+   "futryna",
+   "ościeżnica"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odkręć zawiasy i klamki."
+  ],
+  "mistakes": [
+   "Wystawianie ościeżnicy przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "podklad-pod-panele",
+   "scianka-kabiny-prysznicowej",
+   "brodzik"
+  ]
+ },
+ {
+  "slug": "chodzik",
+  "name": "Chodzik",
+  "bin": "pszok",
+  "answer": "Chodzik dla seniora oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Duże przedmioty rehabilitacyjne Warszawa zalicza do odpadów wielkogabarytowych. Sprawny chodzik można oddać potrzebującym lub organizacji.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Złóż chodzik, jeśli się składa."
+  ],
+  "mistakes": [
+   "Zostawianie chodzika przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "pianino",
+   "wozek-dzieciecy",
+   "fotelik-samochodowy"
+  ]
+ },
+ {
+  "slug": "dywanik-lazienkowy",
+  "name": "Dywanik łazienkowy",
+  "bin": "pszok",
+  "answer": "Dywanik łazienkowy oddajesz do PSZOK.",
+  "details": "Ministerstwo zalicza dywany do tekstyliów zbieranych selektywnie od 2025 roku. Warszawa przyjmuje dywanik łazienkowy w PSZOK. Mokry lub spleśniały dywanik lepiej oddać do PSZOK niż do pojemnika na ubrania.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Wysusz dywanik przed oddaniem."
+  ],
+  "mistakes": [
+   "Wrzucanie dywanika do zmieszanych."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "wycieraczka",
+   "dywaniki-samochodowe-tekstylne",
+   "wykladzina-pcv"
+  ]
+ },
+ {
+  "slug": "wycieraczka",
+  "name": "Wycieraczka",
+  "bin": "pszok",
+  "answer": "Wycieraczkę inną niż słomiana oddajesz do PSZOK.",
+  "details": "Warszawa przyjmuje takie wycieraczki w PSZOK. Słomianą wycieraczkę Warszawa kieruje do zmieszanych, bo to materiał roślinny zabrudzony i często z gumowym spodem.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie wycieraczki do żółtego."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "dywaniki-samochodowe-tekstylne",
+   "wykladzina-pcv",
+   "dywan"
+  ]
+ },
+ {
+  "slug": "puszka-ze-sprayem-pelna",
+  "name": "Pełna puszka ze sprayem",
+  "bin": "pszok",
+  "answer": "Pełną lub częściowo pełną puszkę ze sprayem oddajesz do PSZOK.",
+  "details": "Pojemniki pod ciśnieniem z zawartością to odpady niebezpieczne. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [
+   "aerozol z zawartością"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Nie przebijaj ani nie zgniataj puszki."
+  ],
+  "mistakes": [
+   "Wyrzucanie pełnego aerozolu do żółtego lub zmieszanych."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "farba-po-remoncie",
+   "wiadro-po-farbie",
+   "gasnica"
+  ]
+ },
+ {
+  "slug": "podklad-pod-panele",
+  "name": "Podkład pod panele podłogowe",
+  "bin": "pszok",
+  "answer": "Podkład pod panele podłogowe oddajesz do PSZOK.",
+  "details": "To odpad po remoncie, często z pianki lub tworzywa. Warszawa przyjmuje podkład pod panele w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń podkład w rulon."
+  ],
+  "mistakes": [
+   "Wrzucanie podkładu do żółtego."
+  ],
+  "related": [
+   "gruz",
+   "scianka-kabiny-prysznicowej",
+   "brodzik",
+   "ceramika-lazienkowa"
+  ]
+ },
+ {
+  "slug": "basen-rozporowy",
+  "name": "Basen rozporowy ze stelażem",
+  "bin": "pszok",
+  "answer": "Basen rozporowy ze stelażem oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Duże przedmioty ogrodowe przyjmuje PSZOK. Warszawa przyjmuje basen rozporowy w PSZOK. Mały basenik dziecięcy Warszawa kieruje do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Spuść wodę i wysusz."
+  ],
+  "mistakes": [
+   "Zostawianie basenu przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "wozek-dzieciecy",
+   "fotelik-samochodowy",
+   "choinka-sztuczna-duza"
+  ]
+ },
+ {
+  "slug": "pianino",
+  "name": "Pianino",
+  "bin": "pszok",
+  "answer": "Pianino oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "To duży mebel z drewna i metalu. Warszawa przyjmuje pianino w PSZOK. Instrument w dobrym stanie warto oddać szkole muzycznej lub sprzedać.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie pianina przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "fotelik-samochodowy",
+   "choinka-sztuczna-duza",
+   "wedka"
+  ]
+ },
+ {
+  "slug": "wozek-dzieciecy",
+  "name": "Wózek dziecięcy",
+  "bin": "pszok",
+  "answer": "Wózek dziecięcy oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Wózek to duży przedmiot z tkaniny, metalu i tworzywa. Warszawa zalicza go do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Złóż wózek i zdejmij gondolę."
+  ],
+  "mistakes": [
+   "Wystawianie wózka przy śmietniku poza terminem."
+  ],
+  "related": [
+   "meble",
+   "choinka-sztuczna-duza",
+   "wedka",
+   "kosz-mojzesza"
+  ]
+ },
+ {
+  "slug": "pojemnik-po-nawozie",
+  "name": "Pojemnik po nawozie",
+  "bin": "pszok",
+  "answer": "Pojemnik po nawozie oddajesz do PSZOK, zwłaszcza jeśli zostały w nim resztki.",
+  "details": "Nawozy chemiczne i ich opakowania to odpady, które przyjmuje PSZOK. Warszawa przyjmuje pojemnik po nawozie w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Nie wypłukuj resztek do kanalizacji."
+  ],
+  "mistakes": [
+   "Wyrzucanie opakowań po nawozach do żółtego."
+  ],
+  "related": [
+   "srodki-ochrony-roslin",
+   "trutka-na-szczury",
+   "srodek-owadobojczy",
+   "obroza-przeciwkleszczowa"
+  ]
+ },
+ {
+  "slug": "scianka-kabiny-prysznicowej",
+  "name": "Ścianka kabiny prysznicowej",
+  "bin": "pszok",
+  "answer": "Ściankę kabiny prysznicowej oddajesz do PSZOK.",
+  "details": "To szkło hartowane w ramie, które ministerstwo wyklucza z zielonego pojemnika. Warszawa przyjmuje ścianki kabin w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie szkła hartowanego do zielonego pojemnika."
+  ],
+  "related": [
+   "gruz",
+   "brodzik",
+   "ceramika-lazienkowa",
+   "okno-po-wymianie"
+  ]
+ },
+ {
+  "slug": "brodzik",
+  "name": "Brodzik",
+  "bin": "pszok",
+  "answer": "Brodzik prysznicowy oddajesz do PSZOK.",
+  "details": "Brodzik to odpad po remoncie łazienki. Warszawa przyjmuje go w PSZOK, a gminy mogą ograniczać ilość odpadów remontowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie brodzika przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "ceramika-lazienkowa",
+   "okno-po-wymianie",
+   "parkiet"
+  ]
+ },
+ {
+  "slug": "plyta-meblowa",
+  "name": "Płyta meblowa",
+  "bin": "pszok",
+  "answer": "Płytę meblową oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Ministerstwo wyklucza z bio płyty wiórowe i pilśniowe. Warszawa zalicza płytę meblową do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Palenie płyt meblowych w piecu."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "boazeria-pcv",
+   "blat-kuchenny",
+   "listwy-drewniane"
+  ]
+ },
+ {
+  "slug": "kijki-trekkingowe",
+  "name": "Aluminiowe kijki trekkingowe",
+  "bin": "pszok",
+  "answer": "Aluminiowe kijki trekkingowe oddajesz do PSZOK.",
+  "details": "To długie metalowe przedmioty, które nie mieszczą się w pojemniku. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie kijków przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "karnisz",
+   "zlewozmywak-stalowy",
+   "grzejnik-stalowy"
+  ]
+ },
+ {
+  "slug": "fotelik-samochodowy",
+  "name": "Fotelik samochodowy",
+  "bin": "pszok",
+  "answer": "Fotelik samochodowy dla dziecka oddajesz do PSZOK.",
+  "details": "To duży przedmiot z tworzywa i tkaniny. Warszawa przyjmuje foteliki w PSZOK. Fotelik po wypadku nie nadaje się do dalszego użytku.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie fotelika przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "wedka",
+   "kosz-mojzesza",
+   "krzeslo-ogrodowe-plastikowe"
+  ]
+ },
+ {
+  "slug": "choinka-sztuczna-duza",
+  "name": "Duża sztuczna choinka",
+  "bin": "pszok",
+  "answer": "Dużą sztuczną choinkę oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Duże przedmioty Warszawa zalicza do odpadów wielkogabarytowych. Mała sztuczna choinka trafia do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Rozłóż choinkę na części."
+  ],
+  "mistakes": [
+   "Wystawianie choinki przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "kosz-mojzesza",
+   "krzeslo-ogrodowe-plastikowe",
+   "narty"
+  ]
+ },
+ {
+  "slug": "ceramika-lazienkowa",
+  "name": "Ceramika łazienkowa",
+  "bin": "pszok",
+  "answer": "Ceramikę łazienkową, na przykład umywalkę czy sedes, oddajesz do PSZOK.",
+  "details": "To odpady po remoncie, które nie mieszczą się w pojemnikach. Warszawa przyjmuje ceramikę łazienkową w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie ceramiki przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "okno-po-wymianie",
+   "parkiet",
+   "dachowka-ceramiczna"
+  ]
+ },
+ {
+  "slug": "okno-po-wymianie",
+  "name": "Okno po wymianie",
+  "bin": "pszok",
+  "answer": "Okno po wymianie oddajesz do PSZOK.",
+  "details": "Okna to odpady remontowe ze szkłem i ramą. Warszawa przyjmuje je w PSZOK. Przy wymianie okien często zabiera je firma montażowa.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wystawianie okien przy śmietniku."
+  ],
+  "related": [
+   "gruz",
+   "parkiet",
+   "dachowka-ceramiczna",
+   "rama-okienna"
+  ]
+ },
+ {
+  "slug": "wedka",
+  "name": "Wędka",
+  "bin": "pszok",
+  "answer": "Wędkę z włókna węglowego oddajesz do PSZOK.",
+  "details": "Długa wędka nie mieści się w pojemniku. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Złóż wędkę i zdejmij kołowrotek."
+  ],
+  "mistakes": [
+   "Zostawianie wędki przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "krzeslo-ogrodowe-plastikowe",
+   "narty",
+   "suszarka-na-pranie"
+  ]
+ },
+ {
+  "slug": "polka-szklana-duza",
+  "name": "Duża szklana półka",
+  "bin": "pszok",
+  "answer": "Dużą szklaną półkę oddajesz do PSZOK.",
+  "details": "Szyby i szkło inne niż opakowaniowe ministerstwo wyklucza z zielonego pojemnika. Warszawa przyjmuje duże szklane półki w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie półki do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "plyta-kuchenki-indukcyjnej",
+   "pleksi",
+   "akwarium"
+  ]
+ },
+ {
+  "slug": "parkiet",
+  "name": "Parkiet",
+  "bin": "pszok",
+  "answer": "Parkiet i drewnianą podłogę oddajesz do PSZOK.",
+  "details": "Drewno z remontu, często lakierowane, to odpad remontowy. Warszawa przyjmuje parkiet w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Usuń gwoździe, jeśli się da."
+  ],
+  "mistakes": [
+   "Palenie lakierowanego parkietu w piecu."
+  ],
+  "related": [
+   "gruz",
+   "dachowka-ceramiczna",
+   "rama-okienna",
+   "geowloknina"
+  ]
+ },
+ {
+  "slug": "farba-po-remoncie",
+  "name": "Farba po remoncie",
+  "bin": "pszok",
+  "answer": "Farbę po remoncie, także resztki w puszce, oddajesz do PSZOK.",
+  "details": "Farby i lakiery to odpady niebezpieczne. Warszawa przyjmuje farbę po remoncie w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zamknij szczelnie puszkę."
+  ],
+  "mistakes": [
+   "Wylewanie farby do zlewu lub wyrzucanie do zmieszanych."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "wiadro-po-farbie",
+   "gasnica",
+   "farba-akrylowa"
+  ]
+ },
+ {
+  "slug": "boazeria-pcv",
+  "name": "Boazeria PCV",
+  "bin": "pszok",
+  "answer": "Boazerię PCV oddajesz do PSZOK.",
+  "details": "To odpad po remoncie z tworzywa. Warszawa przyjmuje boazerię PCV w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie paneli PCV do żółtego."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "blat-kuchenny",
+   "listwy-drewniane",
+   "deski"
+  ]
+ },
+ {
+  "slug": "agrowloknina",
+  "name": "Agrowłóknina",
+  "bin": "pszok",
+  "answer": "Agrowłókninę ogrodową oddajesz do PSZOK.",
+  "details": "To duży arkusz tworzywa, często zabrudzony ziemią. Warszawa przyjmuje agrowłókninę w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Otrzep ziemię i zwiń w rulon."
+  ],
+  "mistakes": [
+   "Wrzucanie agrowłókniny do żółtego."
+  ],
+  "related": [
+   "liscie-trawa",
+   "szyszka",
+   "igliwie",
+   "galezie"
+  ]
+ },
+ {
+  "slug": "karnisz",
+  "name": "Karnisz",
+  "bin": "pszok",
+  "answer": "Karnisz oddajesz do PSZOK.",
+  "details": "Długie metalowe elementy przyjmuje PSZOK. Warszawa przyjmuje karnisz w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij żabki i końcówki."
+  ],
+  "mistakes": [
+   "Zostawianie karnisza przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "zlewozmywak-stalowy",
+   "grzejnik-stalowy",
+   "profile-aluminiowe"
+  ]
+ },
+ {
+  "slug": "kosz-mojzesza",
+  "name": "Kosz Mojżesza",
+  "bin": "pszok",
+  "answer": "Kosz Mojżesza i kołyskę oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "To duży przedmiot dziecięcy. Warszawa zalicza kosz Mojżesza do odpadów wielkogabarytowych.",
+  "aliases": [
+   "kołyska"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie kosza przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "suszarka-na-pranie",
+   "mebel",
+   "materac"
+  ]
+ },
+ {
+  "slug": "plyta-kuchenki-indukcyjnej",
+  "name": "Szklana płyta kuchenki indukcyjnej",
+  "bin": "pszok",
+  "answer": "Szklaną płytę kuchenki indukcyjnej oddajesz do PSZOK.",
+  "details": "Szkło inne niż opakowaniowe nie trafia do zielonego pojemnika. Sama kuchenka z elektroniką to elektrośmieci.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie płyty do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "akwarium",
+   "szklo-drzwiowe",
+   "szklo-okienne"
+  ]
+ },
+ {
+  "slug": "dachowka-ceramiczna",
+  "name": "Dachówka ceramiczna",
+  "bin": "pszok",
+  "answer": "Dachówkę ceramiczną oddajesz do PSZOK lub zamawiasz kontener na odpady budowlane.",
+  "details": "To odpad po remoncie dachu. Warszawa przyjmuje dachówki w PSZOK, ale gminy często ograniczają ilość gruzu od jednego mieszkańca.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie dachówek do pojemników przy domu."
+  ],
+  "related": [
+   "gruz",
+   "rama-okienna",
+   "geowloknina",
+   "worek-po-cemencie"
+  ]
+ },
+ {
+  "slug": "pleksi",
+  "name": "Pleksi",
+  "bin": "pszok",
+  "answer": "Pleksi, czyli płytę z tworzywa przezroczystego, oddajesz do PSZOK.",
+  "details": "Pleksi wygląda jak szkło, ale to tworzywo. Warszawa przyjmuje pleksi w PSZOK, nie w zielonym pojemniku.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie pleksi do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "szklo-drzwiowe",
+   "szklo-okienne",
+   "lustro-duze"
+  ]
+ },
+ {
+  "slug": "kartridz-do-drukarki",
+  "name": "Kartridż do drukarki",
+  "bin": "pszok",
+  "answer": "Kartridż do drukarki atramentowej lub laserowej oddajesz do PSZOK lub do punktu zbiórki w sklepie.",
+  "details": "Warszawa przyjmuje kartridże w PSZOK. Wiele sklepów i producentów prowadzi zbiórkę zużytych kartridży.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Włóż kartridż do woreczka."
+  ],
+  "mistakes": [
+   "Wyrzucanie kartridży do zmieszanych."
+  ],
+  "related": [
+   "tusze-i-tonery",
+   "toner-do-drukarki"
+  ]
+ },
+ {
+  "slug": "krzeslo-ogrodowe-plastikowe",
+  "name": "Plastikowe krzesło ogrodowe",
+  "bin": "pszok",
+  "answer": "Plastikowe krzesło ogrodowe oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Duże przedmioty nie mieszczą się w pojemnikach. Warszawa zalicza plastikowe krzesło ogrodowe do odpadów wielkogabarytowych.",
+  "aliases": [
+   "krzesło plastikowe"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie krzeseł przy śmietniku."
+  ],
+  "related": [
+   "meble",
+   "mebel",
+   "materac",
+   "kanapa"
+  ]
+ },
+ {
+  "slug": "detka-rowerowa",
+  "name": "Dętka rowerowa",
+  "bin": "pszok",
+  "answer": "Dętkę rowerową oddajesz do PSZOK.",
+  "details": "Dętka to guma. Ustawa wymienia opony wśród odpadów przyjmowanych przez PSZOK. Warszawa przyjmuje dętkę w PSZOK.",
+  "aliases": [],
+  "src": [
+   "ustawa",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie dętki do zmieszanych."
+  ],
+  "related": [
+   "opony",
+   "opona",
+   "opona-rowerowa"
+  ]
+ },
+ {
+  "slug": "blat-kuchenny",
+  "name": "Blat kuchenny laminowany",
+  "bin": "pszok",
+  "answer": "Blat kuchenny laminowany oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Blat to duży element z płyty i laminatu. Warszawa zalicza go do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie blatu przy pojemnikach."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "listwy-drewniane",
+   "deski",
+   "paleta-drewniana"
+  ]
+ },
+ {
+  "slug": "zlewozmywak-stalowy",
+  "name": "Stalowy zlewozmywak",
+  "bin": "pszok",
+  "answer": "Stalowy zlewozmywak oddajesz do PSZOK.",
+  "details": "To duży metalowy element po remoncie kuchni. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odłącz syfon."
+  ],
+  "mistakes": [
+   "Zostawianie zlewu przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "grzejnik-stalowy",
+   "profile-aluminiowe",
+   "zaluzje-metalowe"
+  ]
+ },
+ {
+  "slug": "grzejnik-stalowy",
+  "name": "Stalowy grzejnik",
+  "bin": "pszok",
+  "answer": "Stalowy grzejnik, czyli kaloryfer, oddajesz do PSZOK.",
+  "details": "Duże metalowe elementy przyjmuje PSZOK. Warszawa przyjmuje grzejnik w PSZOK. Przy wymianie często zabiera go instalator.",
+  "aliases": [
+   "kaloryfer"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Spuść wodę."
+  ],
+  "mistakes": [
+   "Zostawianie grzejnika przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "profile-aluminiowe",
+   "zaluzje-metalowe",
+   "grill-metalowy"
+  ]
+ },
+ {
+  "slug": "profile-aluminiowe",
+  "name": "Profile aluminiowe",
+  "bin": "pszok",
+  "answer": "Profile aluminiowe oddajesz do PSZOK.",
+  "details": "Długie metalowe elementy przyjmuje PSZOK. Warszawa przyjmuje profile w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie profili przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "zaluzje-metalowe",
+   "grill-metalowy",
+   "bateria-wannowa"
+  ]
+ },
+ {
+  "slug": "rama-okienna",
+  "name": "Rama okienna",
+  "bin": "pszok",
+  "answer": "Ramę okienną oddajesz do PSZOK.",
+  "details": "Ramy okienne to odpady po remoncie. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij szybę, jeśli się da."
+  ],
+  "mistakes": [
+   "Zostawianie ram przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "geowloknina",
+   "worek-po-cemencie",
+   "zlew"
+  ]
+ },
+ {
+  "slug": "akwarium",
+  "name": "Akwarium",
+  "bin": "pszok",
+  "answer": "Akwarium oddajesz do PSZOK.",
+  "details": "Akwarium to szkło inne niż opakowaniowe, często klejone. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Opróżnij z wody i żwiru."
+  ],
+  "mistakes": [
+   "Wrzucanie akwarium do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "szklo-okienne",
+   "lustro-duze",
+   "szyba-zbrojona"
+  ]
+ },
+ {
+  "slug": "dywaniki-samochodowe-tekstylne",
+  "name": "Tekstylne dywaniki samochodowe",
+  "bin": "pszok",
+  "answer": "Tekstylne dywaniki samochodowe oddajesz do PSZOK.",
+  "details": "Warszawa przyjmuje tekstylne dywaniki w PSZOK. Gumowe dywaniki kieruje do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wytrzep piasek."
+  ],
+  "mistakes": [
+   "Wrzucanie dywaników do żółtego."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "wykladzina-pcv",
+   "dywan",
+   "chodnik"
+  ]
+ },
+ {
+  "slug": "geowloknina",
+  "name": "Geowłóknina",
+  "bin": "pszok",
+  "answer": "Geowłókninę oddajesz do PSZOK.",
+  "details": "To duży arkusz tworzywa używany w ogrodzie i przy budowie. Warszawa przyjmuje geowłókninę w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń w rulon."
+  ],
+  "mistakes": [
+   "Wrzucanie geowłókniny do żółtego."
+  ],
+  "related": [
+   "gruz",
+   "worek-po-cemencie",
+   "zlew",
+   "terakota"
+  ]
+ },
+ {
+  "slug": "zaluzje-metalowe",
+  "name": "Metalowe żaluzje",
+  "bin": "pszok",
+  "answer": "Metalowe żaluzje oddajesz do PSZOK.",
+  "details": "Długie metalowe elementy przyjmuje PSZOK. Warszawa przyjmuje żaluzje metalowe w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń lub zwiąż listwy."
+  ],
+  "mistakes": [
+   "Zostawianie żaluzji przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "grill-metalowy",
+   "bateria-wannowa",
+   "kran"
+  ]
+ },
+ {
+  "slug": "grill-metalowy",
+  "name": "Metalowy grill",
+  "bin": "pszok",
+  "answer": "Metalowy grill oddajesz do PSZOK.",
+  "details": "Duże metalowe przedmioty przyjmuje PSZOK. Warszawa przyjmuje metalowy grill w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wystudź i usuń popiół."
+  ],
+  "mistakes": [
+   "Zostawianie grilla przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "bateria-wannowa",
+   "kran",
+   "rama-rowerowa"
+  ]
+ },
+ {
+  "slug": "szklo-drzwiowe",
+  "name": "Szkło drzwiowe",
+  "bin": "pszok",
+  "answer": "Szkło drzwiowe oddajesz do PSZOK.",
+  "details": "Szyby ministerstwo wyklucza z zielonego pojemnika. Warszawa przyjmuje szkło drzwiowe w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie szyb do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "lustro-duze",
+   "szyba-zbrojona",
+   "szyba-z-ramki"
+  ]
+ },
+ {
+  "slug": "listwy-drewniane",
+  "name": "Listwy drewniane",
+  "bin": "pszok",
+  "answer": "Listwy drewniane oddajesz do PSZOK.",
+  "details": "Drewno z remontu, często lakierowane, przyjmuje PSZOK. Warszawa przyjmuje listwy w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Palenie listew w piecu."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "deski",
+   "paleta-drewniana",
+   "boazeria"
+  ]
+ },
+ {
+  "slug": "deski",
+  "name": "Deski",
+  "bin": "pszok",
+  "answer": "Deski oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Warszawa przyjmuje deski w PSZOK. Niezaimpregnowane drobne drewno ministerstwo zalicza do bio, ale deski z remontu są zwykle za duże.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Usuń gwoździe."
+  ],
+  "mistakes": [
+   "Wrzucanie desek do bio."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "paleta-drewniana",
+   "boazeria",
+   "sklejka"
+  ]
+ },
+ {
+  "slug": "szklo-okienne",
+  "name": "Szkło okienne",
+  "bin": "pszok",
+  "answer": "Szkło okienne oddajesz do PSZOK.",
+  "details": "Szyby okienne i zbrojone ministerstwo wyklucza z zielonego pojemnika. Warszawa przyjmuje szkło okienne w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie szyb do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "szyba-zbrojona",
+   "szyba-z-ramki",
+   "lusterko"
+  ]
+ },
+ {
+  "slug": "bateria-wannowa",
+  "name": "Bateria wannowa",
+  "bin": "pszok",
+  "answer": "Baterię wannową i armaturę oddajesz do PSZOK.",
+  "details": "Metalowa armatura łazienkowa przyjmowana jest w PSZOK. Warszawa przyjmuje baterię wannową w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie baterii do żółtego, jeśli jest duża."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "kran",
+   "rama-rowerowa",
+   "rower"
+  ]
+ },
+ {
+  "slug": "wiadro-po-farbie",
+  "name": "Plastikowe wiadro po farbie",
+  "bin": "pszok",
+  "answer": "Plastikowe wiadro po farbie oddajesz do PSZOK, jeśli zostały w nim resztki farby.",
+  "details": "Opakowania po farbach to odpady niebezpieczne. Całkowicie puste i wyschnięte wiadro może trafić do żółtego, ale zasady ustala gmina.",
+  "aliases": [],
+  "mistakes": [
+   "Wyrzucanie wiadra z farbą do żółtego."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "gasnica",
+   "farba-akrylowa",
+   "rozpuszczalnik"
+  ]
+ },
+ {
+  "slug": "narty",
+  "name": "Narty",
+  "bin": "pszok",
+  "answer": "Narty oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Długie przedmioty sportowe przyjmuje PSZOK. Warszawa przyjmuje narty w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiąż narty parami."
+  ],
+  "mistakes": [
+   "Zostawianie nart przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "kanapa",
+   "szafa",
+   "lozko"
+  ]
+ },
+ {
+  "slug": "worek-po-cemencie",
+  "name": "Worek po cemencie",
+  "bin": "pszok",
+  "answer": "Worek po cemencie oddajesz do PSZOK.",
+  "details": "Ministerstwo wyklucza z papieru papierowe worki po cemencie i materiałach budowlanych. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Wytrzep resztki."
+  ],
+  "mistakes": [
+   "Wrzucanie worka po cemencie do papieru."
+  ],
+  "related": [
+   "gruz",
+   "zlew",
+   "terakota",
+   "glazura"
+  ]
+ },
+ {
+  "slug": "zlew",
+  "name": "Zlew",
+  "bin": "pszok",
+  "answer": "Zlew oddajesz do PSZOK.",
+  "details": "Zlew to odpad po remoncie. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie zlewu przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "terakota",
+   "glazura",
+   "beton"
+  ]
+ },
+ {
+  "slug": "kran",
+  "name": "Kran",
+  "bin": "pszok",
+  "answer": "Kran oddajesz do PSZOK, a mały kran w Warszawie można wrzucić do żółtego jako drobny złom.",
+  "details": "Warszawa przyjmuje kran w PSZOK. Drobne metalowe elementy armatury bywają przyjmowane w żółtym.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "local": true,
+  "mistakes": [
+   "Zostawianie kranu przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "rama-rowerowa",
+   "rower",
+   "drabina-metalowa"
+  ]
+ },
+ {
+  "slug": "terakota",
+  "name": "Terakota",
+  "bin": "pszok",
+  "answer": "Terakotę oddajesz do PSZOK.",
+  "details": "Płytki to odpad po remoncie. Warszawa przyjmuje terakotę w PSZOK, często z limitem ilości.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie płytek do pojemników przy domu."
+  ],
+  "related": [
+   "gruz",
+   "glazura",
+   "beton",
+   "zlew-kamienny"
+  ]
+ },
+ {
+  "slug": "glazura",
+  "name": "Glazura",
+  "bin": "pszok",
+  "answer": "Glazurę, czyli płytki ścienne, oddajesz do PSZOK.",
+  "details": "To odpad po remoncie łazienki. Warszawa przyjmuje glazurę w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie płytek do zmieszanych."
+  ],
+  "related": [
+   "gruz",
+   "beton",
+   "zlew-kamienny",
+   "muszla-sedesowa"
+  ]
+ },
+ {
+  "slug": "beton",
+  "name": "Beton",
+  "bin": "pszok",
+  "answer": "Beton i kawałki betonu oddajesz do PSZOK lub zamawiasz kontener.",
+  "details": "Gruz betonowy nie trafia do pojemników przy domu. Warszawa przyjmuje beton w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie betonu do zmieszanych."
+  ],
+  "related": [
+   "gruz",
+   "zlew-kamienny",
+   "muszla-sedesowa",
+   "wanna"
+  ]
+ },
+ {
+  "slug": "suszarka-na-pranie",
+  "name": "Suszarka na pranie",
+  "bin": "pszok",
+  "answer": "Suszarkę na pranie oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Duże przedmioty Warszawa zalicza do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Złóż suszarkę."
+  ],
+  "mistakes": [
+   "Zostawianie suszarki przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "szafa",
+   "lozko",
+   "krzeslo"
+  ]
+ },
+ {
+  "slug": "wykladzina-pcv",
+  "name": "Wykładzina PCV",
+  "bin": "pszok",
+  "answer": "Wykładzinę PCV oddajesz do PSZOK.",
+  "details": "Duże wykładziny przyjmuje PSZOK. Warszawa przyjmuje wykładzinę PCV w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń w rulon."
+  ],
+  "mistakes": [
+   "Zostawianie wykładziny przy pojemnikach."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "dywan",
+   "chodnik",
+   "wycieraczka-slomiana"
+  ]
+ },
+ {
+  "slug": "zlew-kamienny",
+  "name": "Kamienny zlew",
+  "bin": "pszok",
+  "answer": "Kamienny zlew oddajesz do PSZOK.",
+  "details": "To ciężki odpad po remoncie. Warszawa przyjmuje zlew kamienny w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie zlewu przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "muszla-sedesowa",
+   "wanna",
+   "plytki-gresowe"
+  ]
+ },
+ {
+  "slug": "strzykawka",
+  "name": "Strzykawka",
+  "bin": "pszok",
+  "answer": "Strzykawkę oddajesz do PSZOK w twardym, zamkniętym pojemniku.",
+  "details": "Ustawa o utrzymaniu czystości wymienia igły i strzykawki z gospodarstw domowych wśród odpadów przyjmowanych przez PSZOK.",
+  "aliases": [],
+  "src": [
+   "ustawa"
+  ],
+  "prep": [
+   "Zabezpiecz igłę."
+  ],
+  "mistakes": [
+   "Wyrzucanie strzykawki do zmieszanych."
+  ],
+  "related": [
+   "igly-i-strzykawki",
+   "igla-jednorazowa",
+   "pen-insulinowy"
+  ]
+ },
+ {
+  "slug": "rama-rowerowa",
+  "name": "Rama rowerowa",
+  "bin": "pszok",
+  "answer": "Ramę rowerową oddajesz do PSZOK.",
+  "details": "Duże metalowe elementy przyjmuje PSZOK. Warszawa przyjmuje ramę rowerową w PSZOK. Sprawny rower warto oddać potrzebującym.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie ramy przy pojemnikach."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "rower",
+   "drabina-metalowa",
+   "grill-gazowy"
+  ]
+ },
+ {
+  "slug": "igla-jednorazowa",
+  "name": "Igła jednorazowa",
+  "bin": "pszok",
+  "answer": "Igłę jednorazową oddajesz do PSZOK w twardym pojemniku.",
+  "details": "Ustawa wymienia igły z gospodarstw domowych wśród odpadów, które przyjmuje PSZOK.",
+  "aliases": [],
+  "src": [
+   "ustawa"
+  ],
+  "prep": [
+   "Nie zdejmuj osłonki gołymi rękami, jeśli igła jest odsłonięta."
+  ],
+  "mistakes": [
+   "Wyrzucanie igieł do zmieszanych."
+  ],
+  "related": [
+   "igly-i-strzykawki",
+   "pen-insulinowy",
+   "strzykawka"
+  ]
+ },
+ {
+  "slug": "gasnica",
+  "name": "Gaśnica",
+  "bin": "pszok",
+  "answer": "Gaśnicę oddajesz do PSZOK lub do punktu, który serwisuje gaśnice.",
+  "details": "Gaśnica to pojemnik pod ciśnieniem. Warszawa przyjmuje gaśnice w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Nie rozładowuj gaśnicy w domu."
+  ],
+  "mistakes": [
+   "Wyrzucanie gaśnicy do zmieszanych."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "farba-akrylowa",
+   "rozpuszczalnik",
+   "puszka-po-farbie-reszta"
+  ]
+ },
+ {
+  "slug": "waz-ogrodowy",
+  "name": "Wąż ogrodowy",
+  "bin": "pszok",
+  "answer": "Wąż ogrodowy oddajesz do PSZOK, a krótki wąż w Warszawie można potraktować jako odpad zmieszany.",
+  "details": "Warszawa przyjmuje wąż ogrodowy w PSZOK. To guma lub tworzywo, często z metalowymi końcówkami.",
+  "aliases": [
+   "szlauch"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń wąż."
+  ],
+  "mistakes": [
+   "Wrzucanie węża do żółtego."
+  ],
+  "related": [
+   "plastikowe-przedmioty-domowe",
+   "walizka-plastikowa",
+   "konewka",
+   "kij-od-mopa"
+  ],
+  "local": true
+ },
+ {
+  "slug": "paleta-drewniana",
+  "name": "Paleta drewniana",
+  "bin": "pszok",
+  "answer": "Paletę drewnianą oddajesz do PSZOK.",
+  "details": "Warszawa przyjmuje palety w PSZOK. Palety bywają impregnowane, więc nie trafiają do bio.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "local": true,
+  "mistakes": [
+   "Palenie palet w piecu."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "boazeria",
+   "sklejka",
+   "drewno-impregnowane"
+  ]
+ },
+ {
+  "slug": "walizka",
+  "name": "Walizka skórzana lub z tkaniny",
+  "bin": "pszok",
+  "answer": "Walizkę skórzaną lub z tkaniny oddajesz do PSZOK.",
+  "details": "Duże walizki przyjmuje PSZOK. Warszawa przyjmuje walizkę skórzaną lub z tkaniny w PSZOK. Walizka plastikowa może trafić do żółtego.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie walizki przy pojemnikach."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "rajstopy",
+   "pasek-skorzany",
+   "pasek-z-ekoskory"
+  ]
+ },
+ {
+  "slug": "swietlowka",
+  "name": "Świetlówka",
+  "bin": "pszok",
+  "answer": "Świetlówkę oddajesz do PSZOK lub do punktu zbiórki w sklepie ze sprzętem.",
+  "details": "Świetlówki zawierają rtęć i są odpadami niebezpiecznymi, które ministerstwo wyklucza z pojemników domowych.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Nie tłucz świetlówki."
+  ],
+  "mistakes": [
+   "Wyrzucanie świetlówki do zmieszanych."
+  ],
+  "related": [
+   "zarowki",
+   "zarowka-halogenowa",
+   "zarowka-reflektorek",
+   "zarowka-led"
+  ]
+ },
+ {
+  "slug": "muszla-sedesowa",
+  "name": "Muszla sedesowa",
+  "bin": "pszok",
+  "answer": "Muszlę sedesową oddajesz do PSZOK.",
+  "details": "To ceramika po remoncie łazienki. Warszawa przyjmuje muszlę sedesową w PSZOK.",
+  "aliases": [
+   "sedes"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie sedesu przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "plytki-gresowe",
+   "umywalka",
+   "gruz-budowlany"
+  ]
+ },
+ {
+  "slug": "farba-akrylowa",
+  "name": "Farba akrylowa",
+  "bin": "pszok",
+  "answer": "Farbę akrylową i resztki farb malarskich oddajesz do PSZOK.",
+  "details": "Farby to odpady niebezpieczne. Warszawa przyjmuje farbę akrylową w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zamknij pojemnik."
+  ],
+  "mistakes": [
+   "Wylewanie farby do zlewu."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "rozpuszczalnik",
+   "puszka-po-farbie-reszta",
+   "silikon-montazowy"
+  ]
+ },
+ {
+  "slug": "wanna",
+  "name": "Wanna",
+  "bin": "pszok",
+  "answer": "Wannę oddajesz do PSZOK.",
+  "details": "Wanna to duży odpad po remoncie. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie wanny przy pojemnikach."
+  ],
+  "related": [
+   "gruz",
+   "umywalka",
+   "gruz-budowlany",
+   "drzwi"
+  ]
+ },
+ {
+  "slug": "olej-silnikowy-przepracowany",
+  "name": "Przepracowany olej silnikowy",
+  "bin": "pszok",
+  "answer": "Przepracowany olej silnikowy oddajesz do PSZOK lub do stacji obsługi.",
+  "details": "Oleje silnikowe to odpady niebezpieczne. Nie wolno ich wylewać do kanalizacji ani do ziemi.",
+  "aliases": [],
+  "prep": [
+   "Przelej do szczelnego pojemnika."
+  ],
+  "mistakes": [
+   "Wylewanie oleju do kanalizacji."
+  ],
+  "related": [
+   "olej-silnikowy",
+   "filtr-oleju",
+   "plyny-samochodowe"
+  ]
+ },
+ {
+  "slug": "rozpuszczalnik",
+  "name": "Rozpuszczalnik",
+  "bin": "pszok",
+  "answer": "Rozpuszczalnik oddajesz do PSZOK.",
+  "details": "Rozpuszczalniki to odpady niebezpieczne. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Przechowuj w oryginalnym opakowaniu."
+  ],
+  "mistakes": [
+   "Wylewanie rozpuszczalnika do zlewu."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "puszka-po-farbie-reszta",
+   "silikon-montazowy",
+   "pianka-montazowa"
+  ]
+ },
+ {
+  "slug": "mebel",
+  "name": "Mebel",
+  "bin": "pszok",
+  "answer": "Mebel oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych według harmonogramu gminy.",
+  "details": "Duże meble nie mieszczą się w pojemnikach. Warszawa zalicza meble do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Rozłóż mebel na części, jeśli się da."
+  ],
+  "mistakes": [
+   "Wystawianie mebli poza terminem zbiórki."
+  ],
+  "related": [
+   "meble",
+   "lozko",
+   "krzeslo",
+   "suszarka-sufitowa"
+  ]
+ },
+ {
+  "slug": "dywan",
+  "name": "Dywan",
+  "bin": "pszok",
+  "answer": "Dywan oddajesz do PSZOK.",
+  "details": "Dywany są na liście tekstyliów zbieranych selektywnie od 2025 roku. Warszawa zalicza dywan do odpadów wielkogabarytowych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń dywan."
+  ],
+  "mistakes": [
+   "Wyrzucanie dywanu do zmieszanych."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "wycieraczka-slomiana",
+   "dywanik-lazienkowy",
+   "wycieraczka"
+  ]
+ },
+ {
+  "slug": "toner-do-drukarki",
+  "name": "Toner do drukarki",
+  "bin": "pszok",
+  "answer": "Toner do drukarki oddajesz do PSZOK lub do punktu zbiórki w sklepie.",
+  "details": "Warszawa przyjmuje tonery w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Włóż toner do woreczka."
+  ],
+  "mistakes": [
+   "Wyrzucanie tonera do zmieszanych."
+  ],
+  "related": [
+   "tusze-i-tonery",
+   "kartridz-do-drukarki"
+  ]
+ },
+ {
+  "slug": "puszka-po-farbie-reszta",
+  "name": "Puszka po farbie z resztką",
+  "bin": "pszok",
+  "answer": "Puszkę po farbie z resztką oddajesz do PSZOK.",
+  "details": "Puszki po farbach to odpady niebezpieczne. Pusta, wyschnięta puszka może trafić do żółtego.",
+  "aliases": [],
+  "mistakes": [
+   "Wyrzucanie puszki z farbą do żółtego."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "silikon-montazowy",
+   "pianka-montazowa",
+   "lakier-do-drewna"
+  ]
+ },
+ {
+  "slug": "opona",
+  "name": "Opona",
+  "bin": "pszok",
+  "answer": "Oponę oddajesz do PSZOK albo w serwisie przy wymianie.",
+  "details": "Ustawa wymienia opony wśród odpadów przyjmowanych przez PSZOK. Gmina może ograniczyć liczbę opon.",
+  "aliases": [],
+  "src": [
+   "ustawa"
+  ],
+  "mistakes": [
+   "Zostawianie opon przy pojemnikach."
+  ],
+  "related": [
+   "opony",
+   "opona-rowerowa",
+   "detka-rowerowa"
+  ]
+ },
+ {
+  "slug": "boazeria",
+  "name": "Boazeria",
+  "bin": "pszok",
+  "answer": "Boazerię drewnianą oddajesz do PSZOK.",
+  "details": "Drewno z remontu przyjmuje PSZOK. Warszawa przyjmuje boazerię w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Palenie boazerii w piecu."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "sklejka",
+   "drewno-impregnowane",
+   "nozki-mebli-drewniane"
+  ]
+ },
+ {
+  "slug": "plytki-gresowe",
+  "name": "Płytki ceramiczne i gres",
+  "bin": "pszok",
+  "answer": "Płytki ceramiczne i gres oddajesz do PSZOK.",
+  "details": "To odpad po remoncie. Warszawa przyjmuje płytki w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie płytek do pojemników przy domu."
+  ],
+  "related": [
+   "gruz",
+   "gruz-budowlany",
+   "drzwi",
+   "plyta-gipsowa"
+  ]
+ },
+ {
+  "slug": "materac",
+  "name": "Materac",
+  "bin": "pszok",
+  "answer": "Materac oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Materace to odpady wielkogabarytowe. Warszawa zalicza materac do gabarytów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie materaca przy pojemnikach."
+  ],
+  "related": [
+   "meble",
+   "krzeslo",
+   "suszarka-sufitowa",
+   "basen-dzieciecy"
+  ]
+ },
+ {
+  "slug": "tapeta",
+  "name": "Tapeta",
+  "bin": "pszok",
+  "answer": "Tapetę oddajesz do PSZOK.",
+  "details": "Ministerstwo wyklucza tapety z papieru. Warszawa przyjmuje tapety w PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie tapet do papieru."
+  ],
+  "related": [
+   "papier-powlekany",
+   "papier-po-wedlinie",
+   "torebka-po-pieczywie-papierowo-foliowa",
+   "zdjecie"
+  ]
+ },
+ {
+  "slug": "zarowka-halogenowa",
+  "name": "Żarówka halogenowa",
+  "bin": "pszok",
+  "answer": "Żarówkę halogenową w Warszawie oddajesz do PSZOK lub do punktu zbiórki w sklepie. Jeśli twoja gmina nie przyjmuje halogenów w PSZOK, wyrzuć ją do zmieszanych.",
+  "details": "Warszawa zalicza żarówkę halogenową do PSZOK i MPSZOK. Halogen ma bańkę ze szkła, ale nie jest opakowaniem, więc nie trafia do zielonego pojemnika. Zasady dla halogenów różnią się między gminami, dlatego sprawdź regulamin swojej gminy.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie halogenu do zielonego pojemnika na szkło."
+  ],
+  "related": [
+   "zarowki",
+   "zarowka-reflektorek",
+   "zarowka-led",
+   "zarowka-energooszczedna"
+  ],
+  "local": true
+ },
+ {
+  "slug": "rower",
+  "name": "Rower",
+  "bin": "pszok",
+  "answer": "Rower oddajesz do PSZOK lub do skupu złomu.",
+  "details": "Duże metalowe przedmioty przyjmuje PSZOK. Rower w dobrym stanie warto oddać dalej.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij opony, jeśli punkt tego wymaga."
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "drabina-metalowa",
+   "grill-gazowy",
+   "kijki-trekkingowe"
+  ]
+ },
+ {
+  "slug": "umywalka",
+  "name": "Umywalka",
+  "bin": "pszok",
+  "answer": "Umywalkę oddajesz do PSZOK.",
+  "details": "Ceramika sanitarna to odpad po remoncie łazienki.",
+  "aliases": [],
+  "related": [
+   "gruz",
+   "drzwi",
+   "plyta-gipsowa",
+   "cegla"
+  ]
+ },
+ {
+  "slug": "gruz-budowlany",
+  "name": "Gruz budowlany",
+  "bin": "pszok",
+  "answer": "Gruz budowlany z remontu oddajesz do PSZOK, a większe ilości wywozisz kontenerem.",
+  "details": "Gruz nie trafia do pojemników na odpady komunalne. Gminy często ograniczają ilość gruzu z gospodarstwa domowego.",
+  "aliases": [],
+  "related": [
+   "gruz",
+   "plyta-gipsowa",
+   "cegla",
+   "panele-podlogowe"
+  ]
+ },
+ {
+  "slug": "lustro-duze",
+  "name": "Duże lustro",
+  "bin": "pszok",
+  "answer": "Duże lustro oddajesz do PSZOK.",
+  "details": "Lustro nie idzie do zielonego pojemnika, bo ma powłokę, która zakłóca recykling szkła opakowaniowego. Małe lusterko Warszawa kieruje do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zabezpiecz taflę przed stłuczeniem."
+  ],
+  "mistakes": [
+   "Wrzucanie lustra do zielonego pojemnika."
+  ],
+  "related": [
+   "lustro",
+   "szyba-z-ramki",
+   "lusterko",
+   "polka-szklana-duza"
+  ]
+ },
+ {
+  "slug": "drzwi",
+  "name": "Drzwi",
+  "bin": "pszok",
+  "answer": "Drzwi z remontu oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Duże elementy budowlane nie trafiają do pojemników przy domu.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij klamki i zawiasy, jeśli się da."
+  ],
+  "related": [
+   "gruz",
+   "cegla",
+   "panele-podlogowe",
+   "papier-scierny"
+  ]
+ },
+ {
+  "slug": "zarowka-reflektorek",
+  "name": "Żarówka reflektorek",
+  "bin": "pszok",
+  "answer": "Żarówkę reflektorek oddajesz do PSZOK.",
+  "details": "Warszawa przyjmuje żarówki reflektorki w PSZOK. Ministerstwo wyklucza reflektory ze szkła.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "related": [
+   "zarowki",
+   "zarowka-led",
+   "zarowka-energooszczedna",
+   "swietlowka-kompaktowa"
+  ]
+ },
+ {
+  "slug": "zarowka-led",
+  "name": "Żarówka LED",
+  "bin": "pszok",
+  "answer": "Żarówkę LED oddajesz do PSZOK lub do punktu zbiórki w sklepie.",
+  "details": "Żarówka LED ma elektronikę. Warszawa przyjmuje żarówki w PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zarowki",
+   "zarowka-energooszczedna",
+   "swietlowka-kompaktowa",
+   "tasma-led"
+  ]
+ },
+ {
+  "slug": "zarowka-energooszczedna",
+  "name": "Żarówka energooszczędna",
+  "bin": "pszok",
+  "answer": "Żarówkę energooszczędną oddajesz do PSZOK lub do punktu zbiórki w sklepie.",
+  "details": "Żarówki energooszczędne zawierają rtęć. Ministerstwo wyklucza żarówki i świetlówki ze szkła.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Nie tłucz żarówki."
+  ],
+  "related": [
+   "zarowki",
+   "swietlowka-kompaktowa",
+   "tasma-led",
+   "swietlowka"
+  ]
+ },
+ {
+  "slug": "szyba-zbrojona",
+  "name": "Szyba zbrojona",
+  "bin": "pszok",
+  "answer": "Szybę zbrojoną oddajesz do PSZOK.",
+  "details": "Ministerstwo wyklucza szyby okienne i zbrojone z zielonego pojemnika.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "lustro",
+   "polka-szklana-duza",
+   "plyta-kuchenki-indukcyjnej",
+   "pleksi"
+  ]
+ },
+ {
+  "slug": "olej-po-smazeniu",
+  "name": "Zużyty olej po smażeniu",
+  "bin": "pszok",
+  "answer": "Zużyty olej po smażeniu zlej do zakręconej butelki i sprawdź, czy gmina przyjmuje go w PSZOK.",
+  "details": "Ministerstwo wyklucza olej jadalny z bio. Zasady dla oleju z gospodarstw domowych są lokalne. Nie wylewaj oleju do zlewu.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "local": true,
+  "mistakes": [
+   "Wylewanie oleju do kanalizacji."
+  ],
+  "related": [
+   "olej-kuchenny"
+  ]
+ },
+ {
+  "slug": "swietlowka-kompaktowa",
+  "name": "Świetlówka kompaktowa",
+  "bin": "pszok",
+  "answer": "Świetlówkę kompaktową oddajesz do PSZOK lub do punktu zbiórki w sklepie.",
+  "details": "Świetlówki zawierają rtęć. Ministerstwo wyklucza żarówki i świetlówki ze szkła.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Nie tłucz świetlówki."
+  ],
+  "related": [
+   "zarowki",
+   "tasma-led",
+   "swietlowka",
+   "zarowka-halogenowa"
+  ]
+ },
+ {
+  "slug": "tasma-led",
+  "name": "Taśma LED",
+  "bin": "pszok",
+  "answer": "Taśmę LED oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Taśma LED ma diody i często zasilacz, więc jest sprzętem elektrycznym.",
+  "aliases": [],
+  "related": [
+   "zarowki",
+   "swietlowka",
+   "zarowka-halogenowa",
+   "zarowka-reflektorek"
+  ]
+ },
+ {
+  "slug": "kanapa",
+  "name": "Kanapa",
+  "bin": "pszok",
+  "answer": "Kanapę oddajesz do PSZOK lub na zbiórkę odpadów wielkogabarytowych.",
+  "details": "Duże meble nie mieszczą się w pojemnikach. Terminy zbiórki ustala gmina.",
+  "aliases": [
+   "wersalka",
+   "sofa"
+  ],
+  "mistakes": [
+   "Wystawianie kanapy przy pojemnikach poza terminem."
+  ],
+  "related": [
+   "meble",
+   "basen-dzieciecy",
+   "gabka-tapicerska",
+   "parasol"
+  ]
+ },
+ {
+  "slug": "szafa",
+  "name": "Szafa",
+  "bin": "pszok",
+  "answer": "Szafę oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Szafa to mebel, czyli odpad wielkogabarytowy.",
+  "aliases": [],
+  "prep": [
+   "Rozłóż szafę."
+  ],
+  "related": [
+   "meble",
+   "gabka-tapicerska",
+   "parasol",
+   "stol-plastikowy"
+  ]
+ },
+ {
+  "slug": "lozko",
+  "name": "Łóżko",
+  "bin": "pszok",
+  "answer": "Łóżko oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Łóżko to mebel, czyli odpad wielkogabarytowy. Materac oddaj osobno, jeśli jest.",
+  "aliases": [
+   "stelaż łóżka"
+  ],
+  "prep": [
+   "Rozłóż łóżko na części."
+  ],
+  "related": [
+   "meble",
+   "parasol",
+   "stol-plastikowy",
+   "chodzik"
+  ]
+ },
+ {
+  "slug": "krzeslo",
+  "name": "Krzesło",
+  "bin": "pszok",
+  "answer": "Krzesło oddajesz do PSZOK lub na zbiórkę gabarytów.",
+  "details": "Meble to odpady wielkogabarytowe.",
+  "aliases": [],
+  "related": [
+   "meble",
+   "stol-plastikowy",
+   "chodzik",
+   "basen-rozporowy"
+  ]
+ },
+ {
+  "slug": "plyta-gipsowa",
+  "name": "Płyta gipsowo kartonowa",
+  "bin": "pszok",
+  "answer": "Płytę gipsowo kartonową z remontu oddajesz do PSZOK.",
+  "details": "Płyty gipsowe to odpad budowlany. Nie trafiają do pojemników przy domu.",
+  "aliases": [
+   "karton gips"
+  ],
+  "related": [
+   "gruz",
+   "panele-podlogowe",
+   "papier-scierny",
+   "oscieznica"
+  ]
+ },
+ {
+  "slug": "cegla",
+  "name": "Cegła",
+  "bin": "pszok",
+  "answer": "Cegłę z remontu oddajesz do PSZOK.",
+  "details": "Gruz z remontu nie trafia do pojemników na odpady komunalne. Gminy często ograniczają ilość gruzu od jednego mieszkańca.",
+  "aliases": [],
+  "mistakes": [
+   "Wyrzucanie cegieł do zmieszanych."
+  ],
+  "related": [
+   "gruz",
+   "papier-scierny",
+   "oscieznica",
+   "podklad-pod-panele"
+  ]
+ },
+ {
+  "slug": "panele-podlogowe",
+  "name": "Panele podłogowe",
+  "bin": "pszok",
+  "answer": "Panele podłogowe z remontu oddajesz do PSZOK.",
+  "details": "Panele to odpad po remoncie. Gminy często ograniczają ilość odpadów budowlanych od mieszkańca.",
+  "aliases": [],
+  "related": [
+   "gruz",
+   "oscieznica",
+   "podklad-pod-panele",
+   "scianka-kabiny-prysznicowej"
+  ]
+ },
+ {
+  "slug": "silikon-montazowy",
+  "name": "Silikon montażowy",
+  "bin": "pszok",
+  "answer": "Silikon montażowy i tubę z resztkami oddajesz do PSZOK.",
+  "details": "Silikony i uszczelniacze to chemia budowlana przyjmowana w PSZOK.",
+  "aliases": [
+   "masa uszczelniająca"
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "pianka-montazowa",
+   "lakier-do-drewna",
+   "klej-do-tapet"
+  ]
+ },
+ {
+  "slug": "pianka-montazowa",
+  "name": "Pianka montażowa",
+  "bin": "pszok",
+  "answer": "Puszkę po piance montażowej oddajesz do PSZOK.",
+  "details": "Pianka montażowa i jej opakowanie to odpad z remontu, często z resztkami chemii.",
+  "aliases": [
+   "piana montażowa"
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "lakier-do-drewna",
+   "klej-do-tapet",
+   "puszka-ze-sprayem-pelna"
+  ]
+ },
+ {
+  "slug": "lakier-do-drewna",
+  "name": "Lakier i bejca",
+  "bin": "pszok",
+  "answer": "Lakier i bejcę oddajesz do PSZOK.",
+  "details": "Lakiery to odpady niebezpieczne, a puszki po farbach i lakierach ministerstwo wyklucza z żółtego pojemnika.",
+  "aliases": [
+   "bejca"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zamknij puszkę."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "klej-do-tapet",
+   "puszka-ze-sprayem-pelna",
+   "farba-po-remoncie"
+  ]
+ },
+ {
+  "slug": "opona-rowerowa",
+  "name": "Opona rowerowa",
+  "bin": "pszok",
+  "answer": "Oponę rowerową oddajesz do PSZOK albo w serwisie rowerowym.",
+  "details": "Ustawa wymienia zużyte opony wśród odpadów przyjmowanych przez PSZOK.",
+  "aliases": [],
+  "src": [
+   "ustawa"
+  ],
+  "related": [
+   "opony",
+   "detka-rowerowa",
+   "opona"
+  ]
+ },
+ {
+  "slug": "filtr-oleju",
+  "name": "Filtr oleju",
+  "bin": "pszok",
+  "answer": "Zużyty filtr oleju oddajesz do PSZOK lub w serwisie samochodowym.",
+  "details": "Filtr oleju jest nasączony olejem silnikowym, który jest odpadem niebezpiecznym. Warszawa wymienia filtr oleju wśród odpadów do indywidualnego przekazania uprawnionej firmie.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odsącz olej do szczelnego pojemnika."
+  ],
+  "mistakes": [
+   "Wyrzucanie filtra oleju do zmieszanych."
+  ],
+  "related": [
+   "olej-silnikowy",
+   "plyny-samochodowe",
+   "olej-silnikowy-przepracowany"
+  ]
+ },
+ {
+  "slug": "plyny-samochodowe",
+  "name": "Płyn hamulcowy i płyn chłodniczy",
+  "bin": "pszok",
+  "answer": "Płyn hamulcowy i płyn chłodniczy oddajesz do PSZOK lub w serwisie samochodowym.",
+  "details": "Płyny samochodowe to odpady niebezpieczne. Nie wolno ich wylewać do kanalizacji.",
+  "aliases": [],
+  "prep": [
+   "Przechowuj w szczelnym pojemniku."
+  ],
+  "related": [
+   "olej-silnikowy",
+   "olej-silnikowy-przepracowany",
+   "filtr-oleju"
+  ]
+ },
+ {
+  "slug": "trutka-na-szczury",
+  "name": "Trutka na szczury i myszy",
+  "bin": "pszok",
+  "answer": "Trutkę na szczury i myszy oddajesz do PSZOK.",
+  "details": "Trutki to odpady niebezpieczne. Nie wolno ich wyrzucać do pojemników domowych.",
+  "aliases": [],
+  "related": [
+   "srodki-ochrony-roslin",
+   "obroza-przeciwkleszczowa",
+   "pojemnik-po-nawozie",
+   "srodek-owadobojczy"
+  ]
+ },
+ {
+  "slug": "srodek-owadobojczy",
+  "name": "Środek owadobójczy",
+  "bin": "pszok",
+  "answer": "Środek owadobójczy oddajesz do PSZOK.",
+  "details": "Środki ochrony roślin i biocydy to odpady niebezpieczne. Nie wolno ich wyrzucać do pojemników ani wylewać.",
+  "aliases": [
+   "oprysk"
+  ],
+  "related": [
+   "srodki-ochrony-roslin",
+   "pojemnik-po-nawozie",
+   "trutka-na-szczury",
+   "obroza-przeciwkleszczowa"
+  ]
+ },
+ {
+  "slug": "chodnik",
+  "name": "Chodnik dywanowy",
+  "bin": "pszok",
+  "answer": "Chodnik dywanowy oddajesz do PSZOK.",
+  "details": "Ministerstwo wymienia dywany wśród tekstyliów. Duże dywany i chodniki gminy zbierają często razem z gabarytami.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zwiń chodnik."
+  ],
+  "related": [
+   "dywan-i-wykladzina",
+   "dywanik-lazienkowy",
+   "wycieraczka",
+   "dywaniki-samochodowe-tekstylne"
+  ]
+ },
+ {
+  "slug": "sklejka",
+  "name": "Sklejka",
+  "bin": "pszok",
+  "answer": "Sklejkę z remontu oddajesz do PSZOK.",
+  "details": "Drewno z remontu przyjmuje PSZOK. Sklejka klejona nie jest surowym drewnem do bio.",
+  "aliases": [],
+  "related": [
+   "drewno-z-remontu",
+   "nozki-mebli-drewniane",
+   "plyta-mdf",
+   "lawka-drewniana"
+  ]
+ },
+ {
+  "slug": "drewno-impregnowane",
+  "name": "Drewno impregnowane",
+  "bin": "pszok",
+  "answer": "Drewno impregnowane oddajesz do PSZOK.",
+  "details": "Ministerstwo wyklucza z bio drewno impregnowane. Nie pal go w piecu ani w ognisku.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "mistakes": [
+   "Palenie impregnowanego drewna."
+  ],
+  "related": [
+   "drewno-z-remontu",
+   "plyta-mdf",
+   "lawka-drewniana",
+   "plyta-meblowa"
+  ]
+ },
+ {
+  "slug": "drabina-metalowa",
+  "name": "Metalowa drabina",
+  "bin": "pszok",
+  "answer": "Metalową drabinę oddajesz do PSZOK.",
+  "details": "Duże metalowe przedmioty nie mieszczą się w pojemniku. Warszawa przyjmuje je w PSZOK. Możesz też oddać drabinę do skupu złomu.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "duzy-zlom-domowy",
+   "grill-gazowy",
+   "kijki-trekkingowe",
+   "karnisz"
+  ]
+ },
+ {
+  "slug": "nakladki-ortodontyczne",
+  "name": "Nakładki ortodontyczne",
+  "bin": "zmieszane",
+  "answer": "Nakładki ortodontyczne w Warszawie wyrzucasz do zmieszanych.",
+  "details": "Warszawa kieruje nakładki ortodontyczne do zmieszanych, tak jak drobne artykuły medyczne.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "artykuly-medyczne-drobne",
+   "stetoskop",
+   "pas-ledzwiowy",
+   "kule-ortopedyczne"
+  ],
+  "local": true
+ },
+ {
+  "slug": "pen-insulinowy",
+  "name": "Pen insulinowy",
+  "bin": "pszok",
+  "answer": "Zużyty pen insulinowy oddajesz do PSZOK w twardym, zamkniętym pojemniku.",
+  "details": "Ustawa wymienia igły i strzykawki z gospodarstw domowych wśród odpadów przyjmowanych przez PSZOK.",
+  "aliases": [
+   "lancet"
+  ],
+  "src": [
+   "ustawa"
+  ],
+  "prep": [
+   "Zabezpiecz igłę."
+  ],
+  "mistakes": [
+   "Wyrzucanie pena do zmieszanych."
+  ],
+  "related": [
+   "igly-i-strzykawki",
+   "strzykawka",
+   "igla-jednorazowa"
+  ]
+ },
+ {
+  "slug": "klej-do-tapet",
+  "name": "Klej do tapet",
+  "bin": "pszok",
+  "answer": "Klej do tapet z resztkami oddajesz do PSZOK.",
+  "details": "Kleje i chemia budowlana to odpady, które przyjmuje PSZOK. Wyschnięty klej w pustym opakowaniu sprawdź w zasadach gminy.",
+  "aliases": [],
+  "local": true,
+  "prep": [
+   "Zamknij opakowanie."
+  ],
+  "related": [
+   "puszka-po-farbie",
+   "puszka-ze-sprayem-pelna",
+   "farba-po-remoncie",
+   "wiadro-po-farbie"
+  ]
+ }
+]

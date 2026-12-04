@@ -11,19 +11,13 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
-  // Przygotowana (niepodpięta) baza produkcyjna logów wyszukiwań: ktorykosz-logi-prod,
-  // id c685ad4e-f310-49c7-8435-53b0fc66a16d. Podpiąć jako binding LOGI dopiero przy wdrożeniu
-  // na produkcję po zgodzie Konrada, np. przez środowisko:
-  "env": {
-    "logi": {
-      "d1_databases": [
-        {
-          "binding": "LOGI",
-          "database_name": "ktorykosz-logi-prod",
-          "database_id": "c685ad4e-f310-49c7-8435-53b0fc66a16d",
-          "migrations_dir": "migrations"
-        }
-      ]
+  // Logi wyszukiwań bez wyników: produkcyjna baza D1 ktorykosz-logi-prod (podpięta przy wdrożeniu PR #6, zgoda Konrada 4.12 13:08).
+  "d1_databases": [
+    {
+      "binding": "LOGI",
+      "database_name": "ktorykosz-logi-prod",
+      "database_id": "c685ad4e-f310-49c7-8435-53b0fc66a16d",
+      "migrations_dir": "migrations"
     }
-  }
+  ]
 }

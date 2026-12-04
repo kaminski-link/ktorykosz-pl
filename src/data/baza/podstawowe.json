@@ -12,12 +12,7 @@
   ],
   "name": "Karton po mleku lub soku",
   "aliases": [
-   "tetrapak",
-   "karton po soku",
    "opakowanie wielomateriałowe",
-   "karton po mleku",
-   "karton po śmietanie",
-   "karton po napoju roślinnym",
    "karton po bulionie",
    "karton po passacie",
    "kartonik po soku"
@@ -27,18 +22,20 @@
   "details": "To opakowanie wielomateriałowe (papier, folia, czasem aluminium), więc mimo „kartonowego” wyglądu nie trafia do niebieskiego pojemnika na papier. Opróżnij je i spłaszcz, żeby zajmowało mniej miejsca.",
   "related": [
    "butelka-pet",
-   "puszka"
+   "puszka",
+   "karton-po-przecierze",
+   "karton-po-mleku-tetrapak",
+   "karton-po-soku",
+   "karton-po-smietanie"
   ]
  },
  {
   "slug": "paragon",
   "name": "Paragon",
   "aliases": [
-   "paragon termiczny",
    "kwit",
    "rachunek",
    "bilet",
-   "potwierdzenie z bankomatu",
    "wydruk z terminala"
   ],
   "bin": "zmieszane",
@@ -53,7 +50,11 @@
   ],
   "related": [
    "gazeta",
-   "karton-po-pizzy"
+   "karton-po-pizzy",
+   "kupon-lotto",
+   "rolka-kasowa",
+   "bilet-kartonikowy",
+   "paragon-termiczny"
   ]
  },
  {
@@ -69,13 +70,11 @@
   ],
   "name": "Styropian",
   "aliases": [
-   "styropian opakowaniowy",
    "styropian budowlany",
    "pianka",
    "tacka styropianowa",
    "styropian z paczki",
    "kształtki styropianowe",
-   "kulki styropianowe",
    "płyta styropianowa"
   ],
   "bin": "metale-i-tworzywa",
@@ -90,7 +89,12 @@
   ],
   "local": true,
   "related": [
-   "gruz"
+   "gruz",
+   "styropian-po-agd",
+   "tacka-po-miesie-styropianowa",
+   "opakowanie-styropianowe-brudne",
+   "tacka-styropianowa-czysta",
+   "styropian-opakowaniowy"
   ]
  },
  {
@@ -98,18 +102,12 @@
   "name": "Lustro",
   "aliases": [
    "szyba",
-   "szkło okienne",
-   "lusterko",
-   "szyba zbrojona",
    "potłuczona szyba",
    "szkło z ramki",
    "szyba z kominka",
-   "akwarium",
    "lustro duże",
    "półka szklana",
-   "szkło drzwiowe",
    "szkło z kuchenki",
-   "pleksi",
    "szkło hartowane"
   ],
   "bin": "pszok",
@@ -118,7 +116,11 @@
   "local": true,
   "related": [
    "szklo-zaroodporne",
-   "sloik"
+   "sloik",
+   "polka-szklana-duza",
+   "szyba-z-ramki",
+   "plyta-kuchenki-indukcyjnej",
+   "pleksi"
   ],
   "variants": [
    {
@@ -136,31 +138,25 @@
   "slug": "szklo-zaroodporne",
   "name": "Szkło żaroodporne i naczynia",
   "aliases": [
-   "kieliszek",
-   "szklanka",
    "talerz",
-   "kryształ",
    "ceramika",
-   "porcelana",
-   "kubek ceramiczny",
    "filiżanka",
-   "fajans",
    "miska ceramiczna",
-   "naczynie żaroodporne",
-   "doniczka ceramiczna",
    "wazon",
    "figurka porcelanowa",
    "szkło okularowe",
-   "popielniczka szklana",
-   "karafka",
-   "dzbanek szklany"
+   "popielniczka szklana"
   ],
   "bin": "zmieszane",
   "answer": "Szkło żaroodporne, szklanki, talerze i ceramika to odpady zmieszane, nie szkło opakowaniowe.",
   "details": "Topi się inaczej niż szkło butelek i słoików, więc nawet mała ilość psuje partię szkła do recyklingu. Zbite naczynia owiń, żeby nie skaleczyć osoby opróżniającej pojemnik.",
   "related": [
    "lustro",
-   "butelka-szklana"
+   "butelka-szklana",
+   "miska-szklana",
+   "porcelit",
+   "doniczka-ceramiczna",
+   "klosz-szklany"
   ],
   "src": [
    "mkis",
@@ -184,7 +180,8 @@
   "details": "Tłuszcz zatyka kanalizację. Zasady dla oleju z gospodarstw domowych są lokalne: niektóre gminy przyjmują go w PSZOK, inne wskazują odpady zmieszane lub bio. Pustą butelkę po oleju roślinnym wrzuć do szkła, jeśli jest szklana, albo do żółtego, jeśli jest plastikowa.",
   "local": true,
   "related": [
-   "butelka-pet"
+   "butelka-pet",
+   "olej-po-smazeniu"
   ]
  },
  {
@@ -197,7 +194,6 @@
    "syrop",
    "lekarstwa",
    "krople",
-   "przeterminowana maść",
    "antybiotyk",
    "witaminy przeterminowane",
    "leki weterynaryjne",
@@ -212,7 +208,10 @@
   "details": "Leki to odpady niebezpieczne i nie wolno ich wyrzucać do żadnego pojemnika w domu ani spłukiwać. Opakowanie kartonowe i ulotkę oddziel i wyrzuć jak papier.",
   "local": true,
   "related": [
-   "baterie"
+   "baterie",
+   "suplementy-diety",
+   "syrop-przeterminowany",
+   "masc-przeterminowana"
   ]
  },
  {
@@ -221,9 +220,6 @@
   "name": "Baterie i akumulatory",
   "aliases": [
    "bateria",
-   "baterie paluszki",
-   "baterie AA",
-   "baterie AAA",
    "bateria 9V",
    "bateria płaska",
    "bateria alkaliczna",
@@ -234,23 +230,18 @@
   "details": "Baterie zawierają metale ciężkie i nie mogą trafić do żadnego pojemnika na odpady z domu. Sklepy, które je sprzedają, mają obowiązek przyjąć zużyte.",
   "related": [
    "elektrosmieci",
-   "zarowki"
+   "zarowki",
+   "baterie-paluszki"
   ]
  },
  {
   "slug": "zarowki",
   "name": "Żarówki i świetlówki",
   "aliases": [
-   "żarówka LED",
-   "świetlówka",
    "żarówka",
-   "żarówka energooszczędna",
-   "świetlówka kompaktowa",
    "halogen",
-   "żarówka halogenowa",
    "tradycyjna żarówka",
-   "lampa LED",
-   "taśma LED"
+   "lampa LED"
   ],
   "bin": "pszok",
   "answer": "Świetlówki i żarówki LED oddaj do PSZOK lub sklepu, a zwykłe żarówki żarowe wyrzuć do odpadów zmieszanych.",
@@ -265,7 +256,11 @@
   "local": true,
   "related": [
    "baterie",
-   "elektrosmieci"
+   "elektrosmieci",
+   "swietlowka",
+   "zarowka-halogenowa",
+   "zarowka-reflektorek",
+   "zarowka-led"
   ]
  },
  {
@@ -273,12 +268,8 @@
   "kind": "odziez",
   "name": "Stare ubrania i tekstylia",
   "aliases": [
-   "odzież",
    "tekstylia",
    "stare ubrania",
-   "kurtka",
-   "spodnie",
-   "sweter",
    "koszula",
    "sukienka",
    "bluza",
@@ -288,7 +279,6 @@
    "strój kąpielowy",
    "ubranka dziecięce",
    "podarte ubrania",
-   "jeansy",
    "t-shirt",
    "koszulka"
   ],
@@ -304,7 +294,12 @@
   ],
   "local": true,
   "related": [
-   "elektrosmieci"
+   "elektrosmieci",
+   "ubrania-stare",
+   "rzeczy-z-poliestru",
+   "rzeczy-bawelniane",
+   "kurtka",
+   "spodnie"
   ]
  },
  {
@@ -327,7 +322,8 @@
   ],
   "related": [
    "paragon",
-   "gazeta"
+   "gazeta",
+   "pudelko-po-pizzy-brudne"
   ]
  },
  {
@@ -346,7 +342,12 @@
   "details": "Popiół musi być całkowicie wystudzony. Niektóre gminy przyjmują go w osobnym pojemniku w sezonie grzewczym lub ograniczają ilość.",
   "local": true,
   "related": [
-   "zwirek"
+   "zwirek",
+   "worek-po-ekogroszku",
+   "pellet-przepalony",
+   "grill-jednorazowy",
+   "wegiel-po-grillu",
+   "worek-po-weglu-papierowy"
   ]
  },
  {
@@ -367,14 +368,18 @@
   "details": "Nie wrzucaj ich do bio ani do kanalizacji. Wyjątki ustalają gminy, więc sprawdź zasady swojej.",
   "local": true,
   "related": [
-   "popiol"
+   "popiol",
+   "zwirek-bentonitowy",
+   "zwirek-silikonowy",
+   "odchody-zwierzat",
+   "siano-z-klatki",
+   "zwirek-kukurydziany"
   ]
  },
  {
   "slug": "butelka-pet",
   "name": "Butelka PET i plastikowe opakowania",
   "aliases": [
-   "butelka plastikowa",
    "plastik",
    "nakrętka",
    "butelka po wodzie",
@@ -400,18 +405,19 @@
   ],
   "related": [
    "kaucja-butelka",
-   "puszka"
+   "puszka",
+   "korek-po-szampanie-plastikowy",
+   "butelka-po-sosie-plastikowa",
+   "opakowanie-po-ketchupie-plastikowe",
+   "butelka-plastikowa"
   ]
  },
  {
   "slug": "puszka",
   "name": "Puszka",
   "aliases": [
-   "puszka aluminiowa",
-   "puszka po napoju",
    "konserwa",
    "folia aluminiowa",
-   "puszka po konserwie",
    "puszka po piwie",
    "puszka po fasoli",
    "puszka po kukurydzy",
@@ -419,7 +425,6 @@
    "puszka po pomidorach",
    "puszka po groszku",
    "puszka po rybie",
-   "puszka po mleku w proszku",
    "puszka po kawie",
    "puszka po herbacie metalowa",
    "puszka po napoju energetycznym",
@@ -437,7 +442,12 @@
    }
   ],
   "related": [
-   "butelka-pet"
+   "butelka-pet",
+   "puszka-po-mleku-w-proszku",
+   "pudelko-po-pascie-do-butow",
+   "puszka-po-napoju",
+   "puszka-po-oliwie",
+   "tubka-po-zywnosci-metalowa"
   ]
  },
  {
@@ -462,7 +472,10 @@
   "details": "Opróżnij słoik. Mycie nie jest wymagane, o ile nie ma w nim resztek. Zakrętkę zdejmij i wrzuć osobno.",
   "related": [
    "butelka-szklana",
-   "puszka"
+   "puszka",
+   "sloik-po-kawie",
+   "zbite-szklo-opakowaniowe",
+   "sloiczek-po-jedzeniu-dla-dzieci"
   ]
  },
  {
@@ -495,18 +508,19 @@
   "local": true,
   "related": [
    "sloik",
-   "szklo-zaroodporne"
+   "szklo-zaroodporne",
+   "balon-na-wino",
+   "butelka-po-ketchupie-szklana",
+   "butelka-po-oliwie-szklana"
   ]
  },
  {
   "slug": "gazeta",
   "name": "Gazeta i ulotki",
   "aliases": [
-   "czasopismo",
    "ulotka",
    "katalog",
    "papier",
-   "gazeta",
    "magazyn",
    "prospekt",
    "folder reklamowy",
@@ -520,7 +534,8 @@
   "details": "Papier ma być suchy i czysty. Folię, w którą zapakowano gazetę, wrzuć do żółtego.",
   "related": [
    "karton",
-   "paragon"
+   "paragon",
+   "gazeta-codzienna"
   ]
  },
  {
@@ -543,7 +558,11 @@
   "details": "Zdejmij taśmę, jeśli to łatwe, i spłaszcz karton. Karton po napojach to osobna kategoria (żółty).",
   "related": [
    "karton-po-mleku",
-   "karton-po-pizzy"
+   "karton-po-pizzy",
+   "duzy-karton-po-meblach",
+   "karton-oklejony-tasma",
+   "pudelko-po-butach",
+   "pudelko-tekturowe"
   ]
  },
  {
@@ -553,17 +572,14 @@
    "skórki owoców",
    "resztki warzyw",
    "bio",
-   "obierki z ziemniaków",
    "skórka od banana",
    "skórki cytrusów",
-   "skórka pomarańczy",
    "łupiny cebuli",
    "obierki z marchewki",
    "natka",
    "liście sałaty",
    "końcówki warzyw",
    "skórki od jabłek",
-   "kolba kukurydzy",
    "resztki owoców"
   ],
   "bin": "bio",
@@ -572,7 +588,11 @@
   "local": true,
   "related": [
    "fusy",
-   "skorupki"
+   "skorupki",
+   "obierki-ziemniakow",
+   "skorka-arbuza",
+   "skorka-jablka",
+   "skorka-pomaranczy"
   ]
  },
  {
@@ -584,9 +604,7 @@
    "herbata liściasta",
    "kawa mielona",
    "filtr papierowy z kawą",
-   "fusy po kawie",
-   "susz ziołowy",
-   "fusy po herbacie"
+   "susz ziołowy"
   ],
   "bin": "bio",
   "answer": "Fusy po kawie i herbacie wyrzucasz do brązowego pojemnika na bio.",
@@ -594,7 +612,11 @@
   "local": true,
   "related": [
    "obierki",
-   "skorupki"
+   "skorupki",
+   "filtr-do-kawy-z-fusami",
+   "fusy-po-kawie",
+   "fusy-po-herbacie",
+   "herbata-w-torebce-z-tworzywa"
   ],
   "variants": [
    {
@@ -658,7 +680,10 @@
   "related": [
    "mieso-i-kosci",
    "nabial",
-   "obierki"
+   "obierki",
+   "zupa-wegetarianska",
+   "jogurt-weganski",
+   "ketchup"
   ],
   "src": [
    "mkis",
@@ -671,22 +696,16 @@
   "name": "Liście, trawa i gałęzie",
   "aliases": [
    "skoszona trawa",
-   "gałęzie",
    "liście",
    "odpady zielone",
-   "chwasty",
    "trawa",
    "gałązki",
    "ścięte krzewy",
-   "igliwie",
-   "szyszki",
    "resztki roślin z ogrodu",
    "zwiędłe liście",
    "przycięte gałęzie",
-   "mech",
    "choinka żywa",
    "choinka po świętach",
-   "konary",
    "pnie rozdrobnione",
    "korzenie roślin",
    "trawa zgrabiona",
@@ -697,7 +716,12 @@
   "details": "Duże ilości i grube gałęzie oddaj do PSZOK lub na zbiórkę zielonych odpadów w gminie.",
   "local": true,
   "related": [
-   "obierki"
+   "obierki",
+   "krzewy-wyciete",
+   "odpady-po-wycince",
+   "konary-drzew",
+   "galezie-rozdrobnione",
+   "agrowloknina"
   ],
   "src": [
    "mkis",
@@ -713,16 +737,18 @@
    "pieluchy jednorazowe",
    "chusteczki higieniczne",
    "chusteczka",
-   "wata",
-   "chusteczki higieniczne zużyte",
-   "majtki chłonne",
-   "pieluchy dla dorosłych"
+   "chusteczki higieniczne zużyte"
   ],
   "bin": "zmieszane",
   "answer": "Pieluchy, chusteczki higieniczne i wata trafiają do odpadów zmieszanych.",
   "details": "Nie wrzucaj ich do papieru ani do kanalizacji. Chusteczki nawilżane tworzą zatory w rurach.",
   "related": [
-   "zwirek"
+   "zwirek",
+   "pielucha-tetrowa",
+   "chusteczka-papierowa-zuzyta",
+   "wata",
+   "pampersy",
+   "pielucha-bambusowa"
   ]
  },
  {
@@ -742,81 +768,60 @@
   "local": true,
   "related": [
    "baterie",
-   "zarowki"
+   "zarowki",
+   "lampa-ogrodowa",
+   "czujnik-cgm",
+   "lampa-stojaca",
+   "poduszka-elektryczna"
   ]
  },
  {
   "slug": "meble",
   "name": "Meble i odpady wielkogabarytowe",
   "aliases": [
-   "kanapa",
-   "materac",
-   "szafa",
    "gabaryty",
-   "wersalka",
    "fotel",
-   "krzesło",
    "stół",
    "biurko",
-   "łóżko",
    "komoda",
    "regał",
-   "wózek dziecięcy",
-   "suszarka na pranie",
    "meble ogrodowe",
    "drzwi szafy",
-   "stelaż łóżka",
-   "chodzik",
-   "kosz Mojżesza",
    "krzesło ogrodowe plastikowe",
-   "stół plastikowy",
-   "duże elementy mebli",
-   "mebel"
+   "duże elementy mebli"
   ],
   "bin": "pszok",
   "answer": "Meble, materace i inne duże przedmioty oddaj do PSZOK lub na zbiórkę gabarytów według harmonogramu gminy.",
   "details": "Nie wystawiaj ich przy pojemnikach poza terminem zbiórki. Terminy i zasady ustala gmina.",
   "local": true,
   "related": [
-   "gruz"
+   "gruz",
+   "suszarka-sufitowa",
+   "stol-plastikowy",
+   "chodzik",
+   "basen-rozporowy",
+   "pianino"
   ]
  },
  {
   "slug": "gruz",
   "name": "Gruz i odpady remontowe",
   "aliases": [
-   "gruz budowlany",
    "płytki",
-   "cegła",
    "remont",
    "okna",
-   "beton",
    "tynk",
    "płyta gipsowa",
    "płytki ceramiczne",
-   "umywalka",
-   "sedes",
-   "wanna",
-   "brodzik",
-   "drzwi",
    "okno",
-   "panele podłogowe",
    "kafelki",
    "zaprawa",
    "pustak",
    "dachówka",
    "listwy przypodłogowe",
-   "parkiet",
    "kamienie z remontu",
-   "glazura",
-   "terakota",
    "gres",
-   "zlew",
-   "futryna",
-   "ościeżnica",
-   "rama okienna",
    "stelaż podtynkowy",
-   "muszla sedesowa",
    "ścianka prysznicowa",
    "podkład pod panele",
    "pył budowlany"
@@ -827,7 +832,11 @@
   "local": true,
   "related": [
    "styropian",
-   "puszka-po-farbie"
+   "puszka-po-farbie",
+   "oscieznica",
+   "podklad-pod-panele",
+   "scianka-kabiny-prysznicowej",
+   "brodzik"
   ],
   "src": [
    "ustawa",
@@ -840,14 +849,11 @@
   "aliases": [
    "farba",
    "lakier",
-   "rozpuszczalnik",
    "puszka po farbie",
    "resztki farby",
-   "bejca",
    "impregnat",
    "klej",
    "silikon",
-   "piana montażowa",
    "farba w sprayu",
    "denaturat",
    "kwas",
@@ -855,7 +861,6 @@
    "środek do udrażniania rur",
    "smar",
    "olej do drewna",
-   "masa uszczelniająca",
    "grunt do ścian"
   ],
   "bin": "pszok",
@@ -871,7 +876,11 @@
   "local": true,
   "related": [
    "gruz",
-   "baterie"
+   "baterie",
+   "puszka-ze-sprayem-pelna",
+   "farba-po-remoncie",
+   "wiadro-po-farbie",
+   "gasnica"
   ]
  },
  {
@@ -879,12 +888,10 @@
   "name": "Butelka ze znakiem kaucji",
   "aliases": [
    "kaucja",
-   "butelka zwrotna",
    "zwrot butelek",
    "automat",
    "butelka z kaucją",
-   "puszka z kaucją",
-   "butelka po piwie zwrotna"
+   "puszka z kaucją"
   ],
   "bin": "inne",
   "answer": "Butelki i puszki ze znakiem systemu kaucyjnego zwracasz do sklepu lub automatu, a nie do żółtego pojemnika.",
@@ -892,7 +899,8 @@
   "related": [
    "butelka-pet",
    "puszka",
-   "butelka-szklana"
+   "butelka-szklana",
+   "butelka-zwrotna"
   ]
  },
  {
@@ -902,15 +910,10 @@
    "reklamówka",
    "worek",
    "folia",
-   "folia stretch",
-   "folia bąbelkowa",
-   "folia spożywcza",
    "worek na śmieci pusty",
    "folia po zgrzewce",
    "torebka śniadaniowa foliowa",
-   "koszulka na dokumenty",
    "folia z paczki",
-   "woreczek strunowy",
    "folia ogrodnicza",
    "torba foliowa"
   ],
@@ -918,7 +921,12 @@
   "answer": "Czyste torebki, reklamówki i folie wyrzucasz do żółtego pojemnika.",
   "details": "Folie mocno zabrudzone wyrzuć do zmieszanych. Nie wkładaj do żółtego worków z innymi odpadami w środku.",
   "related": [
-   "butelka-pet"
+   "butelka-pet",
+   "folia-stretch",
+   "torba-z-polipropylenu",
+   "worek-na-smieci",
+   "worek-po-soku-z-kranikiem",
+   "folia-po-zgrzewce-wody"
   ]
  },
  {
@@ -927,19 +935,22 @@
   "aliases": [
    "serwetka",
    "ręcznik papierowy",
-   "papier toaletowy",
    "zużyta serwetka",
    "tłusty papier",
    "chusteczka kuchenna",
-   "zabrudzony papier",
-   "mokry papier"
+   "zabrudzony papier"
   ],
   "bin": "zmieszane",
   "answer": "Używane serwetki i ręczniki papierowe, zwłaszcza z tłuszczem, wyrzucasz do zmieszanych.",
   "details": "Papier higieniczny i zabrudzone serwetki mają zbyt krótkie włókna i resztki, więc nie nadają się do recyklingu papieru. W części gmin małe ilości mogą trafić do bio.",
   "local": true,
   "related": [
-   "pieluchy"
+   "pieluchy",
+   "scierka-papierowa-na-rolce",
+   "scierka-kuchenna-na-rolce",
+   "serwetki-brudne",
+   "papier-mokry",
+   "recznik-papierowy-zuzyty"
   ]
  }
 ]

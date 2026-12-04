@@ -1,0 +1,13 @@
+{
+  // Osobny podgląd paczki poprawek SEO. Nie nadpisuje wspólnego ktorykosz-podglad.
+  "name": "ktorykosz-podglad-poprawki",
+  "compatibility_date": "2026-12-01",
+  "account_id": "c26a5eeee8913a3f4d1888d6a4a9a414",
+  "main": "worker-poprawki.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  }
+}

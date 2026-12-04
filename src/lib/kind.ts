@@ -16,5 +16,5 @@ export const KIND: Record<Kind, { label: string; name: string; color: string }> 
 };
 export const binKind = (b: BinId): Kind => (b === 'metale-i-tworzywa' ? 'metale' : b === 'inne' || b === 'pszok' ? 'pszok' : b);
 export const kindOf = (i: Item): Kind => i.kind ?? binKind(i.bin);
-export const labelOf = (i: Item): string => (i.slug === 'kaucja-butelka' ? 'Zwrot do sklepu' : KIND[kindOf(i)].label);
+export const labelOf = (i: Item): string => (i.slug === 'kaucja-butelka' || i.slug === 'butelka-zwrotna' ? 'Zwrot do sklepu' : KIND[kindOf(i)].label);
 export const first = (a: string): string => a.split(/\.(?=\s+[A-ZŁŚŻŹĆŃÓĄĘ])/)[0].replace(/\.$/, '') + '.';

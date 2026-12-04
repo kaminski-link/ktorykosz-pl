@@ -23,10 +23,10 @@ Magazyn: D1 na koncie kaminski.link (`c26a5eeee8913a3f4d1888d6a4a9a414`).
 | Baza | ID | Podpięta do |
 |---|---|---|
 | `ktorykosz-logi-podglad` | `770ffe6c-9567-4d47-b36e-f27a50241bde` | `ktorykosz-podglad` (binding `LOGI`, `wrangler.jsonc`) |
-| `ktorykosz-logi-prod` | `c685ad4e-f310-49c7-8435-53b0fc66a16d` | nic; przygotowana w `wrangler-prod.jsonc` jako `env.logi` |
+| `ktorykosz-logi-prod` | `c685ad4e-f310-49c7-8435-53b0fc66a16d` | `ktorykosz-prod` (binding `LOGI`, najwyższy poziom `wrangler-prod.jsonc`) |
 
 Migracja: `migrations/0001_braki.sql` (zastosowana na obu bazach).
 
 Raport: `npm run raport-brakow -- --dni 7 --baza podglad` zapisuje `raporty/braki-<baza>-<data>.md` (zapytanie, liczba, dni, ostatnio, sugerowana karta lub alias). Wymaga tokenu z uprawnieniem D1 Read w `CLOUDFLARE_API_TOKEN`; bez niego można podać wynik zapytania D1 z pliku: `--plik wynik.json`.
 
-Wdrożenie na produkcję (tylko po zgodzie Konrada): zbudować produkcyjnie (`npm run build`), dopisać binding `LOGI` z bazą `ktorykosz-logi-prod` do najwyższego poziomu `wrangler-prod.jsonc`, wdrożyć `wrangler deploy --config wrangler-prod.jsonc`. workers.dev dla prod zostaje wyłączone.
+Wdrożenie na produkcję (tylko po zgodzie Konrada): zbudować produkcyjnie (`npm run build`), wdrożyć `wrangler deploy --config wrangler-prod.jsonc`. workers.dev dla prod zostaje wyłączone.

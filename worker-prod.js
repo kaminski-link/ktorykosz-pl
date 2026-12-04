@@ -1,19 +1,20 @@
+import { canonicalTarget, redirect301, normalizeRedirectResponse, withSecurityHeaders, isCityPath } from './przekierowania.js';
 import { handleBrak, isLogPath } from './logi-brakow.js';
 
-// Worker produkcyjny (ktorykosz-prod): BEZ noindex, 301 z www na apex.
-// Logi wyszukiwań zapisują się tylko, gdy do workera jest podpięta baza D1 jako LOGI (wrangler-prod.jsonc).
+// Worker produkcyjny (ktorykosz-prod): BEZ noindex globalnego.
+// 1) http -> https, www -> apex, brak ukośnika -> ukośnik: jeden skok 301 na https://ktorykosz.pl/<ścieżka>/
+// 2) HSTS max-age=31536000 (bez includeSubDomains i bez preload) na odpowiedziach https.
+// 3) Szablonowe strony miast /miasto/*/ dostają X-Robots-Tag: noindex, follow (do czasu prawdziwych treści).
+// 4) POST /api/brak-wyniku: logi wyszukiwań bez wyników do D1 (binding LOGI), gdy jest podpięty.
 export default {
   async fetch(request, env) {
+    // Najpierw przekierowania (tylko GET/HEAD), potem ewentualne endpointy (logi wyszukiwań).
+    const target = canonicalTarget(request);
+    if (target) return withSecurityHeaders(redirect301(target), request.url);
     const url = new URL(request.url);
-    if (url.hostname === "www.ktorykosz.pl") {
-      url.hostname = "ktorykosz.pl";
-      return Response.redirect(url.toString(), 301);
-    }
-    if (isLogPath(url.pathname)) return handleBrak(request, env);
-    const res = await env.ASSETS.fetch(request);
-    const headers = new Headers(res.headers);
-    headers.set("X-Content-Type-Options", "nosniff");
-    headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
-    return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+    if (isLogPath(url.pathname)) return withSecurityHeaders(await handleBrak(request, env), request.url);
+    const res = normalizeRedirectResponse(await env.ASSETS.fetch(request), request);
+    const city = isCityPath(url.pathname);
+    return withSecurityHeaders(res, request.url, { robots: city ? 'noindex, follow' : null });
   }
 };
