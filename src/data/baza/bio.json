@@ -15,62 +15,8 @@
    "spleśniałe warzywa",
    "stare owoce",
    "gnijące warzywa",
-   "jabłko",
-   "gruszka",
-   "banan",
-   "pomarańcza",
-   "mandarynka",
-   "cytryna",
-   "grejpfrut",
-   "kiwi",
-   "mango",
-   "ananas",
-   "melon",
-   "arbuz",
-   "skórka arbuza",
-   "winogrona",
-   "truskawki",
-   "maliny",
-   "jagody",
-   "wiśnie",
-   "śliwki",
    "morele",
-   "brzoskwinie",
-   "porzeczki",
-   "awokado",
-   "ziemniak",
-   "marchew",
-   "pietruszka",
-   "seler",
-   "por",
-   "cebula",
-   "czosnek",
-   "kapusta",
-   "kalafior",
-   "brokuł",
-   "cukinia",
-   "ogórek",
-   "pomidor",
-   "papryka",
-   "sałata",
-   "szpinak",
-   "rukola",
-   "rzodkiewka",
-   "burak",
-   "dynia",
-   "kukurydza",
-   "grzyby",
-   "imbir",
-   "szczypiorek",
-   "koper",
-   "szparagi",
-   "owoce suszone",
-   "owoce z kompotu",
-   "tofu",
-   "jemioła",
-   "kasztany",
-   "żołędzie",
-   "szypułki truskawek"
+   "brzoskwinie"
   ],
   "prep": [
    "Wyjmij owoce z siatki, tacki lub folii.",
@@ -83,6 +29,14 @@
    "mkis",
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "owoce-suszone",
+   "dzem-splesnialy",
+   "owoce-z-kompotu"
   ]
  },
  {
@@ -92,17 +46,13 @@
   "answer": "Ogryzki, pestki owoców oraz łupiny orzechów i słonecznika wyrzucasz do brązowego pojemnika.",
   "details": "Te resztki roślinne ulegają biodegradacji. MPO w Krakowie wymienia je wprost na liście bioodpadów.",
   "aliases": [
-   "ogryzek",
    "ogryzek jabłka",
    "pestki śliwek",
    "pestka brzoskwini",
    "pestki wiśni",
    "łupiny orzechów",
    "skorupki orzechów włoskich",
-   "łuski słonecznika",
-   "łupiny pistacji",
-   "pestka awokado",
-   "pestki dyni"
+   "łuski słonecznika"
   ],
   "prep": [
    "Wrzucaj bez opakowań."
@@ -113,6 +63,14 @@
   "src": [
    "mkis",
    "krakow"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "lupiny-slonecznika",
+   "kokos",
+   "pestka-awokado"
   ]
  },
  {
@@ -123,12 +81,9 @@
   "details": "Kwiaty należą do bioodpadów według ministerstwa. Ziemi i kamieni do bio wrzucać nie wolno, dlatego otrząśnij korzenie, a doniczkę wyrzuć osobno.",
   "aliases": [
    "zwiędłe kwiaty",
-   "bukiet kwiatów",
    "kwiaty cięte",
-   "roślina doniczkowa",
    "uschnięta roślina",
    "wieniec z żywych kwiatów",
-   "tulipany",
    "róże zwiędłe",
    "zioła z doniczki",
    "rośliny uschnięte",
@@ -146,6 +101,14 @@
    "mkis",
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "korzenie-roslin",
+   "jemiola",
+   "kwiaty"
   ]
  },
  {
@@ -155,10 +118,7 @@
   "answer": "Trociny i korę z drewna nieimpregnowanego wyrzucasz do brązowego pojemnika.",
   "details": "Ministerstwo wymienia trociny i korę drzew na liście bioodpadów. Trociny z płyt meblowych, drewna malowanego lub impregnowanego tam nie trafiają.",
   "aliases": [
-   "trociny",
    "kora drzewna",
-   "wióry drewniane",
-   "zrębki",
    "kora sosnowa"
   ],
   "local": true,
@@ -170,6 +130,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "kora",
+   "trociny",
+   "wiory-drewniane"
   ]
  },
  {
@@ -179,13 +147,10 @@
   "answer": "Czerstwe pieczywo bez dodatków wyrzucasz do brązowego pojemnika.",
   "details": "Resztki pieczywa wymienia MPO w Krakowie wśród bioodpadów. W Warszawie do bio nie trafia pieczywo z masłem, wędliną czy serem, dlatego kanapki z dodatkami wyrzuć do zmieszanych.",
   "aliases": [
-   "chleb",
    "czerstwy chleb",
-   "bułka",
    "skórki od chleba",
    "spleśniały chleb",
    "rogal",
-   "bagietka",
    "okruchy chleba"
   ],
   "local": true,
@@ -206,6 +171,14 @@
   "src": [
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "chleb",
+   "bulka",
+   "bagietka"
   ]
  },
  {
@@ -215,21 +188,10 @@
   "answer": "W Warszawie przeterminowaną mąkę, kaszę, ryż, płatki i suchy makaron wyrzucasz do bio, bez opakowania.",
   "details": "Ministerstwo zalicza resztki jedzenia do bioodpadów, a Warszawa wymienia wprost suche produkty zbożowe. Sól i cukier Warszawa kieruje jednak do zmieszanych.",
   "aliases": [
-   "mąka",
-   "kasza",
-   "ryż",
-   "makaron suchy",
-   "płatki owsiane",
-   "płatki kukurydziane",
    "kasza manna",
-   "otręby",
-   "przyprawy",
    "nasiona",
-   "mak",
-   "sezam",
    "groch suchy",
-   "fasola sucha",
-   "soczewica"
+   "fasola sucha"
   ],
   "local": true,
   "prep": [
@@ -249,6 +211,14 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "fusy",
+   "skorupki",
+   "makaron-suchy",
+   "kolby-dla-zwierzat",
+   "platki-sniadaniowe"
   ]
  }
 ]

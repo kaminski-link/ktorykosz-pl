@@ -10,3 +10,11 @@ Każdy plik JSON to lista kart (osobne strony /gdzie-wyrzucic/{slug}/). Pole `al
 - MPO Kraków, mpo.krakow.pl (listy pojemników i ulotka zasad).
 
 Gdy zasady miasta różnią się od zasad ministerstwa, karta ma `local: true` i wariant opisujący różnicę. Pozycji wątpliwych nie dodawano.
+
+## Rozbudowa do osobnych kart (4 grudnia 2026, gałąź agrest/baza-1000-kart)
+
+Pliki `nowe-*.json` to nowe osobne karty (każda ma własną stronę /gdzie-wyrzucic/{slug}/). Powstały z pozycji wyszukiwarki Warszawy (segregujna5.um.warszawa.pl) i z aliasów dotychczasowych kart zbiorczych. Aliasy, które dostały własną kartę, zostały usunięte z kart zbiorczych, żeby wyszukiwarka nie kierowała jednej nazwy na dwie karty.
+
+Pominięte jako duplikaty istniejących kart lub innych nowych kart: „Śliwki” (jest „Śliwka”), „Truskawka” (jest „Truskawki”), „Powerbank” (jest karta zbiorcza), „Skorupki jajek” (jest „Skorupki jaj”), „Telefon komórkowy” i „Uszkodzony smartfon” (jest „Telefon komórkowy i smartfon”), „Kapsułka z kawą” (jest „Kapsułka po kawie”), „Baterie i przenośne akumulatory” (jest „Baterie i akumulatory”).
+
+Przypadki sporne (karta ma `local: true`): plastikowe zabawki (ministerstwo: nie do żółtego, Warszawa: żółty), papier lakierowany (ministerstwo: nie do papieru, Warszawa: papier), puste szklane opakowania po lekach (ministerstwo: nie do szkła, Warszawa: szkło), żarówka halogenowa (Warszawa: PSZOK, inne źródła: zmieszane), biodegradowalne sztućce i opakowania (Warszawa: bio, jeśli oznaczone jako kompostowalne).

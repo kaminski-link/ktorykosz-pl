@@ -6,25 +6,19 @@
   "answer": "Puste plastikowe opakowania po szamponie, żelu, balsamie czy paście do zębów wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia opakowania po kosmetykach, na przykład po szamponach i paście do zębów, wśród odpadów do żółtego pojemnika. Liczy się to, żeby opakowanie było puste.",
   "aliases": [
-   "butelka po szamponie",
    "butelka po żelu pod prysznic",
    "butelka po odżywce",
-   "tubka po paście do zębów",
    "tubka po kremie",
    "opakowanie po balsamie",
    "butelka po płynie do kąpieli",
    "opakowanie po mydle w płynie",
    "pojemnik po kremie plastikowy",
-   "butelka po płynie micelarnym",
-   "opakowanie po płynie do płukania ust",
    "opakowanie po dezodorancie w kulce",
    "opakowanie po pomadce",
    "dezodorant w sztyfcie",
    "opakowanie po pudrze",
-   "opakowanie po tuszu do rzęs",
    "pojemnik po farbie do włosów",
    "opakowanie po szkłach kontaktowych",
-   "opakowanie po nici dentystycznej",
    "pompka od butelki"
   ],
   "prep": [
@@ -38,6 +32,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "buteleczka-po-kremie-plastikowa",
+   "opakowanie-po-mascarze",
+   "pompka-od-butelki"
   ]
  },
  {
@@ -47,18 +49,13 @@
   "answer": "Puste plastikowe butelki i pojemniki po płynie do naczyń, proszku do prania czy płynie do płukania wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po środkach czystości są na liście ministerstwa dla żółtego pojemnika. Wyjątkiem są opakowania z resztkami silnych chemikaliów i środków ochrony roślin, które są odpadem niebezpiecznym.",
   "aliases": [
-   "butelka po płynie do naczyń",
    "opakowanie po proszku do prania plastikowe",
    "butelka po płynie do płukania",
-   "butelka po płynie do podłóg",
-   "butelka po płynie do szyb",
    "butelka po mleczku do czyszczenia",
    "opakowanie po kapsułkach do prania",
    "butelka po odplamiaczu",
-   "opakowanie po tabletkach do zmywarki",
    "butelka po płynie do WC",
    "butelka po żelu do prania",
-   "butelka po płynie do spryskiwaczy",
    "opakowanie po detergencie",
    "opakowanie po żelu do toalet",
    "butelka po środku do przetykania rur pusta"
@@ -80,6 +77,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "opakowanie-po-zelu-do-toalet",
+   "butelka-po-plynie-do-prania",
+   "worek-po-proszku-do-prania"
   ]
  },
  {
@@ -89,10 +94,8 @@
   "answer": "Puste plastikowe kubki i pudełka po jogurcie, serku, sałatce czy lodach wyrzucasz do żółtego pojemnika.",
   "details": "To plastikowe opakowania po produktach spożywczych. Wystarczy je opróżnić łyżeczką. Wieczko z folii aluminiowej oderwij i wrzuć do tego samego pojemnika osobno.",
   "aliases": [
-   "kubek po jogurcie",
    "opakowanie po jogurcie",
    "kubek po serku",
-   "pudełko po sałatce",
    "pojemnik po lodach plastikowy",
    "kubek po śmietanie",
    "pudełko po margarynie",
@@ -119,6 +122,14 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "pudelko-plastikowe-po-jedzeniu",
+   "opakowanie-po-wedlinie-plastikowe",
+   "pojemnik-po-potrawach-plastikowy"
   ]
  },
  {
@@ -131,8 +142,6 @@
    "opakowanie po chipsach",
    "opakowanie po paluszkach",
    "torebka po kawie",
-   "opakowanie po orzeszkach",
-   "opakowanie po żelkach",
    "opakowanie po ciastkach foliowe",
    "torebka po mrożonkach",
    "opakowanie po makaronie foliowe",
@@ -142,7 +151,6 @@
    "opakowanie po batonie",
    "opakowanie po wafelkach",
    "opakowanie po bakaliach",
-   "celofan",
    "opakowanie po chusteczkach nawilżanych"
   ],
   "prep": [
@@ -162,6 +170,14 @@
     "bin": "zmieszane",
     "text": "Warszawa kieruje je do zmieszanych."
    }
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "folia-po-cukierkach",
+   "opakowanie-po-musach-w-tubkach",
+   "tuba-po-chipsach"
   ]
  },
  {
@@ -172,7 +188,6 @@
   "details": "Ministerstwo wymienia kapsle i zakrętki od słoików wprost na liście dla żółtego pojemnika. Zdejmij je ze szkła, bo szkło idzie do zielonego.",
   "aliases": [
    "kapsel",
-   "zakrętka od słoika",
    "pokrywka od słoika",
    "nakrętka metalowa",
    "kapsel od piwa",
@@ -187,6 +202,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "wieczko-od-puszki",
+   "zakretka-od-sloika",
+   "kapsel-od-butelki"
   ]
  },
  {
@@ -196,14 +219,11 @@
   "answer": "Aluminiowe tacki po daniach, foremki do pieczenia i tacki z grilla wyrzucasz do żółtego pojemnika, opróżnione z resztek.",
   "details": "Aluminium to metal, a folię aluminiową i opakowania aluminiowe ministerstwo kieruje do żółtego pojemnika.",
   "aliases": [
-   "tacka aluminiowa",
-   "foremka aluminiowa",
    "tacka do grilla",
    "pojemnik aluminiowy na wynos",
    "tacka po zapiekance",
    "kapsułka po podgrzewaczu",
-   "podstawka po tealight",
-   "folia aluminiowa po pieczeniu"
+   "podstawka po tealight"
   ],
   "prep": [
    "Zeskrob resztki jedzenia i tłuszcz.",
@@ -214,6 +234,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "tacka-aluminiowa-nadpalona",
+   "tacka-aluminiowa-czysta",
+   "oslonka-tealight-aluminiowa"
   ]
  },
  {
@@ -251,6 +279,14 @@
    "mkis",
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "puszka-po-sprayu-pusta",
+   "pojemnik-po-bitej-smietanie",
+   "opakowanie-po-piance-do-golenia"
   ]
  },
  {
@@ -275,6 +311,13 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "worek-raszlowy",
+   "siatka-na-warzywa"
   ]
  },
  {
@@ -300,6 +343,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "worek-po-karmie",
+   "puszka-po-karmie-aluminiowa",
+   "saszetka-po-karmie"
   ]
  },
  {
@@ -310,8 +361,6 @@
   "details": "Wiaderko po żywności to opakowanie z tworzywa. Wiaderko po farbie, kleju lub zaprawie z resztkami jest odpadem z remontu lub niebezpiecznym.",
   "aliases": [
    "wiaderko po kapuście",
-   "wiaderko po śledziach",
-   "wiaderko po lodach",
    "wiaderko po ogórkach",
    "pojemnik po smalcu",
    "wiaderko po miodzie plastikowe"
@@ -332,6 +381,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "opakowanie-po-sledziach-plastikowe",
+   "wiaderko-po-masle-klarowanym",
+   "opakowanie-po-kiszonkach"
   ]
  },
  {
@@ -344,17 +401,11 @@
    "garnek",
    "garnek stalowy",
    "patelnia",
-   "blacha do pieczenia",
    "sztućce metalowe",
-   "łyżka",
-   "widelec",
    "nóż kuchenny",
    "czajnik metalowy",
    "kubek metalowy",
-   "rondel",
    "pokrywka metalowa",
-   "tortownica",
-   "tarka",
    "sitko metalowe"
   ],
   "local": true,
@@ -381,6 +432,14 @@
    "mkis",
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "blacha-do-pieczenia",
+   "kubek-metalowy",
+   "garnek-teflonowy"
   ]
  },
  {
@@ -390,20 +449,13 @@
   "answer": "W Warszawie drobne metalowe przedmioty, na przykład klucze, nożyczki, klamkę czy ręczne narzędzia, wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo kieruje do żółtego metale kolorowe, a Kraków wymienia drobny złom żelazny. Warszawa przyjmuje w żółtym metalowe przedmioty, ale gwoździe i śrubki kieruje do zmieszanych, a duży złom do PSZOK.",
   "aliases": [
-   "klucze",
    "nożyczki",
    "klamka",
-   "piła ręczna",
-   "młotek",
-   "śrubokręt",
-   "kombinerki",
-   "narzędzia ogrodowe",
    "łańcuch rowerowy",
    "linka rowerowa",
    "nabój CO2 pusty",
    "nabój do syfonu",
-   "zawieszka metalowa",
-   "kłódka"
+   "zawieszka metalowa"
   ],
   "local": true,
   "prep": [
@@ -423,6 +475,14 @@
    "mkis",
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "srubokret",
+   "naczynie-z-blachy-ocynkowanej",
+   "waz-prysznicowy-metalowy"
   ]
  },
  {
@@ -432,14 +492,11 @@
   "answer": "W Warszawie plastikowe przedmioty domowe, na przykład doniczkę, konewkę, miskę czy kosz na pranie, wyrzucasz do żółtego pojemnika.",
   "details": "Zasady ministerstwa mówią głównie o opakowaniach z tworzyw, ale Warszawa i Kraków przyjmują w żółtym także plastikowe przedmioty i naczynia kuchenne. W innych gminach mogą trafiać do zmieszanych lub PSZOK.",
   "aliases": [
-   "doniczka plastikowa",
-   "konewka",
    "miska plastikowa",
    "kosz na pranie",
    "kubek plastikowy",
    "linijka",
    "kij od mopa",
-   "deska sedesowa",
    "wiadro plastikowe",
    "pojemnik plastikowy",
    "koszyk plastikowy",
@@ -458,6 +515,14 @@
   "src": [
    "krakow",
    "warszawa"
+  ],
+  "related": [
+   "karton-po-mleku",
+   "styropian",
+   "butelka-pet",
+   "plyta-plastikowa",
+   "rura-od-odkurzacza",
+   "doniczka-plastikowa"
   ]
  }
 ]

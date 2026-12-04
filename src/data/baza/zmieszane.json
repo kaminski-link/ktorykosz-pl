@@ -6,29 +6,18 @@
   "answer": "Resztki mięsa, wędlin, kości i ości wyrzucasz do odpadów zmieszanych, nie do bio.",
   "details": "Ministerstwo wyklucza kości z brązowego pojemnika, a Warszawa i Kraków kierują do zmieszanych także mięso, wędliny i ości. Produkty zwierzęce psują kompost i przyciągają zwierzęta.",
   "aliases": [
-   "kości",
    "kość",
    "kości kurczaka",
    "ości",
    "resztki mięsa",
-   "wędlina",
-   "kiełbasa",
    "skórka z kurczaka",
    "resztki ryby",
    "głowa ryby",
    "surowe mięso",
    "gotowane mięso",
    "kotlet",
-   "parówki",
    "boczek",
-   "smalec",
    "skórki od szynki",
-   "podroby",
-   "owoce morza",
-   "krewetki",
-   "małże",
-   "paluszki krabowe",
-   "słonina",
    "konserwa rybna przeterminowana",
    "resztki karmy dla psa"
   ],
@@ -45,6 +34,14 @@
    "mkis",
    "warszawa",
    "krakow"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "konserwa-rybna-w-oleju",
+   "resztki-karmy",
+   "resztki-rybne"
   ]
  },
  {
@@ -57,16 +54,10 @@
    "ser",
    "spleśniały ser",
    "zepsuty jogurt",
-   "masło",
-   "twaróg",
    "śmietana",
-   "zsiadłe mleko",
-   "zepsute mleko",
    "serek",
-   "jogurt",
    "ser biały",
-   "ser żółty",
-   "margaryna"
+   "ser żółty"
   ],
   "local": true,
   "prep": [
@@ -79,6 +70,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "smietana-przeterminowana",
+   "ser-bialy",
+   "ser-zolty"
   ]
  },
  {
@@ -88,26 +87,17 @@
   "answer": "Podpaski, tampony, wkładki, patyczki do uszu i płatki kosmetyczne wyrzucasz do zmieszanych.",
   "details": "Zużyte artykuły higieny osobistej nie nadają się do recyklingu i Warszawa wymienia je wprost wśród odpadów zmieszanych. Nie wolno ich wrzucać do toalety, bo zatykają kanalizację.",
   "aliases": [
-   "podpaska",
-   "tampon",
    "wkładka higieniczna",
    "patyczki do uszu",
-   "płatki kosmetyczne",
-   "waciki",
-   "chusteczki nawilżane",
    "podkład higieniczny",
    "pieluchomajtki",
    "wkładki laktacyjne",
    "płatki pod oczy",
-   "nić dentystyczna",
    "wykałaczki do zębów",
    "pieluchy tetrowe",
-   "podkłady do przewijania",
-   "prezerwatywa",
    "papier toaletowy nawilżany",
    "wacik do twarzy",
    "maszynka do golenia jednorazowa",
-   "żyletka",
    "nożyk do maszynki"
   ],
   "prep": [
@@ -120,6 +110,14 @@
   "src": [
    "warszawa",
    "krakow"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "papier-toaletowy-nawilzany",
+   "podklady-do-przewijania",
+   "nozyki-do-golarki"
   ]
  },
  {
@@ -133,20 +131,11 @@
    "zaproszenie foliowane",
    "okładka foliowana",
    "laminowana kartka",
-   "papier woskowany",
-   "pergamin",
-   "zdjęcie",
-   "fotografia",
-   "papier fotograficzny",
-   "papier foliowany",
-   "papier po maśle",
    "tektura pokryta folią",
    "torebka papierowo foliowa",
-   "podkładka pod tort",
    "torebka po budyniu",
    "opakowanie po maśle",
-   "papier śniadaniowy",
-   "papier po wędlinie"
+   "papier śniadaniowy"
   ],
   "prep": [
    "Jeśli da się oderwać folię od papieru, papier wrzuć do niebieskiego, a folię do żółtego."
@@ -166,7 +155,15 @@
     "text": "Warszawa przyjmuje papier lakierowany w papierze, choć ministerstwo go wyklucza. Sprawdź regulamin swojej gminy."
    }
   ],
-  "local": true
+  "local": true,
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "opakowanie-po-zupie-w-proszku",
+   "opakowanie-po-drozdzach",
+   "tektura-pokryta-folia"
+  ]
  },
  {
   "slug": "naczynia-jednorazowe-papierowe",
@@ -181,9 +178,7 @@
    "tacka papierowa",
    "papierowa miska jednorazowa",
    "kubek po napoju z fast foodu",
-   "pudełko po frytkach",
-   "opakowanie po hamburgerze",
-   "papierowy rożek po lodach"
+   "pudełko po frytkach"
   ],
   "local": true,
   "prep": [
@@ -195,6 +190,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "pojemnik-po-lodach-papierowy",
+   "papier-po-fast-foodzie",
+   "kubelek-po-jedzeniu-na-wynos"
   ]
  },
  {
@@ -243,6 +246,14 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "tubka-po-leku-metalowa",
+   "opakowanie-po-lekach-szklane",
+   "blister-po-lekach"
   ]
  },
  {
@@ -258,8 +269,6 @@
    "samochodzik plastikowy",
    "lalka",
    "piłka plastikowa",
-   "wiaderko do piasku",
-   "łopatka do piasku",
    "foremki do piasku",
    "zabawki do kąpieli"
   ],
@@ -292,7 +301,15 @@
    "mkis",
    "warszawa"
   ],
-  "local": true
+  "local": true,
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "koraliki-plastikowe",
+   "lalka-plastikowa",
+   "kask-rowerowy"
+  ]
  },
  {
   "slug": "znicz",
@@ -302,8 +319,6 @@
   "details": "Ministerstwo wyklucza z zielonego pojemnika znicze z zawartością wosku. Gminy różnią się w tym, czy czysty szklany klosz bez wosku może trafić do szkła.",
   "aliases": [
    "znicz szklany",
-   "wkład do znicza",
-   "lampion",
    "znicz plastikowy"
   ],
   "local": true,
@@ -316,6 +331,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "znicz-gliniany",
+   "wklad-do-znicza",
+   "znicz-szklany"
   ]
  },
  {
@@ -347,6 +370,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "szczoteczka-bambusowa",
+   "koncowka-szczoteczki-elektrycznej",
+   "szczoteczka-plastikowa"
   ]
  },
  {
@@ -360,7 +391,8 @@
    "kapsułka do ekspresu",
    "kapsułka aluminiowa po kawie",
    "kapsułka plastikowa po kawie",
-   "saszetka do ekspresu"
+   "saszetka do ekspresu",
+   "kapsułka z kawą"
   ],
   "local": true,
   "prep": [
@@ -372,6 +404,11 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy"
   ]
  },
  {
@@ -383,13 +420,10 @@
   "aliases": [
    "gąbka do naczyń",
    "zmywak",
-   "zmywak kuchenny",
-   "gąbka kąpielowa",
    "gąbka do podłóg",
    "brudna ścierka",
    "szmata",
    "mop końcówka",
-   "druciak",
    "myjka do ciała"
   ],
   "prep": [
@@ -401,6 +435,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "szmata-brudna",
+   "zawieszka-na-mole",
+   "scierka-do-podlog"
   ]
  },
  {
@@ -410,21 +452,12 @@
   "answer": "Zużyty długopis, flamaster, ołówek, kredki i gumkę do ścierania wyrzucasz do zmieszanych.",
   "details": "Przybory piśmiennicze to małe przedmioty z kilku materiałów i resztkami tuszu. Warszawa wskazuje dla nich pojemnik na zmieszane.",
   "aliases": [
-   "długopis",
-   "ołówek",
    "kredki",
    "kredka",
-   "flamaster",
    "mazak",
-   "zakreślacz",
-   "gumka do ścierania",
-   "temperówka",
-   "wkład do długopisu",
    "pióro",
    "marker",
-   "korektor w taśmie",
-   "cyrkiel",
-   "plastelina"
+   "cyrkiel"
   ],
   "prep": [
    "Sprawne przybory oddaj do szkoły lub świetlicy."
@@ -434,6 +467,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "spinka-do-wlosow",
+   "wklad-do-dlugopisu",
+   "temperowka"
   ]
  },
  {
@@ -443,9 +484,6 @@
   "answer": "Gumowe i silikonowe przedmioty, na przykład balony, gumki recepturki, kalosze czy silikonowe foremki, wyrzucasz do zmieszanych.",
   "details": "Guma i silikon to nie są opakowania z tworzyw, więc nie trafiają do żółtego. Warszawa kieruje je do zmieszanych.",
   "aliases": [
-   "balon",
-   "gumka recepturka",
-   "kalosze",
    "klapki gumowe",
    "zabawka gumowa",
    "kaczuszka gumowa",
@@ -453,10 +491,8 @@
    "foremka silikonowa",
    "uszczelka",
    "wąż prysznicowy",
-   "smoczek",
    "dywanik samochodowy gumowy",
    "czepek pływacki",
-   "okulary pływackie",
    "pianka do nurkowania"
   ],
   "local": true,
@@ -468,6 +504,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "uszczelka-okienna",
+   "dywaniki-samochodowe-gumowe",
+   "okulary-basenowe"
   ]
  },
  {
@@ -477,16 +521,10 @@
   "answer": "Zużyte rękawiczki jednorazowe, lateksowe, nitrylowe i foliowe oraz maseczki wyrzucasz do zmieszanych.",
   "details": "To artykuły ochronne i higieniczne, często zabrudzone. Warszawa wymienia je wśród odpadów zmieszanych.",
   "aliases": [
-   "rękawiczki lateksowe",
-   "rękawiczki nitrylowe",
    "rękawiczka foliowa",
-   "rękawiczki winylowe",
    "rękawice gumowe",
    "maseczka",
-   "maseczka ochronna",
-   "maska na twarz w płachcie",
-   "test na covid",
-   "test ciążowy"
+   "test na covid"
   ],
   "prep": [
    "Zdejmij rękawiczki na lewą stronę i wyrzuć od razu."
@@ -496,6 +534,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "test-covid",
+   "maska-w-plachcie",
+   "rekawiczka-winylowa"
   ]
  },
  {
@@ -506,16 +552,10 @@
   "details": "Warszawa kieruje do zmieszanych przeterminowane kosmetyki i zmywacz do paznokci w małych ilościach. Gdy opakowanie da się opróżnić, wrzuć je pustym do żółtego lub zielonego.",
   "aliases": [
    "przeterminowany krem",
-   "szminka",
-   "puder",
    "podkład do twarzy",
-   "kredka do oczu",
    "lakier do paznokci",
-   "zmywacz do paznokci",
    "farba do włosów",
    "próbka kosmetyku",
-   "mydło w kostce",
-   "cień do powiek",
    "róż do policzków"
   ],
   "local": true,
@@ -528,6 +568,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "krem-przeterminowany",
+   "podklad-do-twarzy",
+   "puder"
   ]
  },
  {
@@ -542,11 +590,7 @@
    "kaseta magnetofonowa",
    "kaseta wideo",
    "kaseta VHS",
-   "płyta winylowa",
-   "taśma magnetofonowa",
-   "klisza fotograficzna",
-   "negatyw",
-   "slajdy"
+   "negatyw"
   ],
   "prep": [
    "Wyjmij papierową okładkę i wrzuć ją do papieru."
@@ -556,6 +600,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "tasma-filmowa",
+   "klisza-fotograficzna",
+   "slajdy"
   ]
  },
  {
@@ -566,7 +618,6 @@
   "details": "Filtr papierosowy zawiera tworzywo i toksyczne resztki, więc nie trafia do bio ani do papieru. Warszawa wymienia niedopałki wśród odpadów zmieszanych.",
   "aliases": [
    "niedopałek",
-   "pety",
    "filtr papierosowy",
    "zapałki",
    "zużyta zapałka",
@@ -583,6 +634,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "niedopalki-papierosow",
+   "pudelko-od-zapalek",
+   "zapalka"
   ]
  },
  {
@@ -592,13 +651,8 @@
   "answer": "Ogarki świeczek, podgrzewacze tealight i resztki wosku lub parafiny wyrzucasz do zmieszanych.",
   "details": "Wosk nie jest bioodpadem ani tworzywem do recyklingu. Aluminiową osłonkę z podgrzewacza wrzuć osobno do żółtego, a szklany słoik po świecy do zielonego.",
   "aliases": [
-   "świeczka",
    "ogarek",
-   "tealight",
-   "podgrzewacz",
-   "parafina",
    "wosk",
-   "świeca zapachowa",
    "wosk do kominka zapachowego"
   ],
   "prep": [
@@ -611,6 +665,14 @@
   "src": [
    "warszawa",
    "mkis"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "parafina",
+   "tealight",
+   "swieczka"
   ]
  },
  {
@@ -622,15 +684,11 @@
   "aliases": [
    "bombka",
    "bombka szklana",
-   "łańcuch choinkowy",
    "girlanda",
-   "sztuczne kwiaty",
    "sztuczna choinka mała",
    "dekoracja szklana",
    "brokat",
-   "konfetti",
-   "wianek dekoracyjny",
-   "stroik świąteczny"
+   "konfetti"
   ],
   "prep": [
    "Zawiń stłuczone szkło w papier, żeby nikt się nie skaleczył."
@@ -648,6 +706,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "girlanda-choinkowa",
+   "choinka-sztuczna-mala",
+   "sztuczne-kwiaty"
   ]
  },
  {
@@ -659,7 +725,6 @@
   "aliases": [
    "ziemia z kwiatów",
    "podłoże z doniczki",
-   "keramzyt",
    "piasek",
    "kamienie z doniczki"
   ],
@@ -675,6 +740,12 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "keramzyt"
   ]
  },
  {
@@ -689,8 +760,6 @@
    "filtr do okapu",
    "filtr do dzbanka",
    "filtr węglowy",
-   "filtr do oczyszczacza powietrza",
-   "filtr do odkurzacza",
    "wkład filtrujący do wody"
   ],
   "prep": [
@@ -701,6 +770,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "pochlaniacz-wilgoci",
+   "filtr-do-odkurzacza",
+   "filtr-oczyszczacza-powietrza"
   ]
  },
  {
@@ -728,6 +805,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "zab-mleczny",
+   "paznokcie",
+   "pioro-ptasie"
   ]
  },
  {
@@ -738,14 +823,8 @@
   "details": "Ministerstwo wyklucza zużyte artykuły medyczne z żółtego pojemnika, a Warszawa kieruje drobne opatrunki do zmieszanych. Inaczej jest z igłami i strzykawkami, które według ustawy przyjmuje PSZOK.",
   "aliases": [
    "plaster",
-   "bandaż",
    "opatrunek",
    "gaza",
-   "soczewki kontaktowe",
-   "nakładki ortodontyczne",
-   "proteza zębowa",
-   "stopery do uszu",
-   "kubeczek menstruacyjny",
    "okład żelowy"
   ],
   "prep": [
@@ -758,6 +837,14 @@
    "mkis",
    "warszawa",
    "ustawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "stetoskop",
+   "pas-ledzwiowy",
+   "kule-ortopedyczne"
   ]
  },
  {
@@ -767,8 +854,6 @@
   "answer": "W Warszawie kopertę z foliowym okienkiem i kopertę bąbelkową wyrzucasz do zmieszanych, a zwykłą papierową kopertę do papieru.",
   "details": "Koperta bąbelkowa łączy papier z folią na stałe. Kopertę z okienkiem Warszawa kieruje do zmieszanych, choć część gmin przyjmuje ją w papierze, dlatego sprawdź swój regulamin.",
   "aliases": [
-   "koperta bąbelkowa",
-   "koperta z okienkiem",
    "koperta foliowa",
    "koperta wyściełana folią"
   ],
@@ -788,6 +873,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "pokrowiec-na-ubranie",
+   "papier-pakowy-z-gabka",
+   "koperta-z-okienkiem-pocztowa"
   ]
  },
  {
@@ -797,14 +890,10 @@
   "answer": "Taśmę klejącą, naklejki, arkusze po naklejkach i metki wyrzucasz do zmieszanych.",
   "details": "Klej i śliska warstwa uniemożliwiają recykling papieru. Warszawa kieruje taśmę, naklejki i metki do zmieszanych.",
   "aliases": [
-   "taśma klejąca",
-   "naklejka",
    "naklejki",
    "arkusz po naklejkach",
    "metka",
-   "metka z ubrania",
    "etykieta samoprzylepna",
-   "taśma pakowa",
    "folia samoprzylepna"
   ],
   "prep": [
@@ -815,6 +904,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "pasek-zabezpieczajacy-koperty",
+   "etykieta-termokurczliwa",
+   "papier-po-naklejkach"
   ]
  },
  {
@@ -827,13 +924,9 @@
    "deska do krojenia",
    "patyczek po lodach",
    "patyczek od lizaka",
-   "pałeczki do jedzenia",
-   "wykałaczka",
    "wałek do ciasta",
    "szpatułka drewniana",
    "łubianka",
-   "koszyk wiklinowy",
-   "korek po winie",
    "mieszadełko drewniane",
    "wieszak drewniany"
   ],
@@ -854,6 +947,14 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "paleczki-do-jedzenia",
+   "deska-do-krojenia-drewniana",
+   "koszyk-z-drewna-pomalowanego"
   ]
  },
  {
@@ -863,19 +964,10 @@
   "answer": "Resztki pizzy, pierogów z mięsem, bigosu, sałatek z majonezem i innych potraw z mięsem, jajkiem, nabiałem lub tłuszczem wyrzucasz do zmieszanych.",
   "details": "Warszawa przyjmuje w bio tylko resztki bez produktów zwierzęcych i tłuszczu. Kraków wyklucza z bio mięso, kości i ości. Inne gminy mogą mieć łagodniejsze zasady.",
   "aliases": [
-   "pizza",
-   "pierogi z mięsem",
-   "bigos",
    "naleśnik",
-   "jajecznica",
-   "majonez",
    "sałatka z majonezem",
    "zupa z mięsem",
-   "frytki",
-   "placki ziemniaczane",
-   "gołąbki",
    "resztki z grilla",
-   "kebab",
    "hamburger",
    "owsianka na mleku",
    "ciasto z kremem",
@@ -891,6 +983,14 @@
   "src": [
    "warszawa",
    "krakow"
+  ],
+  "related": [
+   "paragon",
+   "szklo-zaroodporne",
+   "karton-po-pizzy",
+   "zelki-owocowe",
+   "frytki",
+   "zupa-z-miesem"
   ]
  }
 ]
