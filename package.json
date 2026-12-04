@@ -9,6 +9,8 @@
     "build:preview": "PREVIEW=1 astro build && PREVIEW=1 node scripts-headers.mjs",
     "preview": "astro preview",
     "update-ceny": "node scripts/update-ceny.mjs",
+    "raport-brakow": "node scripts/raport-brakow.mjs",
+    "logi:migracja:podglad": "wrangler d1 migrations apply ktorykosz-logi-podglad --remote",
     "test:przekierowania": "node --test test/przekierowania.test.mjs"
   },
   "dependencies": {

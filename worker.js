@@ -1,5 +1,10 @@
+import { handleBrak, isLogPath } from './logi-brakow.js';
+
+// Worker podglądu (ktorykosz-podglad): noindex na wszystkim + logi wyszukiwań bez wyników do D1 podglądu.
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    if (isLogPath(url.pathname)) return handleBrak(request, env);
     const res = await env.ASSETS.fetch(request);
     const headers = new Headers(res.headers);
     headers.set('X-Robots-Tag', 'noindex, nofollow');
