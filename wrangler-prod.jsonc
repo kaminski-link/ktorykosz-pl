@@ -1,0 +1,29 @@
+{
+  "name": "ktorykosz-prod",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "account_id": "c26a5eeee8913a3f4d1888d6a4a9a414",
+  "main": "worker-prod.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  // Przygotowana (niepodpięta) baza produkcyjna logów wyszukiwań: ktorykosz-logi-prod,
+  // id c685ad4e-f310-49c7-8435-53b0fc66a16d. Podpiąć jako binding LOGI dopiero przy wdrożeniu
+  // na produkcję po zgodzie Konrada, np. przez środowisko:
+  "env": {
+    "logi": {
+      "d1_databases": [
+        {
+          "binding": "LOGI",
+          "database_name": "ktorykosz-logi-prod",
+          "database_id": "c685ad4e-f310-49c7-8435-53b0fc66a16d",
+          "migrations_dir": "migrations"
+        }
+      ]
+    }
+  }
+}

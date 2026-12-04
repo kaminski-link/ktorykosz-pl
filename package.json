@@ -8,7 +8,9 @@
     "build": "astro build && node scripts-headers.mjs",
     "build:preview": "PREVIEW=1 astro build && PREVIEW=1 node scripts-headers.mjs",
     "preview": "astro preview",
-    "update-ceny": "node scripts/update-ceny.mjs"
+    "update-ceny": "node scripts/update-ceny.mjs",
+    "raport-brakow": "node scripts/raport-brakow.mjs",
+    "logi:migracja:podglad": "wrangler d1 migrations apply ktorykosz-logi-podglad --remote"
   },
   "dependencies": {
     "astro": "^7.4.14"

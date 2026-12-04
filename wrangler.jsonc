@@ -1,11 +1,21 @@
 {
   "name": "ktorykosz-podglad",
   "compatibility_date": "2026-12-01",
+  "account_id": "c26a5eeee8913a3f4d1888d6a4a9a414",
   "main": "worker.js",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": true
-  }
+  },
+  // Logi wyszukiwań bez wyników: baza D1 tylko dla podglądu.
+  "d1_databases": [
+    {
+      "binding": "LOGI",
+      "database_name": "ktorykosz-logi-podglad",
+      "database_id": "770ffe6c-9567-4d47-b36e-f27a50241bde",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
