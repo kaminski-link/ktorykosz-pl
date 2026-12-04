@@ -5,8 +5,8 @@ import sprite from '../assets/sprite.svg?raw';
 import logo from '../assets/logo.svg?raw';
 import { SITE, NAME, PUBLISHER, AUTHOR, PREVIEW } from '../data/site';
 import { cities } from '../data/cities';
-interface Props { title: string; description: string; path: string; ld?: object[]; active?: string; }
-const { title, description, path, ld = [], active } = Astro.props;
+interface Props { title: string; description: string; path: string; ld?: object[]; active?: string; noindex?: boolean; }
+const { title, description, path, ld = [], active, noindex = false } = Astro.props;
 const canonical = SITE + path;
 const org = { '@type': 'Organization', '@id': SITE + '/#wydawca', name: PUBLISHER.name, url: PUBLISHER.url };
 const person = { '@type': 'Person', '@id': SITE + '/#autor', name: AUTHOR.name, url: AUTHOR.url, worksFor: { '@id': SITE + '/#wydawca' }, homeLocation: { '@type': 'Place', name: 'Tomaszów Mazowiecki' } };
@@ -25,7 +25,7 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  {PREVIEW && <meta name="robots" content="noindex, nofollow" />}
+  {PREVIEW ? <meta name="robots" content="noindex, nofollow" /> : noindex && <meta name="robots" content="noindex, follow" />}
   <meta name="theme-color" content="#14181F" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />

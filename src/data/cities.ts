@@ -24,3 +24,20 @@ export const cities: City[] = [
   { slug: 'tomaszow-mazowiecki', name: 'Tomaszów Mazowiecki', loc: 'Tomaszowie Mazowieckim', voivodeship: 'łódzkie', role: 'miasto, z którego pochodzi autor serwisu', links: [{ label: 'Urząd Miasta Tomaszowa Mazowieckiego', url: 'https://tomaszow-maz.pl/' }], harmonogram: 'https://tomaszow-maz.pl/urzad-miasta/wydzialy/wydzial-organizacyjno-prawny/wos-harmonogram-odbioru-odpadow-miasto', harmonogramLabel: 'Harmonogram odbioru (Urząd Miasta)' },
 ];
 export const cityBySlug = (s: string) => cities.find((c) => c.slug === s);
+
+/**
+ * Przyimek miejsca: „we” przed nazwami zaczynającymi się od w/f + spółgłoska (we Wrocławiu, we Włocławku, we Lwowie, we Francji),
+ * w pozostałych przypadkach „w” (w Warszawie, w Szczecinie).
+ */
+export function prepW(loc: string): 'w' | 'we' {
+  return /^(?:[wfł](?![aąeęioóuy]))/i.test(loc) || /^lw/i.test(loc) ? 'we' : 'w';
+}
+/** „w Warszawie”, „we Wrocławiu” */
+export const wMiescie = (c: Pick<City, 'loc'>): string => `${prepW(c.loc)} ${c.loc}`;
+
+/**
+ * Szablonowe strony miast (prawie identyczne, bez sprawdzonych danych lokalnych) dostają noindex
+ * i są poza sitemapą do czasu uzupełnienia prawdziwych treści. false = miasto ma już prawdziwą treść.
+ * Wtedy trzeba też zdjąć noindex z nagłówka w worker-prod.js (isCityPath w przekierowania.js).
+ */
+export const MIASTA_SZABLONOWE_NOINDEX = true;
