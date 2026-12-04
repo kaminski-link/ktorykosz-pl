@@ -9,6 +9,7 @@ import { items, SOURCES } from '../../data/items';
 import { bins } from '../../data/bins';
 import { KIND, BIN_KINDS, kindOf, labelOf, binKind } from '../../lib/kind';
 import { UPDATED, UPDATED_PL, SITE } from '../../data/site';
+import { opisMeta } from '../../lib/opis';
 export function getStaticPaths() { return items.map((i) => ({ params: { slug: i.slug }, props: { i } })); }
 const { i } = Astro.props;
 const k = kindOf(i);
@@ -22,7 +23,7 @@ const ld = [
 const hasBinLists = isBin;
 const srcs = (i.src ?? []).map((s) => SOURCES[s]).filter(Boolean);
 ---
-<Base title={`${h1} | Który kosz`} description={i.answer.replace(/\s+\S*$/, '').slice(0, 155)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld} active="Przedmioty">
+<Base title={`${h1} | Który kosz`} description={opisMeta(i.answer)} path={`/gdzie-wyrzucic/${i.slug}/`} ld={ld} active="Przedmioty">
   <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/gdzie-wyrzucic/">Gdzie wyrzucić</a></li><li aria-current="page">{i.name}</li></ol></div>
   <section class="section section--tight" style="padding-top:var(--sp-6)"><div class="container">
     <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6);max-width:20ch">{h1}</h1>

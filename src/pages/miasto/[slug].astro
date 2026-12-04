@@ -4,7 +4,7 @@ import Search from '../../components/Search.astro';
 import Ico from '../../components/Ico.astro';
 import BinBadge from '../../components/BinBadge.astro';
 import CityGrid from '../../components/CityGrid.astro';
-import { cities } from '../../data/cities';
+import { cities, wMiescie, MIASTA_SZABLONOWE_NOINDEX } from '../../data/cities';
 import { itemBySlug } from '../../data/items';
 import { KIND } from '../../lib/kind';
 import { UPDATED, UPDATED_PL, SITE, PREVIEW } from '../../data/site';
@@ -22,18 +22,18 @@ const checks = [
 const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'baterie', 'ubrania'].map((s) => itemBySlug(s)!);
 const main = c.links[0];
 const ld = [
-  { '@type': 'WebPage', '@id': `${SITE}/miasto/${c.slug}/#strona`, url: `${SITE}/miasto/${c.slug}/`, name: `Segregacja odpadów w ${c.loc}`, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
+  { '@type': 'WebPage', '@id': `${SITE}/miasto/${c.slug}/#strona`, url: `${SITE}/miasto/${c.slug}/`, name: `Segregacja odpadów ${wMiescie(c)}`, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Miasta', item: SITE + '/miasta/' }, { '@type': 'ListItem', position: 3, name: c.name }] },
 ];
 ---
-<Base title={`Segregacja odpadów w ${c.loc}: gdzie sprawdzić zasady | Który kosz`} description={`Jak segregować odpady w ${c.loc}: pięć pojemników, na co uważać w gminie i oficjalne źródła (urząd, harmonogramy, PSZOK).`} path={`/miasto/${c.slug}/`} ld={ld} active="Miasta">
+<Base noindex={MIASTA_SZABLONOWE_NOINDEX} title={`Segregacja odpadów ${wMiescie(c)}: gdzie sprawdzić zasady | Który kosz`} description={`Jak segregować odpady ${wMiescie(c)}: pięć pojemników, na co uważać w gminie i oficjalne źródła (urząd, harmonogramy, PSZOK).`} path={`/miasto/${c.slug}/`} ld={ld} active="Miasta">
   <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/miasta/">Miasta</a></li><li aria-current="page">{c.name}</li></ol></div>
   <section class="city-hero"><div class="container">
     <p class="eyebrow">Segregacja w mieście</p>
-    <h1>Segregacja odpadów w {c.loc}</h1>
+    <h1>Segregacja odpadów {wMiescie(c)}</h1>
     <p class="lead">{c.name} ({tomaszow ? 'miasto, z którego pochodzi autor serwisu' : c.role}, woj. {c.voivodeship}) stosuje te same pięć podstawowych pojemników co cała Polska. Lokalne szczegóły ustala gmina.</p>
     <div class="city-hero__facts"><span class="pending">Dane lokalne w przygotowaniu</span><span class="bin-badge bin-badge--soft" data-bin="zmieszane">Zasady ogólne: gotowe</span></div>
-    <div style="margin-top:var(--sp-8)"><Search sm hint={false} labelText={`Wyszukaj przedmiot w ${c.loc}`} /></div>
+    <div style="margin-top:var(--sp-8)"><Search sm hint={false} labelText={`Wyszukaj przedmiot ${wMiescie(c)}`} /></div>
   </div></section>
   <section class="section section--tight"><div class="container"><div class="quick">
     <a class="quick__item" href="#pszok"><Ico n="pin" /><div><h3>PSZOK</h3><p>Adres, godziny i limity</p></div></a>
@@ -47,7 +47,7 @@ const ld = [
     <div class="panel"><h2 style="font-size:var(--fs-lg)">Najczęściej pytane przedmioty</h2><div class="linklist">{top.map((i) => <a href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}<Ico n="arrow" /></a>)}</div></div>
   </div></div></section>
   <section class="section section--alt" id="roznice"><div class="container container--narrow">
-    <div class="section__head"><h2>Co sprawdzić w {c.loc}</h2><p>Tu gminy różnią się najczęściej. Każdy punkt dostanie datę weryfikacji.</p></div>
+    <div class="section__head"><h2>Co sprawdzić {wMiescie(c)}</h2><p>Tu gminy różnią się najczęściej. Każdy punkt dostanie datę weryfikacji.</p></div>
     <div class="accordion">{checks.map(([q, a], n) => <details open={n === 0}><summary>{q}<span class="accordion__tag">Do sprawdzenia</span></summary><div class="accordion__body"><p>{a}</p><p><a href={main.url} rel="noopener">{main.label} <Ico n="external" /></a></p></div></details>)}</div>
   </div></section>
   <section class="section" id="pszok"><div class="container"><div class="split">

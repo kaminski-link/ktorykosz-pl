@@ -14,7 +14,7 @@ const list = items.filter((i) => i.bin === b.id);
 <Base title={`${b.name}: co wrzucać (${b.short}) | Który kosz`} description={`Co wrzucać do pojemnika „${b.name}” (${b.short}) i czego nie. Przykłady i typowe pomyłki.`} path={`/pojemnik/${b.id}/`} active="Jak segregować">
   <div class="container"><ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/jak-segregowac/">Jak segregować</a></li><li aria-current="page">{b.name}</li></ol></div>
   <section class="section section--tight" data-bin={k}><div class="container">
-    <div class="bin-hero" data-bin={k} role="group" aria-label={KIND[k].label}><svg class="bin-hero__art" aria-hidden="true"><use href={`#bin-${k}`} /></svg><div><p class="bin-hero__label">Pojemnik</p><p class="bin-hero__name">{KIND[k].label}</p><p class="bin-hero__sub">{b.name}</p></div></div>
+    <div class="bin-hero" data-bin={k} role="group" aria-label={KIND[k].label}><svg class="bin-hero__art" aria-hidden="true"><use href={`#bin-${k}`} /></svg><div><p class="bin-hero__label">Pojemnik</p><h1 class="bin-hero__name">{KIND[k].label}</h1><p class="bin-hero__sub">{b.name}</p></div></div>
     <p class="lead" style="margin-top:var(--sp-6)">{b.note}</p>
     <div class="split" style="margin-top:var(--sp-6)"><div class="panel"><h2><Ico n="check" />Wrzucaj</h2><ul class="checklist checklist--yes">{b.yes.map((y) => <li><Ico n="check" /><span>{y}</span></li>)}</ul></div><div class="panel panel--no"><h2><Ico n="x" />Nie wrzucaj</h2><ul class="checklist checklist--no">{b.no.map((y) => <li><Ico n="x" /><span>{y}</span></li>)}</ul></div></div>
   </div></section>
