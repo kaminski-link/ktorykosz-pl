@@ -1,0 +1,76 @@
+[
+ {
+  "slug": "akumulator-motocyklowy",
+  "name": "Akumulator motocyklowy",
+  "bin": "pszok",
+  "answer": "Akumulator motocyklowy oddajesz do PSZOK lub do sklepu przy zakupie nowego.",
+  "details": "Zużyte akumulatory to odpady niebezpieczne, których ministerstwo nie pozwala wrzucać do pojemników domowych. Warszawa przyjmuje akumulatory w PSZOK.",
+  "aliases": [],
+  "kind": "baterie",
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Nie rozbieraj akumulatora."
+  ],
+  "mistakes": [
+   "Wyrzucanie akumulatora do zmieszanych."
+  ],
+  "related": [
+   "akumulator-samochodowy"
+  ]
+ },
+ {
+  "slug": "baterie-paluszki",
+  "name": "Baterie paluszki",
+  "bin": "pszok",
+  "answer": "Baterie paluszki oddajesz do pojemnika na zużyte baterie w sklepie, szkole, urzędzie lub do PSZOK.",
+  "details": "Sklepy, które sprzedają baterie, mają obowiązek przyjąć zużyte. Nie wrzucaj ich do pojemników na odpady z domu.",
+  "aliases": [
+   "baterie AA",
+   "baterie AAA"
+  ],
+  "kind": "baterie",
+  "related": [
+   "baterie"
+  ]
+ },
+ {
+  "slug": "bateria-guzikowa",
+  "name": "Bateria guzikowa",
+  "bin": "pszok",
+  "answer": "Baterię guzikową oddajesz do pojemnika na zużyte baterie w sklepie lub do PSZOK.",
+  "details": "Małe baterie też zawierają metale ciężkie i nie mogą trafić do pojemników domowych. Baterie guzikowe są groźne dla dzieci, jeśli je połkną.",
+  "aliases": [
+   "bateria do zegarka"
+  ],
+  "kind": "baterie",
+  "prep": [
+   "Zaklej bieguny taśmą, jeśli przechowujesz baterię przed oddaniem."
+  ],
+  "mistakes": [
+   "Wyrzucanie małych baterii do zmieszanych."
+  ],
+  "related": [
+   "powerbank",
+   "bateria-do-laptopa"
+  ]
+ },
+ {
+  "slug": "bateria-do-laptopa",
+  "name": "Bateria do laptopa",
+  "bin": "pszok",
+  "answer": "Baterię do laptopa oddajesz do pojemnika na zużyte baterie w sklepie lub do PSZOK.",
+  "details": "Akumulatory litowe mogą się zapalić w śmieciarce. Punkty sprzedaży baterii przyjmują zużyte.",
+  "aliases": [],
+  "kind": "baterie",
+  "mistakes": [
+   "Wyrzucanie baterii z laptopa do zmieszanych."
+  ],
+  "related": [
+   "powerbank",
+   "bateria-guzikowa"
+  ]
+ }
+]

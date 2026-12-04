@@ -1,0 +1,1384 @@
+[
+ {
+  "slug": "lampa-ogrodowa",
+  "name": "Lampa ogrodowa",
+  "bin": "pszok",
+  "answer": "Lampę ogrodową, także solarną, oddajesz jako elektrośmieci do PSZOK lub do punktu zbiórki sprzętu.",
+  "details": "Lampa ma przewody, diody lub akumulator, więc nie trafia do żadnego pojemnika przy domu. Sklepy ze sprzętem przyjmują mały sprzęt przy zakupie nowego.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij baterie lub akumulator i oddaj je osobno do pojemnika na baterie."
+  ],
+  "mistakes": [
+   "Wyrzucanie lampy do zmieszanych."
+  ],
+  "related": [
+   "elektrosmieci",
+   "czujnik-cgm",
+   "lampa-stojaca",
+   "poduszka-elektryczna"
+  ]
+ },
+ {
+  "slug": "czujnik-cgm",
+  "name": "Czujnik ciągłego monitorowania glukozy",
+  "bin": "pszok",
+  "answer": "Czujnik ciągłego monitorowania glukozy oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Czujnik ma elektronikę i baterię, więc nie trafia do domowych pojemników. Igłę z aplikatora zabezpiecz w twardym pojemniku i oddaj razem z czujnikiem do PSZOK.",
+  "aliases": [
+   "sensor CGM"
+  ],
+  "kind": "elektro",
+  "mistakes": [
+   "Wyrzucanie czujnika do zmieszanych."
+  ],
+  "related": [
+   "elektrosmieci",
+   "lampa-stojaca",
+   "poduszka-elektryczna",
+   "lampki-solarne"
+  ]
+ },
+ {
+  "slug": "matryca-laptopa",
+  "name": "Matryca do laptopa",
+  "bin": "pszok",
+  "answer": "Matrycę do laptopa oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Ekrany i monitory to zużyty sprzęt elektryczny, który ministerstwo wyklucza z pojemników domowych. Warszawa przyjmuje matrycę w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Zabezpiecz pękniętą szybę kartonem."
+  ],
+  "mistakes": [
+   "Wyrzucanie ekranu do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "laptop-zepsuty",
+   "obudowa-komputera",
+   "dyskietka"
+  ]
+ },
+ {
+  "slug": "gniazdko-elektryczne",
+  "name": "Gniazdko elektryczne",
+  "bin": "pszok",
+  "answer": "Gniazdko elektryczne, także z instalacji, oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Gniazdka i osprzęt elektryczny to zużyty sprzęt elektryczny. Warszawa traktuje gniazdko jak elektrośmieci.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie gniazdek do zmieszanych."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "przewod-elektryczny",
+   "przedluzacz",
+   "ladowarka"
+  ]
+ },
+ {
+  "slug": "laptop-zepsuty",
+  "name": "Zepsuty laptop",
+  "bin": "pszok",
+  "answer": "Zepsuty laptop oddajesz do PSZOK lub do sklepu ze sprzętem elektronicznym.",
+  "details": "Laptopy to zużyty sprzęt elektryczny i elektroniczny. Warszawa przyjmuje je w PSZOK. Przed oddaniem usuń dane z dysku.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij baterię, jeśli jest wyjmowana."
+  ],
+  "mistakes": [
+   "Wyrzucanie laptopa do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "obudowa-komputera",
+   "dyskietka",
+   "klawiatura"
+  ]
+ },
+ {
+  "slug": "obudowa-komputera",
+  "name": "Obudowa komputera stacjonarnego",
+  "bin": "pszok",
+  "answer": "Obudowę komputera stacjonarnego w Warszawie wyrzucasz do żółtego pojemnika, a z podzespołami oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Warszawa przyjmuje pustą obudowę w żółtym. Płyta główna, zasilacz i dyski to elektrośmieci.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie całego komputera do żółtego."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "dyskietka",
+   "klawiatura",
+   "drukarka"
+  ],
+  "local": true
+ },
+ {
+  "slug": "e-papieros",
+  "name": "E-papieros",
+  "bin": "pszok",
+  "answer": "E-papieros, także jednorazowy, oddajesz do PSZOK jako elektrośmieci.",
+  "details": "E-papieros ma baterię i elektronikę, a płyn może zawierać nikotynę. Warszawa przyjmuje e-papierosy w PSZOK. Sklepy z e-papierosami często mają pojemniki na zużyty sprzęt.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie e-papierosa do zmieszanych."
+  ],
+  "related": [
+   "papieros-elektroniczny"
+  ]
+ },
+ {
+  "slug": "toster",
+  "name": "Toster",
+  "bin": "pszok",
+  "answer": "Toster oddajesz do PSZOK lub do sklepu ze sprzętem AGD.",
+  "details": "Toster to drobny sprzęt elektryczny, czyli elektrośmieci. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wytrzep okruchy."
+  ],
+  "mistakes": [
+   "Wyrzucanie tostera do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "lokowka",
+   "suszarka-do-wlosow",
+   "prostownica"
+  ]
+ },
+ {
+  "slug": "lampa-stojaca",
+  "name": "Lampa stojąca",
+  "bin": "pszok",
+  "answer": "Lampę stojącą oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Lampa ma przewód, oprawkę i często żarówkę. Warszawa przyjmuje lampę stojącą w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wykręć żarówkę i oddaj ją osobno, jeśli jest energooszczędna lub LED."
+  ],
+  "mistakes": [
+   "Wyrzucanie lampy do zmieszanych."
+  ],
+  "related": [
+   "elektrosmieci",
+   "poduszka-elektryczna",
+   "lampki-solarne",
+   "elektrosmieci-zuzyte"
+  ]
+ },
+ {
+  "slug": "przewod-elektryczny",
+  "name": "Przewód elektryczny",
+  "bin": "pszok",
+  "answer": "Przewód elektryczny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Kable i przewody to zużyty sprzęt elektryczny. Warszawa przyjmuje przewody w PSZOK. Sama izolacja zdjęta z przewodu idzie do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń przewód."
+  ],
+  "mistakes": [
+   "Wyrzucanie kabli do zmieszanych."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "przedluzacz",
+   "ladowarka",
+   "kabel"
+  ]
+ },
+ {
+  "slug": "przedluzacz",
+  "name": "Przedłużacz",
+  "bin": "pszok",
+  "answer": "Przedłużacz oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Przedłużacze i listwy zasilające to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń kabel."
+  ],
+  "mistakes": [
+   "Wyrzucanie przedłużacza do zmieszanych."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "ladowarka",
+   "kabel",
+   "listwa-zasilajaca"
+  ]
+ },
+ {
+  "slug": "szczoteczka-elektryczna",
+  "name": "Elektryczna szczoteczka do zębów",
+  "bin": "pszok",
+  "answer": "Elektryczną lub soniczną szczoteczkę do zębów oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Szczoteczka elektryczna ma baterię lub akumulator. Warszawa przyjmuje ją w PSZOK. Zwykła szczoteczka plastikowa idzie do zmieszanych.",
+  "aliases": [
+   "szczoteczka soniczna"
+  ],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie szczoteczki elektrycznej do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "suszarka-do-wlosow",
+   "prostownica",
+   "odswiezacz-elektryczny"
+  ]
+ },
+ {
+  "slug": "depilator",
+  "name": "Depilator elektryczny",
+  "bin": "pszok",
+  "answer": "Depilator elektryczny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "To drobny sprzęt elektryczny z silnikiem i często akumulatorem. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie depilatora do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "prostownica",
+   "odswiezacz-elektryczny",
+   "zegar-na-baterie"
+  ]
+ },
+ {
+  "slug": "lokowka",
+  "name": "Lokówka",
+  "bin": "pszok",
+  "answer": "Lokówkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Lokówka ma grzałkę i przewód, więc to sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Poczekaj, aż lokówka ostygnie."
+  ],
+  "mistakes": [
+   "Wyrzucanie lokówki do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "odswiezacz-elektryczny",
+   "zegar-na-baterie",
+   "mop-parowy"
+  ]
+ },
+ {
+  "slug": "suszarka-do-wlosow",
+  "name": "Suszarka do włosów",
+  "bin": "pszok",
+  "answer": "Suszarkę do włosów oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Suszarka to drobny sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK, a sklepy ze sprzętem przyjmują mały sprzęt przy zakupie nowego.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń kabel."
+  ],
+  "mistakes": [
+   "Wyrzucanie suszarki do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "zegar-na-baterie",
+   "mop-parowy",
+   "mlynek-elektryczny"
+  ]
+ },
+ {
+  "slug": "prostownica",
+  "name": "Prostownica",
+  "bin": "pszok",
+  "answer": "Prostownicę do włosów oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Prostownica ma grzałkę i przewód. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Poczekaj, aż ostygnie."
+  ],
+  "mistakes": [
+   "Wyrzucanie prostownicy do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "mop-parowy",
+   "mlynek-elektryczny",
+   "czajnik-elektryczny"
+  ]
+ },
+ {
+  "slug": "dyskietka",
+  "name": "Dyskietka",
+  "bin": "pszok",
+  "answer": "Dyskietkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Dyskietka to nośnik danych z tworzywa i warstwą magnetyczną. Warszawa przyjmuje dyskietki w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie dyskietek do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "klawiatura",
+   "drukarka",
+   "dysk-twardy"
+  ]
+ },
+ {
+  "slug": "bojler",
+  "name": "Bojler",
+  "bin": "pszok",
+  "answer": "Bojler i podgrzewacz wody oddajesz do PSZOK jako elektrośmieci lub na zbiórkę gabarytów.",
+  "details": "Bojler to duże urządzenie. Warszawa przyjmuje go w PSZOK. Przy wymianie często zabiera go instalator.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Opróżnij z wody."
+  ],
+  "mistakes": [
+   "Zostawianie bojlera przy pojemnikach."
+  ],
+  "related": [
+   "duze-agd",
+   "pralka",
+   "lodowka",
+   "zmywarka"
+  ]
+ },
+ {
+  "slug": "antena-telewizyjna",
+  "name": "Antena telewizyjna",
+  "bin": "pszok",
+  "answer": "Starą antenę telewizyjną oddajesz do PSZOK.",
+  "details": "Antena to sprzęt z metalu i często elektroniki. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Zostawianie anteny przy pojemnikach."
+  ],
+  "related": [
+   "telewizor",
+   "antena-satelitarna",
+   "telewizor-stary",
+   "dekoder"
+  ]
+ },
+ {
+  "slug": "kosiarka-elektryczna",
+  "name": "Kosiarka elektryczna",
+  "bin": "pszok",
+  "answer": "Kosiarkę elektryczną oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Kosiarka elektryczna to sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK. Kosiarka spalinowa wymaga opróżnienia z paliwa i oleju.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "local": true,
+  "mistakes": [
+   "Zostawianie kosiarki przy pojemnikach."
+  ],
+  "related": [
+   "elektronarzedzia",
+   "wiertarka",
+   "wkretarka"
+  ]
+ },
+ {
+  "slug": "odswiezacz-elektryczny",
+  "name": "Elektryczny odświeżacz powietrza",
+  "bin": "pszok",
+  "answer": "Elektryczny odświeżacz powietrza oddajesz do PSZOK jako elektrośmieci.",
+  "details": "To urządzenie z wtyczką lub baterią. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij wkład zapachowy."
+  ],
+  "mistakes": [
+   "Wyrzucanie odświeżacza do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "mlynek-elektryczny",
+   "czajnik-elektryczny",
+   "latarka"
+  ]
+ },
+ {
+  "slug": "poduszka-elektryczna",
+  "name": "Poduszka elektryczna",
+  "bin": "pszok",
+  "answer": "Poduszkę elektryczną oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Poduszka elektryczna ma przewód i grzałkę. Warszawa przyjmuje ją w PSZOK. Zwykła poduszka to tekstylia.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie poduszki elektrycznej do tekstyliów."
+  ],
+  "related": [
+   "elektrosmieci",
+   "lampki-solarne",
+   "elektrosmieci-zuzyte",
+   "zabawki-elektroniczne"
+  ]
+ },
+ {
+  "slug": "antena-satelitarna",
+  "name": "Antena satelitarna",
+  "bin": "pszok",
+  "answer": "Antenę satelitarną oddajesz do PSZOK.",
+  "details": "Antena to sprzęt z metalu i elektroniki. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odłącz konwerter i kabel."
+  ],
+  "mistakes": [
+   "Zostawianie anteny przy pojemnikach."
+  ],
+  "related": [
+   "telewizor",
+   "telewizor-stary",
+   "dekoder",
+   "aparat-fotograficzny"
+  ]
+ },
+ {
+  "slug": "zegar-na-baterie",
+  "name": "Zegar ścienny na baterie",
+  "bin": "pszok",
+  "answer": "Zegar ścienny na baterie oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Zegar z mechanizmem na baterie to sprzęt elektryczny. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij baterię i oddaj osobno."
+  ],
+  "mistakes": [
+   "Wyrzucanie zegara z baterią do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "czajnik-elektryczny",
+   "latarka",
+   "lampki-choinkowe"
+  ]
+ },
+ {
+  "slug": "mop-parowy",
+  "name": "Mop parowy",
+  "bin": "pszok",
+  "answer": "Mop parowy oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Mop parowy ma grzałkę i przewód. Warszawa przyjmuje go w PSZOK. Zwykły mop bez elektroniki idzie do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie mopa parowego do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "latarka",
+   "lampki-choinkowe",
+   "radio"
+  ]
+ },
+ {
+  "slug": "lampki-solarne",
+  "name": "Lampki solarne",
+  "bin": "pszok",
+  "answer": "Lampki solarne oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Lampki solarne mają panel, diodę i akumulatorek. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij akumulatorek."
+  ],
+  "mistakes": [
+   "Wyrzucanie lampek solarnych do zmieszanych."
+  ],
+  "related": [
+   "elektrosmieci",
+   "elektrosmieci-zuzyte",
+   "zabawki-elektroniczne",
+   "lampa-ogrodowa"
+  ]
+ },
+ {
+  "slug": "mlynek-elektryczny",
+  "name": "Młynek elektryczny",
+  "bin": "pszok",
+  "answer": "Młynek elektryczny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "To drobny sprzęt elektryczny. Warszawa przyjmuje go w PSZOK. Ręczny młynek po przyprawach idzie do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie młynka elektrycznego do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "lampki-choinkowe",
+   "radio",
+   "zelazko"
+  ]
+ },
+ {
+  "slug": "czajnik-elektryczny",
+  "name": "Czajnik elektryczny",
+  "bin": "pszok",
+  "answer": "Czajnik elektryczny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Czajnik elektryczny ma grzałkę i przewód. Metalowy czajnik na kuchenkę w Warszawie idzie do żółtego.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie czajnika elektrycznego do żółtego."
+  ],
+  "related": [
+   "drobne-agd",
+   "radio",
+   "zelazko",
+   "odkurzacz"
+  ]
+ },
+ {
+  "slug": "latarka",
+  "name": "Latarka",
+  "bin": "pszok",
+  "answer": "Latarkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Latarka ma baterie i żarówkę lub diodę. Warszawa przyjmuje latarki w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "mistakes": [
+   "Wyrzucanie latarki z bateriami do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "zelazko",
+   "odkurzacz",
+   "mikrofalowka"
+  ]
+ },
+ {
+  "slug": "klawiatura",
+  "name": "Klawiatura",
+  "bin": "pszok",
+  "answer": "Klawiaturę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Klawiatura to sprzęt komputerowy. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie klawiatury do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "drukarka",
+   "dysk-twardy",
+   "myszka-komputerowa"
+  ]
+ },
+ {
+  "slug": "lampki-choinkowe",
+  "name": "Lampki choinkowe",
+  "bin": "pszok",
+  "answer": "Lampki choinkowe oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Lampki mają przewód i diody. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń przewód."
+  ],
+  "mistakes": [
+   "Wyrzucanie lampek do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "odkurzacz",
+   "mikrofalowka",
+   "mikser"
+  ]
+ },
+ {
+  "slug": "elektrosmieci-zuzyte",
+  "name": "Zużyty sprzęt elektryczny i elektroniczny",
+  "bin": "pszok",
+  "answer": "Zużyty sprzęt elektryczny i elektroniczny oddajesz do PSZOK lub do sklepu przy zakupie nowego sprzętu.",
+  "details": "Ministerstwo zalicza zużyty sprzęt RTV i AGD do odpadów niebezpiecznych, których nie wolno wrzucać do pojemników domowych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "mistakes": [
+   "Wyrzucanie elektrośmieci do zmieszanych."
+  ],
+  "related": [
+   "elektrosmieci",
+   "zabawki-elektroniczne",
+   "lampa-ogrodowa",
+   "czujnik-cgm"
+  ]
+ },
+ {
+  "slug": "drukarka",
+  "name": "Drukarka",
+  "bin": "pszok",
+  "answer": "Drukarkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Drukarka to sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK. Kartridże wyjmij i oddaj osobno.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij tusze."
+  ],
+  "mistakes": [
+   "Wyrzucanie drukarki do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "dysk-twardy",
+   "myszka-komputerowa",
+   "monitor"
+  ]
+ },
+ {
+  "slug": "ladowarka",
+  "name": "Ładowarka",
+  "bin": "pszok",
+  "answer": "Ładowarkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Ładowarki to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie ładowarki do zmieszanych."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "listwa-zasilajaca",
+   "kabel-usb",
+   "izolacja-przewodu"
+  ]
+ },
+ {
+  "slug": "kabel",
+  "name": "Kabel",
+  "bin": "pszok",
+  "answer": "Kabel oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Kable to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiń kabel."
+  ],
+  "mistakes": [
+   "Wyrzucanie kabli do zmieszanych."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "kabel-usb",
+   "izolacja-przewodu",
+   "gniazdko-elektryczne"
+  ]
+ },
+ {
+  "slug": "radio",
+  "name": "Radio",
+  "bin": "pszok",
+  "answer": "Radio oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Radio to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "mistakes": [
+   "Wyrzucanie radia do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "mikrofalowka",
+   "mikser",
+   "ekspres-do-kawy"
+  ]
+ },
+ {
+  "slug": "dysk-twardy",
+  "name": "Dysk twardy",
+  "bin": "pszok",
+  "answer": "Dysk twardy oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Dyski to sprzęt komputerowy. Przed oddaniem usuń dane.",
+  "aliases": [],
+  "kind": "elektro",
+  "mistakes": [
+   "Wyrzucanie dysku do zmieszanych."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "myszka-komputerowa",
+   "monitor",
+   "router"
+  ]
+ },
+ {
+  "slug": "zelazko",
+  "name": "Żelazko",
+  "bin": "pszok",
+  "answer": "Żelazko oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Żelazko to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Opróżnij zbiornik z wody."
+  ],
+  "mistakes": [
+   "Wyrzucanie żelazka do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "mikser",
+   "ekspres-do-kawy",
+   "golarka-elektryczna"
+  ]
+ },
+ {
+  "slug": "odkurzacz",
+  "name": "Odkurzacz",
+  "bin": "pszok",
+  "answer": "Odkurzacz oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Odkurzacz to sprzęt elektryczny. Warszawa przyjmuje go w PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij worek."
+  ],
+  "mistakes": [
+   "Wyrzucanie odkurzacza do zmieszanych."
+  ],
+  "related": [
+   "drobne-agd",
+   "ekspres-do-kawy",
+   "golarka-elektryczna",
+   "frytkownica"
+  ]
+ },
+ {
+  "slug": "mikrofalowka",
+  "name": "Mikrofalówka",
+  "bin": "pszok",
+  "answer": "Mikrofalówkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Mikrofalówka to sprzęt elektryczny.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "drobne-agd",
+   "golarka-elektryczna",
+   "frytkownica",
+   "cisnieniomierz"
+  ]
+ },
+ {
+  "slug": "pralka",
+  "name": "Pralka",
+  "bin": "pszok",
+  "answer": "Pralkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
+  "details": "Pralka to duże AGD, czyli elektrośmieci.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "duze-agd",
+   "lodowka",
+   "zmywarka",
+   "zamrazarka"
+  ]
+ },
+ {
+  "slug": "lodowka",
+  "name": "Lodówka",
+  "bin": "pszok",
+  "answer": "Lodówkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
+  "details": "Lodówki zawierają czynnik chłodniczy, który musi trafić do przetworzenia.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Opróżnij lodówkę."
+  ],
+  "related": [
+   "duze-agd",
+   "zmywarka",
+   "zamrazarka",
+   "piekarnik"
+  ]
+ },
+ {
+  "slug": "telewizor-stary",
+  "name": "Telewizor",
+  "bin": "pszok",
+  "answer": "Stary telewizor oddajesz do PSZOK lub do sklepu przy zakupie nowego.",
+  "details": "Ministerstwo wymienia zużyty sprzęt RTV wśród odpadów, których nie wolno wyrzucać do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "telewizor",
+   "dekoder",
+   "aparat-fotograficzny",
+   "gramofon"
+  ]
+ },
+ {
+  "slug": "myszka-komputerowa",
+  "name": "Myszka komputerowa",
+  "bin": "pszok",
+  "answer": "Myszkę komputerową oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Myszka to sprzęt komputerowy. Bezprzewodowa ma baterie.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "monitor",
+   "router",
+   "konsola-do-gier"
+  ]
+ },
+ {
+  "slug": "sluchawki",
+  "name": "Słuchawki",
+  "bin": "pszok",
+  "answer": "Słuchawki oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Słuchawki, także bezprzewodowe z baterią, to sprzęt elektroniczny.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "telefon-komorkowy",
+   "tablet",
+   "smartwatch"
+  ]
+ },
+ {
+  "slug": "zabawki-elektroniczne",
+  "name": "Zabawki elektroniczne",
+  "bin": "pszok",
+  "answer": "Zabawki elektroniczne oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Zabawka z baterią, kablem lub dźwiękiem to sprzęt elektryczny.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "related": [
+   "elektrosmieci",
+   "lampa-ogrodowa",
+   "czujnik-cgm",
+   "lampa-stojaca"
+  ]
+ },
+ {
+  "slug": "tablet",
+  "name": "Tablet",
+  "bin": "pszok",
+  "answer": "Tablet oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Tablet ma akumulator. Usuń dane przed oddaniem.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "telefon-komorkowy",
+   "smartwatch",
+   "sluchawki"
+  ]
+ },
+ {
+  "slug": "smartwatch",
+  "name": "Smartwatch",
+  "bin": "pszok",
+  "answer": "Smartwatch oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Smartwatch ma akumulator i elektronikę.",
+  "aliases": [
+   "opaska sportowa"
+  ],
+  "kind": "elektro",
+  "related": [
+   "telefon-komorkowy",
+   "sluchawki",
+   "tablet"
+  ]
+ },
+ {
+  "slug": "monitor",
+  "name": "Monitor",
+  "bin": "pszok",
+  "answer": "Monitor oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Monitor nie trafia do szkła. Ministerstwo wyklucza monitory i lampy telewizyjne z zielonego pojemnika.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "router",
+   "konsola-do-gier",
+   "matryca-laptopa"
+  ]
+ },
+ {
+  "slug": "router",
+  "name": "Router",
+  "bin": "pszok",
+  "answer": "Router oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Router to sprzęt elektroniczny z zasilaczem.",
+  "aliases": [
+   "modem"
+  ],
+  "kind": "elektro",
+  "prep": [
+   "Odłącz zasilacz."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "konsola-do-gier",
+   "matryca-laptopa",
+   "laptop-zepsuty"
+  ]
+ },
+ {
+  "slug": "konsola-do-gier",
+  "name": "Konsola do gier",
+  "bin": "pszok",
+  "answer": "Konsolę do gier oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Konsola to sprzęt elektroniczny.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Odłącz zasilacz i kontrolery."
+  ],
+  "related": [
+   "komputer-i-laptop",
+   "matryca-laptopa",
+   "laptop-zepsuty",
+   "obudowa-komputera"
+  ]
+ },
+ {
+  "slug": "mikser",
+  "name": "Mikser",
+  "bin": "pszok",
+  "answer": "Mikser oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Mikser to drobne AGD z kablem.",
+  "aliases": [
+   "blender"
+  ],
+  "kind": "elektro",
+  "prep": [
+   "Zdejmij końcówki."
+  ],
+  "related": [
+   "drobne-agd",
+   "frytkownica",
+   "cisnieniomierz",
+   "wentylator"
+  ]
+ },
+ {
+  "slug": "ekspres-do-kawy",
+  "name": "Ekspres do kawy",
+  "bin": "pszok",
+  "answer": "Ekspres do kawy oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Ekspres to drobne AGD z kablem. Zużyty sprzęt elektryczny przyjmuje każdy PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Opróżnij pojemnik na wodę i fusy."
+  ],
+  "related": [
+   "drobne-agd",
+   "cisnieniomierz",
+   "wentylator",
+   "zegarek"
+  ]
+ },
+ {
+  "slug": "golarka-elektryczna",
+  "name": "Golarka elektryczna",
+  "bin": "pszok",
+  "answer": "Golarkę elektryczną oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Golarka ma silnik i często akumulator.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij akumulator, jeśli się da."
+  ],
+  "related": [
+   "drobne-agd",
+   "wentylator",
+   "zegarek",
+   "budzik"
+  ]
+ },
+ {
+  "slug": "frytkownica",
+  "name": "Frytkownica",
+  "bin": "pszok",
+  "answer": "Frytkownicę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Frytkownica to sprzęt elektryczny.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wylej zużyty olej do butelki i oddaj go osobno."
+  ],
+  "related": [
+   "drobne-agd",
+   "zegarek",
+   "budzik",
+   "toster"
+  ]
+ },
+ {
+  "slug": "cisnieniomierz",
+  "name": "Ciśnieniomierz",
+  "bin": "pszok",
+  "answer": "Ciśnieniomierz elektroniczny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Ciśnieniomierz z wyświetlaczem i bateriami to sprzęt elektryczny. Ciśnieniomierz mechaniczny bez elektroniki wyrzuć do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij baterie."
+  ],
+  "related": [
+   "drobne-agd",
+   "budzik",
+   "toster",
+   "szczoteczka-elektryczna"
+  ]
+ },
+ {
+  "slug": "wentylator",
+  "name": "Wentylator",
+  "bin": "pszok",
+  "answer": "Wentylator oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Wentylator ma silnik i kabel.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "drobne-agd",
+   "toster",
+   "szczoteczka-elektryczna",
+   "depilator"
+  ]
+ },
+ {
+  "slug": "zmywarka",
+  "name": "Zmywarka",
+  "bin": "pszok",
+  "answer": "Zmywarkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
+  "details": "Zmywarka to duże AGD, czyli elektrośmieci.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "duze-agd",
+   "zamrazarka",
+   "piekarnik",
+   "okap"
+  ]
+ },
+ {
+  "slug": "zamrazarka",
+  "name": "Zamrażarka",
+  "bin": "pszok",
+  "answer": "Zamrażarkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
+  "details": "Zamrażarka, podobnie jak lodówka, zawiera czynnik chłodniczy.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Rozmroź i opróżnij."
+  ],
+  "related": [
+   "duze-agd",
+   "piekarnik",
+   "okap",
+   "bojler"
+  ]
+ },
+ {
+  "slug": "piekarnik",
+  "name": "Piekarnik",
+  "bin": "pszok",
+  "answer": "Piekarnik oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Piekarnik elektryczny to duże AGD. Piekarnik gazowy sprawdź w zasadach gminy, bo może wymagać odłączenia przez fachowca.",
+  "aliases": [],
+  "kind": "elektro",
+  "local": true,
+  "related": [
+   "duze-agd",
+   "okap",
+   "bojler",
+   "pralka"
+  ]
+ },
+ {
+  "slug": "okap",
+  "name": "Okap kuchenny",
+  "bin": "pszok",
+  "answer": "Okap kuchenny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Okap ma silnik i oświetlenie.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij filtr."
+  ],
+  "related": [
+   "duze-agd",
+   "bojler",
+   "pralka",
+   "lodowka"
+  ]
+ },
+ {
+  "slug": "dekoder",
+  "name": "Dekoder",
+  "bin": "pszok",
+  "answer": "Dekoder oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Dekoder to sprzęt RTV. Ministerstwo wymienia zużyty sprzęt RTV wśród odpadów, których nie wolno wyrzucać do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Odłącz zasilacz."
+  ],
+  "related": [
+   "telewizor",
+   "aparat-fotograficzny",
+   "gramofon",
+   "antena-telewizyjna"
+  ]
+ },
+ {
+  "slug": "aparat-fotograficzny",
+  "name": "Aparat fotograficzny",
+  "bin": "pszok",
+  "answer": "Aparat fotograficzny oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Aparat to sprzęt elektroniczny z baterią lub akumulatorem. Zużyty sprzęt elektryczny i elektroniczny przyjmuje każdy PSZOK.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij baterię i kartę pamięci."
+  ],
+  "mistakes": [
+   "Wyrzucanie aparatu do zmieszanych."
+  ],
+  "related": [
+   "telewizor",
+   "gramofon",
+   "antena-telewizyjna",
+   "antena-satelitarna"
+  ]
+ },
+ {
+  "slug": "gramofon",
+  "name": "Gramofon",
+  "bin": "pszok",
+  "answer": "Gramofon oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Gramofon to sprzęt RTV z silnikiem i elektroniką.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "telewizor",
+   "antena-telewizyjna",
+   "antena-satelitarna",
+   "telewizor-stary"
+  ]
+ },
+ {
+  "slug": "listwa-zasilajaca",
+  "name": "Listwa zasilająca",
+  "bin": "pszok",
+  "answer": "Listwę zasilającą oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Listwa i przedłużacz to części sprzętu elektrycznego.",
+  "aliases": [],
+  "kind": "elektro",
+  "related": [
+   "kable-i-ladowarki",
+   "izolacja-przewodu",
+   "gniazdko-elektryczne",
+   "przewod-elektryczny"
+  ]
+ },
+ {
+  "slug": "kabel-usb",
+  "name": "Kabel USB",
+  "bin": "pszok",
+  "answer": "Kabel USB oddajesz do PSZOK lub do pojemnika na drobny sprzęt w sklepie z elektroniką.",
+  "details": "Kable to części sprzętu elektrycznego, więc nie trafiają do żółtego ani do zmieszanych.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Zwiń kabel."
+  ],
+  "related": [
+   "kable-i-ladowarki",
+   "gniazdko-elektryczne",
+   "przewod-elektryczny",
+   "przedluzacz"
+  ]
+ },
+ {
+  "slug": "wiertarka",
+  "name": "Wiertarka",
+  "bin": "pszok",
+  "answer": "Wiertarkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Wiertarka to elektronarzędzie z silnikiem.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij akumulator, jeśli jest."
+  ],
+  "related": [
+   "elektronarzedzia",
+   "wkretarka",
+   "kosiarka-elektryczna"
+  ]
+ },
+ {
+  "slug": "wkretarka",
+  "name": "Wkrętarka",
+  "bin": "pszok",
+  "answer": "Wkrętarkę oddajesz do PSZOK jako elektrośmieci.",
+  "details": "Wkrętarka akumulatorowa ma akumulator, który też jest odpadem niebezpiecznym.",
+  "aliases": [],
+  "kind": "elektro",
+  "prep": [
+   "Wyjmij akumulator i oddaj go z bateriami."
+  ],
+  "related": [
+   "elektronarzedzia",
+   "kosiarka-elektryczna",
+   "wiertarka"
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "slug": "butelka-zwrotna",
+  "name": "Butelka zwrotna",
+  "bin": "inne",
+  "answer": "Butelkę zwrotną oddajesz do sklepu, żeby odzyskać kaucję, a nie do pojemnika na szkło.",
+  "details": "Butelki zwrotne wracają do obiegu. Butelki ze znakiem systemu kaucyjnego też zwracasz do sklepu lub automatu.",
+  "aliases": [
+   "butelka po piwie zwrotna"
+  ],
+  "mistakes": [
+   "Wyrzucanie butelki zwrotnej do zielonego pojemnika."
+  ],
+  "related": [
+   "kaucja-butelka"
+  ]
+ }
+]

@@ -1,0 +1,2759 @@
+[
+ {
+  "slug": "odpady-po-wycince",
+  "name": "Odpady po wycince krzewów",
+  "bin": "bio",
+  "answer": "Drobne odpady po wycince krzewów wyrzucasz do pojemnika lub worka na odpady zielone, a w gminach bez takiej zbiórki do brązowego pojemnika na bio.",
+  "details": "Ministerstwo zalicza gałęzie drzew i krzewów do bioodpadów. Warszawa odbiera odpady po wycince jako odpady zielone, a duże ilości przyjmuje w PSZOK.",
+  "aliases": [
+   "krzewy"
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Potnij długie gałęzie na krótsze kawałki."
+  ],
+  "mistakes": [
+   "Wrzucanie do zielonych ziemi z korzeniami lub kamieni."
+  ],
+  "related": [
+   "liscie-trawa",
+   "szyszka",
+   "igliwie",
+   "galezie"
+  ]
+ },
+ {
+  "slug": "kora",
+  "name": "Kora",
+  "bin": "bio",
+  "answer": "Korę z drzew, także sosnową, wrzucasz do brązowego pojemnika na bio albo do pojemnika na odpady zielone.",
+  "details": "Ministerstwo wymienia korę drzew wśród bioodpadów. Duże ilości kory z ogrodu oddaj na zbiórkę zielonych lub do PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Sprawdź, czy kora nie była barwiona ani impregnowana."
+  ],
+  "mistakes": [
+   "Wrzucanie do bio kory z worków foliowych razem z workiem."
+  ],
+  "related": [
+   "trociny-i-kora",
+   "trociny",
+   "wiory-drewniane"
+  ]
+ },
+ {
+  "slug": "galezie-rozdrobnione",
+  "name": "Gałęzie rozdrobnione",
+  "bin": "bio",
+  "answer": "Rozdrobnione gałęzie wrzucasz do pojemnika na odpady zielone, a jeśli gmina go nie prowadzi, do brązowego pojemnika na bio.",
+  "details": "Gałęzie drzew i krzewów są na liście bioodpadów ministerstwa. Duże ilości odbiera gmina w ramach zbiórki zielonych albo PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "mistakes": [
+   "Wrzucanie gałęzi do zmieszanych."
+  ],
+  "related": [
+   "liscie-trawa",
+   "galezie",
+   "trawa-zgrabiona",
+   "choinka-zywa"
+  ]
+ },
+ {
+  "slug": "owoce-suszone",
+  "name": "Owoce suszone",
+  "bin": "bio",
+  "answer": "Suszone owoce, także przeterminowane, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami według ministerstwa, a Warszawa wymienia suszone owoce wśród bioodpadów. Suszone owoce w czekoladzie lub z dodatkiem tłuszczu idą do zmieszanych.",
+  "aliases": [
+   "suszone owoce",
+   "bakalie suszone"
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij folię i torebkę."
+  ],
+  "mistakes": [
+   "Wyrzucanie suszonych owoców razem z opakowaniem."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "dzem-splesnialy",
+   "owoce-z-kompotu",
+   "kasztany"
+  ]
+ },
+ {
+  "slug": "makaron-suchy",
+  "name": "Makaron suchy",
+  "bin": "bio",
+  "answer": "Suchy, nieugotowany makaron wyrzucasz w Warszawie do brązowego pojemnika na bio, bez opakowania.",
+  "details": "Ministerstwo zalicza resztki jedzenia do bioodpadów, a Warszawa wymienia suchy makaron wśród bioodpadów. Kartonowe opakowanie po makaronie idzie do papieru.",
+  "aliases": [
+   "makaron nieugotowany"
+  ],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp makaron z opakowania."
+  ],
+  "mistakes": [
+   "Wyrzucanie makaronu razem z folią."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "kolby-dla-zwierzat",
+   "platki-sniadaniowe",
+   "drozdze"
+  ],
+  "local": true
+ },
+ {
+  "slug": "kolby-dla-zwierzat",
+  "name": "Kolby dla zwierząt",
+  "bin": "bio",
+  "answer": "Kolby dla ptaków i gryzoni bez mięsa wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Kolby z ziaren i nasion to resztki roślinne. Warszawa zalicza kolby dla zwierząt do bioodpadów. Kolba z tłuszczem zwierzęcym idzie do zmieszanych.",
+  "aliases": [
+   "kolba dla ptaków"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij plastikowy uchwyt i siatkę."
+  ],
+  "mistakes": [
+   "Wyrzucanie kolby razem z plastikowym mocowaniem."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "platki-sniadaniowe",
+   "drozdze",
+   "przyprawy"
+  ]
+ },
+ {
+  "slug": "korzenie-roslin",
+  "name": "Korzenie roślin doniczkowych",
+  "bin": "bio",
+  "answer": "Korzenie roślin doniczkowych bez ziemi wrzucasz do brązowego pojemnika na bio.",
+  "details": "Ministerstwo zalicza do bioodpadów rośliny i gałęzie, ale wyklucza ziemię i kamienie. Warszawa odbiera korzenie od domowych roślin jako odpady zielone.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Otrząśnij ziemię z korzeni."
+  ],
+  "mistakes": [
+   "Wrzucanie do bio korzeni z bryłą ziemi."
+  ],
+  "related": [
+   "kwiaty-i-rosliny",
+   "jemiola",
+   "kwiaty",
+   "bukiet-kwiatow"
+  ]
+ },
+ {
+  "slug": "jogurt-weganski",
+  "name": "Jogurt wegański",
+  "bin": "bio",
+  "answer": "Jogurt wegański, na przykład sojowy lub kokosowy, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa dopuszcza w bio jogurt wegański, a zwykły jogurt mleczny kieruje do zmieszanych. Opakowanie wyrzuć osobno do żółtego.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie zwykłego jogurtu do bio."
+  ],
+  "related": [
+   "resztki-gotowane",
+   "warzywa-ugotowane",
+   "zupa-wegetarianska",
+   "ketchup"
+  ],
+  "local": true
+ },
+ {
+  "slug": "platki-sniadaniowe",
+  "name": "Płatki owsiane i kukurydziane",
+  "bin": "bio",
+  "answer": "Płatki owsiane i kukurydziane, także przeterminowane, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia suche produkty zbożowe wśród bioodpadów. Płatki z mlekiem idą w Warszawie do zmieszanych.",
+  "aliases": [
+   "płatki kukurydziane",
+   "płatki owsiane"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp płatki z opakowania."
+  ],
+  "mistakes": [
+   "Wrzucanie płatków razem z foliową torebką."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "drozdze",
+   "przyprawy",
+   "sezam"
+  ],
+  "local": true
+ },
+ {
+  "slug": "szyszka",
+  "name": "Szyszka",
+  "bin": "bio",
+  "answer": "Szyszki wrzucasz do brązowego pojemnika na bio lub do pojemnika na odpady zielone.",
+  "details": "Szyszki to materiał roślinny. Warszawa odbiera je jako odpady zielone, które trafiają do kompostowni.",
+  "aliases": [
+   "szyszki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie szyszek do zmieszanych."
+  ],
+  "related": [
+   "liscie-trawa",
+   "choinka-zywa",
+   "mech",
+   "chwasty"
+  ]
+ },
+ {
+  "slug": "drozdze",
+  "name": "Drożdże",
+  "bin": "bio",
+  "answer": "Drożdże świeże lub suszone wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Drożdże to produkt spożywczy pochodzenia roślinnego. Warszawa zalicza je do bioodpadów.",
+  "aliases": [
+   "drożdże świeże",
+   "drożdże suszone"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij opakowanie."
+  ],
+  "mistakes": [
+   "Wyrzucanie drożdży razem z folią."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "przyprawy",
+   "sezam",
+   "orzeszki-ziemne"
+  ]
+ },
+ {
+  "slug": "jemiola",
+  "name": "Jemioła",
+  "bin": "bio",
+  "answer": "Jemiołę wrzucasz do brązowego pojemnika na bio.",
+  "details": "Jemioła to roślina. Warszawa zalicza ją do bioodpadów. Sztuczną jemiołę z tworzywa wyrzuć do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij wstążki i druciki."
+  ],
+  "mistakes": [
+   "Wrzucanie jemioły z ozdobami do bio."
+  ],
+  "related": [
+   "kwiaty-i-rosliny",
+   "kwiaty",
+   "bukiet-kwiatow",
+   "roslina-doniczkowa"
+  ]
+ },
+ {
+  "slug": "dzem-splesnialy",
+  "name": "Spleśniały dżem i marmolada",
+  "bin": "bio",
+  "answer": "Spleśniały dżem i marmoladę wyrzucasz do brązowego pojemnika na bio, bez słoika.",
+  "details": "Przetwory owocowe są pochodzenia roślinnego. Słoik wyrzuć osobno do zielonego. Dżem z dodatkami zwierzęcymi lepiej wyrzucić do zmieszanych.",
+  "aliases": [
+   "marmolada spleśniała"
+  ],
+  "mistakes": [
+   "Wyrzucanie dżemu razem ze słoikiem do bio."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "owoce-z-kompotu",
+   "kasztany",
+   "ziemniak"
+  ]
+ },
+ {
+  "slug": "owoce-z-kompotu",
+  "name": "Owoce z kompotu",
+  "bin": "bio",
+  "answer": "Owoce z kompotu wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami. Warszawa zalicza owoce z kompotu do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odcedź syrop."
+  ],
+  "mistakes": [
+   "Wylewanie kompotu z owocami do zlewu."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kasztany",
+   "ziemniak",
+   "granat"
+  ]
+ },
+ {
+  "slug": "igliwie",
+  "name": "Igliwie",
+  "bin": "bio",
+  "answer": "Igliwie wrzucasz do pojemnika na odpady zielone lub do brązowego pojemnika na bio.",
+  "details": "Igliwie to materiał roślinny. Warszawa odbiera je jako odpady zielone.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie igliwia do zmieszanych."
+  ],
+  "related": [
+   "liscie-trawa",
+   "mech",
+   "chwasty",
+   "krzewy-wyciete"
+  ]
+ },
+ {
+  "slug": "lupiny-slonecznika",
+  "name": "Łupiny z pestek słonecznika",
+  "bin": "bio",
+  "answer": "Łupiny z pestek słonecznika wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Łupiny to materiał roślinny. Warszawa zalicza je do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie łupin do zmieszanych."
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "kokos",
+   "pestka-awokado",
+   "lupiny-po-orzechach"
+  ]
+ },
+ {
+  "slug": "obierki-ziemniakow",
+  "name": "Obierki z ziemniaków",
+  "bin": "bio",
+  "answer": "Obierki z ziemniaków wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są na liście bioodpadów ministerstwa.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wrzucaj luzem lub w papierowej torbie."
+  ],
+  "mistakes": [
+   "Wrzucanie obierek w foliowej torebce."
+  ],
+  "related": [
+   "obierki",
+   "skorka-arbuza",
+   "skorka-jablka",
+   "skorka-pomaranczy"
+  ]
+ },
+ {
+  "slug": "skorka-arbuza",
+  "name": "Skórka arbuza",
+  "bin": "bio",
+  "answer": "Skórkę arbuza wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są na liście bioodpadów ministerstwa. Warszawa wymienia skórkę arbuza wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Pokrój duże kawałki."
+  ],
+  "mistakes": [
+   "Wrzucanie skórki do zmieszanych."
+  ],
+  "related": [
+   "obierki",
+   "skorka-jablka",
+   "skorka-pomaranczy",
+   "wloszczyzna"
+  ]
+ },
+ {
+  "slug": "skorka-jablka",
+  "name": "Skórka jabłka",
+  "bin": "bio",
+  "answer": "Skórkę jabłka wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Obierki owoców są bioodpadami.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie skórek w foliowej torebce."
+  ],
+  "related": [
+   "obierki",
+   "skorka-pomaranczy",
+   "wloszczyzna",
+   "skorka-banana"
+  ]
+ },
+ {
+  "slug": "skorka-pomaranczy",
+  "name": "Skórka pomarańczy",
+  "bin": "bio",
+  "answer": "Skórkę pomarańczy wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Skórki cytrusów są odpadkami owocowymi. Warszawa zalicza je do bioodpadów, także woskowane.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie skórek do zmieszanych."
+  ],
+  "related": [
+   "obierki",
+   "wloszczyzna",
+   "skorka-banana",
+   "koncowki-szparagow"
+  ]
+ },
+ {
+  "slug": "galezie",
+  "name": "Gałęzie",
+  "bin": "bio",
+  "answer": "Gałęzie wrzucasz do pojemnika na odpady zielone, a drobne do brązowego pojemnika na bio.",
+  "details": "Ministerstwo zalicza gałęzie drzew i krzewów do bioodpadów. Duże ilości odbiera gmina lub PSZOK.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Potnij długie gałęzie."
+  ],
+  "mistakes": [
+   "Wrzucanie grubych konarów do bio."
+  ],
+  "related": [
+   "liscie-trawa",
+   "chwasty",
+   "krzewy-wyciete",
+   "konary-drzew"
+  ]
+ },
+ {
+  "slug": "kasztany",
+  "name": "Kasztany",
+  "bin": "bio",
+  "answer": "Kasztany wrzucasz do brązowego pojemnika na bio.",
+  "details": "Kasztany to materiał roślinny. Warszawa zalicza je do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie kasztanów do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "ziemniak",
+   "granat",
+   "nektarynka"
+  ]
+ },
+ {
+  "slug": "filtr-do-kawy-z-fusami",
+  "name": "Papierowy filtr do kawy z fusami",
+  "bin": "bio",
+  "answer": "Papierowy filtr do kawy z fusami wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Fusy i papierowy filtr są bioodpadami. Warszawa zalicza filtr z fusami do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie filtra do papieru."
+  ],
+  "related": [
+   "fusy",
+   "fusy-po-kawie",
+   "fusy-po-herbacie",
+   "herbata-w-torebce-z-tworzywa"
+  ]
+ },
+ {
+  "slug": "trawa-zgrabiona",
+  "name": "Zgrabiona trawa",
+  "bin": "bio",
+  "answer": "Zgrabioną trawę wrzucasz do pojemnika na odpady zielone lub do brązowego pojemnika na bio.",
+  "details": "Skoszona trawa jest na liście bioodpadów ministerstwa. Warszawa odbiera ją jako odpady zielone.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie trawy w foliowym worku."
+  ],
+  "related": [
+   "liscie-trawa",
+   "krzewy-wyciete",
+   "konary-drzew",
+   "agrowloknina"
+  ]
+ },
+ {
+  "slug": "choinka-zywa",
+  "name": "Żywa choinka po świętach",
+  "bin": "bio",
+  "answer": "Żywą choinkę po świętach wystawiasz na zbiórkę odpadów zielonych lub oddajesz do PSZOK.",
+  "details": "Warszawa pozwala zostawić choinkę bez ozdób w miejscu na odpady zielone lub oddać do PSZOK.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij ozdoby, lampki i stojak."
+  ],
+  "mistakes": [
+   "Wyrzucanie choinki z ozdobami."
+  ],
+  "related": [
+   "liscie-trawa",
+   "konary-drzew",
+   "agrowloknina",
+   "odpady-po-wycince"
+  ]
+ },
+ {
+  "slug": "ketchup",
+  "name": "Ketchup",
+  "bin": "bio",
+  "answer": "Ketchup wyrzucasz w Warszawie do brązowego pojemnika na bio, jeśli nie ma w nim dużo tłuszczu.",
+  "details": "Warszawa zalicza ketchup do bioodpadów. Butelkę po ketchupie segreguj według materiału.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie ketchupu razem z butelką."
+  ],
+  "related": [
+   "resztki-gotowane",
+   "zupa-wegetarianska",
+   "jogurt-weganski",
+   "warzywa-ugotowane"
+  ],
+  "local": true
+ },
+ {
+  "slug": "wloszczyzna",
+  "name": "Włoszczyzna",
+  "bin": "bio",
+  "answer": "Włoszczyznę i jej resztki wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są bioodpadami. Warszawa zalicza włoszczyznę do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "skorka-banana",
+   "koncowki-szparagow",
+   "szypulki-truskawek"
+  ]
+ },
+ {
+  "slug": "przyprawy",
+  "name": "Przyprawy",
+  "bin": "bio",
+  "answer": "Przyprawy, także przeterminowane, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza przyprawy do bioodpadów. Opakowanie wyrzuć osobno.",
+  "aliases": [
+   "laska cynamonu",
+   "goździki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie przypraw razem z torebką."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "kasza",
+   "ciecierzyca",
+   "orzech"
+  ],
+  "local": true
+ },
+ {
+  "slug": "ziemniak",
+  "name": "Ziemniak",
+  "bin": "bio",
+  "answer": "Ziemniaka, także zepsutego, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są bioodpadami. Ugotowane ziemniaki z tłuszczem idą do zmieszanych.",
+  "aliases": [
+   "kartofle"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "granat",
+   "nektarynka",
+   "kiwi"
+  ]
+ },
+ {
+  "slug": "granat",
+  "name": "Granat",
+  "bin": "bio",
+  "answer": "Granat i jego skórkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami. Warszawa zalicza granat do bioodpadów.",
+  "aliases": [
+   "owoc granatu"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "nektarynka",
+   "kiwi",
+   "jagody"
+  ]
+ },
+ {
+  "slug": "nektarynka",
+  "name": "Nektarynka",
+  "bin": "bio",
+  "answer": "Nektarynkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami. Pestkę możesz wrzucić razem z owocem.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij naklejkę, jeśli jest."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kiwi",
+   "jagody",
+   "imbir"
+  ]
+ },
+ {
+  "slug": "kiwi",
+  "name": "Kiwi",
+  "bin": "bio",
+  "answer": "Kiwi wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami. Skórkę kiwi też można wrzucić do bio.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij naklejkę."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "jagody",
+   "imbir",
+   "grzyby"
+  ]
+ },
+ {
+  "slug": "jagody",
+  "name": "Jagody",
+  "bin": "bio",
+  "answer": "Jagody wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są bioodpadami.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "imbir",
+   "grzyby",
+   "brukselka"
+  ]
+ },
+ {
+  "slug": "imbir",
+  "name": "Imbir",
+  "bin": "bio",
+  "answer": "Imbir wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Imbir to korzeń rośliny. Warszawa zalicza go do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "grzyby",
+   "brukselka",
+   "tofu"
+  ]
+ },
+ {
+  "slug": "grzyby",
+  "name": "Grzyby",
+  "bin": "bio",
+  "answer": "Grzyby, także robaczywe, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Grzyby to materiał roślinny. Warszawa zalicza je do bioodpadów.",
+  "aliases": [
+   "pieczarki",
+   "borowiki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "brukselka",
+   "tofu",
+   "papryka"
+  ]
+ },
+ {
+  "slug": "brukselka",
+  "name": "Brukselka",
+  "bin": "bio",
+  "answer": "Brukselkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są bioodpadami. Warszawa zalicza brukselkę do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "tofu",
+   "papryka",
+   "rukola"
+  ]
+ },
+ {
+  "slug": "sezam",
+  "name": "Sezam",
+  "bin": "bio",
+  "answer": "Sezam wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia sezam i ziarna sezamu wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "ciecierzyca",
+   "orzech",
+   "groch"
+  ],
+  "local": true
+ },
+ {
+  "slug": "tofu",
+  "name": "Tofu",
+  "bin": "bio",
+  "answer": "Tofu wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia tofu i produkty sojowe wśród bioodpadów. Tofu smażone na oleju idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Odsącz zalewę."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "papryka",
+   "rukola",
+   "batat"
+  ],
+  "local": true
+ },
+ {
+  "slug": "orzeszki-ziemne",
+  "name": "Orzeszki ziemne",
+  "bin": "bio",
+  "answer": "Orzeszki ziemne, czyli fistaszki, wyrzucasz w Warszawie do brązowego pojemnika na bio, razem z łupinami.",
+  "details": "Warszawa wymienia orzeszki ziemne i bakalie wśród bioodpadów.",
+  "aliases": [
+   "fistaszki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie łupin razem z opakowaniem."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "orzech",
+   "groch",
+   "fasola"
+  ],
+  "local": true
+ },
+ {
+  "slug": "kwiaty",
+  "name": "Kwiaty",
+  "bin": "bio",
+  "answer": "Zwiędłe kwiaty cięte wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Kwiaty są na liście bioodpadów ministerstwa. Wieniec z kwiatów sztucznych idzie do zmieszanych.",
+  "aliases": [
+   "róże",
+   "tulipany"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Usuń wstążki i folię."
+  ],
+  "mistakes": [
+   "Wrzucanie kwiatów sztucznych do bio."
+  ],
+  "related": [
+   "kwiaty-i-rosliny",
+   "bukiet-kwiatow",
+   "roslina-doniczkowa",
+   "korzenie-roslin"
+  ]
+ },
+ {
+  "slug": "kasza",
+  "name": "Kasza",
+  "bin": "bio",
+  "answer": "Kaszę, suchą lub ugotowaną na wodzie, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia wprost suchą kaszę i kaszę gotowaną na wodzie lub mleku roślinnym wśród bioodpadów. Kasza na mleku idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie kaszy na mleku do bio."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "groch",
+   "fasola",
+   "maka"
+  ],
+  "local": true
+ },
+ {
+  "slug": "papryka",
+  "name": "Papryka",
+  "bin": "bio",
+  "answer": "Paprykę wyrzucasz do brązowego pojemnika na bio, razem z gniazdem nasiennym i ogonkiem.",
+  "details": "Odpadki warzywne są bioodpadami.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "rukola",
+   "batat",
+   "mango"
+  ]
+ },
+ {
+  "slug": "rukola",
+  "name": "Rukola",
+  "bin": "bio",
+  "answer": "Rukolę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza rukolę do bioodpadów. Rukola z sosem lub serem z sałatki idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "batat",
+   "mango",
+   "agrest"
+  ]
+ },
+ {
+  "slug": "batat",
+  "name": "Batat",
+  "bin": "bio",
+  "answer": "Batata, czyli słodkiego ziemniaka, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza bataty do bioodpadów. Bataty pieczone z tłuszczem idą do zmieszanych.",
+  "aliases": [
+   "słodkie ziemniaki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie batatów smażonych w oleju do bio."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "mango",
+   "agrest",
+   "ananas"
+  ]
+ },
+ {
+  "slug": "trociny",
+  "name": "Trociny",
+  "bin": "bio",
+  "answer": "Trociny z nieimpregnowanego drewna wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Ministerstwo wymienia trociny i korę drzew na liście bioodpadów, a wyklucza drewno impregnowane oraz płyty wiórowe i MDF.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "mistakes": [
+   "Wrzucanie trocin z płyt meblowych do bio."
+  ],
+  "related": [
+   "trociny-i-kora",
+   "wiory-drewniane",
+   "kora"
+  ]
+ },
+ {
+  "slug": "widelec-biodegradowalny",
+  "name": "Biodegradowalny widelec",
+  "bin": "bio",
+  "answer": "Biodegradowalny widelec w Warszawie możesz wrzucić do brązowego pojemnika na bio, jeśli jest oznaczony jako kompostowalny.",
+  "details": "Warszawa ma pozycję dla biodegradowalnego widelca i sztućców biodegradowalnych w bioodpadach, a także dla opakowań kompostowalnych oznaczonych znaczkiem sadzonki z numerem certyfikatu. Zasady innych gmin mogą być inne.",
+  "aliases": [
+   "sztućce biodegradowalne"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "local": true,
+  "prep": [
+   "Sprawdź oznaczenie kompostowalności."
+  ],
+  "mistakes": [
+   "Wrzucanie zwykłych plastikowych sztućców do bio."
+  ],
+  "related": [
+   "naczynia-jednorazowe-papierowe",
+   "slomka-papierowa",
+   "talerz-papierowy-brudny",
+   "talerz-plastikowy"
+  ]
+ },
+ {
+  "slug": "mango",
+  "name": "Mango",
+  "bin": "bio",
+  "answer": "Mango wyrzucasz do brązowego pojemnika na bio, razem ze skórką i płaską pestką.",
+  "details": "Odpadki owocowe są bioodpadami, a pestki owoców Warszawa zalicza do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "agrest",
+   "ananas",
+   "marchew"
+  ]
+ },
+ {
+  "slug": "ciecierzyca",
+  "name": "Ciecierzyca",
+  "bin": "bio",
+  "answer": "Ciecierzycę, suchą lub ugotowaną bez tłuszczu, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza ciecierzycę do bioodpadów, tak jak inne suche produkty roślinne.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp z puszki i opakowanie wrzuć osobno."
+  ],
+  "mistakes": [
+   "Wyrzucanie ciecierzycy razem z puszką do bio."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "fasola",
+   "maka",
+   "ryz"
+  ],
+  "local": true
+ },
+ {
+  "slug": "orzech",
+  "name": "Orzechy",
+  "bin": "bio",
+  "answer": "Orzechy, także w łupinach, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia orzechy laskowe, włoskie i nerkowce wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "maka",
+   "ryz",
+   "soczewica"
+  ],
+  "local": true
+ },
+ {
+  "slug": "agrest",
+  "name": "Agrest",
+  "bin": "bio",
+  "answer": "Agrest, także przejrzały, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są na liście bioodpadów ministerstwa, a Warszawa zalicza agrest do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij plastikowe pudełko, jeśli agrest był w opakowaniu."
+  ],
+  "mistakes": [
+   "Wyrzucanie agrestu razem z folią lub plastikowym pudełkiem."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "ananas",
+   "marchew",
+   "melon"
+  ]
+ },
+ {
+  "slug": "ananas",
+  "name": "Ananas",
+  "bin": "bio",
+  "answer": "Ananasa wyrzucasz do brązowego pojemnika na bio, razem z twardą skórką i zieloną koroną.",
+  "details": "Skórka i rdzeń ananasa to odpadki owocowe. Warszawa zalicza ananasa do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Pokrój duże części skórki, jeśli nie mieszczą się w pojemniku."
+  ],
+  "mistakes": [
+   "Wyrzucanie skórki ananasa do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "marchew",
+   "melon",
+   "morela"
+  ]
+ },
+ {
+  "slug": "marchew",
+  "name": "Marchew",
+  "bin": "bio",
+  "answer": "Marchew wyrzucasz do brązowego pojemnika na bio, razem z obierkami i nacią.",
+  "details": "Odpadki warzywne są na liście bioodpadów ministerstwa.",
+  "aliases": [
+   "marchewka"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "melon",
+   "morela",
+   "jarmuz"
+  ]
+ },
+ {
+  "slug": "melon",
+  "name": "Melon",
+  "bin": "bio",
+  "answer": "Melona wyrzucasz do brązowego pojemnika na bio, razem ze skórką i pestkami.",
+  "details": "Odpadki owocowe są bioodpadami.",
+  "aliases": [],
+  "prep": [
+   "Pokrój skórkę."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "morela",
+   "jarmuz",
+   "jablko"
+  ]
+ },
+ {
+  "slug": "morela",
+  "name": "Morela",
+  "bin": "bio",
+  "answer": "Morelę wyrzucasz do brązowego pojemnika na bio, razem z pestką.",
+  "details": "Warszawa zalicza pestkę moreli do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "jarmuz",
+   "jablko",
+   "gruszka"
+  ]
+ },
+ {
+  "slug": "jarmuz",
+  "name": "Jarmuż",
+  "bin": "bio",
+  "answer": "Jarmuż wyrzucasz do brązowego pojemnika na bio, także zgrubiałe łodygi.",
+  "details": "Jarmuż to warzywo liściowe. Warszawa zalicza go do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "jablko",
+   "gruszka",
+   "grejpfrut"
+  ]
+ },
+ {
+  "slug": "jablko",
+  "name": "Jabłko",
+  "bin": "bio",
+  "answer": "Jabłko wyrzucasz do brązowego pojemnika na bio, razem z ogryzkiem i obierkami.",
+  "details": "Warszawa wymienia skórki po jabłkach wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij naklejkę."
+  ],
+  "mistakes": [
+   "Wyrzucanie ogryzka do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "gruszka",
+   "grejpfrut",
+   "dynia"
+  ]
+ },
+ {
+  "slug": "gruszka",
+  "name": "Gruszka",
+  "bin": "bio",
+  "answer": "Gruszkę wyrzucasz do brązowego pojemnika na bio, razem z ogryzkiem.",
+  "details": "Odpadki owocowe są na liście bioodpadów ministerstwa. Ogryzki MPO w Krakowie wymienia wprost.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "krakow"
+  ],
+  "prep": [
+   "Zdejmij naklejkę z owocu."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "grejpfrut",
+   "dynia",
+   "czeresnie"
+  ]
+ },
+ {
+  "slug": "groch",
+  "name": "Groch",
+  "bin": "bio",
+  "answer": "Groch, suchy lub ugotowany bez tłuszczu, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza groch do bioodpadów. Grochówka na mięsie idzie do zmieszanych.",
+  "aliases": [
+   "groszek"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "ryz",
+   "soczewica",
+   "otreby"
+  ],
+  "local": true
+ },
+ {
+  "slug": "grejpfrut",
+  "name": "Grejpfrut",
+  "bin": "bio",
+  "answer": "Grejpfruta i jego skórkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa przyjmuje skórki cytrusów, także woskowane, w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "dynia",
+   "czeresnie",
+   "cytryna"
+  ]
+ },
+ {
+  "slug": "fasola",
+  "name": "Fasola",
+  "bin": "bio",
+  "answer": "Fasołę, suchą lub ugotowaną bez tłuszczu, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza suchą fasolę do bioodpadów. Fasola w sosie pomidorowym z mięsem idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "soczewica",
+   "otreby",
+   "mak"
+  ],
+  "local": true
+ },
+ {
+  "slug": "dynia",
+  "name": "Dynia",
+  "bin": "bio",
+  "answer": "Dynię wyrzucasz do brązowego pojemnika na bio, razem ze skórką i pestkami.",
+  "details": "Pestki dyni Warszawa zalicza do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Pokrój dużą dynię na części."
+  ],
+  "mistakes": [
+   "Wrzucanie pestek dyni do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "czeresnie",
+   "cytryna",
+   "cykoria"
+  ]
+ },
+ {
+  "slug": "czeresnie",
+  "name": "Czereśnie",
+  "bin": "bio",
+  "answer": "Czereśnie wyrzucasz do brązowego pojemnika na bio, razem z pestkami i ogonkami.",
+  "details": "Pestki owoców Warszawa zalicza do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "cytryna",
+   "cykoria",
+   "cebula"
+  ]
+ },
+ {
+  "slug": "cytryna",
+  "name": "Cytryna",
+  "bin": "bio",
+  "answer": "Cytrynę i jej skórkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa przyjmuje skórki cytrusów, także woskowane, w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyciśnij sok, jeśli to tylko skórka po wyciskaniu."
+  ],
+  "mistakes": [
+   "Wrzucanie skórki cytryny do zmieszanych z obawy przed woskiem."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "cykoria",
+   "cebula",
+   "burak"
+  ]
+ },
+ {
+  "slug": "cykoria",
+  "name": "Cykoria",
+  "bin": "bio",
+  "answer": "Cykorię wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Cykoria to warzywo liściowe. Warszawa zalicza ją do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij folię, jeśli była opakowana."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "cebula",
+   "burak",
+   "brzoskwinia"
+  ]
+ },
+ {
+  "slug": "cebula",
+  "name": "Cebula",
+  "bin": "bio",
+  "answer": "Cebulę wyrzucasz do brązowego pojemnika na bio, razem z suchymi łupinami.",
+  "details": "Warszawa ma osobne pozycje dla cebuli i łupinek od cebuli, obie w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij siatkę, jeśli cebula była w siatce."
+  ],
+  "mistakes": [
+   "Wrzucanie cebuli w plastikowej siatce."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "burak",
+   "brzoskwinia",
+   "brukiew"
+  ]
+ },
+ {
+  "slug": "burak",
+  "name": "Burak",
+  "bin": "bio",
+  "answer": "Buraka wyrzucasz do brązowego pojemnika na bio, razem z liśćmi i obierkami.",
+  "details": "Odpadki warzywne są na liście bioodpadów.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "brzoskwinia",
+   "brukiew",
+   "bob"
+  ]
+ },
+ {
+  "slug": "brzoskwinia",
+  "name": "Brzoskwinia",
+  "bin": "bio",
+  "answer": "Brzoskwinię wyrzucasz do brązowego pojemnika na bio, razem z pestką.",
+  "details": "Warszawa zalicza pestki owoców, w tym pestkę brzoskwini, do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "brukiew",
+   "bob",
+   "borowki"
+  ]
+ },
+ {
+  "slug": "brukiew",
+  "name": "Brukiew",
+  "bin": "bio",
+  "answer": "Brukiew wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Brukiew to warzywo korzeniowe, a odpadki warzywne są na liście bioodpadów. Warszawa zalicza brukiew do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "bob",
+   "borowki",
+   "baklazan"
+  ]
+ },
+ {
+  "slug": "bob",
+  "name": "Bób",
+  "bin": "bio",
+  "answer": "Bób wyrzucasz do brązowego pojemnika na bio, razem ze strąkami.",
+  "details": "Strąki i ziarna bobu to odpadki warzywne. Warszawa zalicza bób do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "borowki",
+   "baklazan",
+   "arbuz"
+  ]
+ },
+ {
+  "slug": "borowki",
+  "name": "Borówki",
+  "bin": "bio",
+  "answer": "Borówki wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Drobne owoce jagodowe są odpadkami owocowymi.",
+  "aliases": [],
+  "prep": [
+   "Wysyp borówki z plastikowego pojemnika."
+  ],
+  "mistakes": [
+   "Wyrzucanie borówek razem z plastikowym pudełkiem."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "baklazan",
+   "arbuz",
+   "kalafior"
+  ]
+ },
+ {
+  "slug": "baklazan",
+  "name": "Bakłażan",
+  "bin": "bio",
+  "answer": "Bakłażana wyrzucasz do brązowego pojemnika na bio, także jego zieloną szypułkę.",
+  "details": "Odpadki warzywne są na liście bioodpadów ministerstwa. Warszawa zalicza bakłażana do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie bakłażana w plastikowej folii."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "arbuz",
+   "kalafior",
+   "kalarepa"
+  ]
+ },
+ {
+  "slug": "arbuz",
+  "name": "Arbuz",
+  "bin": "bio",
+  "answer": "Arbuza wyrzucasz do brązowego pojemnika na bio, razem ze skórką i pestkami.",
+  "details": "Odpadki owocowe są bioodpadami. Warszawa wymienia skórkę arbuza wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Pokrój skórkę na mniejsze kawałki."
+  ],
+  "mistakes": [
+   "Wrzucanie kawałków arbuza w foliowej torebce."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kalafior",
+   "kalarepa",
+   "kapusta"
+  ]
+ },
+ {
+  "slug": "kalafior",
+  "name": "Kalafior",
+  "bin": "bio",
+  "answer": "Kalafiora wyrzucasz do brązowego pojemnika na bio, razem z liśćmi i głąbem.",
+  "details": "Odpadki warzywne są bioodpadami. Kalafior zapiekany z serem w Warszawie idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kalarepa",
+   "kapusta",
+   "karczoch"
+  ]
+ },
+ {
+  "slug": "kalarepa",
+  "name": "Kalarepa",
+  "bin": "bio",
+  "answer": "Kalarepę wyrzucasz do brązowego pojemnika na bio, razem z liśćmi.",
+  "details": "Warszawa zalicza kalarepę do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kapusta",
+   "karczoch",
+   "koper"
+  ]
+ },
+ {
+  "slug": "kapusta",
+  "name": "Kapusta",
+  "bin": "bio",
+  "answer": "Kapustę wyrzucasz do brązowego pojemnika na bio, razem z zewnętrznymi liśćmi i głąbem.",
+  "details": "Kapusta kiszona z zalewą to też odpad roślinny, ale dużą ilość zalewy lepiej odlać do zlewu. Bigos z mięsem idzie do zmieszanych.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie bigosu z mięsem do bio."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "karczoch",
+   "koper",
+   "kukurydza"
+  ]
+ },
+ {
+  "slug": "karczoch",
+  "name": "Karczoch",
+  "bin": "bio",
+  "answer": "Karczocha wyrzucasz do brązowego pojemnika na bio, razem z twardymi liśćmi.",
+  "details": "Warszawa zalicza karczochy do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "koper",
+   "kukurydza",
+   "maliny"
+  ]
+ },
+ {
+  "slug": "kokos",
+  "name": "Kokos",
+  "bin": "bio",
+  "answer": "Kokos i jego łupinę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza kokos do bioodpadów. Twarda łupina jest materiałem roślinnym.",
+  "aliases": [
+   "orzech kokosowy"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie łupiny kokosa do zmieszanych."
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "pestka-awokado",
+   "lupiny-po-orzechach",
+   "pestki-owocow"
+  ]
+ },
+ {
+  "slug": "koper",
+  "name": "Koper",
+  "bin": "bio",
+  "answer": "Koper wyrzucasz do brązowego pojemnika na bio, także zwiędły.",
+  "details": "Koper to zielenina, czyli odpadki warzywne.",
+  "aliases": [
+   "koperek"
+  ],
+  "prep": [
+   "Zdejmij gumkę lub folię z pęczka."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "kukurydza",
+   "maliny",
+   "ogorek"
+  ]
+ },
+ {
+  "slug": "kukurydza",
+  "name": "Kukurydza",
+  "bin": "bio",
+  "answer": "Kukurydzę wyrzucasz do brązowego pojemnika na bio, razem z kolbą i liśćmi.",
+  "details": "Warszawa zalicza kolby kukurydzy do bioodpadów.",
+  "aliases": [
+   "kolba kukurydzy"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie kolby do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "maliny",
+   "ogorek",
+   "pasternak"
+  ]
+ },
+ {
+  "slug": "maliny",
+  "name": "Maliny",
+  "bin": "bio",
+  "answer": "Maliny wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe są na liście bioodpadów.",
+  "aliases": [],
+  "prep": [
+   "Wysyp z plastikowego pojemnika."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "ogorek",
+   "pasternak",
+   "pietruszka"
+  ]
+ },
+ {
+  "slug": "ogorek",
+  "name": "Ogórek",
+  "bin": "bio",
+  "answer": "Ogórka wyrzucasz do brązowego pojemnika na bio, także ogórki kiszone.",
+  "details": "Ogórki to odpadki warzywne.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij folię, jeśli ogórek był owinięty."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "pasternak",
+   "pietruszka",
+   "pomarancza"
+  ]
+ },
+ {
+  "slug": "pasternak",
+  "name": "Pasternak",
+  "bin": "bio",
+  "answer": "Pasternak wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Pasternak to warzywo korzeniowe. Warszawa zalicza go do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "pietruszka",
+   "pomarancza",
+   "por"
+  ]
+ },
+ {
+  "slug": "pietruszka",
+  "name": "Pietruszka",
+  "bin": "bio",
+  "answer": "Pietruszkę, korzeń i natkę, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są na liście bioodpadów.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij gumkę z pęczka."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "pomarancza",
+   "por",
+   "porzeczki"
+  ]
+ },
+ {
+  "slug": "pomarancza",
+  "name": "Pomarańcza",
+  "bin": "bio",
+  "answer": "Pomarańczę i jej skórkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia skórkę pomarańczy wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij naklejkę ze skórki."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "por",
+   "porzeczki",
+   "roszponka"
+  ]
+ },
+ {
+  "slug": "por",
+  "name": "Por",
+  "bin": "bio",
+  "answer": "Pora wyrzucasz do brązowego pojemnika na bio, razem z ciemnozielonymi liśćmi.",
+  "details": "Warszawa zalicza pory do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "porzeczki",
+   "roszponka",
+   "rzepa"
+  ]
+ },
+ {
+  "slug": "porzeczki",
+  "name": "Porzeczki",
+  "bin": "bio",
+  "answer": "Porzeczki wyrzucasz do brązowego pojemnika na bio, razem z szypułkami.",
+  "details": "Warszawa zalicza porzeczki do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "roszponka",
+   "rzepa",
+   "rzezucha"
+  ]
+ },
+ {
+  "slug": "roszponka",
+  "name": "Roszponka",
+  "bin": "bio",
+  "answer": "Roszponkę wyrzucasz do brązowego pojemnika na bio, także zwiędłą.",
+  "details": "Roszponka to sałata. Warszawa zalicza ją do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp z foliowej torebki."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "rzepa",
+   "rzezucha",
+   "rzodkiewka"
+  ]
+ },
+ {
+  "slug": "rzepa",
+  "name": "Rzepa",
+  "bin": "bio",
+  "answer": "Rzepę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Rzepa to warzywo korzeniowe. Warszawa zalicza ją do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "rzezucha",
+   "rzodkiewka",
+   "salata"
+  ]
+ },
+ {
+  "slug": "rzezucha",
+  "name": "Rzeżucha",
+  "bin": "bio",
+  "answer": "Rzeżuchę wyrzucasz do brązowego pojemnika na bio, bez waty i ziemi z pojemnika.",
+  "details": "Rzeżucha to zielenina. Wata i podłoże nie są bioodpadami.",
+  "aliases": [],
+  "prep": [
+   "Oddziel rzeżuchę od waty."
+  ],
+  "mistakes": [
+   "Wrzucanie rzeżuchy razem z watą."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "rzodkiewka",
+   "salata",
+   "seler"
+  ]
+ },
+ {
+  "slug": "rzodkiewka",
+  "name": "Rzodkiewka",
+  "bin": "bio",
+  "answer": "Rzodkiewkę wyrzucasz do brązowego pojemnika na bio, razem z liśćmi.",
+  "details": "Odpadki warzywne są bioodpadami.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "salata",
+   "seler",
+   "skorzonera"
+  ]
+ },
+ {
+  "slug": "salata",
+  "name": "Sałata",
+  "bin": "bio",
+  "answer": "Sałatę, także zwiędłą, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Sałata to odpadki warzywne. Sałata z majonezem lub śmietaną w Warszawie idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "seler",
+   "skorzonera",
+   "szalotka"
+  ]
+ },
+ {
+  "slug": "seler",
+  "name": "Seler",
+  "bin": "bio",
+  "answer": "Selera wyrzucasz do brązowego pojemnika na bio, razem z nacią i obierkami.",
+  "details": "Warszawa zalicza selery do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "skorzonera",
+   "szalotka",
+   "szczypiorek"
+  ]
+ },
+ {
+  "slug": "skorzonera",
+  "name": "Skorzonera",
+  "bin": "bio",
+  "answer": "Skorzonerę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Skorzonera to warzywo korzeniowe. Warszawa zalicza ją do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "szalotka",
+   "szczypiorek",
+   "szpinak"
+  ]
+ },
+ {
+  "slug": "szalotka",
+  "name": "Szalotka",
+  "bin": "bio",
+  "answer": "Szalotkę wyrzucasz do brązowego pojemnika na bio, razem z łupinami.",
+  "details": "Szalotka to cebulowe warzywo. Warszawa zalicza ją do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "szczypiorek",
+   "szpinak",
+   "sliwka"
+  ]
+ },
+ {
+  "slug": "szczypiorek",
+  "name": "Szczypiorek",
+  "bin": "bio",
+  "answer": "Szczypiorek wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Szczypiorek to zielenina.",
+  "aliases": [],
+  "prep": [
+   "Zdejmij gumkę z pęczka."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "szpinak",
+   "sliwka",
+   "truskawki"
+  ]
+ },
+ {
+  "slug": "szpinak",
+  "name": "Szpinak",
+  "bin": "bio",
+  "answer": "Szpinak wyrzucasz do brązowego pojemnika na bio, także zwiędły.",
+  "details": "Szpinak to warzywo liściowe. Szpinak ze śmietaną idzie do zmieszanych.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "sliwka",
+   "truskawki",
+   "wisnie"
+  ]
+ },
+ {
+  "slug": "sliwka",
+  "name": "Śliwka",
+  "bin": "bio",
+  "answer": "Śliwkę wyrzucasz do brązowego pojemnika na bio, razem z pestką.",
+  "details": "Warszawa zalicza pestki śliwek do bioodpadów.",
+  "aliases": [
+   "śliwki"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "truskawki",
+   "wisnie",
+   "zurawina"
+  ]
+ },
+ {
+  "slug": "truskawki",
+  "name": "Truskawki",
+  "bin": "bio",
+  "answer": "Truskawki wyrzucasz do brązowego pojemnika na bio, razem z szypułkami.",
+  "details": "Odpadki owocowe są bioodpadami, a szypułki truskawek Warszawa zalicza do bioodpadów.",
+  "aliases": [
+   "truskawka"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp z plastikowego pojemnika."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "wisnie",
+   "zurawina",
+   "awokado"
+  ]
+ },
+ {
+  "slug": "wisnie",
+  "name": "Wiśnie",
+  "bin": "bio",
+  "answer": "Wiśnie wyrzucasz do brązowego pojemnika na bio, razem z pestkami.",
+  "details": "Pestki wiśni Warszawa zalicza do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "zurawina",
+   "awokado",
+   "banan"
+  ]
+ },
+ {
+  "slug": "zurawina",
+  "name": "Żurawina",
+  "bin": "bio",
+  "answer": "Żurawinę, świeżą lub suszoną, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki owocowe i owoce suszone Warszawa zalicza do bioodpadów. Żurawina w polewie czekoladowej idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "awokado",
+   "banan",
+   "szparagi"
+  ]
+ },
+ {
+  "slug": "awokado",
+  "name": "Awokado",
+  "bin": "bio",
+  "answer": "Awokado wyrzucasz do brązowego pojemnika na bio, razem z dużą pestką.",
+  "details": "Warszawa ma osobne pozycje dla awokado i pestki awokado, obie w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij naklejkę z owocu i wyrzuć ją do zmieszanych."
+  ],
+  "mistakes": [
+   "Wyrzucanie pestki awokado do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "banan",
+   "szparagi",
+   "pomidor"
+  ]
+ },
+ {
+  "slug": "skorka-banana",
+  "name": "Skórka banana",
+  "bin": "bio",
+  "answer": "Skórkę banana wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia skórki od banana wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Oderwij naklejkę."
+  ],
+  "mistakes": [
+   "Wrzucanie skórki banana do żółtego pojemnika."
+  ],
+  "related": [
+   "obierki",
+   "koncowki-szparagow",
+   "szypulki-truskawek",
+   "galazka-pomidora"
+  ]
+ },
+ {
+  "slug": "banan",
+  "name": "Banan",
+  "bin": "bio",
+  "answer": "Banana i skórkę od banana wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Skórka banana to odpadek owocowy. Warszawa wymienia banana i skórkę od banana wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Oderwij naklejkę ze skórki."
+  ],
+  "mistakes": [
+   "Wrzucanie skórki banana do żółtego lub zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "szparagi",
+   "pomidor",
+   "mandarynka"
+  ]
+ },
+ {
+  "slug": "koncowki-szparagow",
+  "name": "Końcówki szparagów",
+  "bin": "bio",
+  "answer": "Zdreniałe końcówki szparagów wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza końcówki szparagów do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "szypulki-truskawek",
+   "galazka-pomidora",
+   "lupinki-cebuli"
+  ]
+ },
+ {
+  "slug": "szparagi",
+  "name": "Szparagi",
+  "bin": "bio",
+  "answer": "Szparagi wyrzucasz do brązowego pojemnika na bio, razem ze zdrewniałymi końcówkami.",
+  "details": "Warszawa zalicza szparagi do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij gumkę z wiązki."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "pomidor",
+   "mandarynka",
+   "winogrona"
+  ]
+ },
+ {
+  "slug": "fusy-po-kawie",
+  "name": "Fusy po kawie",
+  "bin": "bio",
+  "answer": "Fusy po kawie wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Fusy to resztki roślinne. Papierowy filtr do kawy może iść razem z fusami.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie kapsułek po kawie do bio."
+  ],
+  "related": [
+   "fusy",
+   "fusy-po-herbacie",
+   "herbata-w-torebce-z-tworzywa",
+   "filtr-do-kawy-z-fusami"
+  ]
+ },
+ {
+  "slug": "fusy-po-herbacie",
+  "name": "Fusy po herbacie",
+  "bin": "bio",
+  "answer": "Fusy po herbacie, bez torebki, wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa osobno opisuje fusy po herbacie bez torebki jako bioodpady. Torebka z tworzywa idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij torebkę, jeśli była z tworzywa."
+  ],
+  "mistakes": [
+   "Wrzucanie plastikowej torebki po herbacie do bio."
+  ],
+  "related": [
+   "fusy",
+   "herbata-w-torebce-z-tworzywa",
+   "filtr-do-kawy-z-fusami",
+   "fusy-po-kawie"
+  ]
+ },
+ {
+  "slug": "szypulki-truskawek",
+  "name": "Szypułki truskawek",
+  "bin": "bio",
+  "answer": "Szypułki truskawek wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza szypułki truskawek do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "galazka-pomidora",
+   "lupinki-cebuli",
+   "obierki-warzywne"
+  ]
+ },
+ {
+  "slug": "pomidor",
+  "name": "Pomidor",
+  "bin": "bio",
+  "answer": "Pomidora wyrzucasz do brązowego pojemnika na bio, także spleśniałego.",
+  "details": "Odpadki warzywne są bioodpadami. Gałązkę od pomidora też można wrzucić do bio.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "mandarynka",
+   "winogrona",
+   "czosnek"
+  ]
+ },
+ {
+  "slug": "galazka-pomidora",
+  "name": "Gałązka od pomidora",
+  "bin": "bio",
+  "answer": "Gałązkę od pomidora wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza gałązki od pomidora do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "lupinki-cebuli",
+   "obierki-warzywne",
+   "skorka-cytrusow-woskowana"
+  ]
+ },
+ {
+  "slug": "lupinki-cebuli",
+  "name": "Łupinki od cebuli",
+  "bin": "bio",
+  "answer": "Suche łupinki od cebuli wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa ma osobną pozycję dla łupinek od cebuli w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "obierki",
+   "obierki-warzywne",
+   "skorka-cytrusow-woskowana",
+   "obierki-ziemniakow"
+  ]
+ },
+ {
+  "slug": "obierki-warzywne",
+  "name": "Obierki warzywne",
+  "bin": "bio",
+  "answer": "Obierki warzywne wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Ministerstwo wymienia odpadki warzywne i owocowe, w tym obierki, na liście bioodpadów.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wrzucaj luzem lub w papierowej torbie."
+  ],
+  "mistakes": [
+   "Wrzucanie obierek w foliowej torebce."
+  ],
+  "related": [
+   "obierki",
+   "skorka-cytrusow-woskowana",
+   "obierki-ziemniakow",
+   "skorka-arbuza"
+  ]
+ },
+ {
+  "slug": "pestka-awokado",
+  "name": "Pestka awokado",
+  "bin": "bio",
+  "answer": "Pestkę awokado wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa ma osobną pozycję dla pestki awokado w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie pestki do zmieszanych, bo jest twarda."
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "lupiny-po-orzechach",
+   "pestki-owocow",
+   "skorupki-od-orzechow"
+  ]
+ },
+ {
+  "slug": "skorka-cytrusow-woskowana",
+  "name": "Woskowana skórka cytrusa",
+  "bin": "bio",
+  "answer": "Woskowaną skórkę cytrusa wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa ma osobną pozycję dla woskowanej skórki po cytrusie w bioodpadach.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie woskowanej skórki do zmieszanych."
+  ],
+  "related": [
+   "obierki",
+   "obierki-ziemniakow",
+   "skorka-arbuza",
+   "skorka-jablka"
+  ],
+  "local": true
+ },
+ {
+  "slug": "lupiny-po-orzechach",
+  "name": "Łupiny po orzechach",
+  "bin": "bio",
+  "answer": "Łupiny po orzechach włoskich i laskowych wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Łupiny orzechów są materiałem roślinnym, a MPO w Krakowie wymienia je wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "krakow"
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "pestki-owocow",
+   "skorupki-od-orzechow",
+   "ogryzek"
+  ]
+ },
+ {
+  "slug": "pestki-owocow",
+  "name": "Pestki owoców i warzyw",
+  "bin": "bio",
+  "answer": "Pestki owoców i warzyw wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza pestki owoców i warzyw do bioodpadów, między innymi pestki wiśni, śliwek i słonecznika.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "skorupki-od-orzechow",
+   "ogryzek",
+   "lupiny-pistacji"
+  ]
+ },
+ {
+  "slug": "skorupki-od-orzechow",
+  "name": "Skorupki od orzechów",
+  "bin": "bio",
+  "answer": "Skorupki od orzechów wyrzucasz do brązowego pojemnika na bio.",
+  "details": "MPO w Krakowie wymienia skorupki i łupiny orzechów wśród bioodpadów.",
+  "aliases": [],
+  "src": [
+   "krakow"
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "ogryzek",
+   "lupiny-pistacji",
+   "pestki-dyni"
+  ]
+ },
+ {
+  "slug": "warzywa-ugotowane",
+  "name": "Warzywa ugotowane w wodzie",
+  "bin": "bio",
+  "answer": "Warzywa ugotowane w wodzie wyrzucasz do brązowego pojemnika na bio, jeśli nie są z mięsem ani tłuszczem.",
+  "details": "Ministerstwo wymienia resztki jedzenia wśród bioodpadów. Warszawa przyjmuje w bio resztki bez mięsa, nabiału i tłuszczu.",
+  "aliases": [],
+  "src": [
+   "mkis",
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie warzyw z zupy na mięsie do bio."
+  ],
+  "related": [
+   "resztki-gotowane",
+   "jogurt-weganski",
+   "ketchup",
+   "zupa-wegetarianska"
+  ]
+ },
+ {
+  "slug": "chleb",
+  "name": "Chleb",
+  "bin": "bio",
+  "answer": "Chleb, czerstwy lub spleśniały, wyrzucasz do brązowego pojemnika na bio, jeśli jest bez masła, sera i wędliny.",
+  "details": "MPO w Krakowie wymienia resztki pieczywa wśród bioodpadów. W Warszawie pieczywo z masłem, serem czy wędliną idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa",
+   "krakow"
+  ],
+  "prep": [
+   "Zdejmij kanapkę z dodatkami, jeśli jest."
+  ],
+  "mistakes": [
+   "Wrzucanie chleba z masłem do bio."
+  ],
+  "related": [
+   "pieczywo",
+   "bulka",
+   "bagietka"
+  ]
+ },
+ {
+  "slug": "mandarynka",
+  "name": "Mandarynka",
+  "bin": "bio",
+  "answer": "Mandarynkę i jej skórkę wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia skórkę mandarynki wśród bioodpadów, także woskowaną.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie skórki mandarynki do zmieszanych."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "winogrona",
+   "czosnek",
+   "brokul"
+  ]
+ },
+ {
+  "slug": "winogrona",
+  "name": "Winogrona",
+  "bin": "bio",
+  "answer": "Winogrona wyrzucasz do brązowego pojemnika na bio, razem z gałązkami grona.",
+  "details": "Odpadki owocowe są bioodpadami.",
+  "aliases": [],
+  "prep": [
+   "Wysyp z foliowej torebki."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "czosnek",
+   "brokul",
+   "cukinia"
+  ]
+ },
+ {
+  "slug": "czosnek",
+  "name": "Czosnek",
+  "bin": "bio",
+  "answer": "Czosnek wyrzucasz do brązowego pojemnika na bio, razem z łupinami.",
+  "details": "Łupiny czosnku to odpadki warzywne.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "brokul",
+   "cukinia",
+   "zolodzie"
+  ]
+ },
+ {
+  "slug": "brokul",
+  "name": "Brokuł",
+  "bin": "bio",
+  "answer": "Brokuła wyrzucasz do brązowego pojemnika na bio, razem z grubą łodygą.",
+  "details": "Odpadki warzywne są bioodpadami. Ugotowany brokuł bez tłuszczu też może trafić do bio.",
+  "aliases": [],
+  "mistakes": [
+   "Wrzucanie brokułów zapiekanych z serem do bio."
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "cukinia",
+   "zolodzie",
+   "owoce-suszone"
+  ]
+ },
+ {
+  "slug": "cukinia",
+  "name": "Cukinia",
+  "bin": "bio",
+  "answer": "Cukinię wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Odpadki warzywne są bioodpadami. Cukinia smażona na oleju idzie do zmieszanych, bo Warszawa nie przyjmuje w bio resztek z tłuszczem.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "zolodzie",
+   "owoce-suszone",
+   "dzem-splesnialy"
+  ]
+ },
+ {
+  "slug": "zolodzie",
+  "name": "Żołędzie",
+  "bin": "bio",
+  "answer": "Żołędzie wyrzucasz do brązowego pojemnika na bio lub do odpadów zielonych.",
+  "details": "Żołędzie to materiał roślinny z ogrodu.",
+  "aliases": [],
+  "related": [
+   "zepsute-owoce-i-warzywa",
+   "owoce-suszone",
+   "dzem-splesnialy",
+   "owoce-z-kompotu"
+  ]
+ },
+ {
+  "slug": "ogryzek",
+  "name": "Ogryzek",
+  "bin": "bio",
+  "answer": "Ogryzek jabłka lub gruszki wyrzucasz do brązowego pojemnika na bio.",
+  "details": "MPO w Krakowie wymienia ogryzki wprost na liście bioodpadów.",
+  "aliases": [],
+  "src": [
+   "krakow"
+  ],
+  "mistakes": [
+   "Wyrzucanie ogryzka do zmieszanych."
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "lupiny-pistacji",
+   "pestki-dyni",
+   "lupiny-slonecznika"
+  ]
+ },
+ {
+  "slug": "lupiny-pistacji",
+  "name": "Łupiny pistacji",
+  "bin": "bio",
+  "answer": "Łupiny pistacji wyrzucasz do brązowego pojemnika na bio.",
+  "details": "MPO w Krakowie wymienia łupiny orzechów wprost na liście bioodpadów. Łupiny solone też są materiałem roślinnym.",
+  "aliases": [],
+  "src": [
+   "krakow"
+  ],
+  "mistakes": [
+   "Wrzucanie łupin razem z foliową torebką."
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "pestki-dyni",
+   "lupiny-slonecznika",
+   "kokos"
+  ]
+ },
+ {
+  "slug": "pestki-dyni",
+  "name": "Pestki dyni",
+  "bin": "bio",
+  "answer": "Pestki dyni wyrzucasz do brązowego pojemnika na bio, także prażone.",
+  "details": "Warszawa zalicza pestki dyni do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "ogryzki-i-pestki",
+   "lupiny-slonecznika",
+   "kokos",
+   "pestka-awokado"
+  ]
+ },
+ {
+  "slug": "bukiet-kwiatow",
+  "name": "Bukiet kwiatów",
+  "bin": "bio",
+  "answer": "Zwiędły bukiet kwiatów wyrzucasz do brązowego pojemnika na bio, po zdjęciu folii i wstążek.",
+  "details": "Kwiaty są na liście bioodpadów ministerstwa.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zdejmij celofan, wstążkę i druciki."
+  ],
+  "mistakes": [
+   "Wrzucanie bukietu w celofanie do bio."
+  ],
+  "related": [
+   "kwiaty-i-rosliny",
+   "roslina-doniczkowa",
+   "korzenie-roslin",
+   "jemiola"
+  ]
+ },
+ {
+  "slug": "roslina-doniczkowa",
+  "name": "Roślina doniczkowa",
+  "bin": "bio",
+  "answer": "Uschniętą roślinę doniczkową wyrzucasz do brązowego pojemnika na bio, bez ziemi i doniczki.",
+  "details": "Kwiaty są na liście bioodpadów ministerstwa, a ziemi i kamieni do bio wrzucać nie wolno.",
+  "aliases": [],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Wyjmij roślinę i otrząśnij ziemię z korzeni. Plastikową doniczkę wyrzuć osobno."
+  ],
+  "mistakes": [
+   "Wrzucanie rośliny z ziemią do bio."
+  ],
+  "related": [
+   "kwiaty-i-rosliny",
+   "korzenie-roslin",
+   "jemiola",
+   "kwiaty"
+  ]
+ },
+ {
+  "slug": "wiory-drewniane",
+  "name": "Wióry drewniane",
+  "bin": "bio",
+  "answer": "Wióry z surowego drewna wyrzucasz do brązowego pojemnika na bio.",
+  "details": "Ministerstwo wymienia trociny na liście bioodpadów. Wióry z płyt meblowych tam nie trafiają.",
+  "aliases": [
+   "zrębki"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "trociny-i-kora",
+   "kora",
+   "trociny"
+  ]
+ },
+ {
+  "slug": "bulka",
+  "name": "Bułka",
+  "bin": "bio",
+  "answer": "Bułkę, także spleśniałą, wyrzucasz do brązowego pojemnika na bio, jeśli nie ma na niej masła ani sera.",
+  "details": "MPO w Krakowie wymienia resztki pieczywa wśród bioodpadów. Kanapka z bułki z dodatkami w Warszawie idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa",
+   "krakow"
+  ],
+  "mistakes": [
+   "Wrzucanie kanapki z bułki z szynką do bio."
+  ],
+  "related": [
+   "pieczywo",
+   "bagietka",
+   "chleb"
+  ]
+ },
+ {
+  "slug": "bagietka",
+  "name": "Bagietka",
+  "bin": "bio",
+  "answer": "Bagietkę, także czerstwą, wyrzucasz do brązowego pojemnika na bio, jeśli jest bez masła i wędliny.",
+  "details": "MPO w Krakowie wymienia resztki pieczywa wśród bioodpadów. Warszawa nie przyjmuje w bio pieczywa z masłem, serem czy wędliną.",
+  "aliases": [],
+  "src": [
+   "warszawa",
+   "krakow"
+  ],
+  "prep": [
+   "Oddziel bagietkę od papierowej lub foliowej torby."
+  ],
+  "mistakes": [
+   "Wrzucanie do bio bagietki z masłem czosnkowym i serem."
+  ],
+  "related": [
+   "pieczywo",
+   "chleb",
+   "bulka"
+  ]
+ },
+ {
+  "slug": "maka",
+  "name": "Mąka",
+  "bin": "bio",
+  "answer": "Mąkę, także przeterminowaną lub z robakami, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia mąkę wśród bioodpadów, choć sól i cukier kieruje do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp mąkę z torby, a papierową torbę wrzuć do papieru."
+  ],
+  "mistakes": [
+   "Wyrzucanie mąki razem z opakowaniem."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "otreby",
+   "mak",
+   "sol-kuchenna"
+  ],
+  "local": true
+ },
+ {
+  "slug": "ryz",
+  "name": "Ryż",
+  "bin": "bio",
+  "answer": "Ryż, suchy lub ugotowany na wodzie, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa wymienia ryż gotowany na wodzie lub mleku roślinnym wśród bioodpadów. Ryż na mleku idzie do zmieszanych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie ryżu na mleku do bio."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "mak",
+   "sol-kuchenna",
+   "cukier"
+  ],
+  "local": true
+ },
+ {
+  "slug": "soczewica",
+  "name": "Soczewica",
+  "bin": "bio",
+  "answer": "Soczewicę, suchą lub ugotowaną bez tłuszczu, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Warszawa zalicza suche produkty roślinne, w tym soczewicę, do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "sol-kuchenna",
+   "cukier",
+   "makaron-suchy"
+  ],
+  "local": true
+ },
+ {
+  "slug": "otreby",
+  "name": "Otręby",
+  "bin": "bio",
+  "answer": "Otręby wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Otręby to suchy produkt zbożowy, a Warszawa zalicza takie produkty do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "cukier",
+   "makaron-suchy",
+   "kolby-dla-zwierzat"
+  ],
+  "local": true
+ },
+ {
+  "slug": "mak",
+  "name": "Mak",
+  "bin": "bio",
+  "answer": "Mak, także przeterminowany, wyrzucasz w Warszawie do brązowego pojemnika na bio.",
+  "details": "Mak to nasiona, a Warszawa zalicza suche produkty roślinne do bioodpadów.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wysyp mak z torebki."
+  ],
+  "related": [
+   "suche-produkty-spozywcze",
+   "makaron-suchy",
+   "kolby-dla-zwierzat",
+   "platki-sniadaniowe"
+  ],
+  "local": true
+ },
+ {
+  "slug": "mech",
+  "name": "Mech",
+  "bin": "bio",
+  "answer": "Mech z ogrodu lub z dachu wrzucasz do pojemnika na odpady zielone lub do brązowego pojemnika na bio.",
+  "details": "Mech to materiał roślinny. Warszawa zalicza go do odpadów zielonych.",
+  "aliases": [],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Otrząśnij ziemię."
+  ],
+  "related": [
+   "liscie-trawa",
+   "agrowloknina",
+   "odpady-po-wycince",
+   "galezie-rozdrobnione"
+  ]
+ },
+ {
+  "slug": "chwasty",
+  "name": "Chwasty",
+  "bin": "bio",
+  "answer": "Wyrwane chwasty wrzucasz do pojemnika na odpady zielone lub do brązowego pojemnika na bio.",
+  "details": "Chwasty to materiał roślinny. Warszawa odbiera je jako odpady zielone.",
+  "aliases": [
+   "perz"
+  ],
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Otrząśnij ziemię z korzeni, bo ziemi nie wrzuca się do bio."
+  ],
+  "mistakes": [
+   "Wrzucanie chwastów z bryłą ziemi do bio."
+  ],
+  "related": [
+   "liscie-trawa",
+   "odpady-po-wycince",
+   "galezie-rozdrobnione",
+   "szyszka"
+  ]
+ }
+]

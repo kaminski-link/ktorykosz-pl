@@ -11,12 +11,8 @@
    "komórka",
    "stary telefon",
    "telefon stacjonarny",
-   "smartwatch",
-   "opaska sportowa",
-   "tablet",
    "czytnik ebooków",
-   "słuchawki bezprzewodowe",
-   "słuchawki"
+   "słuchawki bezprzewodowe"
   ],
   "kind": "elektro",
   "prep": [
@@ -30,6 +26,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "sluchawki",
+   "tablet",
+   "smartwatch"
   ]
  },
  {
@@ -41,18 +45,10 @@
   "aliases": [
    "laptop",
    "komputer",
-   "monitor",
-   "klawiatura",
-   "myszka komputerowa",
-   "drukarka",
    "skaner",
-   "router",
-   "modem",
-   "dysk twardy",
    "pendrive",
    "głośniki komputerowe",
    "kamera internetowa",
-   "konsola do gier",
    "pad do gier",
    "zasilacz komputerowy"
   ],
@@ -67,6 +63,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "matryca-laptopa",
+   "laptop-zepsuty",
+   "obudowa-komputera"
   ]
  },
  {
@@ -76,36 +80,19 @@
   "answer": "Zepsuty czajnik, toster, suszarkę do włosów i inne drobne AGD oddajesz do zbiórki elektrośmieci.",
   "details": "Drobny sprzęt z kablem lub baterią to elektrośmieci. Zużyty sprzęt elektryczny i elektroniczny przyjmuje każdy PSZOK, zgodnie z ustawą o utrzymaniu czystości i porządku w gminach. Sklep sprzedający sprzęt przyjmie stary przy zakupie nowego tego samego rodzaju. Duże sklepy przyjmują też małe urządzenia bez zakupu.",
   "aliases": [
-   "czajnik elektryczny",
-   "toster",
-   "suszarka do włosów",
-   "prostownica",
-   "lokówka",
-   "mikser",
-   "blender",
    "robot kuchenny",
-   "ekspres do kawy",
-   "żelazko",
-   "golarka elektryczna",
    "maszynka do strzyżenia",
    "szczoteczka elektryczna",
    "waga elektroniczna",
    "opiekacz",
    "gofrownica",
-   "frytkownica",
-   "odkurzacz",
    "odkurzacz automatyczny",
-   "radio",
    "budzik elektroniczny",
    "kalkulator",
    "pilot do telewizora",
    "termometr elektroniczny",
-   "ciśnieniomierz",
    "lampka biurkowa",
-   "lampki choinkowe",
-   "wentylator",
-   "grzejnik elektryczny",
-   "mikrofalówka"
+   "grzejnik elektryczny"
   ],
   "kind": "elektro",
   "prep": [
@@ -118,6 +105,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "zegarek",
+   "budzik",
+   "toster"
   ]
  },
  {
@@ -127,16 +122,10 @@
   "answer": "Pralkę, lodówkę, zmywarkę czy kuchenkę oddajesz do PSZOK albo sklepowi przy dostawie nowego sprzętu.",
   "details": "Duże AGD to elektrośmieci, a lodówki zawierają czynnik chłodniczy, który musi trafić do przetworzenia. Zużyty sprzęt elektryczny i elektroniczny przyjmuje każdy PSZOK, zgodnie z ustawą o utrzymaniu czystości i porządku w gminach. Sklep sprzedający sprzęt przyjmie stary przy zakupie nowego tego samego rodzaju.",
   "aliases": [
-   "pralka",
-   "lodówka",
-   "zamrażarka",
-   "zmywarka",
    "kuchenka",
-   "piekarnik",
    "płyta indukcyjna",
    "suszarka do prania elektryczna",
    "okap",
-   "bojler",
    "klimatyzator",
    "pompa ciepła domowa"
   ],
@@ -152,6 +141,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "bojler",
+   "pralka",
+   "lodowka"
   ]
  },
  {
@@ -161,15 +158,11 @@
   "answer": "Stary telewizor, dekoder, wieżę i inny sprzęt RTV oddajesz do zbiórki elektrośmieci.",
   "details": "Ministerstwo wymienia zużyty sprzęt RTV wśród odpadów, których nie wolno wyrzucać do zmieszanych. Monitory i kineskopy nie trafiają też do szkła. Zużyty sprzęt elektryczny i elektroniczny przyjmuje każdy PSZOK, zgodnie z ustawą o utrzymaniu czystości i porządku w gminach. Sklep sprzedający sprzęt przyjmie stary przy zakupie nowego tego samego rodzaju.",
   "aliases": [
-   "telewizor",
    "stary telewizor kineskopowy",
-   "dekoder",
    "odtwarzacz DVD",
    "wieża stereo",
    "magnetowid",
-   "gramofon",
    "projektor",
-   "aparat fotograficzny",
    "kamera",
    "wzmacniacz"
   ],
@@ -184,6 +177,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "antena-telewizyjna",
+   "antena-satelitarna",
+   "telewizor-stary"
   ]
  },
  {
@@ -193,12 +194,7 @@
   "answer": "Kable, ładowarki, zasilacze i przedłużacze oddajesz do zbiórki elektrośmieci.",
   "details": "To części sprzętu elektrycznego, więc nie trafiają do żółtego ani do zmieszanych. Wiele sklepów z elektroniką ma pojemnik na drobny sprzęt.",
   "aliases": [
-   "kabel",
-   "ładowarka",
    "zasilacz",
-   "przedłużacz",
-   "listwa zasilająca",
-   "kabel USB",
    "kabel HDMI",
    "kabel sieciowy",
    "słuchawki przewodowe"
@@ -213,6 +209,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "gniazdko-elektryczne",
+   "przewod-elektryczny",
+   "przedluzacz"
   ]
  },
  {
@@ -222,7 +226,6 @@
   "answer": "Zużyty papieros elektroniczny, także jednorazowy, oddajesz do zbiórki elektrośmieci lub baterii, nie do pojemników.",
   "details": "Ma w środku akumulator i elektronikę, więc jest zużytym sprzętem elektrycznym. Sklepy sprzedające takie produkty często mają pojemnik na zużyte sztuki.",
   "aliases": [
-   "e-papieros",
    "papieros elektroniczny jednorazowy",
    "vape",
    "podgrzewacz tytoniu",
@@ -238,6 +241,12 @@
   ],
   "src": [
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "e-papieros"
   ]
  },
  {
@@ -247,11 +256,8 @@
   "answer": "Wiertarkę, szlifierkę, kosiarkę elektryczną i inne elektronarzędzia oddajesz do zbiórki elektrośmieci.",
   "details": "Narzędzia z silnikiem elektrycznym, kablem lub akumulatorem to zużyty sprzęt elektryczny. Zużyty sprzęt elektryczny i elektroniczny przyjmuje każdy PSZOK, zgodnie z ustawą o utrzymaniu czystości i porządku w gminach. Sklep sprzedający sprzęt przyjmie stary przy zakupie nowego tego samego rodzaju.",
   "aliases": [
-   "wiertarka",
-   "wkrętarka",
    "szlifierka",
    "piła elektryczna",
-   "kosiarka elektryczna",
    "podkaszarka",
    "nożyce do żywopłotu elektryczne",
    "myjka ciśnieniowa",
@@ -268,6 +274,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "kosiarka-elektryczna",
+   "wiertarka",
+   "wkretarka"
   ]
  },
  {
@@ -279,7 +293,6 @@
   "aliases": [
    "akumulator",
    "akumulator do samochodu",
-   "akumulator motocyklowy",
    "akumulator kwasowy",
    "akumulator żelowy"
   ],
@@ -294,6 +307,12 @@
   ],
   "src": [
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "akumulator-motocyklowy"
   ]
  },
  {
@@ -306,10 +325,7 @@
    "powerbank",
    "akumulatorek",
    "akumulatorki AA",
-   "bateria do laptopa",
    "bateria do telefonu",
-   "bateria guzikowa",
-   "bateria do zegarka",
    "bateria do aparatu słuchowego",
    "akumulator do wkrętarki",
    "akumulator do roweru elektrycznego"
@@ -325,6 +341,13 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "bateria-guzikowa",
+   "bateria-do-laptopa"
   ]
  },
  {
@@ -349,6 +372,12 @@
   "src": [
    "mkis",
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "termometr-bezrteciowy"
   ]
  },
  {
@@ -359,9 +388,6 @@
   "details": "Ustawa o utrzymaniu czystości wymienia wprost igły i strzykawki z gospodarstw domowych wśród odpadów, które przyjmuje PSZOK. Ministerstwo wyklucza je z pojemnika na szkło.",
   "aliases": [
    "igła",
-   "strzykawka",
-   "pen insulinowy",
-   "lancet",
    "nakłuwacz",
    "paski do glukometru",
    "wenflon"
@@ -377,6 +403,14 @@
   "src": [
    "ustawa",
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "strzykawka",
+   "igla-jednorazowa",
+   "pen-insulinowy"
   ]
  },
  {
@@ -386,9 +420,7 @@
   "answer": "Zużyte opony z samochodu osobowego, motocykla czy roweru oddajesz do PSZOK albo w serwisie przy wymianie.",
   "details": "Ustawa o utrzymaniu czystości wymienia zużyte opony wśród odpadów przyjmowanych przez PSZOK. Gmina może ograniczyć liczbę opon od jednego mieszkańca.",
   "aliases": [
-   "opona",
    "opony samochodowe",
-   "opona rowerowa",
    "dętka",
    "opona od motocykla",
    "opona od taczki"
@@ -404,6 +436,14 @@
   ],
   "src": [
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "detka-rowerowa",
+   "opona",
+   "opona-rowerowa"
   ]
  },
  {
@@ -418,8 +458,7 @@
    "butelka po oleju silnikowym",
    "kanister po oleju",
    "płyn hamulcowy",
-   "płyn chłodniczy",
-   "filtr oleju"
+   "płyn chłodniczy"
   ],
   "prep": [
    "Przelej olej do szczelnego kanistra.",
@@ -432,6 +471,14 @@
   "src": [
    "mkis",
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "olej-silnikowy-przepracowany",
+   "filtr-oleju",
+   "plyny-samochodowe"
   ]
  },
  {
@@ -441,8 +488,6 @@
   "answer": "Resztki środków ochrony roślin, trutek i nawozów chemicznych oraz ich opakowania oddajesz do PSZOK.",
   "details": "Ministerstwo podaje środki ochrony roślin jako przykład odpadów niebezpiecznych. Nie wolno ich wyrzucać do żadnego pojemnika ani wylewać.",
   "aliases": [
-   "oprysk",
-   "środek owadobójczy",
    "trutka na szczury",
    "trutka na myszy",
    "środek na chwasty",
@@ -461,6 +506,14 @@
   "src": [
    "mkis",
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "pojemnik-po-nawozie",
+   "obroza-przeciwkleszczowa",
+   "trutka-na-szczury"
   ]
  },
  {
@@ -470,13 +523,7 @@
   "answer": "Zniszczone buty, kapcie i obuwie sportowe oddajesz do zbiórki tekstyliów lub PSZOK.",
   "details": "Od 1 stycznia 2025 gminy muszą zbierać selektywnie tekstylia, odzież i obuwie, co najmniej w PSZOK. Buty w dobrym stanie lepiej oddać dalej.",
   "aliases": [
-   "buty",
-   "kapcie",
-   "trampki",
-   "kozaki",
-   "adidasy",
    "sandały",
-   "buty narciarskie",
    "buty zimowe",
    "but narciarski"
   ],
@@ -492,6 +539,14 @@
   "src": [
    "mkis",
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "buty-sportowe",
+   "wkladki-do-butow",
+   "but-narciarski"
   ]
  },
  {
@@ -501,26 +556,14 @@
   "answer": "Starą pościel, ręczniki, koce, zasłony, firany i obrusy oddajesz do zbiórki tekstyliów lub PSZOK.",
   "details": "Ministerstwo wymienia pościel, zasłony, ręczniki, obrusy, koce i firany wśród tekstyliów zbieranych selektywnie od 2025 roku.",
   "aliases": [
-   "pościel",
-   "poszewka",
-   "prześcieradło",
-   "ręcznik",
-   "koc",
-   "kołdra",
-   "poduszka syntetyczna",
    "zasłona",
    "firana",
    "obrus",
    "narzuta",
    "ścierka kuchenna",
    "śpiwór",
-   "firanki",
    "posłanie dla psa",
-   "ścinki tkanin",
-   "tkanina",
-   "worek jutowy",
-   "flaga z materiału",
-   "zasłona prysznicowa z tkaniny"
+   "tkanina"
   ],
   "kind": "odziez",
   "local": true,
@@ -533,6 +576,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "poslanie-dla-psa",
+   "flaga-z-materialu",
+   "firanki"
   ]
  },
  {
@@ -542,25 +593,11 @@
   "answer": "Zużyte torebki, paski, portfele, plecaki, czapki i szaliki oddajesz do zbiórki tekstyliów lub PSZOK.",
   "details": "Ministerstwo zalicza galanterię skórzaną, torebki, paski, portfele i plecaki do odpadów tekstylnych zbieranych przez gminy.",
   "aliases": [
-   "torebka damska",
    "pasek",
-   "portfel",
-   "plecak",
-   "czapka",
-   "szalik",
    "rękawiczki",
    "skarpetki",
-   "bielizna",
-   "rajstopy",
-   "krawat",
-   "torba materiałowa",
    "walizka materiałowa",
-   "pluszak",
    "pluszowa zabawka",
-   "maskotka",
-   "pasek skórzany",
-   "portfel skórzany",
-   "kosmetyczka z tkaniny",
    "walizka skórzana"
   ],
   "kind": "odziez",
@@ -573,6 +610,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "bielizna",
+   "torba-podrozna",
+   "dziurawe-skarpetki"
   ]
  },
  {
@@ -582,11 +627,8 @@
   "answer": "Dywan i chodnik oddajesz do PSZOK, a wykładzinę z remontu razem z odpadami budowlanymi lub wielkogabarytowymi według zasad gminy.",
   "details": "Ministerstwo wymienia dywany wśród tekstyliów. Duże dywany i wykładziny gminy zbierają często razem z gabarytami.",
   "aliases": [
-   "dywan",
    "chodnik",
-   "wykładzina",
-   "wycieraczka",
-   "dywanik łazienkowy"
+   "wykładzina"
   ],
   "local": true,
   "prep": [
@@ -598,6 +640,14 @@
   "src": [
    "mkis",
    "ustawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "dywanik-lazienkowy",
+   "wycieraczka",
+   "dywaniki-samochodowe-tekstylne"
   ]
  },
  {
@@ -607,19 +657,10 @@
   "answer": "Deski, palety, listwy, boazerię i płyty meblowe oddajesz do PSZOK lub na zbiórkę gabarytów.",
   "details": "Ministerstwo wyklucza z bio drewno impregnowane i płyty MDF. Warszawa przyjmuje deski, listwy i palety w PSZOK, a płyty meblowe jako odpady wielkogabarytowe.",
   "aliases": [
-   "deski",
    "paleta",
-   "paleta drewniana",
-   "listwy drewniane",
-   "boazeria",
-   "płyta MDF",
-   "płyta meblowa",
    "płyta pilśniowa",
-   "sklejka",
    "drewno malowane",
-   "drewno impregnowane",
    "blat kuchenny",
-   "ławka drewniana",
    "piaskownica drewniana"
   ],
   "local": true,
@@ -634,6 +675,14 @@
   "src": [
    "mkis",
    "warszawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "plyta-mdf",
+   "lawka-drewniana",
+   "plyta-meblowa"
   ]
  },
  {
@@ -644,15 +693,9 @@
   "details": "Duże metalowe przedmioty nie zmieszczą się w pojemniku i nie są opakowaniami. Warszawa przyjmuje je w PSZOK. Możesz też oddać je do skupu złomu.",
   "aliases": [
    "grzejnik",
-   "kaloryfer",
-   "rama rowerowa",
    "grill metalowy",
-   "grill gazowy",
-   "karnisz",
-   "profile aluminiowe",
    "żaluzje metalowe",
    "zlewozmywak stalowy",
-   "kran",
    "bateria łazienkowa",
    "armatura",
    "rura metalowa",
@@ -669,6 +712,14 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "grill-gazowy",
+   "kijki-trekkingowe",
+   "karnisz"
   ]
  },
  {
@@ -694,6 +745,13 @@
   ],
   "src": [
    "warszawa"
+  ],
+  "related": [
+   "lustro",
+   "olej-kuchenny",
+   "zarowki",
+   "kartridz-do-drukarki",
+   "toner-do-drukarki"
   ]
  }
 ]

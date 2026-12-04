@@ -1,0 +1,740 @@
+[
+ {
+  "slug": "poslanie-dla-psa",
+  "name": "Posłanie dla psa lub kota",
+  "bin": "pszok",
+  "answer": "Posłanie dla psa lub kota oddajesz do PSZOK albo do punktu zbiórki tekstyliów.",
+  "details": "Od stycznia 2025 gminy muszą zapewnić odbiór tekstyliów, a posłania dla zwierząt Warszawa przyjmuje w PSZOK. Brudne posłanie z sierścią i zapachem lepiej oddać do PSZOK niż do pojemnika na ubrania dla potrzebujących.",
+  "aliases": [
+   "posłanie psie",
+   "posłanie kocie"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wytrzep sierść."
+  ],
+  "mistakes": [
+   "Wrzucanie posłania do zmieszanych."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "flaga-z-materialu",
+   "firanki",
+   "poduszka"
+  ]
+ },
+ {
+  "slug": "bielizna",
+  "name": "Bielizna",
+  "bin": "pszok",
+  "answer": "Bieliznę, skarpetki i staniki oddajesz do PSZOK albo do punktu zbiórki tekstyliów.",
+  "details": "Od 2025 roku gminy mają obowiązek zbierać tekstylia. Warszawa przyjmuje bieliznę osobistą w PSZOK, ale ze względów higienicznych zużytej bielizny zwykle nie przyjmują zbiórki charytatywne.",
+  "aliases": [
+   "majtki",
+   "stanik"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie tekstyliów do pojemników na odpady zmieszane."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "kosmetyczka-z-tkaniny",
+   "portfel",
+   "rekawiczki-skorzane"
+  ]
+ },
+ {
+  "slug": "buty-sportowe",
+  "name": "Buty sportowe i trampki",
+  "bin": "pszok",
+  "answer": "Buty sportowe i trampki oddajesz do PSZOK albo do punktu zbiórki tekstyliów i obuwia.",
+  "details": "Od stycznia 2025 roku gminy muszą zapewnić zbieranie obuwia. Warszawa przyjmuje buty w PSZOK. Dobre buty można oddać na cele charytatywne.",
+  "aliases": [
+   "adidasy",
+   "trampki",
+   "tenisówki"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zwiąż buty parami."
+  ],
+  "mistakes": [
+   "Wyrzucanie butów do zmieszanych."
+  ],
+  "related": [
+   "obuwie",
+   "but-narciarski",
+   "buty",
+   "kapcie"
+  ]
+ },
+ {
+  "slug": "flaga-z-materialu",
+  "name": "Flaga z materiału",
+  "bin": "pszok",
+  "answer": "Flagę z materiału oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Flagi to tekstylia, a od 2025 roku gminy muszą zapewnić ich zbieranie. Warszawa przyjmuje flagę z materiału w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij metalowe oczka i sznurek."
+  ],
+  "mistakes": [
+   "Wyrzucanie flagi do zmieszanych."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "firanki",
+   "poduszka",
+   "zaslona-prysznicowa-z-tkaniny"
+  ]
+ },
+ {
+  "slug": "firanki",
+  "name": "Firanki",
+  "bin": "pszok",
+  "answer": "Firanki oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Firany są na liście tekstyliów zbieranych selektywnie przez gminy od 2025 roku. Warszawa przyjmuje firanki w PSZOK.",
+  "aliases": [
+   "firanka"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij żabki, haczyki i taśmę obciążającą."
+  ],
+  "mistakes": [
+   "Wyrzucanie firanek do zmieszanych."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "poduszka",
+   "zaslona-prysznicowa-z-tkaniny",
+   "worek-jutowy"
+  ]
+ },
+ {
+  "slug": "kosmetyczka-z-tkaniny",
+  "name": "Kosmetyczka z tkaniny",
+  "bin": "pszok",
+  "answer": "Kosmetyczkę z tkaniny oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "To tekstylia, które gminy zbierają selektywnie. Warszawa przyjmuje kosmetyczkę z tkaniny w PSZOK. Plastikowa kosmetyczka to inny przypadek.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Opróżnij kieszenie z kosmetyków."
+  ],
+  "mistakes": [
+   "Wrzucanie kosmetyczki do żółtego."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "torba-materialowa",
+   "walizka",
+   "torebka-damska"
+  ]
+ },
+ {
+  "slug": "poduszka",
+  "name": "Poduszka",
+  "bin": "pszok",
+  "answer": "Poduszkę oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Poduszki to tekstylia z wypełnieniem. Warszawa przyjmuje poduszkę z wypełnieniem syntetycznym w PSZOK.",
+  "aliases": [
+   "poduszka syntetyczna"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wrzucanie poduszki do zmieszanych."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "zaslona-prysznicowa-z-tkaniny",
+   "worek-jutowy",
+   "koldra"
+  ]
+ },
+ {
+  "slug": "portfel",
+  "name": "Portfel",
+  "bin": "pszok",
+  "answer": "Portfel, skórzany lub tekstylny, oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Portfele są na liście tekstyliów i galanterii zbieranych selektywnie od 2025 roku. Warszawa przyjmuje portfele w PSZOK.",
+  "aliases": [
+   "portfel skórzany"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wyjmij karty i dokumenty."
+  ],
+  "mistakes": [
+   "Wyrzucanie portfela do zmieszanych."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "walizka",
+   "torebka-damska",
+   "plecak"
+  ]
+ },
+ {
+  "slug": "rekawiczki-skorzane",
+  "name": "Rękawiczki z materiału i skórzane",
+  "bin": "pszok",
+  "answer": "Rękawiczki z materiału lub skórzane oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Rękawiczki są na liście tekstyliów zbieranych selektywnie od 2025 roku. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie rękawiczek skórzanych do zmieszanych."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "torebka-damska",
+   "plecak",
+   "pluszak"
+  ]
+ },
+ {
+  "slug": "zaslona-prysznicowa-z-tkaniny",
+  "name": "Zasłona prysznicowa z tkaniny",
+  "bin": "pszok",
+  "answer": "Zasłonę prysznicową z tkaniny oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "To tekstylia, które gminy zbierają selektywnie od 2025 roku. Warszawa przyjmuje ją w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Zdejmij kółka."
+  ],
+  "mistakes": [
+   "Wrzucanie zasłony do żółtego."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "worek-jutowy",
+   "koldra",
+   "scinki-tkanin"
+  ]
+ },
+ {
+  "slug": "but-narciarski",
+  "name": "Buty narciarskie",
+  "bin": "pszok",
+  "answer": "Buty narciarskie oddajesz do PSZOK lub do punktu zbiórki obuwia.",
+  "details": "Od 2025 roku gminy muszą zapewnić zbieranie obuwia. Warszawa przyjmuje buty narciarskie w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie butów narciarskich do zmieszanych."
+  ],
+  "related": [
+   "obuwie",
+   "kapcie",
+   "kozaki",
+   "wkladki-do-butow"
+  ]
+ },
+ {
+  "slug": "torba-materialowa",
+  "name": "Torba materiałowa",
+  "bin": "pszok",
+  "answer": "Torbę materiałową oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Torby z tkaniny to tekstylia. Warszawa przyjmuje torbę materiałową w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie torby materiałowej do żółtego."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "plecak",
+   "pluszak",
+   "rajstopy"
+  ]
+ },
+ {
+  "slug": "worek-jutowy",
+  "name": "Worek jutowy",
+  "bin": "pszok",
+  "answer": "Worek jutowy oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Juta to tkanina. Warszawa przyjmuje worek jutowy w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Wytrzep resztki."
+  ],
+  "mistakes": [
+   "Wrzucanie worka jutowego do bio."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "koldra",
+   "scinki-tkanin",
+   "posciel"
+  ]
+ },
+ {
+  "slug": "koldra",
+  "name": "Kołdra",
+  "bin": "pszok",
+  "answer": "Kołdrę oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Koce i kołdry to tekstylia zbierane selektywnie. Warszawa przyjmuje kołdrę w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie kołdry do zmieszanych."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "scinki-tkanin",
+   "posciel",
+   "recznik"
+  ]
+ },
+ {
+  "slug": "torebka-damska",
+  "name": "Torebka damska",
+  "bin": "pszok",
+  "answer": "Torebkę damską oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Torebki są na liście tekstyliów i galanterii zbieranych selektywnie. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie torebki do zmieszanych."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "pasek-skorzany",
+   "pasek-z-ekoskory",
+   "czapka"
+  ]
+ },
+ {
+  "slug": "plecak",
+  "name": "Plecak",
+  "bin": "pszok",
+  "answer": "Plecak oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Plecaki są na liście tekstyliów zbieranych selektywnie. Warszawa przyjmuje je w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "prep": [
+   "Opróżnij kieszenie."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "pasek-z-ekoskory",
+   "czapka",
+   "szalik"
+  ]
+ },
+ {
+  "slug": "pluszak",
+  "name": "Pluszak",
+  "bin": "pszok",
+  "answer": "Pluszaka oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
+  "details": "Pluszowe zabawki są na liście tekstyliów zbieranych selektywnie. Warszawa przyjmuje pluszaki w PSZOK.",
+  "aliases": [
+   "maskotka",
+   "miś pluszowy"
+  ],
+  "kind": "odziez",
+  "src": [
+   "warszawa"
+  ],
+  "mistakes": [
+   "Wyrzucanie pluszaka do zmieszanych."
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "czapka",
+   "szalik",
+   "krawat"
+  ]
+ },
+ {
+  "slug": "rajstopy",
+  "name": "Rajstopy",
+  "bin": "pszok",
+  "answer": "Rajstopy oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Rajstopy to tekstylia. Podarte rajstopy też oddaj do tej zbiórki, jeśli nie są mokre.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "galanteria-i-dodatki",
+   "szalik",
+   "krawat",
+   "torba-podrozna"
+  ]
+ },
+ {
+  "slug": "pasek-skorzany",
+  "name": "Pasek skórzany",
+  "bin": "pszok",
+  "answer": "Pasek skórzany oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ministerstwo zalicza galanterię skórzaną i paski do odpadów tekstylnych zbieranych przez gminy.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "galanteria-i-dodatki",
+   "krawat",
+   "torba-podrozna",
+   "dziurawe-skarpetki"
+  ]
+ },
+ {
+  "slug": "pasek-z-ekoskory",
+  "name": "Pasek z ekoskóry",
+  "bin": "pszok",
+  "answer": "Pasek z ekoskóry oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Paski są na liście galanterii zbieranej selektywnie.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "galanteria-i-dodatki",
+   "torba-podrozna",
+   "dziurawe-skarpetki",
+   "kosmetyczka-plastikowa"
+  ]
+ },
+ {
+  "slug": "ubrania-stare",
+  "name": "Ubrania",
+  "bin": "pszok",
+  "answer": "Stare ubrania oddajesz do punktu zbiórki tekstyliów lub do PSZOK.",
+  "details": "Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Ubrania mokre, zaolejone lub spleśniałe idą do zmieszanych.",
+  "aliases": [
+   "odzież"
+  ],
+  "kind": "odziez",
+  "related": [
+   "ubrania",
+   "rzeczy-z-poliestru",
+   "rzeczy-bawelniane",
+   "kurtka"
+  ]
+ },
+ {
+  "slug": "rzeczy-z-poliestru",
+  "name": "Rzeczy z poliestru",
+  "bin": "pszok",
+  "answer": "Rzeczy z poliestru oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Tekstylia z tworzyw sztucznych też są zbierane selektywnie i nie trafiają do żółtego pojemnika.",
+  "aliases": [],
+  "kind": "odziez",
+  "mistakes": [
+   "Wrzucanie ubrań z poliestru do żółtego."
+  ],
+  "related": [
+   "ubrania",
+   "rzeczy-bawelniane",
+   "kurtka",
+   "spodnie"
+  ]
+ },
+ {
+  "slug": "rzeczy-bawelniane",
+  "name": "Rzeczy bawełniane",
+  "bin": "pszok",
+  "answer": "Rzeczy bawełniane oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów, niezależnie od rodzaju tkaniny.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "ubrania",
+   "kurtka",
+   "spodnie",
+   "sweter"
+  ]
+ },
+ {
+  "slug": "scinki-tkanin",
+  "name": "Ścinki tkanin",
+  "bin": "pszok",
+  "answer": "Ścinki tkanin oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ścinki to tekstylia. Drobne ścinki z szycia niektóre gminy kierują do zmieszanych, więc sprawdź regulamin.",
+  "aliases": [],
+  "kind": "odziez",
+  "local": true,
+  "related": [
+   "posciel-i-reczniki",
+   "recznik",
+   "koc",
+   "zaslony"
+  ]
+ },
+ {
+  "slug": "buty",
+  "name": "Buty",
+  "bin": "pszok",
+  "answer": "Zniszczone buty oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Od 1 stycznia 2025 gminy muszą zbierać selektywnie tekstylia, odzież i obuwie, co najmniej w PSZOK. Buty w dobrym stanie lepiej oddać dalej. Gumowe kalosze idą do zmieszanych.",
+  "aliases": [],
+  "kind": "odziez",
+  "prep": [
+   "Zwiąż buty parami."
+  ],
+  "related": [
+   "obuwie",
+   "kozaki",
+   "wkladki-do-butow",
+   "buty-sportowe"
+  ]
+ },
+ {
+  "slug": "kurtka",
+  "name": "Kurtka",
+  "bin": "pszok",
+  "answer": "Kurtkę oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Kurtka w dobrym stanie może trafić do potrzebujących.",
+  "aliases": [],
+  "kind": "odziez",
+  "prep": [
+   "Opróżnij kieszenie."
+  ],
+  "related": [
+   "ubrania",
+   "spodnie",
+   "sweter",
+   "ubrania-stare"
+  ]
+ },
+ {
+  "slug": "spodnie",
+  "name": "Spodnie",
+  "bin": "pszok",
+  "answer": "Spodnie oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Stare ubrania, także zniszczone, trafiają do selektywnej zbiórki tekstyliów.",
+  "aliases": [
+   "jeansy"
+  ],
+  "kind": "odziez",
+  "prep": [
+   "Opróżnij kieszenie."
+  ],
+  "related": [
+   "ubrania",
+   "sweter",
+   "ubrania-stare",
+   "rzeczy-z-poliestru"
+  ]
+ },
+ {
+  "slug": "sweter",
+  "name": "Sweter",
+  "bin": "pszok",
+  "answer": "Sweter oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Swetry to odzież zbierana selektywnie od 2025 roku.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "ubrania",
+   "ubrania-stare",
+   "rzeczy-z-poliestru",
+   "rzeczy-bawelniane"
+  ]
+ },
+ {
+  "slug": "kapcie",
+  "name": "Kapcie",
+  "bin": "pszok",
+  "answer": "Kapcie oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Obuwie jest zbierane selektywnie od 2025 roku, co najmniej w PSZOK.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "obuwie",
+   "wkladki-do-butow",
+   "buty-sportowe",
+   "but-narciarski"
+  ]
+ },
+ {
+  "slug": "kozaki",
+  "name": "Kozaki",
+  "bin": "pszok",
+  "answer": "Kozaki oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Obuwie, także skórzane, jest zbierane selektywnie od 2025 roku.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "obuwie",
+   "buty-sportowe",
+   "but-narciarski",
+   "buty"
+  ]
+ },
+ {
+  "slug": "posciel",
+  "name": "Pościel",
+  "bin": "pszok",
+  "answer": "Pościel oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ministerstwo wymienia pościel wśród tekstyliów zbieranych selektywnie od 2025 roku.",
+  "aliases": [
+   "poszewka",
+   "prześcieradło"
+  ],
+  "kind": "odziez",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "zaslony",
+   "fizelina",
+   "nici"
+  ]
+ },
+ {
+  "slug": "recznik",
+  "name": "Ręcznik",
+  "bin": "pszok",
+  "answer": "Ręcznik oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ministerstwo wymienia ręczniki wśród tekstyliów zbieranych selektywnie.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "fizelina",
+   "nici",
+   "poslanie-dla-psa"
+  ]
+ },
+ {
+  "slug": "koc",
+  "name": "Koc",
+  "bin": "pszok",
+  "answer": "Koc oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ministerstwo wymienia koce wśród tekstyliów zbieranych selektywnie od 2025 roku.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "mkis"
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "nici",
+   "poslanie-dla-psa",
+   "flaga-z-materialu"
+  ]
+ },
+ {
+  "slug": "zaslony",
+  "name": "Zasłony",
+  "bin": "pszok",
+  "answer": "Zasłony oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Ministerstwo wymienia zasłony i firany wśród tekstyliów zbieranych selektywnie.",
+  "aliases": [],
+  "kind": "odziez",
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zdejmij haczyki i żabki."
+  ],
+  "related": [
+   "posciel-i-reczniki",
+   "poslanie-dla-psa",
+   "flaga-z-materialu",
+   "firanki"
+  ]
+ },
+ {
+  "slug": "czapka",
+  "name": "Czapka",
+  "bin": "pszok",
+  "answer": "Czapkę oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Czapki są na liście galanterii i dodatków zbieranych selektywnie od 2025 roku.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "galanteria-i-dodatki",
+   "dziurawe-skarpetki",
+   "kosmetyczka-plastikowa",
+   "bielizna"
+  ]
+ },
+ {
+  "slug": "szalik",
+  "name": "Szalik",
+  "bin": "pszok",
+  "answer": "Szalik oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Szaliki są na liście dodatków odzieżowych zbieranych selektywnie.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "galanteria-i-dodatki",
+   "kosmetyczka-plastikowa",
+   "bielizna",
+   "kosmetyczka-z-tkaniny"
+  ]
+ },
+ {
+  "slug": "krawat",
+  "name": "Krawat",
+  "bin": "pszok",
+  "answer": "Krawat oddajesz do zbiórki tekstyliów lub do PSZOK.",
+  "details": "Krawaty to tekstylia i dodatki odzieżowe.",
+  "aliases": [],
+  "kind": "odziez",
+  "related": [
+   "galanteria-i-dodatki",
+   "bielizna",
+   "kosmetyczka-z-tkaniny",
+   "portfel"
+  ]
+ }
+]

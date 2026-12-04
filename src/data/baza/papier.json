@@ -6,13 +6,7 @@
   "answer": "Książki, zeszyty i notesy wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Ministerstwo wymienia zeszyty i książki wprost wśród odpadów papierowych. Książkę w dobrym stanie warto najpierw oddać do biblioteki, antykwariatu lub na wymianę.",
   "aliases": [
-   "książka",
-   "zeszyt",
-   "notes",
-   "podręcznik",
    "brulion",
-   "kołozeszyt",
-   "notatnik",
    "stara książka",
    "słownik papierowy",
    "książka telefoniczna"
@@ -26,6 +20,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "kartki-i-papier-biurowy",
+   "segregator",
+   "ksiazka",
+   "zeszyt"
   ]
  },
  {
@@ -36,23 +38,14 @@
   "details": "Papier szkolny i biurowy oraz zadrukowane kartki to podstawowa frakcja papieru w zasadach ministerstwa. Dokumenty z danymi osobowymi najpierw zniszcz w niszczarce, ścinki też trafią do papieru.",
   "aliases": [
    "kartka",
-   "wydruk",
    "kserówka",
-   "kserokopia",
-   "list",
    "dokumenty",
    "faktura papierowa",
    "ścinki z niszczarki",
    "papier do drukarki",
    "kartka w kratkę",
-   "rysunek dziecka",
    "blok rysunkowy",
    "karteczki samoprzylepne",
-   "koperta papierowa",
-   "pocztówka",
-   "kolorowanka",
-   "karta do gry",
-   "papier z niszczarki",
    "ryza papieru opakowanie"
   ],
   "prep": [
@@ -64,6 +57,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "karta-do-gry",
+   "origami",
+   "kolorowanka"
   ]
  },
  {
@@ -96,6 +97,13 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "torebka-prezentowa",
+   "torba-z-piekarni"
   ]
  },
  {
@@ -109,8 +117,7 @@
    "papier z paczki",
    "wypełniacz papierowy",
    "papier do pakowania",
-   "papierowe wypełnienie paczki",
-   "bibuła"
+   "papierowe wypełnienie paczki"
   ],
   "prep": [
    "Oddziel taśmę klejącą i naklejki foliowe.",
@@ -128,6 +135,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "bibula",
+   "opakowanie-po-czekoladzie-papierowe",
+   "papier-do-pakowania-prezentow"
   ]
  },
  {
@@ -159,6 +174,13 @@
   "src": [
    "mkis",
    "krakow"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "pojemnik-po-jajkach-zabrudzony",
+   "pojemnik-po-jajkach-czysty"
   ]
  },
  {
@@ -168,11 +190,8 @@
   "answer": "Kartonową tuleję po papierze toaletowym lub ręcznikach wyrzucasz do niebieskiego pojemnika.",
   "details": "Tuleja to czysta tektura, więc należy do papieru. Sam zużyty papier toaletowy i ręczniki papierowe idą do zmieszanych.",
   "aliases": [
-   "rolka po papierze toaletowym",
    "gilza po papierze",
-   "tulejka kartonowa",
-   "rolka po ręczniku papierowym",
-   "tuba kartonowa"
+   "tulejka kartonowa"
   ],
   "prep": [
    "Zgnieć tuleję, żeby zajmowała mniej miejsca."
@@ -182,6 +201,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "rolka-po-reczniku",
+   "rolka-po-papierze-toaletowym",
+   "tuba-kartonowa"
   ]
  },
  {
@@ -191,7 +218,6 @@
   "answer": "Kartonowe pudełko po płatkach, herbacie czy makaronie wyrzucasz do niebieskiego pojemnika.",
   "details": "To opakowanie z tektury, czyli papier. Woreczek foliowy ze środka pudełka wyrzuć osobno do żółtego pojemnika.",
   "aliases": [
-   "pudełko po płatkach",
    "pudełko po herbacie",
    "pudełko po makaronie",
    "pudełko po ryżu",
@@ -199,10 +225,8 @@
    "opakowanie po czekoladkach kartonowe",
    "pudełko po pizzy mrożonej",
    "karton po proszku do prania",
-   "kartonik po lekach",
    "opakowanie po pastach do zębów kartonowe",
    "kartonik po syropie",
-   "ulotka od leków",
    "pudełko po papierosach",
    "pudełko po kostce mydła",
    "opakowanie po cieście w proszku",
@@ -217,6 +241,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "opakowanie-po-kostce-mydla",
+   "kartonik-po-pascie-do-zebow",
+   "pudelko-po-prezerwatywach"
   ]
  },
  {
@@ -241,6 +273,14 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "torba-po-cukrze",
+   "torba-po-mace",
+   "opakowanie-po-cukrze-papierowe"
   ]
  },
  {
@@ -265,6 +305,13 @@
   ],
   "src": [
    "mkis"
+  ],
+  "related": [
+   "gazeta",
+   "karton",
+   "ksiazki-i-zeszyty",
+   "kalendarz-w-twardej-okladce",
+   "kartka-z-kalendarza"
   ]
  }
 ]

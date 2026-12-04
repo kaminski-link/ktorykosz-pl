@@ -1,14 +1,69 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Search from '../../components/Search.astro';
-import ItemCard from '../../components/ItemCard.astro';
-import { items } from '../../data/items';
+import BinBadge from '../../components/BinBadge.astro';
+import { items, SOURCES } from '../../data/items';
+import { KIND, kindOf, labelOf } from '../../lib/kind';
+import { SITE } from '../../data/site';
 const sorted = [...items].sort((a, b) => a.name.localeCompare(b.name, 'pl'));
+const letterOf = (n: string) => n.normalize('NFC').charAt(0).toLocaleUpperCase('pl');
+const letters: { l: string; list: typeof sorted }[] = [];
+for (const i of sorted) {
+  const l = letterOf(i.name);
+  const g = letters.find((x) => x.l === l);
+  if (g) g.list.push(i); else letters.push({ l, list: [i] });
+}
+const LETTER_ID: Record<string, string> = { 'Ą': 'a-ogonek', 'Ć': 'c-kreska', 'Ę': 'e-ogonek', 'Ł': 'l-kreska', 'Ń': 'n-kreska', 'Ó': 'o-kreska', 'Ś': 's-kreska', 'Ź': 'z-kreska', 'Ż': 'z-kropka' };
+const letterId = (l: string) => 'litera-' + (LETTER_ID[l] ?? l.toLowerCase());
+const CATS: { k: keyof typeof KIND; name: string }[] = [
+  { k: 'papier', name: 'Papier' }, { k: 'metale', name: 'Metale i tworzywa' }, { k: 'szklo', name: 'Szkło' }, { k: 'bio', name: 'Bioodpady' },
+  { k: 'zmieszane', name: 'Zmieszane' }, { k: 'pszok', name: 'PSZOK' }, { k: 'elektro', name: 'Elektrośmieci' }, { k: 'baterie', name: 'Baterie' },
+  { k: 'leki', name: 'Leki' }, { k: 'odziez', name: 'Tekstylia i odzież' },
+];
+const cats = CATS.map((c) => ({ ...c, list: sorted.filter((i) => kindOf(i) === c.k) })).filter((c) => c.list.length > 0);
+const ld = [
+  { '@type': 'CollectionPage', '@id': `${SITE}/gdzie-wyrzucic/#strona`, url: `${SITE}/gdzie-wyrzucic/`, name: 'Gdzie wyrzucić: wszystkie przedmioty', inLanguage: 'pl-PL' },
+];
 ---
-<Base title="Gdzie wyrzucić: lista przedmiotów | Który kosz" description="Alfabetyczna lista przedmiotów z odpowiedzią, do którego pojemnika lub punktu je wyrzucić." path="/gdzie-wyrzucic/" active="Przedmioty">
-  <section class="section"><div class="container">
-    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-6)">Gdzie wyrzucić: wszystkie przedmioty</h1>
+<Base title="Gdzie wyrzucić: lista przedmiotów A-Z | Który kosz" description={`Alfabetyczna lista ${items.length} przedmiotów z odpowiedzią, do którego pojemnika lub punktu je wyrzucić. Lista A-Z i podział na kategorie.`} path="/gdzie-wyrzucic/" active="Przedmioty" ld={ld}>
+  <section class="section section--tight"><div class="container">
+    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-4)">Gdzie wyrzucić: wszystkie przedmioty</h1>
+    <p class="lead" style="margin-bottom:var(--sp-6)">{items.length} osobnych kart, każda z własną stroną i odpowiedzią. Poniżej lista A-Z oraz podział na kategorie według miejsca, do którego trafia przedmiot.</p>
     <Search />
   </div></section>
-  <section class="section section--alt"><div class="container"><div class="cards cards--4">{sorted.map((i) => <ItemCard slug={i.slug} />)}</div></div></section>
+  <section class="section section--tight section--alt"><div class="container">
+    <div class="section__head"><h2 id="az">Lista A-Z</h2></div>
+    <nav class="chips az-nav" aria-label="Litery">{letters.map((g) => <a class="chip" href={`#${letterId(g.l)}`}>{g.l}<span class="az-count">{g.list.length}</span></a>)}</nav>
+    {letters.map((g) => <div class="az-group" id={letterId(g.l)}>
+      <h3 class="az-letter">{g.l}</h3>
+      <ul class="az-list">{g.list.map((i) => <li><a href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}</a><BinBadge kind={kindOf(i)} text={labelOf(i)} sm soft /></li>)}</ul>
+    </div>)}
+  </div></section>
+  <section class="section section--tight"><div class="container">
+    <div class="section__head"><h2 id="kategorie">Kategorie</h2><p>Przedmioty pogrupowane według pojemnika lub punktu zbiórki.</p></div>
+    <nav class="chips" aria-label="Kategorie">{cats.map((c) => <a class="chip" href={`#kat-${c.k}`} data-bin={c.k}><span class="chip__dot"></span>{c.name} ({c.list.length})</a>)}</nav>
+    {cats.map((c) => <details class="kat" id={`kat-${c.k}`} data-bin={c.k}>
+      <summary><BinBadge kind={c.k} text={KIND[c.k].label} sm soft />{KIND[c.k].label !== c.name && <span class="kat__name">{c.name}</span>}{KIND[c.k].label === c.name && <span class="kat__name"></span>}<span class="az-count">{c.list.length}</span></summary>
+      <ul class="az-list az-list--plain">{c.list.map((i) => <li><a href={`/gdzie-wyrzucic/${i.slug}/`}>{i.name}</a></li>)}</ul>
+    </details>)}
+    <p class="meta" style="margin-top:var(--sp-8)">Zasady ogólne: <a href={SOURCES.mkis.url} rel="noopener">{SOURCES.mkis.label}</a>, <a href={SOURCES.rozp.url} rel="noopener">{SOURCES.rozp.label}</a>. Porównanie z lokalnymi zasadami: <a href={SOURCES.warszawa.url} rel="noopener">{SOURCES.warszawa.label}</a> i <a href={SOURCES.krakow.url} rel="noopener">{SOURCES.krakow.label}</a>.</p>
+  </div></section>
 </Base>
+<style>
+  /* Bez sticky: pasek liter zawija się do kilku rzędów i zasłaniałby listę. */
+  .az-nav { padding-block: var(--sp-2); background: var(--c-surface-2); }
+  .az-nav .chip { min-width: 44px; justify-content: center; padding-inline: var(--sp-3); }
+  .az-count { font-size: var(--fs-xs, .75rem); font-weight: var(--fw-regular, 400); opacity: .7; margin-left: .35em; }
+  .az-group { scroll-margin-top: 88px; margin-top: var(--sp-6); }
+  .az-letter { font-size: var(--fs-2xl, 1.75rem); margin: 0 0 var(--sp-3); }
+  .az-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px var(--sp-6); grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .az-list { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .az-list { grid-template-columns: repeat(3, 1fr); } }
+  .az-list li { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); min-height: 44px; border-bottom: 1px solid var(--c-line); }
+  .az-list li > a { flex: 1; color: var(--c-ink); text-decoration: none; font-weight: var(--fw-semibold); padding-block: var(--sp-2); }
+  .az-list li > a:hover { text-decoration: underline; }
+  .kat { border: 1.5px solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-surface); margin-top: var(--sp-3); scroll-margin-top: 88px; }
+  .kat > summary { display: flex; align-items: center; gap: var(--sp-3); min-height: 52px; padding: var(--sp-2) var(--sp-4); cursor: pointer; font-weight: var(--fw-semibold); }
+  .kat__name { flex: 1; }
+  .kat .az-list { padding: 0 var(--sp-4) var(--sp-4); }
+</style>

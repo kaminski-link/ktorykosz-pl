@@ -6,6 +6,17 @@ import szklo from './baza/szklo.json';
 import bio from './baza/bio.json';
 import zmieszane from './baza/zmieszane.json';
 import punkty from './baza/punkty.json';
+import noweBio from './baza/nowe-bio.json';
+import noweMetale from './baza/nowe-metale.json';
+import nowePapier from './baza/nowe-papier.json';
+import noweSzklo from './baza/nowe-szklo.json';
+import noweZmieszane from './baza/nowe-zmieszane.json';
+import nowePszok from './baza/nowe-pszok.json';
+import noweElektro from './baza/nowe-elektro.json';
+import noweOdziez from './baza/nowe-odziez.json';
+import noweBaterie from './baza/nowe-baterie.json';
+import noweLeki from './baza/nowe-leki.json';
+import noweInne from './baza/nowe-inne.json';
 /** Typ plakietki (kolor + glif). Domyślnie wyliczany z `bin`; jawny `kind` tylko tam, gdzie makieta wymaga innego. */
 export type Kind = 'papier' | 'metale' | 'szklo' | 'bio' | 'zmieszane' | 'pszok' | 'elektro' | 'baterie' | 'leki' | 'odziez';
 export interface Variant { when: string; bin: BinId; text: string }
@@ -20,7 +31,7 @@ export interface Item {
 // (rozporządzenie MKiŚ z 10 maja 2021 r., Dz.U. 2021 poz. 906; gov.pl/web/klimat/segregacjaodpadow).
 // Pole `local: true` = zasady bywają różne w gminach; strona pokazuje ostrzeżenie.
 // Aliasy to inne nazwy i warianty tego samego przedmiotu: trafiają do wyszukiwarki, nie mają osobnych stron.
-const all = [podstawowe, papier, metale, szklo, bio, zmieszane, punkty].flat() as Item[];
+const all = [podstawowe, papier, metale, szklo, bio, zmieszane, punkty, noweBio, noweMetale, nowePapier, noweSzklo, noweZmieszane, nowePszok, noweElektro, noweOdziez, noweBaterie, noweLeki, noweInne].flat() as Item[];
 const bySlug = new Map(all.map((i) => [i.slug, i]));
 const fallbackRelated = (i: Item) => all.filter((x) => x.bin === i.bin && x.slug !== i.slug).slice(0, 3).map((x) => x.slug);
 export const items: Item[] = all.map((i) => ({ ...i, related: (i.related ?? fallbackRelated(i)).filter((s) => bySlug.has(s)) }));
