@@ -1,13 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
-import Ico from '../components/Ico.astro';
 import { SITE } from '../data/site';
-import { INDEX_VERSION } from '../lib/search-index';
 
 const path = '/dla-gmin/';
 const title = 'Dla gmin i instytucji: wyszukiwarka segregacji na stronę urzędu | Który kosz';
 const description = 'Gotowy moduł edukacji mieszkańców: widget wyszukiwarki „gdzie to wyrzucić” do osadzenia na stronie gminy, dane lokalne, API i raport pytań mieszkańców. Szukamy gmin do pilotażu.';
-const embedCode = '<script src="https://ktorykosz.pl/widget.js" data-gmina="tomaszow-mazowiecki" async></' + 'script>';
+const embedCode = '<script src="https://ktorykosz.pl/widget.js" data-gmina="tomaszow-mazowiecki" data-motyw="jasny" async></' + 'script>';
 const ld = [{
   '@type': 'WebPage',
   '@id': `${SITE}${path}#strona`,
@@ -47,7 +45,7 @@ const faq = [
       <a class="btn" href="#demo">Zobacz demo widgetu</a>
       <a class="btn btn--secondary" href="#kontakt">Porozmawiajmy o pilotażu</a>
     </div>
-    <p class="meta" style="margin-top:var(--sp-4)">Szukamy gmin i instytucji do pilotażu. Widget i API przygotowujemy do pierwszych wdrożeń, demo poniżej działa na prawdziwej bazie przedmiotów.</p>
+    <p class="meta" style="margin-top:var(--sp-4)">Szukamy gmin i instytucji do pilotażu. Widget jest gotowy do pierwszych wdrożeń, demo poniżej to prawdziwy widget osadzony tak samo, jak na stronie urzędu. API przygotowujemy jako zaplecze.</p>
   </div></section>
 
   <section class="section section--alt" id="demo"><div class="container">
@@ -62,31 +60,11 @@ const faq = [
         <span class="demo-frame__badge">przykład</span>
       </div>
       <div class="demo-frame__site">
-        <div class="demo-frame__head">
-          <div>
-            <p class="demo-frame__kicker">Gospodarka odpadami</p>
-            <p class="demo-frame__title">Gdzie to wyrzucić?</p>
-          </div>
-          <span class="pending">Gmina: Tomaszów Mazowiecki (przykład)</span>
-        </div>
-        <form class="search" id="search" role="search" data-serious data-index={`/search-index.json?v=${INDEX_VERSION}`} action="/" method="get">
-          <label class="search__label" for="q">Wpisz, co chcesz wyrzucić</label>
-          <div class="search__field"><Ico n="search" cls="icon search__icon" /><input class="search__input" id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="np. karton po mleku" aria-describedby="search-msg" />
-            <button class="search__clear" type="button" aria-label="Wyczyść pole"><Ico n="x" /></button>
-            <button class="btn search__submit" type="submit"><Ico n="search" /><span class="btn__text">Szukaj</span></button></div>
-          <p class="search__msg" id="search-msg" role="alert" hidden>Wpisz nazwę przedmiotu, np. „karton po mleku”.</p>
-          <div class="search__panel" id="search-panel" aria-live="polite" hidden></div>
-          <div class="search__try"><span>Na przykład:</span><div class="chips">
-            <button class="chip" type="button" data-q="styropian" data-bin="metale"><span class="chip__dot" aria-hidden="true"></span>styropian</button>
-            <button class="chip" type="button" data-q="paragon" data-bin="zmieszane"><span class="chip__dot" aria-hidden="true"></span>paragon</button>
-            <button class="chip" type="button" data-q="leki" data-bin="leki"><span class="chip__dot" aria-hidden="true"></span>leki</button>
-            <button class="chip" type="button" data-q="baterie" data-bin="baterie"><span class="chip__dot" aria-hidden="true"></span>baterie</button>
-          </div></div>
-        </form>
-        <p class="demo-frame__foot">Dane: <a href="/">Który kosz, ktorykosz.pl</a>. Zasady ogólne, lokalne różnice gminy oznaczone przy odpowiedziach.</p>
+        <script is:inline src="/widget.js" data-gmina="tomaszow-mazowiecki" data-motyw="jasny" async></script>
+        <noscript><p>Wyszukiwarka segregacji jest dostępna na stronie <a href="/">Który kosz, ktorykosz.pl</a>.</p></noscript>
       </div>
     </div>
-    <p class="meta" style="margin-top:var(--sp-3)">Demo działa w trybie poważnym: bez żartów z wyszukiwarki na ktorykosz.pl i bez wysyłania wpisywanych haseł. Dane lokalne przykładowej gminy zweryfikujemy z urzędem przed wdrożeniem.</p>
+    <p class="meta" style="margin-top:var(--sp-3)">To prawdziwy widget, osadzony jedną linijką kodu, tak jak na stronie urzędu. Działa w trybie poważnym: bez żartów z wyszukiwarki na ktorykosz.pl, bez reklam i bez wysyłania wpisywanych haseł. Dane lokalne przykładowej gminy zweryfikujemy z urzędem przed wdrożeniem.</p>
 
     <div class="split split--wide" style="margin-top:var(--sp-10)">
       <div>
@@ -98,9 +76,16 @@ const faq = [
         </ol>
       </div>
       <div>
-        <h3 class="gminy-h3">Kod do wklejenia wygląda tak</h3>
+        <h3 class="gminy-h3">Kod do wklejenia</h3>
         <pre class="demo-code"><code>{embedCode}</code></pre>
-        <p class="meta">Ilustracja podpięcia. Parametr gminy sprawia, że odpowiedzi uwzględniają lokalne zasady. Kolory widgetu dopasowujemy do strony urzędu w ograniczonym zakresie.</p>
+        <p class="meta">Prawdziwy kod, działa po wklejeniu w wybrane miejsce strony. Parametr gminy sprawia, że odpowiedzi uwzględniają lokalne zasady i linki urzędu.</p>
+        <ul class="meta gminy-params">
+          <li><code>data-gmina</code> (wymagany): identyfikator gminy ustalany przy pilotażu, na przykład <code>tomaszow-mazowiecki</code>.</li>
+          <li><code>data-motyw</code>: <code>jasny</code> albo <code>ciemny</code>, dopasowanie do strony urzędu.</li>
+          <li><code>data-kolor</code>: kolor akcentu w formacie hex, na przykład <code>#0e5a3c</code>.</li>
+          <li><code>data-jezyk</code>: język widgetu, na start <code>pl</code>.</li>
+        </ul>
+        <p class="meta">Widget działa w ramce iframe odizolowanej od strony urzędu: nie zmienia jej stylów ani skryptów, wysokość dopasowuje się sama. Jeśli strona urzędu ma politykę CSP, trzeba dopisać <code>frame-src https://ktorykosz.pl</code>. Przy awarii widgetu mieszkaniec widzi link zastępczy, strona urzędu działa dalej.</p>
       </div>
     </div>
   </div></section>
@@ -159,7 +144,6 @@ const faq = [
       <a class="btn" href="https://kaminski.link" rel="noopener">Kontakt przez Kaminski.link</a>
     </div>
   </div></section>
-  <script is:inline src="/search.js" defer></script>
 </Base>
 
 <style>
@@ -177,5 +161,7 @@ const faq = [
   .demo-frame__title { margin: var(--sp-1) 0 0; font-size: var(--fs-2xl); font-weight: var(--fw-bold); letter-spacing: var(--ls-tight); line-height: var(--lh-tight); }
   .demo-frame__foot { margin: var(--sp-5) 0 0; font-size: var(--fs-sm); color: var(--c-ink-3); }
   .demo-code { margin: 0 0 var(--sp-3); padding: var(--sp-4) var(--sp-5); border-radius: var(--r-md); background: var(--c-ink); color: var(--c-accent); font-size: var(--fs-sm); line-height: 1.6; overflow-x: auto; }
+  .gminy-params { margin: 0 0 var(--sp-3); padding-left: var(--sp-5); display: grid; gap: var(--sp-2); }
+  .gminy-params code, .meta code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
   .demo-code code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-all; }
 </style>
