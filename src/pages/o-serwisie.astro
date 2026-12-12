@@ -1,19 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
 import Prose from '../components/Prose.astro';
-import { GOV, UPDATED_PL } from '../data/site';
+import { GOV, UPDATED_PL, COMPANY } from '../data/site';
 ---
 <Base title="O serwisie Który kosz | ktorykosz.pl" description="Kto prowadzi serwis Który kosz, skąd bierzemy zasady segregacji i jak sprawdzamy treści." path="/o-serwisie/">
   <Prose title="O serwisie">
     <p class="lead">Który kosz to bezpłatny serwis informacyjny o segregacji odpadów komunalnych w Polsce. Pomaga odpowiedzieć na jedno pytanie: do którego kosza to wrzucić.</p>
     <h2>Kto za tym stoi</h2>
-    <p>Wydawcą jest <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, autorem Konrad Kamiński z Tomaszowa Mazowieckiego.</p>
+    <p>Wydawcą jest {COMPANY.owner}, <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, {COMPANY.street}, {COMPANY.city}. NIP: <span class="placeholder">{COMPANY.nip}</span>, REGON: <span class="placeholder">{COMPANY.regon}</span>. Kontakt: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, <a href={COMPANY.phoneHref}>{COMPANY.phone}</a>, szczegóły na stronie <a href="/kontakt/">Kontakt</a>.</p>
     <h2>Skąd bierzemy zasady</h2>
     <p>Zasady ogólne opieramy na Jednolitym Systemie Segregacji Odpadów opisanym przez <a href={GOV} rel="noopener">Ministerstwo Klimatu i Środowiska</a>. Zasady lokalne (PSZOK, harmonogramy) podajemy tylko z linkiem do oficjalnego źródła i datą sprawdzenia. Jeśli nie mamy sprawdzonych danych, piszemy o tym wprost.</p>
     <h2>Ograniczenia</h2>
-    <p>Gmina może mieć własne zasady, które mają pierwszeństwo przed tym, co piszemy tutaj. Serwis nie jest oficjalną stroną żadnego urzędu. Nie zamieszczamy reklam.</p>
+    <p>Gmina może mieć własne zasady, które mają pierwszeństwo przed tym, co piszemy tutaj. Serwis nie jest oficjalną stroną żadnego urzędu. Widget i API dla gmin zawsze działają bez reklam i bez linków afiliacyjnych. W serwisie dla mieszkańców mogą pojawić się oznaczone linki afiliacyjne, które nie wpływają na odpowiedzi o segregacji.</p>
     <h2>Wyszukiwane hasła</h2>
     <p>Gdy wyszukiwarka nie znajdzie wpisanego hasła, zapisujemy anonimowo samo to hasło razem z datą i liczbą takich wyszukiwań. Nie zapisujemy adresu IP, cookies, informacji o przeglądarce ani żadnych innych danych, które pozwalałyby rozpoznać osobę. Haseł zawierających adres e-mail albo numer telefonu nie zapisujemy. Te dane służą wyłącznie do uzupełniania bazy przedmiotów.</p>
+    <p>Jak przetwarzamy dane, opisuje <a href="/polityka-prywatnosci/">polityka prywatności</a>. Dostępność serwisu i widgetu opisuje <a href="/deklaracja-dostepnosci/">deklaracja dostępności</a>, a zasady współpracy z gminami <a href="/dla-gmin/regulamin/">regulamin API i widgetu</a>.</p>
     <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
   </Prose>
 </Base>

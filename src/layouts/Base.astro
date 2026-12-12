@@ -3,7 +3,7 @@ import '../styles/tokens.css';
 import '../styles/components.css';
 import sprite from '../assets/sprite.svg?raw';
 import logo from '../assets/logo.svg?raw';
-import { SITE, NAME, PUBLISHER, AUTHOR, PREVIEW } from '../data/site';
+import { SITE, NAME, PUBLISHER, AUTHOR, COMPANY, PREVIEW } from '../data/site';
 import { cities } from '../data/cities';
 interface Props { title: string; description: string; path: string; ld?: object[]; active?: string; noindex?: boolean; }
 const { title, description, path, ld = [], active, noindex = false } = Astro.props;
@@ -163,12 +163,12 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
   <main id="tresc"><slot /></main>
   <footer class="site-footer"><div class="container">
     <div class="site-footer__cols">
-      <div><a class="brand" href="/"><Fragment set:html={mark2} />Który kosz</a><p style="margin-top:var(--sp-3);max-width:44ch">Bezpłatny serwis informacyjny o segregacji odpadów. Bez reklam.</p><p>Wydawca: <a href={PUBLISHER.url} rel="noopener">{PUBLISHER.name}</a>. Autor: {AUTHOR.name}, Tomaszów Mazowiecki.</p></div>
-      <div><h2>Serwis</h2><ul><li><a href="/o-serwisie/">O serwisie</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li><a href="/kalkulator-kaucji/">Kalkulator kaucji</a></li><li><a href="/harmonogram-wywozu/">Harmonogramy wywozu</a></li><li><a href="/ceny-zlomu/">Ceny złomu</a></li><li><a href="/poradnik/">Poradnik</a></li><li><a href="/dla-gmin/">Dla gmin i instytucji</a></li><li><a href="/gra/">Gra: 14 dni do czystego konta</a></li><li><a href="/tekstylia/">Tekstylia</a></li><li><a href="/jak-segregowac/">Pojemniki</a></li></ul></div>
+      <div><a class="brand" href="/"><Fragment set:html={mark2} />Który kosz</a><p style="margin-top:var(--sp-3);max-width:44ch">Bezpłatny serwis informacyjny o segregacji odpadów. Widget i API dla gmin zawsze bez reklam.</p><p>Wydawca: {COMPANY.owner}, <a href={PUBLISHER.url} rel="noopener">{PUBLISHER.name}</a>, {COMPANY.street}, {COMPANY.city}.<br />E-mail: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, tel. <a href={COMPANY.phoneHref}>{COMPANY.phone}</a>.<br />NIP: {COMPANY.nip}, REGON: {COMPANY.regon}.</p></div>
+      <div><h2>Serwis</h2><ul><li><a href="/o-serwisie/">O serwisie</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li><a href="/kalkulator-kaucji/">Kalkulator kaucji</a></li><li><a href="/harmonogram-wywozu/">Harmonogramy wywozu</a></li><li><a href="/ceny-zlomu/">Ceny złomu</a></li><li><a href="/poradnik/">Poradnik</a></li><li><a href="/dla-gmin/">Dla gmin i instytucji</a></li><li><a href="/gra/">Gra: 14 dni do czystego konta</a></li><li><a href="/tekstylia/">Tekstylia</a></li><li><a href="/jak-segregowac/">Pojemniki</a></li><li><a href="/polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="/deklaracja-dostepnosci/">Deklaracja dostępności</a></li><li><a href="/dla-gmin/regulamin/">Regulamin API i widgetu</a></li></ul></div>
       <div><h2>Miasta</h2><ul>{cities.slice(0, 5).map((c) => <li><a href={`/miasto/${c.slug}/`}>{c.name}</a></li>)}<li><a href="/miasta/">Wszystkie miasta</a></li></ul></div>
       <div><h2>Pojemniki</h2><ul><li><a href="/pojemnik/papier/">Papier</a></li><li><a href="/pojemnik/metale-i-tworzywa/">Metale i tworzywa</a></li><li><a href="/pojemnik/szklo/">Szkło</a></li><li><a href="/pojemnik/bio/">Bioodpady</a></li><li><a href="/pojemnik/zmieszane/">Zmieszane</a></li></ul></div>
     </div>
-    <p class="site-footer__legal">Zasady ogólne opieramy na <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>. Twoja gmina może mieć własne zasady: zawsze sprawdź jej regulamin. Hasła, których wyszukiwarka nie znalazła, zapisujemy anonimowo, bez danych osobowych, żeby uzupełniać bazę (<a href="/o-serwisie/">szczegóły</a>).</p>
+    <p class="site-footer__legal">Zasady ogólne opieramy na <a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>. Twoja gmina może mieć własne zasady: zawsze sprawdź jej regulamin. Hasła, których wyszukiwarka nie znalazła, zapisujemy anonimowo, bez danych osobowych, żeby uzupełniać bazę (<a href="/polityka-prywatnosci/">polityka prywatności</a>).</p>
   </div></footer>
 </body>
 </html>

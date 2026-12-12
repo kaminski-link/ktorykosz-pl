@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { COMPANY } from '../../data/site';
+---
+<Base title="Regulamin API i widgetu dla gmin | Który kosz" description="Zasady używania widgetu wyszukiwarki i API Który kosz przez gminy i instytucje: klucze, limity, licencja danych i odpowiedzialność." path="/dla-gmin/regulamin/" active="Dla gmin">
+  <Prose title="Regulamin API i widgetu">
+    <p class="doc-note"><strong>Projekt dokumentu do weryfikacji przed publikacją.</strong> Regulamin porządkuje zasady pilotażu i nie zastępuje umowy z gminą ani porady prawnej. Wersja projektu: 12 grudnia 2026 r.</p>
+    <p class="lead">Widget i API Który kosz pomagają mieszkańcom sprawdzić, do którego pojemnika albo punktu trafia dany przedmiot. Poniższe zasady dotyczą gmin, instytucji i ich dostawców systemów.</p>
+
+    <h2>1. Usługodawca</h2>
+    <address>
+      {COMPANY.owner}, {COMPANY.brand}<br />
+      {COMPANY.street}, {COMPANY.city}<br />
+      E-mail: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, telefon: <a href={COMPANY.phoneHref}>{COMPANY.phone}</a><br />
+      NIP: <span class="placeholder">{COMPANY.nip}</span>, REGON: <span class="placeholder">{COMPANY.regon}</span>
+    </address>
+
+    <h2>2. Zakres usługi</h2>
+    <ul>
+      <li><strong>Widget wyszukiwarki</strong> do osadzenia na stronie gminy lub instytucji jedną linijką kodu. Działa w trybie poważnym: bez reklam, bez linków afiliacyjnych, bez kont mieszkańców i bez wysyłania wpisywanych haseł do usługodawcy.</li>
+      <li><strong>API v1 tylko do odczytu</strong>: baza przedmiotów, pojemniki, wyszukiwanie i dane lokalne gminy w zakresie uzgodnionym przy pilotażu. Dokumentacja: <a href="/dla-gmin/api/">/dla-gmin/api/</a>.</li>
+      <li><strong>Dane lokalne</strong>, na przykład PSZOK, różnice zasad i punkty oddawania leków, publikujemy wyłącznie po weryfikacji z gminą i oznaczamy datą sprawdzenia.</li>
+    </ul>
+    <p>Usługa nie obejmuje harmonogramów wywozu pod adres ani powiadomień dla mieszkańców, chyba że umowa z gminą stanowi inaczej.</p>
+
+    <h2>3. Klucze API</h2>
+    <ul>
+      <li>Każda gmina lub instytucja dostaje własny klucz API przy pilotażu. Klucz wysyłany jest w nagłówku <code>X-Api-Key</code> albo <code>Authorization: Bearer</code>.</li>
+      <li>Klucz traktujcie jak hasło. Nie wolno wpisywać klucza w kod strony widoczny dla mieszkańców, w aplikacje przeglądarkowe ani w publiczne repozytoria. Do integracji na stronie urzędu służy widget, API jest dla systemów serwerowych.</li>
+      <li>Utracony albo ujawniony klucz zgłaszacie na adres e-mail usługodawcy. Odwołujemy go i wydajemy nowy.</li>
+      <li>Jawny klucz demonstracyjny z dokumentacji służy wyłącznie do testów i ma niski limit. Nie wolno budować na nim wdrożenia produkcyjnego.</li>
+      <li>Usługodawca może odwołać klucz używany niezgodnie z regulaminem, po uprzednim kontakcie, a przy nadużyciu zagrażającym usłudze także od razu.</li>
+    </ul>
+
+    <h2>4. Limity i uczciwe użycie</h2>
+    <ul>
+      <li>Limit zapytań zależy od klucza: demonstracyjny 60 na minutę, gminy ustalamy przy pilotażu. Nagłówki <code>X-RateLimit-*</code> pokazują zużycie, po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
+      <li>Odpowiedzi API wolno buforować po stronie gminy. Wersję danych sprawdzicie w <code>/api/v1/meta</code>.</li>
+      <li>Zabronione jest obchodzenie limitów, masowe pobieranie bazy w celu jej skopiowania bez umowy, zakłócanie działania usługi oraz używanie API do wysyłania danych osobowych mieszkańców.</li>
+      <li>Format API v1 jest stabilny. Zmiany łamiące zapowiadamy z wyprzedzeniem w nowej wersji adresu, na przykład <code>/api/v2/</code>.</li>
+    </ul>
+
+    <h2>5. Licencja danych i treści</h2>
+    <ul>
+      <li>Dane z widgetu i API wolno wyświetlać mieszkańcom gminy w ramach współpracy, z podaniem źródła: „Dane: Który kosz, ktorykosz.pl”, z linkiem do karty przedmiotu, gdy to możliwe.</li>
+      <li>Licencja nie obejmuje masowego kopiowania bazy, odsprzedaży danych ani tworzenia konkurencyjnej bazy na ich podstawie. Takie użycie wymaga osobnej umowy.</li>
+      <li>Nazwa i znak Który kosz pozostają własnością usługodawcy. Gmina nie nabywa praw do znaku poza oznaczeniem źródła danych.</li>
+      <li>Dane lokalne przekazane przez gminę pozostają danymi gminy. Po zakończeniu współpracy przekazujemy je gminie w pliku.</li>
+    </ul>
+
+    <h2>6. Odpowiedzialność za treści</h2>
+    <ul>
+      <li>Za bazę przedmiotów i zasady ogólne odpowiada usługodawca. Opieramy je na przepisach i serwisie gov.pl, a karty z różnicami lokalnymi są wyraźnie oznaczone.</li>
+      <li>Zasady lokalne zatwierdza gmina przed publikacją. Regulamin gminy ma pierwszeństwo przed odpowiedzią ogólną, dlatego przy kartach lokalnych widget pokazuje ostrzeżenie albo zatwierdzoną zasadę gminy.</li>
+      <li>Błąd w danych można zgłosić na adres e-mail usługodawcy. Poprawkę wprowadzamy w bazie dla wszystkich odbiorców, a gminę informujemy o zmianie dotyczącej jej danych lokalnych.</li>
+      <li>Odpowiedzi mają charakter informacyjny i edukacyjny. Nie zastępują regulaminu utrzymania czystości i porządku w gminie ani decyzji organu.</li>
+    </ul>
+
+    <h2>7. Dostępność usługi i wsparcie</h2>
+    <ul>
+      <li>Na etapie pilotażu nie gwarantujemy SLA. Usługę utrzymujemy na infrastrukturze Cloudflare i dokładamy starań, żeby widget i API działały stale.</li>
+      <li>Widget jest osadzony tak, żeby jego awaria nie psuła strony urzędu: mieszkaniec widzi link zastępczy do ktorykosz.pl.</li>
+      <li>Wsparcie działa e-mailem w dni robocze. Czas reakcji i zakres wsparcia w abonamencie określa umowa z gminą.</li>
+      <li>Planowane prace i zmiany formatu zapowiadamy gminom korzystającym z usługi z wyprzedzeniem, o ile to możliwe.</li>
+    </ul>
+
+    <h2>8. Dane osobowe</h2>
+    <p>Widget nie wysyła wpisywanych haseł do usługodawcy, a API nie wymaga danych mieszkańców i nie zapisuje zapytań z kluczem gminy. Zasady przetwarzania danych opisuje <a href="/polityka-prywatnosci/">polityka prywatności</a>. Jeśli zakres współpracy miałby objąć statystyki pytań mieszkańców albo inne dane, ustalamy go z gminą przed wdrożeniem, w zgodzie z RODO, w tym role administratora i podmiotu przetwarzającego.</p>
+
+    <h2>9. Zakończenie współpracy</h2>
+    <ul>
+      <li>Gmina kończy korzystanie z widgetu, usuwając linijkę kodu ze swojej strony. Klucz API odwołujemy na zgłoszenie albo po zakończeniu umowy.</li>
+      <li>Po zakończeniu współpracy dane lokalne gminy przekazujemy w pliku, a kopie robocze usuwamy w terminie ustalonym w umowie.</li>
+      <li>Usługodawca może zakończyć pilotaż z zachowaniem okresu wypowiedzenia ustalonego z gminą. Przy nadużyciu zagrażającym bezpieczeństwu usługi dostęp może zostać wstrzymany od razu.</li>
+    </ul>
+
+    <h2>10. Zmiany regulaminu</h2>
+    <p>Zmiany regulaminu publikujemy na tej stronie z nową datą wersji. Gminom w pilotażu i abonamencie zmiany istotne dla współpracy komunikujemy dodatkowo e-mailem przed ich wejściem w życie.</p>
+  </Prose>
+</Base>

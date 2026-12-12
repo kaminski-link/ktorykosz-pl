@@ -18,13 +18,13 @@ const OTHER = [['pszok', 'PSZOK', 'Punkt selektywnej zbiórki'], ['elektro', 'El
 const OTHER_HREF: Record<string, string> = { pszok: '/gdzie-wyrzucic/meble/', elektro: '/gdzie-wyrzucic/elektrosmieci/', baterie: '/gdzie-wyrzucic/baterie/', leki: '/gdzie-wyrzucic/leki/', odziez: '/tekstylia/' };
 const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'ubrania', 'leki', 'baterie', 'kaucja-butelka'];
 ---
-<Base title="Który kosz? Do jakiego pojemnika to wrzucić | ktorykosz.pl" description="Wpisz, co chcesz wyrzucić, i zobacz, do którego pojemnika lub punktu to trafia. Pięć frakcji, karty przedmiotów i miasta. Bez reklam." path="/">
+<Base title="Który kosz? Do jakiego pojemnika to wrzucić | ktorykosz.pl" description="Wpisz, co chcesz wyrzucić, i zobacz, do którego pojemnika lub punktu to trafia. Pięć frakcji, karty przedmiotów i miasta. Bez konta i bez ciasteczek śledzących." path="/">
   <section class="hero"><div class="container">
     <p class="eyebrow">Segregacja odpadów w Polsce</p>
     <div class="hero__grid"><div class="hero__main"><h1>Który kosz? Wpisz, co <mark>wyrzucasz</mark></h1>
       <p class="lead">Krótka odpowiedź: do którego pojemnika albo punktu to trafia. Zasady ogólnopolskie, z ostrzeżeniem tam, gdzie gminy się różnią.</p>
       <Search />
-      <p class="meta" style="margin-top:var(--sp-5)">Bez reklam. Źródło zasad: gov.pl. Ostatnia aktualizacja: {UPDATED_PL}.</p>
+      <p class="meta" style="margin-top:var(--sp-5)">Bez konta i bez ciasteczek śledzących. Źródło zasad: gov.pl. Ostatnia aktualizacja: {UPDATED_PL}.</p>
     </div><div class="hero__art hero__art--variant" aria-hidden="true"><Fragment set:html={heroDeskSvg} /><Fragment set:html={heroPhoneSvg} /></div></div>
   </div></section>
   <section class="section"><div class="container">

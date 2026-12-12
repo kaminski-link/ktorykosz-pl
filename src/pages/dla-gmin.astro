@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE } from '../data/site';
+import { SITE, COMPANY } from '../data/site';
 
 const path = '/dla-gmin/';
 const title = 'Dla gmin i instytucji: wyszukiwarka segregacji na stronę urzędu | Który kosz';
@@ -139,9 +139,9 @@ const faq = [
     <div class="cta">
       <div>
         <h2>Porozmawiajmy o pilotażu w Waszej gminie</h2>
-        <p style="margin-top:var(--sp-3)">Wydawca: Kaminski.link, autor: Konrad Kamiński, Tomaszów Mazowiecki. Napisz, jaka to gmina lub instytucja i gdzie widget miałby stanąć, a wrócimy z propozycją pilotażu.</p>
+        <p style="margin-top:var(--sp-3)">Wydawca: {COMPANY.owner}, Kaminski.link, {COMPANY.street}, {COMPANY.city}. Napisz, jaka to gmina lub instytucja i gdzie widget miałby stanąć, a wrócimy z propozycją pilotażu. Zasady współpracy: <a href="/dla-gmin/regulamin/" style="color:inherit">regulamin API i widgetu</a>, <a href="/polityka-prywatnosci/" style="color:inherit">polityka prywatności</a>, <a href="/deklaracja-dostepnosci/" style="color:inherit">deklaracja dostępności</a>.</p>
       </div>
-      <a class="btn" href="https://kaminski.link" rel="noopener">Kontakt przez Kaminski.link</a>
+      <a class="btn" href={`mailto:${COMPANY.email}`}>Napisz: {COMPANY.email}</a>
     </div>
   </div></section>
 </Base>

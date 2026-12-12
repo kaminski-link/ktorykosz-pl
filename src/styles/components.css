@@ -439,3 +439,12 @@ html.menu-open { overflow: hidden; }
 .result__alias { margin: var(--sp-1) 0 var(--sp-2); color: var(--c-ink-3); font-size: var(--fs-sm); }
 .aliases { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: 0; padding: 0; list-style: none; }
 .aliases li { padding: var(--sp-1) var(--sp-3); border: 1px solid var(--c-line-strong); border-radius: var(--r-pill); background: var(--c-surface); font-size: var(--fs-sm); }
+
+/* ---------- Dokumenty: polityka, regulamin, deklaracja, kontakt ---------- */
+.prose h2 { font-size: var(--fs-xl); margin-top: var(--sp-6); }
+.prose h3 { font-size: var(--fs-lg); margin-top: var(--sp-4); }
+.prose ul { list-style: disc; padding-left: var(--sp-6); display: grid; gap: var(--sp-2); }
+.prose ol { list-style: decimal; padding-left: var(--sp-6); display: grid; gap: var(--sp-2); }
+.prose address { font-style: normal; line-height: 1.7; }
+.prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
+.doc-note { padding: var(--sp-4) var(--sp-5); border-radius: var(--r-md); background: var(--c-warn-bg); color: var(--c-ink); border: 1.5px solid #D9B25A; }

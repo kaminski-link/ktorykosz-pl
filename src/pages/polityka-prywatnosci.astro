@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Prose from '../components/Prose.astro';
+import { COMPANY } from '../data/site';
+---
+<Base title="Polityka prywatności | Który kosz" description="Jak serwis Który kosz przetwarza dane: analityka bez ciasteczek, anonimowe hasła bez wyników, widget i API bez zapisywania zapytań." path="/polityka-prywatnosci/">
+  <Prose title="Polityka prywatności">
+    <p class="doc-note"><strong>Projekt dokumentu do weryfikacji przed publikacją.</strong> Treść opisuje faktyczne działanie serwisu na 12 grudnia 2026 r. i nie jest poradą prawną.</p>
+    <p class="lead">Który kosz działa bez kont użytkowników i bez formularzy. Nie używamy ciasteczek śledzących ani reklamowych. Poniżej opisujemy wprost, co zapisujemy, a czego nie.</p>
+
+    <h2>1. Administrator danych</h2>
+    <address>
+      {COMPANY.owner}, {COMPANY.brand}<br />
+      {COMPANY.street}, {COMPANY.city}<br />
+      E-mail: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, telefon: <a href={COMPANY.phoneHref}>{COMPANY.phone}</a><br />
+      NIP: <span class="placeholder">{COMPANY.nip}</span>, REGON: <span class="placeholder">{COMPANY.regon}</span>
+    </address>
+    <p>W sprawach danych osobowych pisz na adres e-mail powyżej. Nie powołaliśmy inspektora ochrony danych.</p>
+
+    <h2>2. Pomiar ruchu bez ciasteczek</h2>
+    <p>Ruch w serwisie mierzymy narzędziem Cloudflare Web Analytics. Pomiar działa bez ciasteczek i bez identyfikatorów użytkownika, a wyniki widzimy jako statystyki zbiorcze, na przykład liczbę odwiedzin podstrony. Nie budujemy profili użytkowników i nie łączymy pomiaru z innymi danymi.</p>
+    <p>Serwis działa na infrastrukturze Cloudflare. Jak każdy dostawca hostingu i sieci dostarczania treści, Cloudflare przetwarza dane techniczne połączenia, w tym adres IP, w zakresie potrzebnym do dostarczenia strony i ochrony przed nadużyciami. Cloudflare jest naszym podmiotem przetwarzającym w tym zakresie.</p>
+
+    <h2>3. Hasła, których wyszukiwarka nie znalazła</h2>
+    <p>Gdy wyszukiwarka na ktorykosz.pl nie znajdzie wpisanego hasła, zapisujemy samo znormalizowane hasło, dzień wyszukiwania i liczbę takich wyszukiwań. Robimy to wyłącznie po to, żeby uzupełniać bazę przedmiotów o to, czego ludzie naprawdę szukają.</p>
+    <ul>
+      <li>Nie zapisujemy adresu IP, ciasteczek, informacji o przeglądarce ani identyfikatorów użytkownika.</li>
+      <li>Hasła wyglądające na adres e-mail, numer telefonu, link albo długi ciąg cyfr odrzucamy i nie zapisujemy.</li>
+      <li>Haseł z easter egga wyszukiwarki nie zapisujemy.</li>
+      <li>Podstawą przetwarzania jest nasz uzasadniony interes: rozwój bazy przedmiotów.</li>
+    </ul>
+    <p>Nie wpisuj do wyszukiwarki danych osobowych, na przykład nazwiska sąsiada. Filtry odrzucają oczywiste dane kontaktowe, ale hasło wpisane dobrowolnie może wyjątkowo zawierać dane osobowe. Jeśli tak się stało, napisz do nas, usuniemy wpis. Hasła przeglądamy przy uzupełnianiu bazy i usuwamy te, które nie są już potrzebne.</p>
+
+    <h2>4. Widget i API dla gmin</h2>
+    <p>Widget wyszukiwarki osadzony na stronie urzędu działa w trybie poważnym: wpisywane hasła nie są wysyłane do Który kosz ani zapisywane, widget nie ma kont, reklam ani ciasteczek śledzących. Indeks przedmiotów widget pobiera z ktorykosz.pl, więc połączenie z naszą infrastrukturą następuje tak jak przy otwarciu strony serwisu.</p>
+    <p>API działa tylko do odczytu i nie wymaga wysyłania danych mieszkańców. Zapytania API nie są zapisywane z kluczem gminy. Limity zapytań liczymy chwilowo w pamięci serwera, bez zapisywania adresów IP w bazie. Dane kontaktowe osób reprezentujących gminę lub instytucję przetwarzamy wyłącznie w celu współpracy, na przykład wydania klucza API i wsparcia.</p>
+
+    <h2>5. Gra</h2>
+    <p>Gra „14 dni do czystego konta” zapisuje najlepszy wynik wyłącznie w pamięci przeglądarki na Twoim urządzeniu (localStorage). Wynik nie trafia do nas i możesz go usunąć, czyszcząc dane strony w przeglądarce.</p>
+
+    <h2>6. Linki zewnętrzne i afiliacyjne</h2>
+    <p>Serwis linkuje do źródeł urzędowych i operatorów, na przykład gov.pl i map kaucjomatów. Po przejściu na stronę zewnętrzną obowiązuje polityka prywatności jej właściciela. W serwisie mogą pojawić się oznaczone linki afiliacyjne: kliknięcie może oznaczać, że partner odnotuje polecenie zgodnie z własną polityką. Widget i API dla gmin zawsze działają bez reklam i bez linków afiliacyjnych.</p>
+
+    <h2>7. Kontakt e-mail i telefoniczny</h2>
+    <p>Jeśli napiszesz albo zadzwonisz, przetwarzamy dane, które sam podasz, wyłącznie po to, żeby odpowiedzieć i załatwić sprawę, na przykład poprawić błąd w bazie albo ustalić pilotaż z gminą.</p>
+
+    <h2>8. Twoje prawa</h2>
+    <p>Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, wniesienia sprzeciwu oraz przenoszenia danych, w zakresie wynikającym z RODO. Masz też prawo skargi do Prezesa Urzędu Ochrony Danych Osobowych. W sprawach danych pisz na <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.</p>
+
+    <h2>9. Zmiany polityki</h2>
+    <p>Jeśli zmieni się sposób działania serwisu, zaktualizujemy tę stronę i datę poniżej. Wersja projektu: 12 grudnia 2026 r.</p>
+  </Prose>
+</Base>

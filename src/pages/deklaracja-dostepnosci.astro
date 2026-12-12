@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Prose from '../components/Prose.astro';
+import { COMPANY } from '../data/site';
+---
+<Base title="Deklaracja dostępności | Który kosz" description="Dostępność cyfrowa serwisu Który kosz i widgetu dla gmin: status zgodności z WCAG, znane ograniczenia i zgłaszanie problemów." path="/deklaracja-dostepnosci/">
+  <Prose title="Deklaracja dostępności">
+    <p class="doc-note"><strong>Projekt deklaracji do weryfikacji przed publikacją.</strong> Status oparty na audycie lokalnym z 12 grudnia 2026 r., opisanym poniżej.</p>
+    <p class="lead">Chcemy, żeby z serwisu Który kosz i widgetu na stronie urzędu mógł skorzystać każdy mieszkaniec, także z klawiaturą i czytnikiem ekranu.</p>
+
+    <h2>Status zgodności</h2>
+    <p>Serwis ktorykosz.pl i widget wyszukiwarki są <strong>częściowo zgodne</strong> z wytycznymi WCAG 2.1 na poziomie AA. Nie deklarujemy pełnej zgodności, bo nie przeszliśmy jeszcze niezależnego audytu z udziałem użytkowników technologii wspomagających. Znane ograniczenia wymieniamy poniżej wprost.</p>
+
+    <h2>Co działa</h2>
+    <ul>
+      <li>Język strony oznaczony jako polski, nagłówki w kolejności, link „Przejdź do treści”.</li>
+      <li>Widoczny fokus klawiatury na linkach, przyciskach i polach, także w stopce i menu mobilnym.</li>
+      <li>Wyszukiwarka ma etykietę pola, komunikat błędu i wyniki ogłaszane czytnikom ekranu (aria-live). Wyniki można przeglądać strzałkami, Escape czyści pole.</li>
+      <li>Widget ma tytuł ramki dla czytników ekranu, etykietę pola, obsługę klawiatury i cele dotykowe minimum 48 px.</li>
+      <li>Kolory tekstu i pojemników projektujemy z kontrastem co najmniej 4,5:1 dla tekstu zwykłego. Odpowiedź zawsze podajemy słowami, nie samym kolorem.</li>
+      <li>Animacje ograniczamy przy ustawieniu systemu „ogranicz ruch” (prefers-reduced-motion).</li>
+      <li>Treść działa bez skryptów w zakresie podstawowym: pełna lista przedmiotów i karty są dostępne jako zwykłe strony.</li>
+    </ul>
+
+    <h2>Zakres audytu lokalnego</h2>
+    <p>12 grudnia 2026 r. sprawdziliśmy lokalnie w Chromium stronę główną, kontakt, politykę prywatności, regulamin, tę deklarację, stronę dla gmin, widget, ceny złomu i grę, na ekranie 375 px. Wyniki: język polski oznaczony, jeden nagłówek H1 na stronę, bez przeskoków poziomów nagłówków, pola formularzy z etykietami, przyciski i linki z nazwami, brak poziomego przewijania przy standardowym rozmiarze tekstu. Kontrasty głównych par kolorów wynoszą od 5,7:1 do 17,0:1, w widgecie ciemnym od 8,8:1 do 16,6:1. Kolejność Tab zaczyna się od linku „Przejdź do treści”, fokus jest widoczny, a wyszukiwarka ogłasza wyniki przez aria-live.</p>
+
+    <h2>Znane ograniczenia</h2>
+    <ul>
+      <li>Powiększenie tekstu do 200 procent na wąskim ekranie powoduje poziome przewijanie, między innymi w nagłówku i kontenerze treści. To pierwsza poprawka w planie poniżej.</li>
+      <li>Linki wplecione w zdania mają wysokość linii tekstu, około 19-22 px. Główne cele dotykowe, przyciski, pola i chipsy mają co najmniej 44-48 px, w widgecie co najmniej 48 px poza linkiem źródłowym w stopce widgetu.</li>
+      <li>Gra „14 dni do czystego konta” nie była audytowana pod kątem czytników ekranu. Traktujemy ją jako dodatek edukacyjny, a te same zasady segregacji opisuje poradnik i karty przedmiotów.</li>
+      <li>Wykresy cen złomu mają dane także w tabeli, ale opisy wykresów dla czytników ekranu wymagają dopracowania.</li>
+      <li>Widget osadzony na stronie urzędu zależy też od dostępności samej strony urzędu, na przykład kolejności fokusu przed i po ramce.</li>
+      <li>Nie testowaliśmy jeszcze serwisu z użytkownikami czytników ekranu.</li>
+    </ul>
+
+    <h2>Plan poprawek</h2>
+    <ul>
+      <li>Audyt widgetu i kluczowych podstron przed pierwszym wdrożeniem u gminy, poprawki po audycie.</li>
+      <li>Poprawka powiększenia tekstu do 200 procent: nagłówek i kontener treści bez poziomego przewijania na wąskim ekranie, potem ponowny test.</li>
+      <li>Opisy tekstowe wykresów i gry albo wyraźne oznaczenie ich jako treści dodatkowej.</li>
+      <li>Aktualizacja tej deklaracji po każdym audycie, z datą i zakresem sprawdzenia.</li>
+    </ul>
+
+    <h2>Zgłaszanie problemów</h2>
+    <p>Jeśli coś na stronie albo w widgecie jest niedostępne, napisz na <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a> albo zadzwoń: <a href={COMPANY.phoneHref}>{COMPANY.phone}</a>. Podaj adres strony i opis problemu, a jeśli możesz, także urządzenie i technologię wspomagającą. Odpowiadamy w dni robocze i, gdy to możliwe, proponujemy dostęp do treści w innej formie.</p>
+    <p class="meta">Deklarację sporządzono 12 grudnia 2026 r. na podstawie audytu lokalnego serwisu i widgetu. Wydawca: {COMPANY.owner}, {COMPANY.brand}, {COMPANY.street}, {COMPANY.city}.</p>
+  </Prose>
+</Base>

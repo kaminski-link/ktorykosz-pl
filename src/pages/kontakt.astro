@@ -1,10 +1,37 @@
 ---
 import Base from '../layouts/Base.astro';
 import Prose from '../components/Prose.astro';
+import { COMPANY } from '../data/site';
 ---
-<Base title="Kontakt | Który kosz" description="Jak skontaktować się z autorem serwisu Który kosz: zgłoszenie błędu lub brakującego przedmiotu." path="/kontakt/">
+<Base title="Kontakt | Który kosz" description="Kontakt z wydawcą serwisu Który kosz: zgłoszenie błędu, brakujący przedmiot, współpraca z gminami i instytucjami." path="/kontakt/">
   <Prose title="Kontakt">
-    <p>Znalazłeś błąd albo brakuje przedmiotu? Napisz do wydawcy przez stronę <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>.</p>
-    <p>Serwis nie ma formularza i nie zbiera danych osobowych.</p>
+    <p class="lead">Znalazłeś błąd w zasadach, brakuje przedmiotu w bazie albo reprezentujesz gminę lub instytucję? Napisz albo zadzwoń, odpowiadamy w dni robocze.</p>
+
+    <h2>Dane wydawcy</h2>
+    <address>
+      {COMPANY.owner}, {COMPANY.brand}<br />
+      {COMPANY.street}<br />
+      {COMPANY.city}<br />
+      NIP: <span class="placeholder">{COMPANY.nip}</span>, REGON: <span class="placeholder">{COMPANY.regon}</span>
+    </address>
+    <ul class="contact-list">
+      <li>E-mail: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a></li>
+      <li>Telefon: <a href={COMPANY.phoneHref}>{COMPANY.phone}</a></li>
+      <li>Strona wydawcy: <a href="https://kaminski.link" rel="noopener">kaminski.link</a></li>
+    </ul>
+
+    <h2>Zgłoszenie błędu albo brakującego przedmiotu</h2>
+    <p>W e-mailu podaj nazwę przedmiotu i, jeśli chodzi o zasady lokalne, nazwę gminy oraz link do oficjalnego źródła, na przykład regulaminu urzędu. Poprawkę w bazie widzą potem wszyscy użytkownicy serwisu, widgetu i API.</p>
+
+    <h2>Gminy i instytucje</h2>
+    <p>Widget wyszukiwarki na stronę urzędu, API i pilotaż opisujemy na stronie <a href="/dla-gmin/">Dla gmin i instytucji</a>. Zasady współpracy znajdziesz w <a href="/dla-gmin/regulamin/">regulaminie API i widgetu</a>, a dokumentację techniczną w <a href="/dla-gmin/api/">dokumentacji API</a>.</p>
+
+    <h2>Dane osobowe i dostępność</h2>
+    <p>Serwis nie ma kont użytkowników ani formularza kontaktowego. Jak przetwarzamy dane, opisuje <a href="/polityka-prywatnosci/">polityka prywatności</a>. Problem z dostępnością strony albo widgetu zgłoś na adres e-mail powyżej, szczegóły w <a href="/deklaracja-dostepnosci/">deklaracji dostępności</a>.</p>
   </Prose>
 </Base>
+
+<style>
+  address { font-style: normal; line-height: 1.7; }
+  .contact-list { display: grid; gap: var(--sp-2); }
+</style>
