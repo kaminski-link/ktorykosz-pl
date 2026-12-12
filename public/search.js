@@ -2,13 +2,15 @@
 (function () {
   var f = document.getElementById('search'); if (!f) return;
   var q = f.querySelector('input[type=search]'), p = document.getElementById('search-panel'), m = document.getElementById('search-msg');
+  // Tryb poważny (demo widgetu dla gmin): bez easter egga i bez logowania haseł bez wyników.
+  var serious = f.hasAttribute('data-serious');
   var d = null, loading = null, failed = false;
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l'); }
   function clean(s) { return norm(s).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
   // Easter egg: dane z src/data/easter-egg.ts, osadzone przy formularzu jako JSON.
   var egg = null, eggQuery = '', eggIndex = -1;
   try {
-    var eggEl = document.getElementById('search-easter-egg');
+    var eggEl = serious ? null : document.getElementById('search-easter-egg');
     if (eggEl) {
       var eggData = JSON.parse(eggEl.textContent);
       egg = {
@@ -92,7 +94,7 @@
       miss(raw, 1);
       p.innerHTML = '<div class="search__state search__state--egg"><svg class="illu" aria-hidden="true"><use href="#illu-empty"/></svg><div><h3>Werdykt pojemników</h3><p>' + esc(eggAnswer(v, reroll)) + '</p><div class="search__egg-actions"><button class="btn btn--secondary btn--sm" type="button" data-egg-reroll>Losuj inną odpowiedź</button><button class="btn btn--secondary btn--sm" type="button" data-egg-clear>Szukaj przedmiotu</button></div></div></div>';
       p.hidden = false;
-      if (window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+      if (!serious && window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
       return;
     }
     var h = find(v), o = '';
@@ -105,13 +107,14 @@
       if (h.length > 1) o += '<ul class="search__list">' + h.slice(1).map(function (x) { return '<li><a class="suggest" data-bin="' + x.k + '" href="/gdzie-wyrzucic/' + x.s + '/"><span class="suggest__swatch"></span><span class="suggest__name">' + esc(x.n) + '</span>' + badge(x, 1) + '</a></li>'; }).join('') + '</ul>';
     }
     p.innerHTML = o; p.hidden = false;
-    if (window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+    if (!serious && window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }
   // Logi wyszukiwań bez wyników: po 1,5 s bez zmian w polu albo po Enter, od 3 znaków.
   // Wysyłamy tylko znormalizowany tekst zapytania (max 80 znaków), bez żadnych identyfikatorów.
   var missT = null, missLast = '', missRaw = '', missN = 1;
   function missSend() {
     clearTimeout(missT);
+    if (serious) return;
     var v = missRaw.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 80).trim();
     if (missN || v.length < 3 || v === missLast || !d) return;
     missLast = v;

@@ -1,0 +1,181 @@
+---
+import Base from '../layouts/Base.astro';
+import Ico from '../components/Ico.astro';
+import { SITE } from '../data/site';
+import { INDEX_VERSION } from '../lib/search-index';
+
+const path = '/dla-gmin/';
+const title = 'Dla gmin i instytucji: wyszukiwarka segregacji na stronę urzędu | Który kosz';
+const description = 'Gotowy moduł edukacji mieszkańców: widget wyszukiwarki „gdzie to wyrzucić” do osadzenia na stronie gminy, dane lokalne, API i raport pytań mieszkańców. Szukamy gmin do pilotażu.';
+const embedCode = '<script src="https://ktorykosz.pl/widget.js" data-gmina="tomaszow-mazowiecki" async></' + 'script>';
+const ld = [{
+  '@type': 'WebPage',
+  '@id': `${SITE}${path}#strona`,
+  name: 'Dla gmin i instytucji',
+  description,
+  url: `${SITE}${path}`,
+  inLanguage: 'pl-PL',
+  isPartOf: { '@id': `${SITE}/#serwis` },
+  about: 'Widget wyszukiwarki segregacji odpadów dla gmin i instytucji',
+}];
+const zakres = [
+  { bin: 'papier', tag: 'Produkt główny', title: 'Widget wyszukiwarki', text: 'Mieszkaniec wpisuje przedmiot i od razu widzi, do którego pojemnika albo punktu to trafia. Widget działa na stronie urzędu, bez przechodzenia na ktorykosz.pl, w trybie poważnym i bez reklam.' },
+  { bin: 'bio', tag: 'Pilotaż', title: 'Dane lokalne gminy', text: 'Adres i godziny PSZOK, różnice zasad względem przepisów ogólnych i linki do oficjalnych harmonogramów. Dane weryfikujemy razem z urzędem i oznaczamy datą sprawdzenia.' },
+  { bin: 'szklo', tag: 'Zaplecze', title: 'API dla informatyka', text: 'Dostęp tylko do odczytu do bazy przedmiotów i pojemników dla gmin, które mają własną aplikację albo system. Dokumentacja i klucz dostępu dla każdej gminy.' },
+  { bin: 'metale', tag: 'Po pilotażu', title: 'Raport pytań mieszkańców', text: 'Czego mieszkańcy szukają i czego nie znajdują w bazie. Konkretna lista tematów do edukacji, zamiast zgadywania, o co ludzie pytają.' },
+  { bin: 'leki', tag: 'Dodatek lokalny', title: 'Mapa punktów oddawania leków', text: 'Apteki i PSZOK-i przyjmujące przeterminowane leki, z adresem, źródłem i datą weryfikacji każdego punktu. Budowana gminami, na danych potwierdzonych przez urząd.' },
+  { bin: 'pszok', tag: 'Gotowce', title: 'Materiały edukacyjne', text: 'Teksty do BIP i mediów społecznościowych oraz grafiki do druku, przygotowane na bazie tych samych odpowiedzi, które widzi mieszkaniec w widgecie.' },
+];
+const faq = [
+  { q: 'Kto odpowiada za poprawność odpowiedzi?', a: 'Za bazę przedmiotów odpowiada wydawca serwisu. Zasady ogólne opieramy na rozporządzeniu i serwisie gov.pl, a karty, przy których gminy się różnią, są wyraźnie oznaczone. Zasady lokalne zatwierdza gmina przed publikacją widgetu, a błąd można zgłosić i poprawiamy go w bazie dla wszystkich.' },
+  { q: 'Co z lokalnymi zasadami naszej gminy?', a: 'Widget ma parametr gminy. Odpowiedzi ogólne uzupełniamy danymi lokalnymi: PSZOK, różnice zasad, linki do harmonogramów. Nie publikujemy danych lokalnych bez weryfikacji z urzędem, a przy każdej danej stoi data sprawdzenia.' },
+  { q: 'Czy widget zbiera dane mieszkańców?', a: 'Widget nie ma kont użytkowników, reklam ani ciasteczek śledzących. Tryb instytucjonalny nie wysyła wpisywanych haseł do Który kosz. Zakres ewentualnych statystyk ustalamy z gminą przed wdrożeniem, w zgodzie z RODO.' },
+  { q: 'Czy widget jest dostępny cyfrowo?', a: 'Projektujemy go pod wymogi dostępności: obsługa klawiatury, etykiety pól, komunikaty dla czytników ekranu i kontrast. Przed wdrożeniem u gminy robimy audyt dostępności widgetu i poprawiamy to, co audyt wykaże. Nie obiecujemy zgodności bez sprawdzenia.' },
+  { q: 'Co się stanie, gdy widget przestanie działać?', a: 'Widget jest osadzony tak, żeby jego awaria nie psuła strony urzędu: mieszkaniec widzi komunikat zastępczy z linkiem do ktorykosz.pl. Wsparcie działa mailem w dni robocze, a zasady reakcji zapisujemy w umowie.' },
+  { q: 'Czy można zacząć od pilotażu?', a: 'Tak, od tego zaczynamy. Pilotaż to wdrożenie widgetu, weryfikacja danych lokalnych z urzędem i raport po okresie testu. Dopiero na tej podstawie ustalamy dalszą współpracę.' },
+  { q: 'Jak zakończyć współpracę?', a: 'Usuwacie jedną linijkę kodu ze strony i widget znika. Dane lokalne gminy przekazujemy w pliku, żeby nic nie przepadło.' },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Dla gmin">
+  <section class="section"><div class="container">
+    <p class="eyebrow">Dla gmin i instytucji</p>
+    <div class="section__head">
+      <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Wyszukiwarka segregacji na stronę urzędu</h1>
+      <p>Gotowy moduł edukacji mieszkańców: mieszkaniec wpisuje przedmiot, a odpowiedź dostaje od razu na Waszej stronie. Bazę ponad 1000 przedmiotów utrzymujemy i aktualizujemy my, wydział nie dokłada sobie pracy.</p>
+    </div>
+    <div class="gminy-hero__actions">
+      <a class="btn" href="#demo">Zobacz demo widgetu</a>
+      <a class="btn btn--secondary" href="#kontakt">Porozmawiajmy o pilotażu</a>
+    </div>
+    <p class="meta" style="margin-top:var(--sp-4)">Szukamy gmin i instytucji do pilotażu. Widget i API przygotowujemy do pierwszych wdrożeń, demo poniżej działa na prawdziwej bazie przedmiotów.</p>
+  </div></section>
+
+  <section class="section section--alt" id="demo"><div class="container">
+    <div class="section__head">
+      <h2>Tak wygląda widget na stronie urzędu</h2>
+      <p>To działające demo, nie obrazek. Wpisz przedmiot, na przykład styropian albo paragon, i zobacz odpowiedź taką, jaką zobaczy mieszkaniec.</p>
+    </div>
+    <div class="demo-frame">
+      <div class="demo-frame__bar" aria-hidden="true">
+        <span class="demo-frame__dots"><i></i><i></i><i></i></span>
+        <span class="demo-frame__url">strona-urzedu.pl/gospodarka-odpadami</span>
+        <span class="demo-frame__badge">przykład</span>
+      </div>
+      <div class="demo-frame__site">
+        <div class="demo-frame__head">
+          <div>
+            <p class="demo-frame__kicker">Gospodarka odpadami</p>
+            <p class="demo-frame__title">Gdzie to wyrzucić?</p>
+          </div>
+          <span class="pending">Gmina: Tomaszów Mazowiecki (przykład)</span>
+        </div>
+        <form class="search" id="search" role="search" data-serious data-index={`/search-index.json?v=${INDEX_VERSION}`} action="/" method="get">
+          <label class="search__label" for="q">Wpisz, co chcesz wyrzucić</label>
+          <div class="search__field"><Ico n="search" cls="icon search__icon" /><input class="search__input" id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="np. karton po mleku" aria-describedby="search-msg" />
+            <button class="search__clear" type="button" aria-label="Wyczyść pole"><Ico n="x" /></button>
+            <button class="btn search__submit" type="submit"><Ico n="search" /><span class="btn__text">Szukaj</span></button></div>
+          <p class="search__msg" id="search-msg" role="alert" hidden>Wpisz nazwę przedmiotu, np. „karton po mleku”.</p>
+          <div class="search__panel" id="search-panel" aria-live="polite" hidden></div>
+          <div class="search__try"><span>Na przykład:</span><div class="chips">
+            <button class="chip" type="button" data-q="styropian" data-bin="metale"><span class="chip__dot" aria-hidden="true"></span>styropian</button>
+            <button class="chip" type="button" data-q="paragon" data-bin="zmieszane"><span class="chip__dot" aria-hidden="true"></span>paragon</button>
+            <button class="chip" type="button" data-q="leki" data-bin="leki"><span class="chip__dot" aria-hidden="true"></span>leki</button>
+            <button class="chip" type="button" data-q="baterie" data-bin="baterie"><span class="chip__dot" aria-hidden="true"></span>baterie</button>
+          </div></div>
+        </form>
+        <p class="demo-frame__foot">Dane: <a href="/">Który kosz, ktorykosz.pl</a>. Zasady ogólne, lokalne różnice gminy oznaczone przy odpowiedziach.</p>
+      </div>
+    </div>
+    <p class="meta" style="margin-top:var(--sp-3)">Demo działa w trybie poważnym: bez żartów z wyszukiwarki na ktorykosz.pl i bez wysyłania wpisywanych haseł. Dane lokalne przykładowej gminy zweryfikujemy z urzędem przed wdrożeniem.</p>
+
+    <div class="split split--wide" style="margin-top:var(--sp-10)">
+      <div>
+        <h3 class="gminy-h3">Podpięcie w trzech krokach</h3>
+        <ol class="steps">
+          <li><span><strong>Rozmowa i dane lokalne.</strong> Ustalamy zakres i weryfikujemy z urzędem PSZOK, różnice zasad i linki do harmonogramów.</span></li>
+          <li><span><strong>Jedna linijka kodu.</strong> Informatyk gminy wkleja kod widgetu w wybrane miejsce strony, na przykład w zakładce o odpadach.</span></li>
+          <li><span><strong>Test i publikacja.</strong> Sprawdzamy widget na stronie urzędu, w tym na telefonie i z klawiatury, i dopiero wtedy jest widoczny dla mieszkańców.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="gminy-h3">Kod do wklejenia wygląda tak</h3>
+        <pre class="demo-code"><code>{embedCode}</code></pre>
+        <p class="meta">Ilustracja podpięcia. Parametr gminy sprawia, że odpowiedzi uwzględniają lokalne zasady. Kolory widgetu dopasowujemy do strony urzędu w ograniczonym zakresie.</p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="section__head">
+      <h2>Co gmina dostaje</h2>
+      <p>Nie sprzedajemy samego API. Sprzedajemy mniej telefonów do urzędu i mniej błędów w segregacji, a technologia jest tylko formą dostarczenia.</p>
+    </div>
+    <div class="cards cards--3">
+      {zakres.map((z) => (
+        <article class="card" data-bin={z.bin}>
+          <span class="pending" style="background:var(--b-tint);color:var(--b-ink)">{z.tag}</span>
+          <h3 class="card__title">{z.title}</h3>
+          <p class="card__text">{z.text}</p>
+        </article>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="section section--alt"><div class="container">
+    <div class="section__head">
+      <h2>Model współpracy</h2>
+      <p>Zaczynamy od pilotażu, bo najpierw chcemy pokazać działanie na Waszych danych, a nie na obietnicach.</p>
+    </div>
+    <div class="split">
+      <article class="card" data-bin="szklo">
+        <span class="pending" style="background:var(--b-tint);color:var(--b-ink)">Krok 1</span>
+        <h3 class="card__title">Pilotaż</h3>
+        <p class="card__text">Wdrożenie widgetu, weryfikacja danych lokalnych z urzędem i raport po okresie testu: ile było wyszukiwań, czego mieszkańcy szukali i czego brakowało w bazie.</p>
+      </article>
+      <article class="card" data-bin="papier">
+        <span class="pending" style="background:var(--b-tint);color:var(--b-ink)">Krok 2</span>
+        <h3 class="card__title">Abonament</h3>
+        <p class="card__text">Utrzymanie widgetu i API, aktualizacje bazy przedmiotów i danych lokalnych, wsparcie mailem w dni robocze. Zakres i kwoty ustalamy indywidualnie, zależnie od wielkości gminy i zakresu usługi.</p>
+      </article>
+    </div>
+    <p class="meta" style="margin-top:var(--sp-4)">Widget i API zawsze bez reklam. Harmonogramów pod adres i powiadomień o wywozie nie obiecujemy, to wymaga danych adresowych gminy i osobnego wdrożenia.</p>
+  </div></section>
+
+  <section class="section"><div class="container container--narrow">
+    <div class="section__head">
+      <h2>Pytania urzędników</h2>
+    </div>
+    <div class="accordion">
+      {faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}
+    </div>
+  </div></section>
+
+  <section class="section section--tight" id="kontakt"><div class="container">
+    <div class="cta">
+      <div>
+        <h2>Porozmawiajmy o pilotażu w Waszej gminie</h2>
+        <p style="margin-top:var(--sp-3)">Wydawca: Kaminski.link, autor: Konrad Kamiński, Tomaszów Mazowiecki. Napisz, jaka to gmina lub instytucja i gdzie widget miałby stanąć, a wrócimy z propozycją pilotażu.</p>
+      </div>
+      <a class="btn" href="https://kaminski.link" rel="noopener">Kontakt przez Kaminski.link</a>
+    </div>
+  </div></section>
+  <script is:inline src="/search.js" defer></script>
+</Base>
+
+<style>
+  .gminy-hero__actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+  .gminy-h3 { font-size: var(--fs-xl); letter-spacing: var(--ls-snug); margin-bottom: var(--sp-5); }
+  .demo-frame { border: 2.5px solid var(--c-ink); border-radius: var(--r-lg); background: var(--c-surface); box-shadow: var(--sh-lg); overflow: hidden; }
+  .demo-frame__bar { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--c-surface-2); border-bottom: 1.5px solid var(--c-line-strong); }
+  .demo-frame__dots { display: inline-flex; gap: 6px; flex: none; }
+  .demo-frame__dots i { width: 12px; height: 12px; border-radius: 50%; background: var(--c-line-strong); }
+  .demo-frame__url { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 4px var(--sp-3); border-radius: var(--r-pill); background: var(--c-surface); border: 1px solid var(--c-line); font-size: var(--fs-sm); color: var(--c-ink-2); }
+  .demo-frame__badge { flex: none; padding: 2px var(--sp-3); border-radius: var(--r-pill); background: var(--c-warn-bg); color: var(--c-warn); font-size: var(--fs-xs); font-weight: var(--fw-bold); }
+  .demo-frame__site { padding: clamp(var(--sp-5), 4vw, var(--sp-10)); }
+  .demo-frame__head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--sp-3); margin-bottom: var(--sp-5); }
+  .demo-frame__kicker { margin: 0; font-size: var(--fs-xs); font-weight: var(--fw-bold); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--c-ink-2); }
+  .demo-frame__title { margin: var(--sp-1) 0 0; font-size: var(--fs-2xl); font-weight: var(--fw-bold); letter-spacing: var(--ls-tight); line-height: var(--lh-tight); }
+  .demo-frame__foot { margin: var(--sp-5) 0 0; font-size: var(--fs-sm); color: var(--c-ink-3); }
+  .demo-code { margin: 0 0 var(--sp-3); padding: var(--sp-4) var(--sp-5); border-radius: var(--r-md); background: var(--c-ink); color: var(--c-accent); font-size: var(--fs-sm); line-height: 1.6; overflow-x: auto; }
+  .demo-code code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-all; }
+</style>
