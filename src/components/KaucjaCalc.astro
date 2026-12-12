@@ -1,37 +1,70 @@
 ---
 import { DEPOSIT_KINDS, DEPOSIT_SOURCE } from '../data/deposit';
+const QUICK = [6, 12, 24];
 ---
 <form class="calc" data-calc="" novalidate>
   <fieldset class="calc__fields">
-    <legend class="calc__legend">Liczba opakowań ze znakiem kaucji</legend>
+    <legend class="calc__legend sr-only">Ile opakowań ze znakiem kaucji oddajesz?</legend>
     {DEPOSIT_KINDS.map((k) => (
-      <div class="calc__row">
-        <label for={`calc-${k.id}`}>
-          <span class="calc__name">{k.label}</span>
-          <span class="calc__hint">{k.hint}</span>
-        </label>
-        <input
-          id={`calc-${k.id}`}
-          class="calc__input"
-          name={k.id}
-          type="number"
-          inputmode="numeric"
-          min="0"
-          max="99999"
-          step="1"
-          value="0"
-          data-grosze={String(k.grosze)}
-        />
+      <div class="calc__card">
+        <div class="calc__card-head">
+          <label for={`calc-${k.id}`}>
+            <span class="calc__name">{k.label}</span>
+            {k.hint.replace(/,?\s*\d+,\d+ zł za sztukę/, '') && <span class="calc__hint">{k.hint.replace(/,?\s*\d+,\d+ zł za sztukę/, '')}</span>}
+          </label>
+          <span class="calc__rate">{(k.grosze / 100).toLocaleString('pl-PL', { minimumFractionDigits: 2 })} zł/szt.</span>
+        </div>
+        <div class="calc__stepper">
+          <button type="button" class="calc__btn" data-step="-1" data-target={`calc-${k.id}`} aria-label={`Mniej: ${k.label}`}>−</button>
+          <input
+            id={`calc-${k.id}`}
+            class="calc__input"
+            name={k.id}
+            type="number"
+            inputmode="numeric"
+            min="0"
+            max="99999"
+            step="1"
+            value="0"
+            data-grosze={String(k.grosze)}
+            data-label={k.label}
+          />
+          <button type="button" class="calc__btn calc__btn--plus" data-step="1" data-target={`calc-${k.id}`} aria-label={`Więcej: ${k.label}`}>+</button>
+        </div>
+        <div class="calc__quick" aria-label={`Szybkie dodawanie: ${k.label}`}>
+          {QUICK.map((n) => (
+            <button type="button" class="calc__chip" data-add={String(n)} data-target={`calc-${k.id}`}>+{n}</button>
+          ))}
+          <span class="calc__subtotal" data-subtotal={k.id}></span>
+        </div>
       </div>
     ))}
   </fieldset>
-  <div class="calc__week">
+
+  <label class="calc__week" for="calc-tydzien">
     <input id="calc-tydzien" class="calc__check" type="checkbox" name="tydzien" value="1" />
-    <label for="calc-tydzien">To moja typowa liczba z jednego tygodnia. Pokaż też szacunek na miesiąc i rok (rok liczymy jako 52 tygodnie).</label>
+    <span class="calc__switch" aria-hidden="true"></span>
+    <span>To moja typowa liczba z jednego tygodnia. Pokaż też szacunek na miesiąc i rok.</span>
+  </label>
+
+  <div class="calc__out" data-result="" aria-live="polite">
+    <div class="calc__out-main">
+      <span class="calc__out-label">Kaucja do odzyskania</span>
+      <strong class="calc__out-amount" data-amount="">0,00 zł</strong>
+      <span class="calc__out-count" data-count="">Dodaj opakowania przyciskami +</span>
+    </div>
+    <div class="calc__out-extra" data-extra=""></div>
   </div>
-  <div class="calc__out panel fact" data-result="" aria-live="polite">
-    <p class="calc__sum">Zwrot kaucji: <strong>0,00&nbsp;zł</strong></p>
+
+  <div class="calc__bar" aria-hidden="true">
+    <span class="calc__bar-label">Kaucja do odzyskania</span>
+    <strong class="calc__bar-amount" data-bar-amount="">0,00 zł</strong>
   </div>
+
+  <div class="calc__actions">
+    <button type="button" class="btn btn--secondary btn--sm" data-reset="">Wyczyść kalkulator</button>
+  </div>
+
   <p class="calc__note">To zwrot kaucji zapłaconej przy zakupie, nie zarobek. Liczymy wyłącznie opakowania z oznaczeniem systemu kaucyjnego.</p>
   <p class="meta">Stawki z <a href={DEPOSIT_SOURCE.actUrl} rel="noopener">{DEPOSIT_SOURCE.act}</a>. Potwierdzenie dla konsumentów: <a href={DEPOSIT_SOURCE.govUrl} rel="noopener">{DEPOSIT_SOURCE.gov}</a>. Sprawdzono 3 grudnia 2026.</p>
 </form>
@@ -46,28 +79,56 @@ import { DEPOSIT_KINDS, DEPOSIT_SOURCE } from '../data/deposit';
     return Math.min(n, 99999);
   };
 
+  const piecesLabel = (n: number) => {
+    if (n === 1) return '1 opakowanie';
+    const last = n % 10, last2 = n % 100;
+    if (last >= 2 && last <= 4 && (last2 < 12 || last2 > 14)) return `${n} opakowania`;
+    return `${n} opakowań`;
+  };
+
   const render = (form: HTMLFormElement) => {
     const inputs = [...form.querySelectorAll<HTMLInputElement>('input[data-grosze]')];
     const weekly = form.querySelector<HTMLInputElement>('input[name="tydzien"]')?.checked === true;
-    const out = form.querySelector<HTMLElement>('[data-result]');
-    if (!out) return;
-    let week = 0;
+    const amount = form.querySelector<HTMLElement>('[data-amount]');
+    const count = form.querySelector<HTMLElement>('[data-count]');
+    const extra = form.querySelector<HTMLElement>('[data-extra]');
+    const barAmount = form.querySelector<HTMLElement>('[data-bar-amount]');
+    if (!amount || !count || !extra) return;
+    let total = 0, pieces = 0;
+    const lines: string[] = [];
     for (const input of inputs) {
-      week += readCount(input) * Number(input.dataset.grosze || 0);
+      const n = readCount(input);
+      const grosze = Number(input.dataset.grosze || 0);
+      const sub = n * grosze;
+      total += sub;
+      pieces += n;
+      const subtotal = form.querySelector<HTMLElement>(`[data-subtotal="${input.name}"]`);
+      if (subtotal) subtotal.textContent = n > 0 ? `= ${money(sub)}` : '';
+      if (n > 0) lines.push(`<li>${input.dataset.label}: ${n} × ${money(grosze)} = <strong>${money(sub)}</strong></li>`);
     }
-    if (!weekly) {
-      out.innerHTML = `<p class="calc__sum">Zwrot kaucji za podane opakowania: <strong>${money(week)}</strong></p>`;
-      return;
+    amount.textContent = money(total);
+    if (barAmount) barAmount.textContent = money(total);
+    count.textContent = pieces > 0 ? `za ${piecesLabel(pieces)}` : 'Dodaj opakowania przyciskami +';
+    if (pieces === 0) {
+      extra.innerHTML = '';
+    } else if (!weekly) {
+      extra.innerHTML = `<ul class="calc__list">${lines.join('')}</ul>`;
+    } else {
+      const year = total * 52;
+      const month = Math.round(year / 12);
+      extra.innerHTML =
+        `<ul class="calc__list">${lines.join('')}</ul>` +
+        `<p class="calc__estimate">Przy takim tygodniowym zwrocie: miesiąc <strong>${money(month)}</strong>, rok (52 tygodnie) <strong>${money(year)}</strong>.</p>`;
     }
-    const year = week * 52;
-    const month = Math.round(year / 12);
-    out.innerHTML =
-      `<p class="calc__sum">Przy takim tygodniowym zwrocie:</p>` +
-      `<ul class="calc__list">` +
-      `<li>tydzień: <strong>${money(week)}</strong></li>` +
-      `<li>miesiąc (52 tygodnie podzielone na 12): <strong>${money(month)}</strong></li>` +
-      `<li>rok (52 tygodnie): <strong>${money(year)}</strong></li>` +
-      `</ul>`;
+    form.querySelectorAll<HTMLButtonElement>('[data-step="-1"]').forEach((btn) => {
+      const input = form.querySelector<HTMLInputElement>(`#${btn.dataset.target}`);
+      btn.disabled = !input || readCount(input) === 0;
+    });
+  };
+
+  const setValue = (form: HTMLFormElement, input: HTMLInputElement, value: number) => {
+    input.value = String(Math.max(0, Math.min(value, 99999)));
+    render(form);
   };
 
   const boot = (form: HTMLFormElement) => {
@@ -80,9 +141,30 @@ import { DEPOSIT_KINDS, DEPOSIT_SOURCE } from '../data/deposit';
     }
     const weekBox = form.querySelector<HTMLInputElement>('input[name="tydzien"]');
     if (weekBox && (params.get('tydzien') === '1' || params.get('tydzien') === 'tak')) weekBox.checked = true;
-    const onChange = () => render(form);
-    form.addEventListener('input', onChange);
-    form.addEventListener('change', onChange);
+
+    form.addEventListener('input', () => render(form));
+    form.addEventListener('change', () => render(form));
+    form.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const input = form.querySelector<HTMLInputElement>(`#${btn.dataset.target}`);
+        if (input) setValue(form, input, readCount(input) + Number(btn.dataset.step || 0));
+      });
+    });
+    form.querySelectorAll<HTMLButtonElement>('[data-add]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const input = form.querySelector<HTMLInputElement>(`#${btn.dataset.target}`);
+        if (input) setValue(form, input, readCount(input) + Number(btn.dataset.add || 0));
+      });
+    });
+    form.querySelector<HTMLButtonElement>('[data-reset]')?.addEventListener('click', () => {
+      form.querySelectorAll<HTMLInputElement>('input[data-grosze]').forEach((input) => { input.value = '0'; });
+      if (weekBox) weekBox.checked = false;
+      render(form);
+    });
+    form.querySelectorAll<HTMLInputElement>('input[data-grosze]').forEach((input) => {
+      input.addEventListener('focus', () => input.select());
+      input.addEventListener('blur', () => { input.value = String(readCount(input)); render(form); });
+    });
     render(form);
   };
 

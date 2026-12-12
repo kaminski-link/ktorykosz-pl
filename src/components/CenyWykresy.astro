@@ -1,0 +1,208 @@
+---
+import ceny from '../data/ceny.json';
+import { formatMonthPl, plNumber, zlPerKg } from '../lib/ceny';
+
+const { part } = Astro.props as { part: 'notowania' | 'skupy' };
+const mid = ceny.nbp.mid;
+const MONTH_SHORT = ['sty', 'lut', 'mar', 'kwi', 'maj', 'cze', 'lip', 'sie', 'wrz', 'paź', 'lis', 'gru'];
+
+interface Point { period: string; zl: number }
+interface Chart {
+  name: string;
+  spec: string;
+  color: string;
+  points: Point[];
+  last: number;
+  prev: number;
+  first: number;
+  min: number;
+  max: number;
+  line: string;
+  area: string;
+  coords: { x: number; y: number }[];
+  ticks: { y: number; value: number }[];
+  xLabels: { x: number; label: string }[];
+}
+
+const W = 640, H = 250, PAD_L = 52, PAD_R = 16, PAD_T = 26, PAD_B = 34;
+
+function buildChart(metal: { namePl: string; spec: string; months: { period: string; usdPerT: number }[] }, color: string): Chart {
+  const points = metal.months.map((m) => ({ period: m.period, zl: zlPerKg(m.usdPerT, mid) }));
+  const values = points.map((p) => p.zl);
+  const rawMin = Math.min(...values), rawMax = Math.max(...values);
+  const span = rawMax - rawMin || 1;
+  const lo = rawMin - span * 0.18, hi = rawMax + span * 0.22;
+  const x = (i: number) => PAD_L + (i / (points.length - 1)) * (W - PAD_L - PAD_R);
+  const y = (v: number) => PAD_T + (1 - (v - lo) / (hi - lo)) * (H - PAD_T - PAD_B);
+  const coords = points.map((p, i) => ({ x: x(i), y: y(p.zl) }));
+  const line = coords.map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+  const area = `${line} L${coords[coords.length - 1].x.toFixed(1)},${H - PAD_B} L${coords[0].x.toFixed(1)},${H - PAD_B} Z`;
+  const ticks = [0, 0.5, 1].map((f) => {
+    const value = lo + f * (hi - lo);
+    return { y: y(value), value };
+  });
+  const xLabels = points
+    .map((p, i) => ({ i, p }))
+    .filter(({ i }) => i % 2 === 0 || i === points.length - 1)
+    .map(({ i, p }) => {
+      const [yy, mm] = p.period.split('-').map(Number);
+      return { x: x(i), label: `${MONTH_SHORT[mm - 1]} ${String(yy).slice(2)}` };
+    });
+  return {
+    name: metal.namePl, spec: metal.spec, color, points,
+    last: values[values.length - 1], prev: values[values.length - 2], first: values[0],
+    min: rawMin, max: rawMax, line, area, coords, ticks, xLabels,
+  };
+}
+
+const charts = [
+  buildChart(ceny.pinkSheet.metals.aluminum, 'var(--bin-papier-solid)'),
+  buildChart(ceny.pinkSheet.metals.copper, 'var(--bin-odziez-solid)'),
+];
+
+const pct = (a: number, b: number) => ((a - b) / b) * 100;
+const pctLabel = (v: number) => `${v >= 0 ? '+' : ''}${plNumber(v, 1)}%`;
+
+// Zakresy cen w przykładowych skupach, sortowane od najdroższych.
+const sortKeys = ['miedz', 'mosiadz', 'aluminium', 'puszki', 'stal'];
+const SHORT_LABEL: Record<string, string> = { miedz: 'Miedź', mosiadz: 'Mosiądz', aluminium: 'Aluminium', puszki: 'Puszki', stal: 'Stal' };
+const sorts = sortKeys.map((key) => {
+  const entries = ceny.yards
+    .map((yard) => ({ yard: yard.name, city: yard.city, item: yard.items.find((i) => i.key === key) }))
+    .filter((e) => e.item)
+    .map((e) => ({ yard: e.yard, city: e.city, label: e.item!.label, value: e.item!.plnPerKg }));
+  const values = entries.map((e) => e.value);
+  return { key, label: SHORT_LABEL[key] || entries[0].label, entries, min: Math.min(...values), max: Math.max(...values) };
+});
+const rangeGroups = [
+  { title: 'Miedź i mosiądz', sorts: sorts.slice(0, 2), axisMax: 45 },
+  { title: 'Aluminium, puszki i stal', sorts: sorts.slice(2), axisMax: 8 },
+];
+const RW = 640, R_LABEL = 104, R_PAD_R = 100, R_ROW = 44, R_TOP = 8;
+const rx = (v: number, axisMax: number) => R_LABEL + (v / axisMax) * (RW - R_LABEL - R_PAD_R);
+---
+
+{part === 'notowania' && (
+<div class="charts">
+  {charts.map((c) => (
+    <figure class="panel chart">
+      <figcaption class="chart__head">
+        <div>
+          <h3>{c.name}</h3>
+          <p class="meta">{c.spec}. Zł za kg, przeliczenie kursem NBP.</p>
+        </div>
+        <div class="chart__last">
+          <strong>{plNumber(c.last, 2)} zł/kg</strong>
+          <span class="meta">{formatMonthPl(c.points[c.points.length - 1].period)}</span>
+        </div>
+      </figcaption>
+      <div class="chart__chips">
+        <span class:list={['chip', pct(c.last, c.prev) >= 0 ? 'chip--up' : 'chip--down']}>
+          {pct(c.last, c.prev) >= 0 ? '▲' : '▼'} {pctLabel(pct(c.last, c.prev))} miesiąc do miesiąca
+        </span>
+        <span class:list={['chip', pct(c.last, c.first) >= 0 ? 'chip--up' : 'chip--down']}>
+          {pct(c.last, c.first) >= 0 ? '▲' : '▼'} {pctLabel(pct(c.last, c.first))} w 12 miesięcy
+        </span>
+        <span class="chip chip--flat">zakres {plNumber(c.min, 2)} do {plNumber(c.max, 2)} zł/kg</span>
+      </div>
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Wykres liniowy: ${c.name}, ostatnie 12 miesięcy, od ${plNumber(c.first, 2)} do ${plNumber(c.last, 2)} zł za kg. Pełne dane w tabeli poniżej.`}>
+        {c.ticks.map((t) => (
+          <g>
+            <line x1={PAD_L} x2={W - PAD_R} y1={t.y} y2={t.y} class="chart__grid" />
+            <text x={PAD_L - 8} y={t.y + 4} text-anchor="end" class="chart__axis">{plNumber(t.value, 0)}</text>
+          </g>
+        ))}
+        <path d={c.area} fill={c.color} opacity="0.14" />
+        <path d={c.line} fill="none" stroke={c.color} stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+        {c.coords.map((p, i) => (
+          <circle cx={p.x} cy={p.y} r={i === c.coords.length - 1 ? 6 : 3.5}
+            fill={i === c.coords.length - 1 ? 'var(--c-accent)' : 'var(--c-surface)'}
+            stroke={c.color} stroke-width="2.5">
+            <title>{formatMonthPl(c.points[i].period)}: {plNumber(c.points[i].zl, 2)} zł/kg</title>
+          </circle>
+        ))}
+        <text x={c.coords[c.coords.length - 1].x} y={c.coords[c.coords.length - 1].y - 14} text-anchor="end" class="chart__value">
+          {plNumber(c.last, 2)} zł
+        </text>
+        {c.xLabels.map((l) => (
+          <text x={l.x} y={H - 10} text-anchor="middle" class="chart__axis">{l.label}</text>
+        ))}
+      </svg>
+    </figure>
+  ))}
+</div>
+)}
+
+{part === 'skupy' && (
+<figure class="panel chart chart--ranges">
+  <figcaption class="chart__head">
+    <div>
+      <h3>Rozrzut cen w przykładowych skupach</h3>
+      <p class="meta">Każda kropka to jeden skup z cenników poniżej. Pasek pokazuje od najniższej do najwyższej stawki, zł za kg.</p>
+    </div>
+  </figcaption>
+  {rangeGroups.map((g) => (
+    <div class="ranges">
+      <h4>{g.title}</h4>
+      <svg viewBox={`0 0 ${RW} ${R_TOP + g.sorts.length * R_ROW + 22}`} role="img"
+        aria-label={`Wykres zakresów cen: ${g.sorts.map((s) => `${s.label} od ${plNumber(s.min, 2)} do ${plNumber(s.max, 2)} zł za kg`).join(', ')}.`}>
+        {[0, 0.5, 1].map((f) => {
+          const v = g.axisMax * f;
+          return (
+            <g>
+              <line x1={rx(v, g.axisMax)} x2={rx(v, g.axisMax)} y1={R_TOP} y2={R_TOP + g.sorts.length * R_ROW} class="chart__grid" />
+              <text x={rx(v, g.axisMax)} y={R_TOP + g.sorts.length * R_ROW + 18} text-anchor="middle" class="chart__axis">{plNumber(v, 0)} zł</text>
+            </g>
+          );
+        })}
+        {g.sorts.map((s, i) => {
+          const cy = R_TOP + i * R_ROW + R_ROW / 2;
+          return (
+            <g>
+              <text x={R_LABEL - 12} y={cy + 5} text-anchor="end" class="ranges__label">{s.label}</text>
+              <rect x={rx(0, g.axisMax)} y={cy - 9} width={rx(g.axisMax, g.axisMax) - rx(0, g.axisMax)} height="18" rx="9" class="ranges__track" />
+              <rect x={rx(s.min, g.axisMax)} y={cy - 9} width={Math.max(rx(s.max, g.axisMax) - rx(s.min, g.axisMax), 6)} height="18" rx="9" class="ranges__bar" />
+              {s.entries.map((e) => (
+                <circle cx={rx(e.value, g.axisMax)} cy={cy} r="5" class="ranges__dot">
+                  <title>{e.yard}, {e.city}: {plNumber(e.value, 2)} zł/kg</title>
+                </circle>
+              ))}
+              <text x={rx(g.axisMax, g.axisMax) + 10} y={cy + 5} class="ranges__value">
+                {plNumber(s.min, 2)}–{plNumber(s.max, 2)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+    </div>
+  ))}
+</figure>
+
+)}
+
+<style>
+  .charts { display: grid; gap: var(--sp-4); margin-top: var(--sp-6); }
+  @media (min-width: 880px) { .charts { grid-template-columns: 1fr 1fr; gap: var(--sp-6); } }
+  .chart { margin: 0; }
+  .chart--ranges { margin-top: var(--sp-6); }
+  .chart__head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--sp-4); margin-bottom: var(--sp-3); }
+  .chart__head h3 { font-size: var(--fs-lg); margin: 0 0 var(--sp-1); }
+  .chart__last { text-align: right; flex: none; }
+  .chart__last strong { display: block; font-size: var(--fs-xl); letter-spacing: var(--ls-snug); font-variant-numeric: tabular-nums; }
+  .chart__chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-bottom: var(--sp-3); }
+  .chip { padding: var(--sp-1) var(--sp-3); line-height: 1.35; border-radius: var(--r-pill); font-size: var(--fs-xs); font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; }
+  .chip--up { background: var(--c-ok-bg); color: var(--c-ok); }
+  .chip--down { background: var(--c-err-bg); color: var(--c-err); }
+  .chip--flat { background: var(--c-surface-2); color: var(--c-ink-2); }
+  .chart svg { width: 100%; height: auto; }
+  .chart__grid { stroke: var(--c-line); stroke-width: 1; }
+  .chart__axis { font-size: 13px; fill: var(--c-ink-3); font-variant-numeric: tabular-nums; }
+  .chart__value { font-size: 16px; font-weight: 800; fill: var(--c-ink); font-variant-numeric: tabular-nums; }
+  .ranges { margin-top: var(--sp-4); }
+  .ranges h4 { font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--c-ink-2); margin-bottom: var(--sp-2); }
+  .ranges__label { font-size: 15px; font-weight: 650; fill: var(--c-ink); }
+  .ranges__track { fill: var(--c-surface-2); }
+  .ranges__bar { fill: var(--c-accent); stroke: var(--c-ink); stroke-width: 1.5; }
+  .ranges__dot { fill: var(--c-ink); stroke: var(--c-surface); stroke-width: 2; }
+  .ranges__value { font-size: 15px; font-weight: 700; fill: var(--c-ink); font-variant-numeric: tabular-nums; }
+</style>

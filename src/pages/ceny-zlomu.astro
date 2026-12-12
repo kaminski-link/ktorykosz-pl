@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ico from '../components/Ico.astro';
+import CenyWykresy from '../components/CenyWykresy.astro';
 import ceny from '../data/ceny.json';
 import { SITE } from '../data/site';
 import { formatDayPl, formatMonthPl, plNumber, zlPerKg } from '../lib/ceny';
@@ -47,9 +48,13 @@ const ld = [
       <p>Puszkę bez znaku kaucji wrzucasz do <a href="/gdzie-wyrzucic/puszka/">żółtego pojemnika</a> albo możesz sprzedać w skupie.</p>
 
       <h2>Notowania aluminium i miedzi</h2>
-      <p>{ceny.pinkSheet.disclaimer} Przeliczenie na złote jest orientacyjne i używa kursu średniego NBP z dnia {formatDayPl(ceny.nbp.date)}, nie średniej z miesiąca notowania.</p>
+      <p>{ceny.pinkSheet.disclaimer} Przeliczenie na złote jest orientacyjne i używa kursu średniego NBP z dnia {formatDayPl(ceny.nbp.date)}, nie średniej z miesiąca notowania. Wykresy pokazują ostatnie 12 miesięcy notowań miesięcznych.</p>
     </div>
 
+    <CenyWykresy part="notowania" />
+
+    <details class="tabela-szczegoly">
+      <summary>Tabela notowań: wszystkie miesiące</summary>
     <div class="table-wrap" style="margin-top:var(--sp-5)">
       <table class="cennik">
         <thead>
@@ -75,12 +80,15 @@ const ld = [
         </tbody>
       </table>
     </div>
+    </details>
     <p class="meta" style="margin-top:var(--sp-4)">Źródło: {ceny.pinkSheet.sourceName}, aktualizacja {formatDayPl(ceny.pinkSheet.published)}. <a href={ceny.pinkSheet.sourceUrl} rel="noopener">Commodity Markets, Bank Światowy</a>. Licencja <a href={ceny.pinkSheet.licenseUrl} rel="noopener">{ceny.pinkSheet.license}</a>. Przeliczenie kursem średnim NBP, tabela {ceny.nbp.table}, nr {ceny.nbp.no}, z dnia {formatDayPl(ceny.nbp.date)}, kurs USD {plNumber(ceny.nbp.mid, 4)}. To nasza zmiana względem danych Banku Światowego. <a href={ceny.nbp.sourceUrl} rel="noopener">API NBP</a>.</p>
 
     <div class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-10)">
       <h2>Przykładowe cenniki skupów</h2>
       <p>Nie liczymy średniej krajowej. Poniższe stawki pochodzą z publicznych cenników konkretnych firm, spisanych {formatDayPl(ceny.yardsCollected)}. Ceny różnią się miastem, ilością i czystością surowca. Skup często odlicza zanieczyszczenia od wagi. Przed oddaniem potwierdź stawkę na miejscu. Te przykłady nie są ofertą w rozumieniu kodeksu cywilnego.</p>
     </div>
+
+    <CenyWykresy part="skupy" />
 
     <div class="split" style="margin-top:var(--sp-6)">
       {ceny.yards.map((y) => (
@@ -108,6 +116,8 @@ const ld = [
 </Base>
 
 <style>
+  .tabela-szczegoly { margin-top: var(--sp-6); }
+  .tabela-szczegoly summary { cursor: pointer; font-weight: var(--fw-semibold); min-height: var(--tap); display: flex; align-items: center; }
   .table-wrap { overflow-x: auto; margin-inline: calc(var(--gutter) * -0.25); padding-inline: calc(var(--gutter) * 0.25); }
   .cennik { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
   .cennik th, .cennik td { text-align: left; vertical-align: top; padding: var(--sp-3) var(--sp-3); border-bottom: 1px solid var(--c-line); }

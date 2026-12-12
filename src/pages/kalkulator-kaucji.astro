@@ -27,12 +27,17 @@ const ld = [
 ];
 ---
 <Base title="Kalkulator kaucji: ile odzyskasz za butelki i puszki | Który kosz" description="Policz zwrot kaucji za butelki PET, puszki i szklane butelki wielokrotnego użytku. Stawki z rozporządzenia i gov.pl. To zwrot kaucji, nie zarobek." path="/kalkulator-kaucji/" active="Kalkulator" ld={ld}>
-  <section class="section"><div class="container container--narrow">
-    <ol class="crumbs" aria-label="Okruszki"><li><a href="/">Start</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li aria-current="page">Kalkulator kaucji</li></ol>
-    <p class="eyebrow">System kaucyjny</p>
-    <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin-bottom:var(--sp-5)">Kalkulator zwrotu kaucji</h1>
-    <p class="lead">Podaj liczbę opakowań ze znakiem systemu kaucyjnego. Wynik pokazuje, ile kaucji odzyskasz przy zwrocie. To nie jest zarobek ze sprzedaży, tylko zwrot kwoty doliczonej przy zakupie.</p>
-    <div style="margin-top:var(--sp-8)"><KaucjaCalc /></div>
+  <section class="section" style="padding-top:var(--sp-4)"><div class="container container--narrow">
+    <ol class="crumbs" aria-label="Okruszki" style="padding-top:0"><li><a href="/">Start</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li aria-current="page">Kalkulator kaucji</li></ol>
+    <h1 style="font-size:var(--fs-2xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight);margin:var(--sp-3) 0 var(--sp-2)">Kalkulator zwrotu kaucji</h1>
+    <p class="lead" style="margin-bottom:var(--sp-5)">Dodaj opakowania ze znakiem kaucji, wynik zobaczysz od razu na dole ekranu.</p>
+    <KaucjaCalc />
+    <div class="prose" style="display:grid;gap:var(--sp-4);margin-top:var(--sp-12)">
+      <h2>Jak działa zwrot kaucji</h2>
+      <p>Podaj liczbę opakowań ze znakiem systemu kaucyjnego. Wynik pokazuje, ile kaucji odzyskasz przy zwrocie. To nie jest zarobek ze sprzedaży, tylko zwrot kwoty doliczonej przy zakupie.</p>
+      <p>Stawki są stałe: butelka PET do 3 litrów i puszka metalowa do 1 litra po 0,50 zł za sztukę, szklana butelka wielokrotnego użytku do 1,5 litra 1,00 zł za sztukę. Opakowanie z oznaczeniem systemu kaucyjnego odnosisz do sklepu, nie wrzucasz do żółtego ani zielonego pojemnika.</p>
+      <p>Opakowania oddasz w automacie kaucyjnym albo w sklepie objętym systemem. Sprawdź, <a href="/kaucja/">gdzie oddać opakowanie</a> i jak działa system kaucyjny.</p>
+    </div>
     <p class="meta" style="margin-top:var(--sp-8)">Ostatnia aktualizacja: {UPDATED_PL}. <a href="/kaucja/">Gdzie oddać opakowanie</a></p>
   </div></section>
 </Base>

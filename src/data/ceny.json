@@ -22,6 +22,46 @@
         "spec": "LME, wlewki pierwotne bez stopu, czystość min. 99,7%, cena settlement",
         "months": [
           {
+            "period": "2025-12",
+            "usdPerT": 2876
+          },
+          {
+            "period": "2026-01",
+            "usdPerT": 3142
+          },
+          {
+            "period": "2026-02",
+            "usdPerT": 3065
+          },
+          {
+            "period": "2026-03",
+            "usdPerT": 3373
+          },
+          {
+            "period": "2026-04",
+            "usdPerT": 3600
+          },
+          {
+            "period": "2026-05",
+            "usdPerT": 3666
+          },
+          {
+            "period": "2026-06",
+            "usdPerT": 3439
+          },
+          {
+            "period": "2026-07",
+            "usdPerT": 3161
+          },
+          {
+            "period": "2026-08",
+            "usdPerT": 3251
+          },
+          {
+            "period": "2026-09",
+            "usdPerT": 3283
+          },
+          {
             "period": "2026-10",
             "usdPerT": 3061
           },
@@ -36,6 +76,46 @@
         "namePl": "Miedź",
         "spec": "LME, katody i walcówka gatunku A, czystość min. 99,9935%, cena settlement",
         "months": [
+          {
+            "period": "2025-12",
+            "usdPerT": 11785
+          },
+          {
+            "period": "2026-01",
+            "usdPerT": 13012
+          },
+          {
+            "period": "2026-02",
+            "usdPerT": 12951
+          },
+          {
+            "period": "2026-03",
+            "usdPerT": 12529
+          },
+          {
+            "period": "2026-04",
+            "usdPerT": 12951
+          },
+          {
+            "period": "2026-05",
+            "usdPerT": 13543
+          },
+          {
+            "period": "2026-06",
+            "usdPerT": 13552
+          },
+          {
+            "period": "2026-07",
+            "usdPerT": 13543
+          },
+          {
+            "period": "2026-08",
+            "usdPerT": 14326
+          },
+          {
+            "period": "2026-09",
+            "usdPerT": 14474
+          },
           {
             "period": "2026-10",
             "usdPerT": 14508
@@ -52,10 +132,10 @@
     "sourceName": "Narodowy Bank Polski, kurs średni tabela A",
     "sourceUrl": "https://api.nbp.pl/api/exchangerates/rates/a/usd/?format=json",
     "table": "A",
-    "no": "235/A/NBP/2026",
-    "date": "2026-12-03",
+    "no": "241/A/NBP/2026",
+    "date": "2026-12-11",
     "code": "USD",
-    "mid": 4.1002
+    "mid": 4.1325
   },
   "yardsCollected": "2026-12-03",
   "yards": [

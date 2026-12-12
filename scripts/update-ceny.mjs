@@ -18,7 +18,7 @@ const FALLBACK_XLSX =
   'https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx';
 const NBP_URL = 'https://api.nbp.pl/api/exchangerates/rates/a/usd/?format=json';
 const UA = 'ktorykosz.pl update-ceny (+https://ktorykosz.pl/kontakt/)';
-const MONTHS = 2;
+const MONTHS = 12;
 
 async function fetchBuf(url, accept) {
   const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept || '*/*' } });
