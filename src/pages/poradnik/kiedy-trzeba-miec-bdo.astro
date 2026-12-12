@@ -1,0 +1,182 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { SITE } from '../../data/site';
+
+const path = '/poradnik/kiedy-trzeba-miec-bdo/';
+const title = 'Kiedy trzeba mieć BDO? Kto musi się zarejestrować | Który kosz';
+const description = 'Kto musi mieć wpis do rejestru BDO, a kto jest zwolniony? Wytwórcy odpadów, sklepy internetowe, transport i opakowania. Opłaty, terminy i kary za brak wpisu.';
+const published = '2026-12-12';
+const faq = [
+  {
+    q: 'Czy jednoosobowa działalność gospodarcza musi mieć BDO?',
+    a: 'Może musieć. O obowiązku nie decyduje wielkość firmy, tylko rodzaj działalności. Jednoosobowa firma, która wytwarza odpady objęte ewidencją albo wprowadza produkty w opakowaniach, podlega wpisowi tak samo jak duża spółka.',
+  },
+  {
+    q: 'Czy sklep internetowy musi być w BDO?',
+    a: 'Co do zasady tak, jeśli pakuje produkty do wysyłki. Pakowanie towaru oznacza wprowadzanie na rynek produktów w opakowaniach, a to jedna z grup objętych obowiązkiem wpisu. Do tego dochodzą opłata rejestrowa i roczna oraz sprawozdanie o opakowaniach.',
+  },
+  {
+    q: 'Czy biuro albo kancelaria musi mieć wpis do BDO?',
+    a: 'Zwykle nie, jeśli wytwarza wyłącznie odpady o charakterze komunalnym, na przykład makulaturę i opakowania po produktach spożywczych, i jest objęte systemem odbioru odpadów komunalnych. Obowiązek pojawia się, gdy powstaną odpady niebezpieczne albo inne odpady objęte ewidencją.',
+  },
+  {
+    q: 'Ile kosztuje wpis do rejestru BDO?',
+    a: 'Sam wpis jest bezpłatny dla większości wytwórców odpadów. Opłatę rejestrową i roczną płacą głównie wprowadzający opakowania, produkty w opakowaniach, sprzęt, baterie, pojazdy, opony i oleje smarowe: 200 zł dla mikroprzedsiębiorców i 800 zł dla pozostałych firm. Opłatę roczną wnosi się do końca lutego.',
+  },
+  {
+    q: 'Co grozi za brak wpisu do BDO?',
+    a: 'Prowadzenie działalności bez wymaganego wpisu podlega administracyjnej karze pieniężnej od 1000 zł do 1 000 000 zł, wymierzanej przez wojewódzkiego inspektora ochrony środowiska. Osobno niezłożenie wniosku o wpis jest wykroczeniem zagrożonym karą aresztu albo grzywny.',
+  },
+];
+const ld = [
+  {
+    '@type': 'Article',
+    '@id': `${SITE}${path}#artykul`,
+    headline: 'Kiedy trzeba mieć BDO? Kto musi się zarejestrować, a kto jest zwolniony',
+    description,
+    url: `${SITE}${path}`,
+    inLanguage: 'pl-PL',
+    datePublished: published,
+    dateModified: published,
+    author: { '@id': `${SITE}/#autor` },
+    publisher: { '@id': `${SITE}/#wydawca` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}${path}` },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${SITE}${path}#faq`,
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Jak segregować">
+  <Prose eyebrow="Poradnik dla firm" title="Kiedy trzeba mieć BDO? Kto musi się zarejestrować, a kto jest zwolniony">
+    <p class="lead">Wpis do rejestru BDO musi mieć firma, która wprowadza na rynek opakowania albo produkty w opakowaniach, wytwarza odpady objęte ewidencją, transportuje, zbiera albo przetwarza odpady. Nie musi go mieć firma wytwarzająca wyłącznie odpady komunalne, na przykład typowe biuro. O obowiązku decyduje rodzaj działalności, a nie wielkość firmy.</p>
+
+    <h2>Szybki test: cztery pytania</h2>
+    <p>Jeśli na którekolwiek pytanie odpowiadasz „tak", najpewniej podlegasz wpisowi do rejestru BDO:</p>
+    <ol class="article-steps">
+      <li><strong>Czy pakujesz produkty do sprzedaży albo wysyłki?</strong> Dotyczy to między innymi sklepów internetowych. Pakowanie oznacza wprowadzanie produktów w opakowaniach.</li>
+      <li><strong>Czy w firmie powstają odpady inne niż komunalne?</strong> Na przykład zużyte oleje, <a href="/gdzie-wyrzucic/filtr-oleju/">filtry oleju</a>, <a href="/gdzie-wyrzucic/gruz-budowlany/">gruz</a>, odpady medyczne, zużyte świetlówki albo opakowania po substancjach niebezpiecznych.</li>
+      <li><strong>Czy przewozisz, zbierasz albo przetwarzasz cudze odpady?</strong> Transport odpadów na zlecenie, skup, punkt zbierania i przetwarzanie wymagają wpisu, a zbieranie i przetwarzanie zwykle także zezwolenia.</li>
+      <li><strong>Czy wprowadzasz na rynek sprzęt elektryczny, baterie, pojazdy, opony albo oleje smarowe?</strong> Producent, importer i nabywca z innego kraju Unii Europejskiej podlegają wpisowi.</li>
+    </ol>
+    <p>Jeśli na wszystkie pytania odpowiadasz „nie", a firma wytwarza tylko odpady podobne do domowych i jest objęta gminnym systemem odbioru, wpisu co do zasady nie potrzebujesz.</p>
+
+    <h2>Kto musi mieć wpis do BDO</h2>
+    <p>Grupy objęte obowiązkiem wymienia art. 50 ust. 1 ustawy z 14 grudnia 2012 r. o odpadach. Najważniejsze z nich:</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Grupy firm objęte obowiązkiem wpisu do rejestru BDO</caption>
+        <thead>
+          <tr>
+            <th scope="col">Rola firmy</th>
+            <th scope="col">Przykłady</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Wprowadzający produkty w opakowaniach</td>
+            <td>Producent, firma sprzedająca pod własną marką, importer towarów w opakowaniach, sklep internetowy pakujący wysyłki</td>
+          </tr>
+          <tr>
+            <td>Wprowadzający opakowania</td>
+            <td>Producent opakowań, importer opakowań, nabywca opakowań z innego kraju Unii Europejskiej</td>
+          </tr>
+          <tr>
+            <td>Wytwórca odpadów zobowiązany do ewidencji</td>
+            <td>Warsztat, zakład produkcyjny, firma budowlana, gabinet stomatologiczny, serwis</td>
+          </tr>
+          <tr>
+            <td>Transportujący odpady</td>
+            <td>Firma przewożąca odpady na zlecenie innych podmiotów</td>
+          </tr>
+          <tr>
+            <td>Zbierający i przetwarzający odpady</td>
+            <td>Skup, punkt zbierania, instalacja odzysku albo recyklingu, sprzedawca i pośrednik w obrocie odpadami</td>
+          </tr>
+          <tr>
+            <td>Wprowadzający określone produkty</td>
+            <td>Sprzęt elektryczny i elektroniczny, baterie i akumulatory, pojazdy, opony, oleje smarowe, produkty jednorazowe z tworzyw sztucznych</td>
+          </tr>
+          <tr>
+            <td>Sklep z torbami objętymi opłatą recyklingową</td>
+            <td>Sklep detaliczny albo hurtownia oferująca torby na zakupy z tworzywa sztucznego</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Część firm marszałek województwa wpisuje z urzędu, bez wniosku. Dotyczy to między innymi podmiotów z pozwoleniem zintegrowanym, pozwoleniem na wytwarzanie odpadów albo zezwoleniem na zbieranie lub przetwarzanie odpadów.</p>
+    <p>Ważne dla usługodawców: wytwórcą odpadów z budowy, remontu, sprzątania, konserwacji i napraw jest co do zasady firma świadcząca usługę, chyba że umowa stanowi inaczej. To ona, a nie klient, odpowiada wtedy za ewidencję i wpis.</p>
+
+    <h2>Kto jest zwolniony z wpisu</h2>
+    <ul class="article-steps">
+      <li><strong>Firmy wytwarzające wyłącznie odpady komunalne.</strong> Drobne usługi, biura, kancelarie i biura rachunkowe objęte systemem odbioru odpadów komunalnych nie podlegają wpisowi w zakresie tych odpadów. Odpady z części socjalnej pracowników traktuje się jak domowe.</li>
+      <li><strong>Osoby prywatne</strong> wykorzystujące odpady na własne potrzeby, na przykład gruz z domowego remontu.</li>
+      <li><strong>Transportujący własne odpady.</strong> Wywiezienie własnych odpadów, na przykład do PSZOK, nie wymaga wpisu jako transportujący.</li>
+      <li><strong>Rolnicy</strong> gospodarujący na powierzchni poniżej 75 ha, o ile nie podlegają wpisowi z innego tytułu.</li>
+      <li><strong>Wytwórcy odpadów zwolnionych z ewidencji.</strong> Rozporządzenie Ministra Klimatu i Środowiska z 5 listopada 2024 r. wymienia rodzaje i ilości odpadów, dla których nie ma obowiązku ewidencji. Po przekroczeniu wskazanych ilości obowiązek wraca.</li>
+    </ul>
+    <p>Uwaga: od 1 stycznia 2025 r. nie obowiązują dawne zwolnienia z ewidencji niektórych odpadów niebezpiecznych. Nawet minimalna ilość odpadu niebezpiecznego, na przykład zużyty olej albo opakowanie po substancji niebezpiecznej, może oznaczać obowiązek ewidencji i wpisu.</p>
+
+    <h2>Ewidencja i sprawozdawczość</h2>
+    <p>Sam wpis to początek. Wytwórca odpadów prowadzi ewidencję elektronicznie w systemie BDO, głównie kartami przekazania odpadów. Małe firmy mogą prowadzić ewidencję uproszczoną, wyłącznie na kartach przekazania, jeśli wytwarzają do 100 kg odpadów niebezpiecznych rocznie albo do 5 ton pozostałych odpadów innych niż komunalne.</p>
+    <p>Do tego dochodzi roczne sprawozdanie o wytwarzanych odpadach i gospodarowaniu odpadami, składane co do zasady do 15 marca za poprzedni rok. Wprowadzający produkty w opakowaniach składają osobne sprawozdanie o opakowaniach i muszą zapewnić odzysk i recykling odpadów opakowaniowych, samodzielnie albo przez organizację odzysku. Brak wymaganego poziomu recyklingu oznacza opłatę produktową.</p>
+
+    <h2>Opłaty i numer rejestrowy</h2>
+    <p>Opłatę rejestrową i roczną płacą tylko wybrane grupy, głównie wprowadzający opakowania, produkty w opakowaniach, sprzęt, baterie, pojazdy, opony i oleje smarowe. Od 1 stycznia 2025 r. stawki wynoszą 200 zł dla mikroprzedsiębiorców i 800 zł dla pozostałych firm. Opłatę roczną wnosi się do końca lutego, a w roku wpisu płaci się tylko opłatę rejestrową. Zwykły wytwórca odpadów opłaty rejestrowej co do zasady nie płaci.</p>
+    <p>Po wpisie marszałek województwa nadaje numer rejestrowy BDO. Firmy płacące opłatę rejestrową umieszczają go na dokumentach związanych z działalnością, między innymi na fakturach i paragonach. Rejestr jest publiczny, więc kontrahent może sprawdzić wpis po numerze NIP albo numerze rejestrowym.</p>
+
+    <h2>Rejestracja krok po kroku</h2>
+    <ol class="article-steps">
+      <li><strong>Ustal zakres działalności.</strong> Określ, w jakiej roli firma podlega wpisowi: wytwórca, wprowadzający produkty w opakowaniach, transportujący czy inna. Od tego zależą działy wniosku i opłaty.</li>
+      <li><strong>Złóż wniosek online.</strong> Wniosek składa się wyłącznie elektronicznie w systemie BDO, po zalogowaniu przez login.gov.pl, na przykład profilem zaufanym. Wniosek trafia do marszałka województwa właściwego dla siedziby firmy.</li>
+      <li><strong>Zapłać opłatę, jeśli Cię dotyczy.</strong> Potwierdzenie przelewu do urzędu marszałkowskiego dołącz do wniosku.</li>
+      <li><strong>Poczekaj na wpis.</strong> Marszałek dokonuje wpisu niezwłocznie, nie później niż w ciągu 30 dni od otrzymania kompletnego wniosku. Działalność objętą obowiązkiem można rozpocząć dopiero po uzyskaniu wpisu, dlatego wniosek warto złożyć z wyprzedzeniem.</li>
+      <li><strong>Pilnuj aktualizacji.</strong> Zmianę danych zgłasza się w ciągu 30 dni, a wniosek o wykreślenie w ciągu 14 dni od trwałego zaprzestania działalności.</li>
+    </ol>
+
+    <h2>Kary za brak wpisu</h2>
+    <p>Prowadzenie działalności bez wymaganego wpisu do rejestru BDO podlega administracyjnej karze pieniężnej od 1000 zł do 1 000 000 zł. Karę wymierza wojewódzki inspektor ochrony środowiska, biorąc pod uwagę między innymi rodzaj i okres naruszenia oraz rozmiar działalności. Ta sama kara grozi za nieprowadzenie ewidencji albo prowadzenie jej niezgodnie ze stanem rzeczywistym. Osobno niezłożenie wniosku o wpis jest wykroczeniem zagrożonym karą aresztu albo grzywny.</p>
+
+    <h2>Najczęstsze błędy</h2>
+    <ul class="article-steps">
+      <li><strong>„Jestem za mały na BDO".</strong> Wielkość firmy nie ma znaczenia. Jednoosobowy warsztat albo sklep internetowy podlega wpisowi tak samo jak spółka.</li>
+      <li><strong>„Kupuję opakowania w Polsce, więc to nie mój problem".</strong> Jeśli pakujesz w nie produkty do sprzedaży, jesteś wprowadzającym produkty w opakowaniach, niezależnie od tego, gdzie kupiłeś kartony i folię.</li>
+      <li><strong>„Odpady odbiera gmina, więc mam spokój".</strong> System komunalny zwalnia tylko z odpadów komunalnych. Odpady niebezpieczne i produkcyjne wymagają ewidencji i przekazania uprawnionemu odbiorcy.</li>
+      <li><strong>Wpis bez ewidencji.</strong> Sam numer BDO nie wystarcza. Bez kart przekazania odpadów i sprawozdania firma nadal narusza przepisy.</li>
+      <li><strong>Brak numeru na fakturach.</strong> Wprowadzający produkty w opakowaniach muszą umieszczać numer rejestrowy na dokumentach związanych z działalnością.</li>
+    </ul>
+
+    <h2>Najczęstsze pytania</h2>
+    <div class="accordion">
+      {faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}
+    </div>
+
+    <h2>Źródła</h2>
+    <ul class="article-steps">
+      <li>Ustawa z 14 grudnia 2012 r. o odpadach, w szczególności art. 50, 57, 66, 71, 76, 179 i 194.</li>
+      <li>Ustawa z 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.</li>
+      <li>Rozporządzenie Ministra Klimatu i Środowiska z 5 listopada 2024 r. w sprawie rodzajów i ilości odpadów, dla których nie ma obowiązku prowadzenia ewidencji odpadów.</li>
+      <li><a href="https://www.biznes.gov.pl/pl/portal/00273" rel="noopener">Biznes.gov.pl: odpady, rejestracja, ewidencja i sprawozdawczość</a></li>
+      <li><a href="https://bdo.mos.gov.pl/aktualnosci/nie-wszyscy-przedsiebiorcy-musza-dokonac-wpisu-do-rejestru-bdo/" rel="noopener">BDO: nie wszyscy przedsiębiorcy muszą dokonać wpisu do rejestru</a></li>
+    </ul>
+    <p>Stan prawny: 12 grudnia 2026 r. Artykuł ma charakter informacyjny i nie jest poradą prawną. Obowiązek zależy od konkretnej działalności i umów, dlatego w wątpliwych przypadkach potwierdź go w urzędzie marszałkowskim albo u specjalisty. Zasady segregacji odpadów w domu znajdziesz w sekcji <a href="/jak-segregowac/">jak segregować</a>, a odpowiedzi na częste pytania w <a href="/faq/">FAQ</a>.</p>
+    <p class="meta">Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: 12 grudnia 2026.</p>
+  </Prose>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; border: 1.5px solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-surface); }
+  table { width: 100%; min-width: 19rem; border-collapse: collapse; }
+  caption { padding: var(--sp-4) var(--sp-5); text-align: left; font-weight: var(--fw-bold); }
+  th, td { padding: var(--sp-3) var(--sp-5); text-align: left; vertical-align: top; border-top: 1px solid var(--c-line); }
+  thead th { border-top: 0; background: var(--c-surface-2); }
+  tbody tr:nth-child(even) { background: var(--c-surface-2); }
+  .article-steps { display: grid; gap: var(--sp-3); padding-left: 1.4rem; }
+</style>
