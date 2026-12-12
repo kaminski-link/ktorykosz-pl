@@ -1,0 +1,153 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { GOV, SITE } from '../../data/site';
+
+const path = '/poradnik/opakowania-po-prezentach/';
+const title = 'Opakowania po prezentach: co do którego kosza? | Który kosz';
+const description = 'Gdzie wyrzucić opakowania po prezentach? Papier, kartony, folia i wstążki w jednej tabeli: co do papieru, co do żółtego pojemnika, a co do zmieszanych.';
+const published = '2026-12-12';
+const faq = [
+  {
+    q: 'Czy papier do pakowania zawsze trafia do niebieskiego pojemnika?',
+    a: 'Nie zawsze. Matowy i niefoliowany papier do pakowania trafia do niebieskiego pojemnika na papier. Papier foliowany albo brokatowy wyrzuć do odpadów zmieszanych.',
+  },
+  {
+    q: 'Czy trzeba odklejać taśmę z kartonu?',
+    a: 'Oderwij taśmę, jeśli da się to zrobić bez niszczenia kartonu, i wyrzuć ją do odpadów zmieszanych. Sam karton, także z niewielką ilością taśmy, trafia do niebieskiego pojemnika na papier.',
+  },
+  {
+    q: 'Gdzie wyrzucić wstążki i sznurki po prezentach?',
+    a: 'Wstążki i sznurki wyrzuć do odpadów zmieszanych. Zdejmij je wcześniej z papieru i torebek prezentowych, żeby papier mógł trafić do niebieskiego pojemnika.',
+  },
+  {
+    q: 'Czy styropian po telewizorze można wrzucić do żółtego pojemnika?',
+    a: 'Czysty styropian opakowaniowy, na przykład po telewizorze albo sprzęcie AGD, trafia do żółtego pojemnika. Styropian budowlany to odpad budowlany i należy oddać go do PSZOK.',
+  },
+  {
+    q: 'Co zrobić, gdy kartony nie mieszczą się w pojemniku na papier?',
+    a: 'Najpierw spłaszcz kartony i pudełka. Jeśli nadal nie mieszczą się w pojemniku, sprawdź zasady odbioru w swojej gminie albo zawieź je do PSZOK. Szczegóły mogą różnić się między gminami.',
+  },
+];
+const ld = [
+  {
+    '@type': 'Article',
+    '@id': `${SITE}${path}#artykul`,
+    headline: 'Opakowania po prezentach: co do którego kosza?',
+    description,
+    url: `${SITE}${path}`,
+    inLanguage: 'pl-PL',
+    datePublished: published,
+    dateModified: published,
+    author: { '@id': `${SITE}/#autor` },
+    publisher: { '@id': `${SITE}/#wydawca` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}${path}` },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${SITE}${path}#faq`,
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Jak segregować">
+  <Prose eyebrow="Poradnik sezonowy" title="Opakowania po prezentach: co do którego kosza?">
+    <p class="lead">Po świętach w domu zostaje góra opakowań. Większość posegregujesz w kilka minut: papier i kartony do niebieskiego pojemnika, czyste folie i styropian opakowaniowy do żółtego, a taśmę, wstążki i papier foliowany do zmieszanych.</p>
+
+    <h2>Szybka tabela: opakowanie i właściwy kosz</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Segregacja najczęstszych opakowań po prezentach</caption>
+        <thead>
+          <tr>
+            <th scope="col">Opakowanie</th>
+            <th scope="col">Kosz</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/papier-do-pakowania-prezentow/">Papier do pakowania prezentów</a>, matowy i niefoliowany</td>
+            <td>Niebieski, papier</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/torebka-prezentowa/">Torebka prezentowa</a> po zdjęciu sznurków i folii</td>
+            <td>Niebieski, papier</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/karton/">Karton i pudełko tekturowe</a>, spłaszczone</td>
+            <td>Niebieski, papier</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/wypelniacz-papierowy/">Papierowy wypełniacz paczki</a></td>
+            <td>Niebieski, papier</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/folia-babelkowa/">Folia bąbelkowa</a></td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/folia-stretch/">Folia stretch</a></td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/styropian-opakowaniowy/">Styropian opakowaniowy</a>, czysty, na przykład po sprzęcie</td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/celofan/">Celofan</a> z tworzywa, czysty</td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/tasma-pakowa/">Taśma pakowa</a> i <a href="/gdzie-wyrzucic/naklejka/">naklejki</a></td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/sznurek/">Sznurek</a> i wstążki</td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td>Papier foliowany, brokatowy albo z grubą warstwą plastiku</td>
+            <td>Zmieszane</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Jak przygotować opakowania w trzech krokach</h2>
+    <ol class="article-steps">
+      <li><strong>Rozdziel materiały.</strong> Zdejmij wstążki, sznurki i folię z papieru oraz torebek. Taśmę i naklejki oderwij, jeśli się da.</li>
+      <li><strong>Spłaszcz kartony i pudełka.</strong> Zajmą mniej miejsca i łatwiej zmieszczą się w pojemniku na papier.</li>
+      <li><strong>Nie wkładaj opakowań jedno w drugie.</strong> Papier schowany w folii albo karton wypełniony folią utrudnia sortowanie. Każda frakcja powinna trafić do pojemnika osobno.</li>
+    </ol>
+
+    <h2>Papier błyszczący to nie zawsze papier</h2>
+    <p>Matowy papier do pakowania zwykle nadaje się do niebieskiego pojemnika. Problem zaczyna się przy papierze foliowanym i brokatowym, bo to połączenie papieru z tworzywem albo dodatkami, których nie da się oddzielić w sortowni. Taki papier wyrzuć do odpadów zmieszanych.</p>
+    <p>Prosty test: zgnieć kawałek w dłoni. Jeśli zostaje zgnieciony jak zwykły papier, to dobry znak. Jeśli sprężynuje i błyszczy jak folia, wybierz odpady zmieszane.</p>
+
+    <h2>Duże kartony i styropian po sprzęcie</h2>
+    <p><a href="/gdzie-wyrzucic/duzy-karton-po-meblach/">Duży karton po meblach</a> albo telewizorze złóż na płasko i włóż do pojemnika na papier, jeśli się mieści. Czysty styropian z takiego opakowania trafia do żółtego pojemnika. Pamiętaj, że styropian budowlany to inny odpad i należy oddać go do PSZOK.</p>
+    <p>Jeśli po świętach kartonów jest tyle, że nie mieszczą się w pojemniku, sprawdź zasady odbioru w swojej gminie albo zawieź je do PSZOK. Lokalne zasady i limity mogą się różnić.</p>
+
+    <h2>Najczęstsze pytania</h2>
+    <div class="accordion">
+      {faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}
+    </div>
+
+    <p>Zasady ogólne opieramy na <a href={GOV} rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>. Twoja gmina może mieć własne zasady, dlatego przy wątpliwościach sprawdź jej regulamin albo wpisz nazwę przedmiotu w <a href="/">wyszukiwarce Który kosz</a>.</p>
+    <p class="meta">Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: 12 grudnia 2026.</p>
+  </Prose>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; border: 1.5px solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-surface); }
+  table { width: 100%; min-width: 34rem; border-collapse: collapse; }
+  caption { padding: var(--sp-4) var(--sp-5); text-align: left; font-weight: var(--fw-bold); }
+  th, td { padding: var(--sp-3) var(--sp-5); text-align: left; vertical-align: top; border-top: 1px solid var(--c-line); }
+  thead th { border-top: 0; background: var(--c-surface-2); }
+  tbody tr:nth-child(even) { background: var(--c-surface-2); }
+  .article-steps { display: grid; gap: var(--sp-3); padding-left: 1.4rem; }
+</style>
