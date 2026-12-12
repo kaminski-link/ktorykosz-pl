@@ -107,7 +107,22 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
       var menuBtn = document.querySelector('[data-menu-btn]');
       var menu = document.querySelector('[data-mobile-menu]');
       var menuClose = document.querySelector('[data-menu-close]');
-      function closeMore() { if (moreBtn) moreBtn.setAttribute('aria-expanded', 'false'); }
+      var moreWrap = moreBtn ? moreBtn.closest('.nav-more') : null;
+      var moreTimer = null;
+      function closeMore() {
+        if (moreBtn) moreBtn.setAttribute('aria-expanded', 'false');
+        if (moreWrap) { clearTimeout(moreTimer); moreWrap.classList.remove('is-open'); }
+      }
+      if (moreWrap) {
+        moreWrap.addEventListener('mouseenter', function () {
+          clearTimeout(moreTimer);
+          moreWrap.classList.add('is-open');
+        });
+        moreWrap.addEventListener('mouseleave', function () {
+          clearTimeout(moreTimer);
+          moreTimer = setTimeout(function () { moreWrap.classList.remove('is-open'); }, 220);
+        });
+      }
       if (moreBtn) moreBtn.addEventListener('click', function (e) {
         e.stopPropagation();
         moreBtn.setAttribute('aria-expanded', moreBtn.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
@@ -132,6 +147,7 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'Escape') return;
         closeMore();
+        if (moreWrap && moreWrap.contains(document.activeElement)) document.activeElement.blur();
         if (searchPanel && !searchPanel.hidden) { searchPanel.hidden = true; searchBtn.setAttribute('aria-expanded', 'false'); }
         if (menu && !menu.hidden) setMenu(false);
       });

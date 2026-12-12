@@ -86,9 +86,11 @@ html.menu-open { overflow: hidden; }
   .nav-more { position: relative; }
   .nav-more__chev { width: 18px; height: 18px; transition: transform var(--t-base) var(--ease); }
   .nav-more__btn[aria-expanded="true"] { background: var(--c-surface-2); color: var(--c-ink); }
-  .nav-more__btn[aria-expanded="true"] .nav-more__chev { transform: rotate(180deg); }
-  .nav-more__panel { position: absolute; top: calc(100% + 18px); right: 50%; transform: translate(50%, 8px); width: min(560px, 90vw); display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); padding: var(--sp-3); background: var(--c-surface); border: 2px solid var(--c-ink); border-radius: var(--r-lg); box-shadow: var(--sh-lg); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--t-base) var(--ease), transform var(--t-base) var(--ease), visibility var(--t-base); z-index: 60; }
-  .nav-more:hover .nav-more__panel, .nav-more:focus-within .nav-more__panel, .nav-more__btn[aria-expanded="true"] + .nav-more__panel { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(50%, 0); }
+  .nav-more__btn[aria-expanded="true"] .nav-more__chev, .nav-more.is-open .nav-more__chev { transform: rotate(180deg); }
+  .nav-more__panel { position: absolute; top: calc(100% + 18px); right: 50%; transform: translate(50%, 8px); width: min(560px, 90vw); display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); padding: var(--sp-3); background: var(--c-surface); border: 2px solid var(--c-ink); border-radius: var(--r-lg); box-shadow: var(--sh-lg); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--t-base) var(--ease) 180ms, transform var(--t-base) var(--ease) 180ms, visibility 0s linear calc(var(--t-base) + 180ms); z-index: 60; }
+  /* mostek hover: niewidzialny pas nad panelem, żeby kursor nie gubił hover w przerwie pod przyciskiem */
+  .nav-more__panel::before { content: ""; position: absolute; left: 0; right: 0; top: -22px; height: 22px; }
+  .nav-more:hover .nav-more__panel, .nav-more.is-open .nav-more__panel, .nav-more:focus-within .nav-more__panel, .nav-more__btn[aria-expanded="true"] + .nav-more__panel { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(50%, 0); transition-delay: 0s; }
   .nav-more__item { display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-4); border-radius: var(--r-md); color: var(--c-ink); text-decoration: none; transition: background var(--t-fast) var(--ease), transform var(--t-fast) var(--ease); }
   .nav-more__item:hover { background: var(--b-tint); color: var(--c-ink); transform: translateY(-2px); }
   .nav-more__item[aria-current="page"] { background: var(--b-tint); box-shadow: inset 0 0 0 2px var(--b-border); }
