@@ -1,5 +1,6 @@
 import { canonicalTarget, redirect301, normalizeRedirectResponse, withSecurityHeaders, isCityPath } from './przekierowania.js';
 import { handleBrak, isLogPath } from './logi-brakow.js';
+import { handleApi, isApiPath } from './api.js';
 
 // Worker produkcyjny (ktorykosz-prod): BEZ noindex globalnego.
 // 1) http -> https, www -> apex, brak ukośnika -> ukośnik: jeden skok 301 na https://ktorykosz.pl/<ścieżka>/
@@ -13,6 +14,7 @@ export default {
     if (target) return withSecurityHeaders(redirect301(target), request.url);
     const url = new URL(request.url);
     if (isLogPath(url.pathname)) return withSecurityHeaders(await handleBrak(request, env), request.url);
+    if (isApiPath(url.pathname)) return withSecurityHeaders(await handleApi(request, env), request.url);
     const res = normalizeRedirectResponse(await env.ASSETS.fetch(request), request);
     const city = isCityPath(url.pathname);
     return withSecurityHeaders(res, request.url, { robots: city ? 'noindex, follow' : null });

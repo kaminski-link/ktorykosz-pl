@@ -3,3 +3,5 @@ dist
 .astro
 .wrangler
 raporty/
+api-dane.js
+.dev.vars

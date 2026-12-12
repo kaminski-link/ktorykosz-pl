@@ -5,13 +5,15 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts-headers.mjs",
-    "build:preview": "PREVIEW=1 astro build && PREVIEW=1 node scripts-headers.mjs",
+    "build": "node scripts/generuj-api-dane.mjs && astro build && node scripts-headers.mjs",
+    "build:preview": "node scripts/generuj-api-dane.mjs && PREVIEW=1 astro build && PREVIEW=1 node scripts-headers.mjs",
     "preview": "astro preview",
     "update-ceny": "node scripts/update-ceny.mjs",
     "raport-brakow": "node scripts/raport-brakow.mjs",
     "logi:migracja:podglad": "wrangler d1 migrations apply ktorykosz-logi-podglad --remote",
-    "test:przekierowania": "node --test test/przekierowania.test.mjs"
+    "test:przekierowania": "node --test test/przekierowania.test.mjs",
+    "test:api": "node scripts/generuj-api-dane.mjs && node --test test/api.test.mjs",
+    "klucz-api": "node scripts/klucz-api.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14"

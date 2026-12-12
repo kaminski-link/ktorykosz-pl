@@ -23,6 +23,7 @@ function looksLikeFile(pathname) {
 export function canonicalTarget(request) {
   if (request.method !== 'GET' && request.method !== 'HEAD') return null;
   const url = new URL(request.url);
+  if (url.pathname.startsWith('/api/')) return null; // API: bez przekierowań kanonicznych, adresy bez ukośnika
   let changed = false;
   if (SITE_HOSTS.has(url.hostname)) {
     if (url.protocol !== 'https:') { url.protocol = 'https:'; changed = true; }

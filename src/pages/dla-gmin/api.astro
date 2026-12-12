@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site';
+
+const path = '/dla-gmin/api/';
+const title = 'Dokumentacja API dla gmin i instytucji | Który kosz';
+const description = 'Publiczne API v1 serwisu Który kosz: baza przedmiotów i zasad segregacji tylko do odczytu, klucz per gmina, limity zapytań i przykłady dla informatyka gminy.';
+const ld = [{
+  '@type': 'WebPage',
+  '@id': `${SITE}${path}#strona`,
+  name: 'Dokumentacja API dla gmin i instytucji',
+  description,
+  url: `${SITE}${path}`,
+  inLanguage: 'pl-PL',
+  isPartOf: { '@id': `${SITE}/#serwis` },
+}];
+const demoKey = 'kk_demo_McSFRx8FscxxLxzEow31mehT';
+const endpoints = [
+  { method: 'GET', path: '/api/v1/meta', auth: 'bez klucza', desc: 'Wersja API i danych, liczba przedmiotów, licencja.' },
+  { method: 'GET', path: '/api/v1/openapi.json', auth: 'bez klucza', desc: 'Specyfikacja OpenAPI 3.1 do wczytania w narzędzia informatyka.' },
+  { method: 'GET', path: '/api/v1/pojemniki', auth: 'klucz', desc: 'Pięć pojemników oraz kategorie PSZOK i zwrotu: listy „tak” i „nie”, kolory, uwagi.' },
+  { method: 'GET', path: '/api/v1/przedmioty?page=1&per_page=50&pojemnik=szklo', auth: 'klucz', desc: 'Lista kart przedmiotów z paginacją i filtrem po pojemniku. per_page maksymalnie 100.' },
+  { method: 'GET', path: '/api/v1/przedmioty/{slug}', auth: 'klucz', desc: 'Pełna karta: odpowiedź, opis, przygotowanie, częste błędy, warianty, aliasy, źródła, flaga różnic lokalnych.' },
+  { method: 'GET', path: '/api/v1/szukaj?q=styropian&limit=10', auth: 'klucz', desc: 'Wyszukiwanie po nazwach i aliasach, tak jak wyszukiwarka na stronie. q od 2 do 80 znaków, limit maksymalnie 50.' },
+  { method: 'GET', path: '/api/v1/gminy/{slug}/punkty-lekow', auth: 'klucz', desc: 'Punkty oddawania leków w gminie. Dane lokalne budujemy gminami i weryfikujemy z urzędem, na start lista może być pusta.' },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Dla gmin">
+  <section class="section"><div class="container container--narrow">
+    <p class="eyebrow">Dla gmin i instytucji</p>
+    <div class="section__head">
+      <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Dokumentacja API v1</h1>
+      <p>API jest zapleczem modułu edukacji mieszkańców: daje dostęp tylko do odczytu do bazy ponad 1000 przedmiotów i zasad segregacji, dla gmin z własną aplikacją albo systemem. Jeśli wystarczy wyszukiwarka na stronie urzędu, prostszy jest <a href="/dla-gmin/">widget</a>, bez klucza i bez pracy programisty.</p>
+    </div>
+
+    <h2 class="api-h2">Klucz dostępu</h2>
+    <p>Każda gmina dostaje własny klucz przy pilotażu. Klucz wysyłacie w nagłówku <code>X-Api-Key</code> albo <code>Authorization: Bearer</code>. Do testów służy jawny klucz demonstracyjny z niskim limitem:</p>
+    <pre class="api-code"><code>curl -H "X-Api-Key: {demoKey}" "https://ktorykosz.pl/api/v1/szukaj?q=styropian"</code></pre>
+    <p class="meta">Klucz gminy traktujcie jak hasło: nie wpisujcie go w kod strony widoczny dla mieszkańców. Do integracji przeglądarkowej na stronie urzędu służy widget, API jest dla systemów serwerowych i aplikacji. Utracony albo ujawniony klucz odwołaszmy i wydajemy nowy, wystarczy zgłoszenie.</p>
+
+    <h2 class="api-h2">Endpointy</h2>
+    <div class="api-table-wrap">
+      <table class="api-table">
+        <thead><tr><th>Metoda i adres</th><th>Dostęp</th><th>Opis</th></tr></thead>
+        <tbody>
+          {endpoints.map((e) => (
+            <tr><td><code>{e.method} {e.path}</code></td><td>{e.auth}</td><td>{e.desc}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="api-h2">Przykładowa odpowiedź</h2>
+    <pre class="api-code"><code>{`{
+  "data": [
+    {
+      "slug": "styropian-opakowaniowy",
+      "nazwa": "Styropian opakowaniowy",
+      "pojemnik": "metale-i-tworzywa",
+      "etykieta": "Żółty pojemnik",
+      "odpowiedz": "…",
+      "roznice_lokalne": false,
+      "url": "https://ktorykosz.pl/gdzie-wyrzucic/styropian-opakowaniowy/"
+    }
+  ],
+  "meta": { "q": "styropian", "limit": 10 }
+}`}</code></pre>
+    <p class="meta">Błędy mają jeden format: <code>{'{"error": {"code": "unauthorized", "message": "…"}}'}</code>, kody 400, 401, 404, 405 i 429. Odpowiedzi nie zawierają danych osobowych ani szczegółów wewnętrznych serwisu.</p>
+
+    <h2 class="api-h2">Limity i zasady użycia</h2>
+    <ul class="api-list">
+      <li>Limit zapytań na minutę zależy od klucza: demonstracyjny 60, gminy ustalamy przy pilotażu. Nagłówki <code>X-RateLimit-Limit</code>, <code>X-RateLimit-Remaining</code> i <code>X-RateLimit-Reset</code> mówią, ile zostało. Po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
+      <li>Tylko odczyt. API nie przyjmuje danych mieszkańców i nie wymaga ich wysyłania. Zapytania wyszukiwania nie są zapisywane z kluczem gminy.</li>
+      <li>Odpowiedzi można buforować po Waszej stronie. Wersję danych sprawdzicie w <code>/api/v1/meta</code>, pole <code>wersja_danych</code> zmienia się przy każdej aktualizacji bazy.</li>
+      <li>Dane wyświetlajcie z podaniem źródła: „Dane: Który kosz, ktorykosz.pl”, z linkiem do karty przedmiotu. Masowe kopiowanie bazy wymaga umowy.</li>
+      <li>Karty z flagą <code>roznice_lokalne</code> oznaczają, że zasady bywają różne w gminach. Zasady lokalne Waszej gminy zatwierdzamy razem przed publikacją.</li>
+      <li>Format API v1 jest stabilny. Zmiany łamiące zapowiemy z wyprzedzeniem w nowej wersji adresu, na przykład <code>/api/v2/</code>.</li>
+    </ul>
+
+    <h2 class="api-h2">Kontakt techniczny</h2>
+    <p>Klucz dla gminy, wyższy limit albo pytanie o integrację: <a href="/dla-gmin/#kontakt">kontakt na stronie dla gmin</a>. Wydawca: Kaminski.link, autor: Konrad Kamiński, Tomaszów Mazowiecki.</p>
+  </div></section>
+</Base>
+
+<style>
+  .api-h2 { font-size: var(--fs-xl); letter-spacing: var(--ls-snug); margin: var(--sp-8) 0 var(--sp-4); }
+  .api-code { margin: 0 0 var(--sp-3); padding: var(--sp-4) var(--sp-5); border-radius: var(--r-md); background: var(--c-ink); color: var(--c-accent); font-size: var(--fs-sm); line-height: 1.6; overflow-x: auto; }
+  .api-code code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-all; }
+  .api-table-wrap { overflow-x: auto; }
+  .api-table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+  .api-table th, .api-table td { text-align: left; padding: var(--sp-3); border-bottom: 1px solid var(--c-line); vertical-align: top; }
+  .api-table code, .api-list code, p code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; }
+  .api-list { margin: 0; padding-left: var(--sp-5); display: grid; gap: var(--sp-2); }
+</style>
