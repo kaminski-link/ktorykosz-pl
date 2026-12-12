@@ -14,7 +14,16 @@ const website = { '@type': 'WebSite', '@id': SITE + '/#serwis', name: NAME, url:
 const graph = { '@context': 'https://schema.org', '@graph': [org, person, website, ...ld] };
 const mark = logo.replace('width="64" height="64"', 'width="34" height="34"');
 const mark2 = logo.replace(/id="lm"/g, 'id="lm2"').replace(/url\(#lm\)/g, 'url(#lm2)').replace('width="64" height="64"', 'width="30" height="30"');
-const NAV = [['Jak segregować', '/jak-segregowac/'], ['Przedmioty', '/gdzie-wyrzucic/'], ['Miasta', '/miasta/'], ['Kaucjomaty', '/kaucja/'], ['Kalkulator', '/kalkulator-kaucji/'], ['Harmonogramy', '/harmonogram-wywozu/'], ['Ceny złomu', '/ceny-zlomu/'], ['FAQ', '/faq/']];
+const mark3 = logo.replace(/id="lm"/g, 'id="lm3"').replace(/url\(#lm\)/g, 'url(#lm3)').replace('width="64" height="64"', 'width="34" height="34"');
+const NAV = [['Przedmioty', '/gdzie-wyrzucic/', 'list', 'papier'], ['Jak segregować', '/jak-segregowac/', 'check', 'szklo'], ['Poradnik', '/poradnik/', 'book', 'pszok'], ['Miasta', '/miasta/', 'pin', 'bio']];
+const NAV_MORE = [
+  ['Kaucjomaty', '/kaucja/', 'pin', 'elektro', 'Gdzie oddać butelkę i puszkę z kaucją'],
+  ['Harmonogramy', '/harmonogram-wywozu/', 'calendar', 'papier', 'Terminy wywozu odpadów w Twoim mieście'],
+  ['Ceny złomu', '/ceny-zlomu/', 'list', 'metale', 'Notowania aluminium i miedzi, cenniki skupów'],
+  ['FAQ', '/faq/', 'info', 'leki', 'Najczęstsze pytania o segregację'],
+];
+const NAV_ALL = [...NAV, ...NAV_MORE.map(([n, h, i, b]) => [n, h, i, b])];
+const moreActive = NAV_MORE.some(([n]) => n === active);
 const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
 ---
 <!doctype html>
@@ -40,16 +49,104 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
   <div style="position:absolute;width:0;height:0" aria-hidden="true" set:html={sprite}></div>
   {PREVIEW && <div class="preview-bar">Podgląd roboczy: strona nie jest opublikowana i nie jest indeksowana.</div>}
   <a class="skip" href="#tresc">Przejdź do treści</a>
-  <div class="binstripe" aria-hidden="true">{stripe.map((k) => <i data-bin={k}></i>)}</div>
-  <header class="site-header"><div class="container site-header__bar">
-    <a class="brand" href="/"><Fragment set:html={mark} />Który kosz</a>
-    <nav class="nav" aria-label="Główna">{NAV.map(([n, h]) => <a href={h} aria-current={active === n ? 'page' : undefined}>{n}</a>)}</nav>
+  <header class="site-header" id="site-header"><div class="container">
+    <div class="site-header__bar">
+      <a class="brand" href="/" aria-label="Który kosz, strona główna"><Fragment set:html={mark} /><span>Który <mark>kosz</mark></span></a>
+      <nav class="nav" aria-label="Główna">
+        {NAV.map(([n, h]) => <a href={h} aria-current={active === n ? 'page' : undefined}>{n}</a>)}
+        <div class="nav-more">
+          <button class="nav-more__btn" type="button" aria-expanded="false" aria-haspopup="true" data-more-btn data-active={moreActive || undefined}>Więcej<svg class="icon nav-more__chev" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-more__panel" data-more-panel>
+            {NAV_MORE.map(([n, h, i, b, d]) => <a class="nav-more__item" href={h} data-bin={b} aria-current={active === n ? 'page' : undefined}><span class="nav-more__ico"><svg class="icon" aria-hidden="true"><use href={`#i-${i}`} /></svg></span><span><strong>{n}</strong><small>{d}</small></span></a>)}
+          </div>
+        </div>
+      </nav>
+      <div class="site-header__actions">
+        <button class="icon-btn" type="button" data-search-btn aria-expanded="false" aria-controls="header-search" aria-label="Szukaj przedmiotu"><svg class="icon" aria-hidden="true"><use href="#i-search" /></svg></button>
+        <a class="btn-cta" href="/kalkulator-kaucji/" aria-current={active === 'Kalkulator' ? 'page' : undefined}>Kalkulator kaucji</a>
+        <button class="burger" type="button" data-menu-btn aria-expanded="false" aria-controls="menu-mobilne" aria-label="Otwórz menu"><span></span><span></span></button>
+      </div>
+      <div class="site-header__stripe" aria-hidden="true">{stripe.map((k) => <i data-bin={k}></i>)}</div>
+    </div>
+    <div class="header-search" id="header-search" data-search-panel hidden>
+      <form class="header-search__form" action="/" method="get" role="search">
+        <svg class="icon header-search__icon" aria-hidden="true"><use href="#i-search" /></svg>
+        <label class="sr-only" for="header-q">Wpisz, co chcesz wyrzucić</label>
+        <input id="header-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Wpisz, co wyrzucasz, np. styropian" />
+        <button class="btn header-search__submit" type="submit">Szukaj</button>
+      </form>
+    </div>
   </div></header>
+  <div class="mobile-menu" id="menu-mobilne" data-mobile-menu hidden>
+    <div class="mobile-menu__top">
+      <a class="brand brand--light" href="/"><Fragment set:html={mark3} /><span>Który <mark>kosz</mark></span></a>
+      <button class="mobile-menu__close" type="button" data-menu-close aria-label="Zamknij menu"><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg></button>
+    </div>
+    <form class="mobile-menu__search" action="/" method="get" role="search">
+      <svg class="icon" aria-hidden="true"><use href="#i-search" /></svg>
+      <label class="sr-only" for="menu-q">Wpisz, co chcesz wyrzucić</label>
+      <input id="menu-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Co wyrzucasz?" />
+      <button type="submit">Szukaj</button>
+    </form>
+    <nav class="mobile-menu__nav" aria-label="Menu">
+      {NAV_ALL.map(([n, h, i, b], idx) => <a href={h} data-bin={b} style={`--i:${idx}`} aria-current={active === n ? 'page' : undefined}><span class="mobile-menu__dot" aria-hidden="true"></span>{n}<svg class="icon mobile-menu__arrow" aria-hidden="true"><use href="#i-arrow" /></svg></a>)}
+    </nav>
+    <a class="mobile-menu__cta" href="/kalkulator-kaucji/" aria-current={active === 'Kalkulator' ? 'page' : undefined}>
+      <span><strong>Kalkulator kaucji</strong><small>Policz, ile odzyskasz za butelki i puszki</small></span>
+      <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+    </a>
+    <div class="mobile-menu__stripe" aria-hidden="true">{stripe.map((k) => <i data-bin={k}></i>)}</div>
+  </div>
+  <noscript><style>.burger,.icon-btn{display:none!important}.mobile-menu{position:static!important;transform:none!important;opacity:1!important;pointer-events:auto!important}.header-search{display:none!important}</style></noscript>
+  <script is:inline>
+    (function () {
+      var header = document.getElementById('site-header');
+      var moreBtn = document.querySelector('[data-more-btn]');
+      var searchBtn = document.querySelector('[data-search-btn]');
+      var searchPanel = document.querySelector('[data-search-panel]');
+      var menuBtn = document.querySelector('[data-menu-btn]');
+      var menu = document.querySelector('[data-mobile-menu]');
+      var menuClose = document.querySelector('[data-menu-close]');
+      function closeMore() { if (moreBtn) moreBtn.setAttribute('aria-expanded', 'false'); }
+      if (moreBtn) moreBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        moreBtn.setAttribute('aria-expanded', moreBtn.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+      });
+      document.addEventListener('click', function (e) { if (!e.target.closest('.nav-more')) closeMore(); });
+      if (searchBtn && searchPanel) searchBtn.addEventListener('click', function () {
+        var open = searchPanel.hidden;
+        searchPanel.hidden = !open;
+        searchBtn.setAttribute('aria-expanded', String(open));
+        if (open) { var input = searchPanel.querySelector('input'); if (input) input.focus(); }
+      });
+      function setMenu(open) {
+        if (!menu || !menuBtn) return;
+        if (open) { menu.hidden = false; requestAnimationFrame(function () { menu.classList.add('is-open'); }); }
+        else { menu.classList.remove('is-open'); setTimeout(function () { menu.hidden = true; }, 260); }
+        menuBtn.setAttribute('aria-expanded', String(open));
+        document.documentElement.classList.toggle('menu-open', open);
+        if (open && menuClose) menuClose.focus(); else if (!open) menuBtn.focus();
+      }
+      if (menuBtn) menuBtn.addEventListener('click', function () { setMenu(true); });
+      if (menuClose) menuClose.addEventListener('click', function () { setMenu(false); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        closeMore();
+        if (searchPanel && !searchPanel.hidden) { searchPanel.hidden = true; searchBtn.setAttribute('aria-expanded', 'false'); }
+        if (menu && !menu.hidden) setMenu(false);
+      });
+      var ticking = false;
+      window.addEventListener('scroll', function () {
+        if (ticking) return; ticking = true;
+        requestAnimationFrame(function () { header.classList.toggle('is-scrolled', window.scrollY > 24); ticking = false; });
+      }, { passive: true });
+    })();
+  </script>
   <main id="tresc"><slot /></main>
   <footer class="site-footer"><div class="container">
     <div class="site-footer__cols">
       <div><a class="brand" href="/"><Fragment set:html={mark2} />Który kosz</a><p style="margin-top:var(--sp-3);max-width:44ch">Bezpłatny serwis informacyjny o segregacji odpadów. Bez reklam.</p><p>Wydawca: <a href={PUBLISHER.url} rel="noopener">{PUBLISHER.name}</a>. Autor: {AUTHOR.name}, Tomaszów Mazowiecki.</p></div>
-      <div><h2>Serwis</h2><ul><li><a href="/o-serwisie/">O serwisie</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li><a href="/kalkulator-kaucji/">Kalkulator kaucji</a></li><li><a href="/harmonogram-wywozu/">Harmonogramy wywozu</a></li><li><a href="/ceny-zlomu/">Ceny złomu</a></li><li><a href="/tekstylia/">Tekstylia</a></li><li><a href="/jak-segregowac/">Pojemniki</a></li></ul></div>
+      <div><h2>Serwis</h2><ul><li><a href="/o-serwisie/">O serwisie</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/kaucja/">Kaucjomaty</a></li><li><a href="/kalkulator-kaucji/">Kalkulator kaucji</a></li><li><a href="/harmonogram-wywozu/">Harmonogramy wywozu</a></li><li><a href="/ceny-zlomu/">Ceny złomu</a></li><li><a href="/poradnik/">Poradnik</a></li><li><a href="/tekstylia/">Tekstylia</a></li><li><a href="/jak-segregowac/">Pojemniki</a></li></ul></div>
       <div><h2>Miasta</h2><ul>{cities.slice(0, 5).map((c) => <li><a href={`/miasto/${c.slug}/`}>{c.name}</a></li>)}<li><a href="/miasta/">Wszystkie miasta</a></li></ul></div>
       <div><h2>Pojemniki</h2><ul><li><a href="/pojemnik/papier/">Papier</a></li><li><a href="/pojemnik/metale-i-tworzywa/">Metale i tworzywa</a></li><li><a href="/pojemnik/szklo/">Szkło</a></li><li><a href="/pojemnik/bio/">Bioodpady</a></li><li><a href="/pojemnik/zmieszane/">Zmieszane</a></li></ul></div>
     </div>

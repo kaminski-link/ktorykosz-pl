@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site';
+
+const path = '/poradnik/';
+const title = 'Poradnik segregacji odpadów | Który kosz';
+const description = 'Praktyczne poradniki o segregacji i odpadach: opakowania po prezentach, obowiązek wpisu do BDO dla firm i kolejne tematy krok po kroku.';
+const articles = [
+  {
+    href: '/poradnik/opakowania-po-prezentach/',
+    tag: 'Sezonowo',
+    bin: 'papier',
+    title: 'Opakowania po prezentach: co do którego kosza?',
+    text: 'Papier, kartony, folia i wstążki w jednej tabeli: co do papieru, co do żółtego pojemnika, a co do zmieszanych.',
+  },
+  {
+    href: '/poradnik/kiedy-trzeba-miec-bdo/',
+    tag: 'Dla firm',
+    bin: 'pszok',
+    title: 'Kiedy trzeba mieć BDO? Kto musi się zarejestrować',
+    text: 'Kto musi mieć wpis do rejestru BDO, kto jest zwolniony, jakie są opłaty, terminy i kary za brak rejestracji.',
+  },
+];
+const ld = [{
+  '@type': 'CollectionPage',
+  '@id': `${SITE}${path}#strona`,
+  name: 'Poradnik segregacji odpadów',
+  description,
+  url: `${SITE}${path}`,
+  inLanguage: 'pl-PL',
+  isPartOf: { '@id': `${SITE}/#serwis` },
+  hasPart: articles.map((a) => ({ '@type': 'Article', headline: a.title, url: `${SITE}${a.href}` })),
+}];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Poradnik">
+  <section class="section"><div class="container">
+    <p class="eyebrow">Poradnik</p>
+    <div class="section__head">
+      <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Segregacja bez zgadywania</h1>
+      <p>Konkretne odpowiedzi na tematy, które nie mieszczą się w jednej karcie przedmiotu. Dla mieszkańców i dla firm.</p>
+    </div>
+    <div class="cards cards--3">
+      {articles.map((a) => (
+        <a class="card" href={a.href} data-bin={a.bin}>
+          <span class="pending" style="background:var(--b-tint);color:var(--b-ink)">{a.tag}</span>
+          <span class="card__title">{a.title}</span>
+          <span class="card__text">{a.text}</span>
+          <span class="card__more">Czytaj poradnik <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg></span>
+        </a>
+      ))}
+    </div>
+  </div></section>
+</Base>
