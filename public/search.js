@@ -4,6 +4,53 @@
   var q = f.querySelector('input[type=search]'), p = document.getElementById('search-panel'), m = document.getElementById('search-msg');
   var d = null, loading = null, failed = false;
   function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l'); }
+  function clean(s) { return norm(s).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  // Easter egg: dane z src/data/easter-egg.ts, osadzone przy formularzu jako JSON.
+  var egg = null, eggQuery = '', eggIndex = -1;
+  try {
+    var eggEl = document.getElementById('search-easter-egg');
+    if (eggEl) {
+      var eggData = JSON.parse(eggEl.textContent);
+      egg = {
+        answers: eggData.answers || [],
+        triggers: (eggData.triggers || []).map(function (t) {
+          var stem = /\*$/.test(t);
+          return { stem: stem, tokens: clean(t.replace(/\*$/, '')).split(' ').filter(Boolean) };
+        }).filter(function (t) { return t.tokens.length; }),
+      };
+      if (!egg.answers.length || !egg.triggers.length) egg = null;
+    }
+  } catch (e) { egg = null; }
+  var eggStop = {};
+  ('a aby albo ale bez bo by chce chcesz czy do dla gdzie i jak jest juz ktory ktora ktore kosz pojemnik ' +
+   'moj moja moje mojego mojej mojemu moim moich nasz nasza nasze ten ta to te tego tej temu tych tym ' +
+   'tamten tamta tamto od po przed przez przy prosze sie tylko tu tutaj u w we z ze za naprawde bardzo ' +
+   'wyrzucic wrzucic pozbyc pozbycia smieci odpad odpady gabaryt gabaryty duzy duza duze mala maly male ' +
+   'stary stara stare nowy nowa nowe wredny wredna wredne okropny okropna okropne straszny straszna straszne ' +
+   'kochany kochana ulubiony ulubiona najgorszy najgorsza').split(' ').forEach(function (w) { eggStop[w] = 1; });
+  function eggMatch(v) {
+    if (!egg || (d && d.exact && d.exact[v])) return false;
+    var tokens = v.split(' ').filter(Boolean), covered = tokens.map(function () { return false; }), hit = false;
+    egg.triggers.forEach(function (t) {
+      if (t.stem && t.tokens.length === 1) {
+        tokens.forEach(function (token, i) { if (token.indexOf(t.tokens[0]) === 0) { covered[i] = true; hit = true; } });
+        return;
+      }
+      for (var i = 0; i + t.tokens.length <= tokens.length; i++) {
+        var ok = true;
+        for (var j = 0; j < t.tokens.length; j++) if (tokens[i + j] !== t.tokens[j]) { ok = false; break; }
+        if (ok) { hit = true; for (var k = 0; k < t.tokens.length; k++) covered[i + k] = true; }
+      }
+    });
+    return hit && tokens.every(function (token, i) { return covered[i] || eggStop[token]; });
+  }
+  function eggAnswer(v, reroll) {
+    if (!reroll && eggQuery === v && eggIndex >= 0) return egg.answers[eggIndex];
+    var next = eggIndex;
+    while (egg.answers.length > 1 && next === eggIndex) next = Math.floor(Math.random() * egg.answers.length);
+    eggQuery = v; eggIndex = next;
+    return egg.answers[eggIndex];
+  }
   function showError() {
     // Stan 8 z makiet: błąd danych. Formularz GET /?q= i link do listy działają bez skryptów.
     p.innerHTML = '<div class="search__state search__state--error"><svg class="illu" aria-hidden="true"><use href="#illu-none"/></svg><div><h3>Wyszukiwarka nie działa</h3><p>Nie udało się wczytać listy przedmiotów. Przejdź do pełnej listy, jest dostępna bez skryptów.</p><a class="btn btn--secondary btn--sm" href="/gdzie-wyrzucic/">Wszystkie przedmioty</a></div></div>'; p.hidden = false;
@@ -15,7 +62,9 @@
       var e = [];
       j.c.forEach(function (c, n) { e.push({ c: n, t: norm(c[1]), al: null }); });
       j.a.forEach(function (a) { e.push({ c: a[1], t: norm(a[0]), al: a[0] }); });
-      d = { c: j.c, e: e };
+      var exact = {};
+      e.forEach(function (x) { exact[clean(x.t)] = 1; });
+      d = { c: j.c, e: e, exact: exact };
       if (q.value.trim()) render();
     }).catch(function () { failed = true; if (q.value.trim()) showError(); });
     return loading;
@@ -32,13 +81,20 @@
     return Object.keys(best).map(function (k) { var c = d.c[k]; return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], al: best[k].al, sc: best[k].s }; })
       .sort(function (a, b) { return a.sc - b.sc; }).slice(0, 5);
   }
-  function render() {
-    var raw = q.value.trim(), v = norm(raw);
+  function render(reroll) {
+    var raw = q.value.trim(), v = clean(raw);
     f.classList.toggle('search--filled', q.value.length > 0);
     f.classList.remove('search--invalid'); m.hidden = true;
     if (v.length < 2) { miss('', 1); p.hidden = true; p.innerHTML = ''; delete f.dataset.sc; return; }
     if (failed) { showError(); return; }
     if (!d) { load(); return; }
+    if (eggMatch(v)) {
+      miss(raw, 1);
+      p.innerHTML = '<div class="search__state search__state--egg"><svg class="illu" aria-hidden="true"><use href="#illu-empty"/></svg><div><h3>Werdykt pojemników</h3><p>' + esc(eggAnswer(v, reroll)) + '</p><div class="search__egg-actions"><button class="btn btn--secondary btn--sm" type="button" data-egg-reroll>Losuj inną odpowiedź</button><button class="btn btn--secondary btn--sm" type="button" data-egg-clear>Szukaj przedmiotu</button></div></div></div>';
+      p.hidden = false;
+      if (window.innerWidth < 720 && !f.dataset.sc) { f.dataset.sc = 1; f.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+      return;
+    }
     var h = find(v), o = '';
     miss(raw, h.length);
     if (!h.length) {
@@ -66,19 +122,23 @@
     clearTimeout(missT);
     if (!n && raw) missT = setTimeout(missSend, 1500);
   }
-  q.addEventListener('input', render);
+  q.addEventListener('input', function () { render(); });
   q.addEventListener('focus', load);
   f.addEventListener('pointerover', load, { once: true });
+  p.addEventListener('click', function (e) {
+    if (e.target.closest('[data-egg-reroll]')) { render(true); return; }
+    if (e.target.closest('[data-egg-clear]')) { q.value = ''; render(); q.focus(); }
+  });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (norm(q.value.trim()).length < 2) { f.classList.add('search--invalid'); m.hidden = false; q.focus(); return; }
-    render(); missSend(); var a = p.querySelector('a'); if (a) a.focus();
+    if (clean(q.value.trim()).length < 2) { f.classList.add('search--invalid'); m.hidden = false; q.focus(); return; }
+    render(); missSend(); var a = p.querySelector('a, button'); if (a) a.focus();
   });
   f.querySelector('.search__clear').addEventListener('click', function () { q.value = ''; render(); q.focus(); });
   f.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && q.value) { q.value = ''; render(); return; }
     if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
-    var l = Array.prototype.slice.call(p.querySelectorAll('a')), i = l.indexOf(document.activeElement);
+    var l = Array.prototype.slice.call(p.querySelectorAll('a, button')), i = l.indexOf(document.activeElement);
     if (!l.length) return; e.preventDefault();
     var n = e.key === 'ArrowDown' ? i + 1 : i - 1; if (n < 0) q.focus(); else if (n < l.length) l[n].focus();
   });

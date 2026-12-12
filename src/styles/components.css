@@ -226,6 +226,10 @@ html.menu-open { overflow: hidden; }
 .search__state .illu { width: 56px; height: 56px; color: var(--c-ink-2); }
 .search__state h3 { font-size: var(--fs-lg); margin: 0 0 var(--sp-1); }
 .search__state p { margin: 0 0 var(--sp-3); color: var(--c-ink-2); }
+.search__state--egg { border-style: solid; border-color: var(--c-ink); background: var(--c-accent); box-shadow: var(--sh-md); }
+.search__state--egg .illu { color: var(--c-ink); }
+.search__state--egg p { color: var(--c-ink); font-size: var(--fs-lg); font-weight: var(--fw-semibold); line-height: 1.4; }
+.search__egg-actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .search__state--error { border-style: solid; border-color: var(--c-err); background: var(--c-err-bg); }
 .search__state--error .illu, .search__state--error h3 { color: var(--c-err); }
 .search--invalid .search__field { border-color: var(--c-err); }

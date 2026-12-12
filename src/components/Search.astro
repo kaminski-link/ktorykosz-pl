@@ -3,7 +3,9 @@ import Ico from './Ico.astro';
 import { itemBySlug } from '../data/items';
 import { INDEX_VERSION } from '../lib/search-index';
 import { kindOf } from '../lib/kind';
+import { EASTER_EGG_TRIGGERS, EASTER_EGG_ANSWERS } from '../data/easter-egg';
 const { sm = false, hint = true, labelText = 'Wpisz, co chcesz wyrzucić' } = Astro.props;
+const easterEgg = JSON.stringify({ triggers: Object.values(EASTER_EGG_TRIGGERS).flat(), answers: EASTER_EGG_ANSWERS });
 const CHIPS = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'baterie', 'leki', 'ubrania'].map((s) => itemBySlug(s)!);
 ---
 <form class:list={['search', sm && 'search--sm']} id="search" role="search" data-index={`/search-index.json?v=${INDEX_VERSION}`} action="/" method="get">
@@ -15,4 +17,5 @@ const CHIPS = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'bate
   <div class="search__panel" id="search-panel" aria-live="polite" hidden></div>
   {hint && !sm && <div class="search__try"><span>Na przykład:</span><div class="chips">{CHIPS.map((i) => <a class="chip" href={`/?q=${encodeURIComponent(i.name)}`} data-q={i.name} data-bin={kindOf(i)}><span class="chip__dot" aria-hidden="true"></span>{i.name.split(' lub ')[0].split(' i ')[0]}</a>)}</div></div>}
 </form>
+<script type="application/json" id="search-easter-egg" set:html={easterEgg}></script>
 <script is:inline src="/search.js" defer></script>

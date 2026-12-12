@@ -1,0 +1,105 @@
+/**
+ * Easter egg wyszukiwarki: żartobliwe zapytania o ludzi, zwierzęta i absurdy.
+ *
+ * Jak dopisywać hasła:
+ * - zwykły wpis dopasowuje cały wyraz albo całą frazę, bez polskich znaków
+ *   i bez względu na wielkie litery oraz znaki interpunkcyjne;
+ * - gwiazdka na końcu oznacza rdzeń wyrazu i łapie formy odmienione,
+ *   na przykład „teściow*” łapie: teściowa, teściowej, teściową.
+ * Uważaj z krótkimi rdzeniami, żeby nie złapać zwykłych przedmiotów.
+ * Dopasowanie działa tylko, gdy żartobliwe hasło jest główną treścią zapytania,
+ * więc „żwirek dla kota” nadal działa jak normalne wyszukiwanie.
+ */
+export const EASTER_EGG_TRIGGERS: Record<string, string[]> = {
+  rodzina: [
+    'mama', 'mamy', 'mamie', 'mamę', 'mamo',
+    'tata', 'taty', 'tacie', 'tatę', 'tato',
+    'matk*', 'ojc*', 'rodzic*', 'teść', 'teści*',
+    'babci*', 'dziadek', 'dziadk*',
+    'brat*', 'siostr*', 'mąż', 'męż*', 'żon*',
+    'syn', 'syna', 'synow*', 'cór*',
+    'dzieck*', 'dzieci*', 'wnuk*', 'wnuczk*',
+    'wuj*', 'cioci*', 'ciotk*', 'kuzyn*', 'szwag*',
+    'zięć', 'zięci*', 'rodzin*', 'krewn*', 'małżonk*',
+    'partner*', 'chłopak*', 'dziewczyn*', 'narzeczon*',
+    'był*', 'eks', 'ex',
+  ],
+  ludzie: [
+    'człowiek*', 'ludzie', 'ludzi*', 'osob*',
+    'kobiet*', 'mężczyzn*', 'facet*', 'gość', 'gości*',
+    'sąsiad*', 'szef*', 'kierownik*', 'kierowniczk*', 'dyrektor*',
+    'prezes*', 'właściciel*', 'pracownik*', 'pracowniczk*',
+    'koleg*', 'koledzy', 'koleżank*', 'przyjaciel*', 'przyjaciół*', 'znajom*',
+    'nauczyciel*', 'uczeń', 'uczni*', 'uczennic*', 'lekarz*', 'lekark*', 'sprzedawc*', 'sprzedawczyni', 'polityk*', 'poseł', 'posł*', 'minister', 'ministr*', 'urzędnik*', 'urzędniczk*',
+    'kierowc*', 'kierowczyni', 'nastolat*', 'bobas*', 'staruszk*',
+    'pan', 'pani', 'państw*', 'ja', 'ty', 'siebie',
+  ],
+  wulgaryzmyICzesciCiala: [
+    'gówn*',
+    'dupa', 'dupy', 'dupie', 'dupę', 'dupsk*',
+    'cyck*', 'sutk*', 'pup*', 'pośladk*',
+    'penis*', 'wagin*', 'cipk*', 'jaja', 'kutas*', 'chuj*',
+    'pierdol*', 'kurw*', 'skurwysyn*',
+    'debil*', 'idiot*', 'kretyn*', 'głup*',
+    'świr*', 'wariat*', 'frajer*',
+    'smark*', 'glut*', 'ślin*', 'wymiot*',
+    'kupa', 'kupy', 'kupie', 'kupę', 'kupsk*',
+    'siki', 'mocz*', 'pierd*', 'odbyt*',
+    'mózg*', 'serc*', 'krew', 'krwi*',
+  ],
+  zwierzeta: [
+    'pies', 'psa', 'psem', 'psy', 'psów', 'piesk*',
+    'kot', 'kota', 'kotem', 'koty', 'kotów', 'kotk*',
+    'chomik*', 'świnka morska', 'królik*', 'papug*', 'rybk*', 'żółw*',
+    'mysz', 'mysz*', 'szczur*', 'kura', 'kury', 'kurę', 'kur', 'świni*', 'krow*', 'lis', 'lisa', 'lisem', 'lisy', 'dzik', 'dzika', 'dziki', 'mucha', 'muchy', 'muchę', 'much', 'komar*',
+    'osa', 'osy', 'osę', 'pszczoł*', 'mrówk*', 'zwierzę*', 'zwierzak*', 'pupil*',
+  ],
+  absurdy: [
+    'pieniądz*', 'pieniędz*',
+    'kasa', 'kasy', 'kasie', 'kasę', 'gotówk*',
+    'poniedział*', 'weekend*', 'prac*',
+    'robota', 'roboty', 'robocie', 'robotę',
+    'szkoł*', 'podatk*', 'kredyt*',
+    'dług', 'długu', 'długiem', 'długi', 'długów',
+    'kara', 'kary', 'karze', 'karę',
+    'problem*', 'stres*',
+    'kac', 'kaca', 'kacem', 'czas', 'czasu', 'czasem',
+    'miłoś*', 'wstyd*', 'pech*',
+    'cisza', 'ciszy', 'ciszę', 'internet*', 'wifi', 'tiktok*',
+    'dusz*', 'duch*', 'sumieni*',
+    'nic', 'wszystko', 'coś',
+  ],
+};
+
+export const EASTER_EGG_ANSWERS: string[] = [
+  'Tego nie przyjmuje żaden pojemnik. Nawet PSZOK poprosi o chwilę do namysłu.',
+  'Sprawdziliśmy wszystkie pięć pojemników. Każdy udaje, że go nie ma w domu.',
+  'To nie jest frakcja odpadów. To jest sytuacja życiowa.',
+  'Pojemnik bio mówi: za dużo charakteru, za mało kompostu.',
+  'Żółty pojemnik odmówił. Twierdzi, że to nie jest tworzywo, tylko problem.',
+  'Niebieski pojemnik przyjmuje papier, nie ludzi z papierami.',
+  'Zielony pojemnik boi się, że to wróci z reklamacją.',
+  'Czarny pojemnik spojrzał, westchnął i poszedł na przerwę.',
+  'PSZOK przyjmuje gabaryty, ale emocjonalne też mają swoje limity.',
+  'Tego nie da się posegregować. Da się co najwyżej przeczekać.',
+  'Harmonogram wywozu tego nie przewiduje. I dobrze.',
+  'To wraca samo, bez kaucji i bez paragonu.',
+  'Kaucjomatu nie oszukasz. On też ma instynkt samozachowawczy.',
+  'Segregacja mówi: zostaw to w spokoju, najlepiej przy kawie.',
+  'To nie odpad, tylko egzemplarz kolekcjonerski. Niestety twój.',
+  'Wyrzucanie tego grozi powrotem z większą energią i listą uwag.',
+  'Żaden pojemnik nie ma instrukcji obsługi na taką sytuację.',
+  'To kwalifikuje się do rozmowy, nie do kontenera.',
+  'Próbowaliśmy wrzucić to do bio. Kompost złożył sprzeciw.',
+  'To jest poza systemem. System prosi, żeby go w to nie mieszać.',
+  'Najbliższy punkt zbiórki znajduje się dokładnie nigdzie.',
+  'To nie podlega recyklingowi. Podlega cierpliwości.',
+  'Pojemniki jednogłośnie wybrały milczenie.',
+  'Zostaw to tam, gdzie jest. Kosz ma już dość wrażeń na dziś.',
+  'To nie jest śmieć. To jest bohater poboczny twojego dnia.',
+  'Wyrzucić się nie da, ale można odłożyć decyzję do jutra.',
+  'Kosz mówi: ja tylko stoję i przyjmuję kartony. Nie jestem terapeutą.',
+  'To wraca szybciej niż butelka kaucyjna do automatu.',
+  'Segregacja jest prosta. Życie czasem mniej.',
+  'Wpisz karton, paragon albo styropian. Z tym tutaj poradzisz sobie bez nas.',
+];
