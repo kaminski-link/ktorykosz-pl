@@ -1,0 +1,1229 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Gra przygodowa ktorykosz.pl - 14 dni segregacji i ekonomii</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --cream:#f7f1dc; --paper:#fffdf4; --ink:#22282b; --ink-soft:#4c565c;
+    --lime:#b7e33d; --lime-dark:#4d7c0f; --lime-soft:#eef7cf;
+    --blue:#1d6fd1; --green:#1e9e57; --yellow:#f5c400; --brown:#7a4a21; --black:#26292b;
+    --red:#d64541; --red-soft:#fdeceb; --good:#177245; --good-soft:#e2f4e4;
+    --border:3px solid var(--ink); --shadow:6px 6px 0 var(--ink); --shadow-sm:4px 4px 0 var(--ink);
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink);
+    font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background-color:var(--cream);
+    background-image:radial-gradient(rgba(34,40,43,.10) 1.4px, transparent 1.5px);
+    background-size:22px 22px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  button{font:inherit; cursor:pointer; min-height:2.75rem; color:inherit}
+  button:focus-visible, a:focus-visible, summary:focus-visible{outline:3px solid var(--blue); outline-offset:2px}
+  h1,h2,h3{font-family:"Bricolage Grotesque","Figtree",sans-serif; line-height:1.05; margin:0}
+  p{margin:0}
+  .wrap{max-width:920px; margin:0 auto; padding:0 16px 56px}
+
+  /* pasek kolorow pojemnikow */
+  .bin-strip{display:flex; height:14px; border-bottom:var(--border)}
+  .bin-strip span{flex:1}
+  .bin-strip .s-blue{background:var(--blue)} .bin-strip .s-green{background:var(--green)}
+  .bin-strip .s-yellow{background:var(--yellow)} .bin-strip .s-brown{background:var(--brown)}
+  .bin-strip .s-black{background:var(--black)}
+
+  /* ---------- ekran startowy ---------- */
+  .hero{padding:34px 0 8px; text-align:center}
+  .hero .kicker{
+    display:inline-block; background:var(--ink); color:var(--lime); font-weight:800;
+    font-size:.82rem; letter-spacing:.06em; text-transform:uppercase;
+    padding:6px 14px; border-radius:999px; transform:rotate(-1.5deg);
+  }
+  .hero h1{font-size:clamp(2.3rem,7.5vw,4.2rem); font-weight:800; margin:16px 0 10px}
+  .hero h1 .hl{background:var(--lime); padding:0 .18em; border-radius:.22em; box-decoration-break:clone; -webkit-box-decoration-break:clone}
+  .hero .lead{font-size:clamp(1.02rem,2.6vw,1.2rem); color:var(--ink-soft); max-width:620px; margin:0 auto; font-weight:500}
+  .hero-bins{display:flex; justify-content:center; gap:10px; margin:26px auto 4px; max-width:560px}
+  .hero-bin{flex:1; max-width:96px}
+  .hero-bin .bin-body{
+    height:74px; border:var(--border); border-radius:10px 10px 16px 16px; position:relative;
+    box-shadow:var(--shadow-sm);
+  }
+  .hero-bin .bin-body::before{content:""; position:absolute; left:-4px; right:-4px; top:-12px; height:14px; background:inherit; border:var(--border); border-radius:7px}
+  .hero-bin .bin-body::after{content:""; position:absolute; left:50%; top:16px; width:34%; height:36px; transform:translateX(-50%); border-left:4px solid rgba(255,255,255,.55); border-right:4px solid rgba(255,255,255,.55)}
+  .hero-bin small{display:block; margin-top:8px; font-weight:800; font-size:.78rem}
+  .hb-blue{background:var(--blue); color:#fff} .hb-green{background:var(--green); color:#fff}
+  .hb-yellow{background:var(--yellow)} .hb-brown{background:var(--brown); color:#fff} .hb-black{background:var(--black); color:#fff}
+
+  .card{background:var(--paper); border:var(--border); border-radius:var(--radius); box-shadow:var(--shadow)}
+  .goal-card{margin-top:26px; padding:20px 22px; text-align:left}
+  .goal-card h2{font-size:1.35rem; margin-bottom:8px}
+  .goal-card p{color:var(--ink-soft); font-weight:500; line-height:1.5}
+  .goal-list{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; padding:0; list-style:none}
+  .goal-list li{background:var(--lime-soft); border:2.5px solid var(--ink); border-radius:999px; padding:7px 14px; font-weight:800; font-size:.95rem}
+
+  .mode-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px}
+  .mode-card{
+    text-align:left; background:var(--paper); border:var(--border); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:20px; width:100%;
+    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .mode-card:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--ink)}
+  .mode-card[aria-pressed="true"]{background:var(--lime-soft); transform:translate(3px,3px); box-shadow:3px 3px 0 var(--ink)}
+  .mode-card .mode-emoji{font-size:2.4rem; line-height:1; display:block}
+  .mode-card h3{font-size:1.45rem; margin:10px 0 6px}
+  .mode-card p{color:var(--ink-soft); font-weight:500; line-height:1.45; font-size:.98rem}
+  .mode-stats{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px}
+  .mode-stats span{border:2px solid var(--ink); border-radius:999px; padding:3px 10px; font-weight:800; font-size:.85rem; background:#fff}
+  .mode-card .pick{margin-top:14px; font-weight:800; color:var(--lime-dark)}
+  .mode-card[aria-pressed="true"] .pick::before{content:"Wybrane: "}
+
+  .start-btn{
+    display:block; width:100%; margin-top:22px; padding:18px 24px;
+    background:var(--lime); border:var(--border); border-radius:18px; box-shadow:var(--shadow);
+    font-family:"Bricolage Grotesque",sans-serif; font-size:1.45rem; font-weight:800;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .start-btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--ink)}
+  .start-btn:active{transform:translate(4px,4px); box-shadow:2px 2px 0 var(--ink)}
+  .best-line{text-align:center; margin-top:14px; font-weight:700; color:var(--ink-soft); min-height:1.4em}
+  .best-line strong{color:var(--ink)}
+
+  .how{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:28px}
+  .how .card{padding:16px 18px; box-shadow:var(--shadow-sm)}
+  .how .num{
+    display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px;
+    background:var(--lime); border:2.5px solid var(--ink); border-radius:50%;
+    font-family:"Bricolage Grotesque",sans-serif; font-weight:800; margin-bottom:8px;
+  }
+  .how h3{font-size:1.08rem; margin-bottom:5px}
+  .how p{color:var(--ink-soft); font-weight:500; line-height:1.45; font-size:.95rem}
+
+  .price-card{margin-top:22px; padding:20px 22px}
+  .price-card h2{font-size:1.3rem; margin-bottom:6px}
+  .price-card .note{color:var(--ink-soft); font-weight:500; margin-bottom:14px; line-height:1.45}
+  .price-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px}
+  .price-item{border:2.5px solid var(--ink); border-radius:14px; padding:10px 12px; background:#fff}
+  .price-item small{display:block; font-weight:700; color:var(--ink-soft); font-size:.82rem}
+  .price-item strong{font-family:"Bricolage Grotesque",sans-serif; font-size:1.18rem}
+
+  /* ---------- HUD zasobow ---------- */
+  .hud{
+    position:sticky; top:0; z-index:20; margin:0 -16px; padding:12px 16px 10px;
+    background:rgba(247,241,220,.94); backdrop-filter:blur(6px);
+    border-bottom:3px solid var(--ink);
+  }
+  .hud-inner{max-width:920px; margin:0 auto}
+  .hud-resources{display:grid; grid-template-columns:1.25fr 1.25fr 1fr; gap:10px}
+  .res{
+    background:var(--paper); border:var(--border); border-radius:16px; box-shadow:var(--shadow-sm);
+    padding:8px 14px 9px; position:relative; overflow:hidden;
+  }
+  .res small{display:block; font-weight:800; font-size:.72rem; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-soft)}
+  .res .val{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:clamp(1.25rem,4.6vw,1.7rem); line-height:1.15; white-space:nowrap}
+  .res .val.negative{color:var(--red)}
+  .rep-bar{height:9px; border:2px solid var(--ink); border-radius:999px; background:#fff; margin-top:5px; overflow:hidden}
+  .rep-bar i{display:block; height:100%; background:var(--lime); width:50%; transition:width .5s ease}
+  .res.pulse{animation:pulse .45s ease}
+  @keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.045)}100%{transform:scale(1)}}
+  .progress-row{display:flex; align-items:center; gap:12px; margin-top:11px}
+  .day-label{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.02rem; white-space:nowrap}
+  .segments{display:flex; gap:4px; flex:1}
+  .segments span{flex:1; height:13px; border:2.5px solid var(--ink); border-radius:5px; background:#fff}
+  .segments span.done{background:var(--lime)}
+  .segments span.today{background:var(--yellow)}
+  .morning-chip{
+    display:none; background:var(--ink); color:var(--lime); font-weight:800; font-size:.85rem;
+    padding:5px 12px; border-radius:999px; white-space:nowrap;
+  }
+  .morning-chip.show{display:inline-block; animation:pop .35s ease}
+  @keyframes pop{from{transform:scale(.7); opacity:0}to{transform:scale(1); opacity:1}}
+
+  /* ---------- karta wydarzenia ---------- */
+  .event-card{margin-top:22px; padding:24px 22px 22px; position:relative; animation:slidein .32s ease}
+  @keyframes slidein{from{opacity:0; transform:translateY(14px)}to{opacity:1; transform:none}}
+  .event-top{display:flex; gap:16px; align-items:flex-start}
+  .event-emoji{
+    flex:none; width:84px; height:84px; display:flex; align-items:center; justify-content:center;
+    font-size:2.9rem; background:var(--lime-soft); border:var(--border); border-radius:50%;
+    box-shadow:var(--shadow-sm);
+  }
+  .tag{
+    display:inline-block; background:var(--yellow); border:2.5px solid var(--ink); border-radius:999px;
+    padding:3px 12px; font-weight:800; font-size:.8rem; transform:rotate(-1.2deg); margin-bottom:8px;
+  }
+  .tag.sort{background:#cfe6ff} .tag.money{background:var(--lime)} .tag.random{background:#ffd9ec}
+  .event-card h2{font-size:clamp(1.55rem,5vw,2.15rem); font-weight:800}
+  .event-text{margin-top:12px; font-size:1.06rem; line-height:1.55; font-weight:500; color:#333b40}
+  .event-text strong{font-weight:800}
+  .price-table{margin-top:14px; border:2.5px solid var(--ink); border-radius:14px; overflow:hidden; background:#fff}
+  .price-table table{width:100%; border-collapse:collapse; font-weight:600}
+  .price-table td{padding:8px 14px; border-bottom:2px dashed rgba(34,40,43,.25)}
+  .price-table tr:last-child td{border-bottom:none; background:var(--lime-soft); font-weight:800}
+  .price-table td:last-child{text-align:right; white-space:nowrap; font-family:"Bricolage Grotesque",sans-serif}
+  .question{margin-top:20px; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.2rem}
+
+  /* pojemniki */
+  .bins{display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin-top:14px}
+  .bin-btn{
+    border:var(--border); border-radius:16px; box-shadow:var(--shadow-sm); padding:26px 6px 12px;
+    position:relative; text-align:center; transition:transform .12s ease, box-shadow .12s ease;
+    min-height:118px;
+  }
+  .bin-btn::before{content:""; position:absolute; left:-3px; right:-3px; top:-3px; height:17px; background:inherit; border:var(--border); border-radius:13px 13px 6px 6px}
+  .bin-btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
+  .bin-btn:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
+  .bin-btn .fraction{display:block; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.02rem; line-height:1.15}
+  .bin-btn .color-name{display:block; font-weight:700; font-size:.82rem; opacity:.85; margin-top:3px}
+  .bin-blue{background:var(--blue); color:#fff} .bin-green{background:var(--green); color:#fff}
+  .bin-yellow{background:var(--yellow); color:var(--ink)} .bin-brown{background:var(--brown); color:#fff}
+  .bin-black{background:var(--black); color:#fff}
+  .special-row{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px}
+  .special-btn{
+    background:#fff; border:var(--border); border-radius:16px; box-shadow:var(--shadow-sm);
+    padding:13px 14px; font-weight:800; font-size:1rem; text-align:center;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .special-btn small{display:block; font-weight:600; color:var(--ink-soft); font-size:.85rem; margin-top:2px}
+  .special-btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
+  .special-btn:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
+
+  /* opcje wyboru */
+  .options{display:grid; gap:12px; margin-top:16px}
+  .option-btn{
+    text-align:left; background:#fff; border:var(--border); border-radius:16px; box-shadow:var(--shadow-sm);
+    padding:15px 18px; width:100%; transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .option-btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink); background:#fffef6}
+  .option-btn:active{transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink)}
+  .option-btn .opt-label{display:block; font-weight:800; font-size:1.08rem; line-height:1.3}
+  .option-btn .opt-hint{display:block; margin-top:5px; font-weight:600; color:var(--ink-soft); font-size:.94rem; line-height:1.4}
+
+  /* ---------- wynik decyzji ---------- */
+  .result-banner{
+    border:var(--border); border-radius:16px; padding:14px 18px; margin-bottom:16px;
+    font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.3rem;
+    display:flex; align-items:center; gap:12px; animation:pop .3s ease;
+  }
+  .result-banner.good{background:var(--good-soft)}
+  .result-banner.bad{background:var(--red-soft)}
+  .result-banner.neutral{background:var(--lime-soft)}
+  .result-banner .mark{
+    flex:none; width:40px; height:40px; border:var(--border); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; font-size:1.25rem; background:#fff;
+  }
+  .shake{animation:shake .4s ease}
+  @keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}55%{transform:translateX(6px)}80%{transform:translateX(-3px)}}
+  .outcome-text{font-size:1.06rem; line-height:1.55; font-weight:500}
+  .delta-row{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+  .delta{
+    border:2.5px solid var(--ink); border-radius:999px; padding:6px 14px; font-weight:800; background:#fff;
+    animation:pop .35s ease both;
+  }
+  .delta.plus{background:var(--good-soft); color:var(--good)}
+  .delta.minus{background:var(--red-soft); color:#b0302c}
+  .delta.zero{color:var(--ink-soft)}
+  .explain{
+    margin-top:18px; background:var(--lime-soft); border:2.5px dashed var(--ink); border-radius:16px;
+    padding:14px 18px; line-height:1.55; font-weight:500;
+  }
+  .explain strong{display:block; font-family:"Bricolage Grotesque",sans-serif; margin-bottom:4px}
+  .mini-bins{display:flex; gap:6px; margin-top:16px}
+  .mini-bins span{
+    flex:1; text-align:center; border:2.5px solid var(--ink); border-radius:10px; padding:7px 2px;
+    font-weight:800; font-size:.8rem; opacity:.45;
+  }
+  .mini-bins span.correct{opacity:1; outline:3px solid var(--ink); outline-offset:2px; transform:scale(1.05)}
+  .mini-bins span.chosen-wrong{opacity:1; text-decoration:line-through}
+  .next-btn{
+    display:block; width:100%; margin-top:20px; padding:16px 22px;
+    background:var(--lime); border:var(--border); border-radius:16px; box-shadow:var(--shadow);
+    font-family:"Bricolage Grotesque",sans-serif; font-size:1.3rem; font-weight:800;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .next-btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--ink)}
+  .next-btn:active{transform:translate(4px,4px); box-shadow:2px 2px 0 var(--ink)}
+
+  /* ---------- final ---------- */
+  .finale{margin-top:22px; padding:28px 22px 24px; text-align:center; position:relative; overflow:hidden}
+  .grade-badge{
+    width:132px; height:132px; margin:6px auto 16px; border:var(--border); border-radius:50%;
+    background:var(--lime); box-shadow:var(--shadow); display:flex; flex-direction:column;
+    align-items:center; justify-content:center; transform:rotate(-4deg); animation:pop .45s ease;
+  }
+  .grade-badge .grade{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:3.6rem; line-height:1}
+  .grade-badge small{font-weight:800; font-size:.75rem; text-transform:uppercase; letter-spacing:.08em}
+  .finale h2{font-size:clamp(1.7rem,5.5vw,2.4rem); font-weight:800}
+  .finale .summary{margin:10px auto 0; max-width:560px; color:var(--ink-soft); font-weight:500; line-height:1.55; font-size:1.05rem}
+  .record-line{margin-top:14px; font-weight:800; color:var(--lime-dark); min-height:1.4em}
+  .goals-check{display:grid; gap:10px; margin-top:20px; text-align:left}
+  .goal-row{
+    display:flex; align-items:center; gap:12px; border:2.5px solid var(--ink); border-radius:14px;
+    padding:11px 16px; background:#fff; font-weight:700;
+  }
+  .goal-row .mark{flex:none; width:32px; height:32px; border:2.5px solid var(--ink); border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800}
+  .goal-row.met .mark{background:var(--lime)}
+  .goal-row.missed{color:var(--ink-soft)} .goal-row.missed .mark{background:var(--red-soft)}
+  .goal-row .goal-val{margin-left:auto; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; white-space:nowrap}
+  .stats-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-top:16px}
+  .stat{border:2.5px solid var(--ink); border-radius:14px; background:#fff; padding:12px 10px}
+  .stat small{display:block; font-weight:800; color:var(--ink-soft); font-size:.78rem; text-transform:uppercase; letter-spacing:.05em}
+  .stat strong{font-family:"Bricolage Grotesque",sans-serif; font-size:1.35rem}
+  .recap{margin-top:20px; text-align:left; border:2.5px solid var(--ink); border-radius:16px; background:#fff; overflow:hidden}
+  .recap summary{padding:14px 18px; font-weight:800; cursor:pointer; list-style:none}
+  .recap summary::-webkit-details-marker{display:none}
+  .recap summary::after{content:" +"; font-family:"Bricolage Grotesque",sans-serif}
+  .recap[open ] summary::after{content:" -"}
+  .recap ol{margin:0; padding:0 18px 16px 38px; line-height:1.5; font-weight:500}
+  .recap li{padding:5px 0; border-top:2px dashed rgba(34,40,43,.2)}
+  .recap .r-day{font-weight:800}
+  .finale-actions{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:22px}
+  .ghost-btn{
+    padding:16px 18px; background:#fff; border:var(--border); border-radius:16px; box-shadow:var(--shadow-sm);
+    font-family:"Bricolage Grotesque",sans-serif; font-size:1.15rem; font-weight:800;
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .ghost-btn:hover{transform:translate(-2px,-2px); box-shadow:6px 6px 0 var(--ink)}
+  .confetti{position:absolute; top:-12px; width:10px; height:16px; border:2px solid var(--ink); border-radius:3px; pointer-events:none; animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(560px) rotate(560deg); opacity:.15}}
+
+  footer{margin-top:34px; text-align:center; color:var(--ink-soft); font-weight:600; line-height:1.6; font-size:.95rem}
+  footer a{color:var(--lime-dark); font-weight:800; padding:6px 2px; display:inline-block}
+  .hidden{display:none !important}
+
+  @media (max-width:640px){
+    .wrap{padding:0 12px 48px}
+    .hud{margin:0 -12px; padding:10px 12px 9px}
+    .mode-grid{grid-template-columns:1fr}
+    .how{grid-template-columns:1fr}
+    .bins{grid-template-columns:repeat(3,1fr)}
+    .bin-btn{min-height:104px}
+    .bin-btn:nth-child(4){grid-column:1 / 2}
+    .event-top{flex-direction:column; gap:12px}
+    .event-emoji{width:70px; height:70px; font-size:2.4rem}
+    .finale-actions{grid-template-columns:1fr}
+    .hero-bin .bin-body{height:58px}
+    .res{padding:7px 10px 8px}
+    .segments{gap:3px}
+    .segments span{height:11px; border-width:2px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001s !important; transition-duration:.001s !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<div class="bin-strip" aria-hidden="true">
+  <span class="s-blue"></span><span class="s-green"></span><span class="s-yellow"></span><span class="s-brown"></span><span class="s-black"></span>
+</div>
+
+<div class="wrap">
+
+  <!-- ============ EKRAN STARTOWY ============ -->
+  <section id="screen-start">
+    <div class="hero">
+      <span class="kicker">Gra przygodowa ktorykosz.pl</span>
+      <h1>14 dni do <span class="hl">czystego konta</span></h1>
+      <p class="lead">Prowadź dom albo małą firmę przez dwa tygodnie decyzji. Segreguj, zwracaj kaucję, sprzedawaj złom i uważaj na kary. Każda decyzja rusza budżet, eko-reputację i wolny czas.</p>
+      <div class="hero-bins" aria-hidden="true">
+        <div class="hero-bin"><div class="bin-body hb-blue"></div><small>Papier</small></div>
+        <div class="hero-bin"><div class="bin-body hb-green"></div><small>Szkło</small></div>
+        <div class="hero-bin"><div class="bin-body hb-yellow"></div><small>Plastik i metal</small></div>
+        <div class="hero-bin"><div class="bin-body hb-brown"></div><small>Bio</small></div>
+        <div class="hero-bin"><div class="bin-body hb-black"></div><small>Zmieszane</small></div>
+      </div>
+    </div>
+
+    <div class="card goal-card">
+      <h2>Cel gry</h2>
+      <p id="goal-text">Przetrwaj 14 dni i skończ z budżetem co najmniej 650 zł, eko-reputacją co najmniej 70 i zapasem co najmniej 5 godzin wolnego czasu. Codziennie rano dostajesz 1 godzinę wolnego czasu. Dobre decyzje zwykle kosztują czas, szybkie skróty zwykle kosztują pieniądze albo reputację.</p>
+      <ul class="goal-list" id="goal-list"></ul>
+    </div>
+
+    <div class="mode-grid" role="group" aria-label="Wybierz, kogo prowadzisz">
+      <button type="button" class="mode-card" id="mode-dom" aria-pressed="true">
+        <span class="mode-emoji" aria-hidden="true">🏠</span>
+        <h3>Gospodarstwo domowe</h3>
+        <p>Mieszkanie, remont, goście i wspólny śmietnik. Mniejsze kwoty, więcej codziennych dylematów.</p>
+        <span class="mode-stats"><span>Start: 500 zł</span><span>Reputacja: 50</span><span>Czas: 6 h</span></span>
+        <span class="pick">Prowadzę dom</span>
+      </button>
+      <button type="button" class="mode-card" id="mode-firma" aria-pressed="false">
+        <span class="mode-emoji" aria-hidden="true">🏪</span>
+        <h3>Mała firma</h3>
+        <p>Lokal, dostawy, pracownicy i BDO. Większe kwoty, większe kary i więcej papierów.</p>
+        <span class="mode-stats"><span>Start: 1600 zł</span><span>Reputacja: 50</span><span>Czas: 6 h</span></span>
+        <span class="pick">Prowadzę firmę</span>
+      </button>
+    </div>
+
+    <button type="button" class="start-btn" id="btn-start">Zacznij dzień 1</button>
+    <p class="best-line" id="best-line" aria-live="polite"></p>
+
+    <div class="how">
+      <div class="card"><span class="num">1</span><h3>Czytaj wydarzenie</h3><p>Każdego dnia jedno wydarzenie: przedmiot do segregacji albo decyzja z życia domu lub firmy.</p></div>
+      <div class="card"><span class="num">2</span><h3>Wybieraj i licz</h3><p>Kaucja, skup złomu i kary działają na prawdziwych stawkach z ktorykosz.pl. Czas też jest walutą.</p></div>
+      <div class="card"><span class="num">3</span><h3>Zbierz ocenę</h3><p>Po 14 dniach dostajesz podsumowanie i ocenę od D do S. Najlepszy wynik zapisuje się w przeglądarce.</p></div>
+    </div>
+
+    <div class="card price-card">
+      <h2>Cennik, który przyda się w grze</h2>
+      <p class="note">Kaucja wraca w kaucjomacie albo w kasie sklepu. Ceny złomu są orientacyjne i zmieniają się na skupach.</p>
+      <div class="price-grid">
+        <div class="price-item"><small>Kaucja: butelka PET i puszka</small><strong>0,50 zł</strong></div>
+        <div class="price-item"><small>Kaucja: szklana zwrotna</small><strong>1,00 zł</strong></div>
+        <div class="price-item"><small>Skup: miedź</small><strong>ok. 40 zł/kg</strong></div>
+        <div class="price-item"><small>Skup: mosiądz</small><strong>ok. 24 zł/kg</strong></div>
+        <div class="price-item"><small>Skup: aluminium</small><strong>ok. 6 zł/kg</strong></div>
+        <div class="price-item"><small>Skup: puszki aluminiowe</small><strong>ok. 5,30 zł/kg</strong></div>
+        <div class="price-item"><small>Skup: stal</small><strong>ok. 0,80 zł/kg</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GRA ============ -->
+  <section id="screen-game" class="hidden">
+    <div class="hud">
+      <div class="hud-inner">
+        <div class="hud-resources">
+          <div class="res" id="res-money"><small>Budżet</small><span class="val" id="val-money">500 zł</span></div>
+          <div class="res" id="res-rep"><small>Eko-reputacja</small><span class="val" id="val-rep">50/100</span><div class="rep-bar" aria-hidden="true"><i id="rep-fill"></i></div></div>
+          <div class="res" id="res-time"><small>Wolny czas</small><span class="val" id="val-time">6 h</span></div>
+        </div>
+        <div class="progress-row">
+          <span class="day-label" id="day-label">Dzień 1 z 14</span>
+          <div class="segments" id="segments" aria-hidden="true"></div>
+          <span class="morning-chip" id="morning-chip">+1 h za nowy dzień</span>
+        </div>
+      </div>
+    </div>
+    <div id="event-slot" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <p>Zasady segregacji potrafią różnić się między gminami, a ceny złomu zmieniają się na skupach. Traktuj grę jako trening, a szczegóły sprawdzaj u siebie.</p>
+    <p>Więcej przedmiotów i zasad znajdziesz na <a href="https://ktorykosz.pl/" target="_blank" rel="noopener">ktorykosz.pl</a></p>
+  </footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+/* ================= dane ================= */
+var BINS = [
+  {id:"blue",   fraction:"Papier",        color:"niebieski", cls:"bin-blue"},
+  {id:"green",  fraction:"Szkło",         color:"zielony",   cls:"bin-green"},
+  {id:"yellow", fraction:"Plastik i metal", color:"żółty",   cls:"bin-yellow"},
+  {id:"brown",  fraction:"Bio",           color:"brązowy",   cls:"bin-brown"},
+  {id:"black",  fraction:"Zmieszane",     color:"czarny",    cls:"bin-black"}
+];
+var BIN_NAMES = {blue:"niebieski pojemnik na papier", green:"zielony pojemnik na szkło",
+  yellow:"żółty pojemnik na plastik i metal", brown:"brązowy pojemnik na bio",
+  black:"czarny pojemnik na zmieszane", pszok:"PSZOK", point:"apteka albo punkt zbiórki"};
+
+var SORT_ITEMS = [
+  {item:"Karton po paczce", emoji:"📦", answer:"blue",
+   scene:"Kurier zostawił paczkę, a po rozpakowaniu został duży, czysty i suchy karton.",
+   explain:"Czysty i suchy karton trafia do niebieskiego. Zgnieć go przed wyrzuceniem, zajmie mniej miejsca. Taśmę klejącą warto oderwać, jeśli łatwo schodzi."},
+  {item:"Słoik po ogórkach", emoji:"🫙", answer:"green",
+   scene:"Słoik po ogórkach jest pusty. Nakrętka leży obok na blacie.",
+   explain:"Słoik to szkło opakowaniowe, więc zielony pojemnik. Nie trzeba myć go do czysta, wystarczy opróżnić. Metalowa nakrętka idzie osobno, do żółtego."},
+  {item:"Puszka po kukurydzy", emoji:"🥫", answer:"yellow",
+   scene:"Puszka po kukurydzy jest pusta i nie ma na niej oznaczenia kaucji.",
+   explain:"Metalowe opakowania bez kaucji trafiają do żółtego. Puszki po napojach z oznaczeniem kaucji opłaca się oddać do kaucjomatu za 0,50 zł."},
+  {item:"Butelka PET bez oznaczenia kaucji", emoji:"🧴", answer:"yellow",
+   scene:"Plastikowa butelka po wodzie nie ma znaku kaucji, więc kaucjomat jej nie przyjmie.",
+   explain:"Butelka PET bez kaucji idzie do żółtego. Zgnieć ją i zakręć nakrętkę, tak zajmuje mniej miejsca w pojemniku i w śmieciarce."},
+  {item:"Ogryzek jabłka", emoji:"🍎", answer:"brown",
+   scene:"Po drugim śniadaniu został ogryzek. Kosz na bio stoi tuż obok.",
+   explain:"Resztki owoców i warzyw to bio, czyli brązowy pojemnik. Z bioodpadów powstaje kompost albo biogaz."},
+  {item:"Fusy po kawie", emoji:"☕", answer:"brown",
+   scene:"W ekspresie zostały mokre fusy po porannej kawie, bez kapsułki.",
+   explain:"Fusy po kawie i herbacie trafiają do brązowego. Kapsułki aluminiowe to inna historia, ich miejsce jest w żółtym albo w punkcie zbiórki producenta."},
+  {item:"Paragon ze sklepu", emoji:"🧾", answer:"black",
+   scene:"Paragon wygląda jak papier, ale to papier termiczny z powłoką chemiczną.",
+   explain:"Paragon termiczny nie nadaje się do recyklingu papieru, więc trafia do czarnego. Do niebieskiego idzie zwykły, czysty papier i karton."},
+  {item:"Styropian po telewizorze", emoji:"📺", answer:"black",
+   scene:"Po rozpakowaniu telewizora zostały duże kawałki styropianu opakowaniowego.",
+   explain:"Styropian opakowaniowy w tej grze trafia do czarnego, bo kruszy się i zanieczyszcza inne plastiki. Zasady bywają różne w gminach, więc sprawdź lokalną ściągę. Styropian budowlany zawsze oddaj do PSZOK."},
+  {item:"Przeterminowane leki", emoji:"💊", answer:"point", also:["pszok"], special:true,
+   scene:"W szufladzie znalazły się leki po terminie. Do toalety ich wlewać nie wolno.",
+   explain:"Leki oddaj do apteki z pojemnikiem na przeterminowane leki albo do PSZOK. Nie wyrzucaj ich do zmieszanych i nie spłukuj w toalecie."},
+  {item:"Worek gruzu po remoncie", emoji:"🧱", answer:"pszok", special:true,
+   scene:"Po skuciu płytek został worek gruzu. Pojemnik na zmieszane kusi, bo stoi blisko.",
+   explain:"Gruz to odpad budowlany. Oddaj go do PSZOK albo zamów kontener na gruz. W pojemniku na zmieszane może skończyć się karą od gminy."},
+  {item:"Puszka z resztką farby", emoji:"🎨", answer:"pszok", special:true,
+   scene:"Po malowaniu została puszka z resztką farby i rozpuszczalnika.",
+   explain:"Farby, lakiery i rozpuszczalniki to odpady niebezpieczne. Ich miejsce jest w PSZOK, nie w żadnym z pięciu pojemników."},
+  {item:"Karton po mleku", emoji:"🥛", answer:"yellow",
+   scene:"Karton po mleku wygląda jak papier, ale w środku ma warstwę folii i aluminium.",
+   explain:"Opakowania wielomateriałowe, jak karton po mleku czy soku, trafiają do żółtego. Opróżnij je i zgnieć, mycie nie jest potrzebne."},
+  {item:"Rozbite lustro", emoji:"🪞", answer:"black",
+   scene:"Lustro pękło przy przestawianiu mebli. Szkło to szkło, prawda?",
+   explain:"Szkło płaskie, lustra i szyby nie idą do zielonego, bo mają inny skład niż słoiki. Zawiń ostre kawałki i wyrzuć do czarnego."},
+  {item:"Zniszczona koszulka", emoji:"👕", answer:"pszok", special:true,
+   scene:"Koszulka jest tak zniszczona, że nie nadaje się już do oddania komuś innemu.",
+   explain:"Od 2025 roku tekstylia zbierane są selektywnie, więc zniszczone ubrania oddaj do PSZOK albo punktu zbiórki tekstyliów, nie do czarnego."},
+  {item:"Zużyta bateria AA", emoji:"🔋", answer:"point", also:["pszok"], special:true,
+   scene:"Pilot przestał działać, a stara bateria AA leży na stole.",
+   explain:"Baterie oddaj do punktu zbiórki, na przykład pojemnika w sklepie, albo do PSZOK. Zawierają substancje, które nie powinny trafiać na składowisko."},
+  {item:"Skórka banana", emoji:"🍌", answer:"brown",
+   scene:"Skórka po bananie szybko ciemnieje na blacie.",
+   explain:"Skórki owoców to bio, czyli brązowy pojemnik. Uwaga na naklejkę na skórce, ona idzie do czarnego."},
+  {item:"Kapsel po butelce", emoji:"🍺", answer:"yellow",
+   scene:"Metalowy kapsel został po otwarciu butelki. Mały, ale metalowy.",
+   explain:"Drobny metal, jak kapsle i zakrętki, trafia do żółtego pojemnika na plastik i metal."},
+  {item:"Ukruszony kubek ceramiczny", emoji:"☕", answer:"black",
+   scene:"Kubek ma wyszczerbiony brzeg i nie da się go już używać.",
+   explain:"Ceramika i porcelana nie są szkłem opakowaniowym, więc nie idą do zielonego. Ich miejsce jest w czarnym."},
+  {item:"Stara gazeta", emoji:"🗞️", answer:"blue",
+   scene:"Gazeta sprzed tygodnia jest czysta i sucha.",
+   explain:"Czysty i suchy papier, gazety i kartony trafiają do niebieskiego. Mokry albo zatłuszczony papier traci wartość do recyklingu."},
+  {item:"Butelka po winie", emoji:"🍾", answer:"green",
+   scene:"Pusta butelka po winie, bez oznaczenia kaucji i bez korka.",
+   explain:"Szklane butelki i słoiki idą do zielonego. Butelki zwrotne z kaucją 1,00 zł opłaca się oddać do sklepu zamiast wyrzucać."}
+];
+
+/* ---- wydarzenia wyboru: fabryki dla kwot losowych i zaleznych od trybu ---- */
+function rnd(min,max){ return Math.floor(Math.random()*(max-min+1))+min; }
+function pick(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+function shuffle(arr){ var a=arr.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+
+function evKaucja(mode){
+  var pet=rnd(10,18), cans=rnd(6,12), glass=rnd(3,7);
+  var total=pet*0.5+cans*0.5+glass*1;
+  var where = mode==="firma" ? "W zapleczu firmy uzbierała się torba opakowań po napojach z oznaczeniem kaucji." :
+                               "W piwnicy uzbierała się torba opakowań po napojach z oznaczeniem kaucji.";
+  return {kind:"choice", tag:"Kaucja", tagCls:"money", emoji:"🛒", title:"Torba pełna kaucji",
+    text:where+" Jest w niej <strong>"+pet+" butelek PET</strong>, <strong>"+cans+" puszek</strong> i <strong>"+glass+" szklanych butelek zwrotnych</strong>.",
+    table:[["Butelki PET: "+pet+" x 0,50 zł", fmtMoney(pet*0.5)],
+           ["Puszki: "+cans+" x 0,50 zł", fmtMoney(cans*0.5)],
+           ["Szklane zwrotne: "+glass+" x 1,00 zł", fmtMoney(glass*1)],
+           ["Razem do odzyskania", fmtMoney(total)]],
+    options:[
+      {label:"Zanieś wszystko do kaucjomatu", hint:"Zajmie około 1 godziny, odzyskasz całą kaucję.",
+       fx:{m:total,r:5,t:-1},
+       outcome:"Kaucjomat przyjął opakowania, a bon wymieniłeś na gotówkę w kasie. Torba zniknęła, budżet urósł.",
+       explain:"Kaucja to 0,50 zł za butelkę PET i puszkę oraz 1,00 zł za szklaną butelkę zwrotną. Opakowań nie zgniataj przed zwrotem, automat musi odczytać kod."},
+      {label:"Wrzuć wszystko do żółtego pojemnika", hint:"Szybko i bez wyjścia z domu, ale kaucja przepada.",
+       fx:{m:0,r:1,t:0},
+       outcome:"Opakowania trafiły do recyklingu, ale "+fmtMoney(total)+" kaucji zostało w systemie. Szkoda, bo pieniądze leżały w torbie.",
+       explain:"Żółty pojemnik jest dla opakowań bez kaucji. Te z oznaczeniem kaucji warto oddać, bo każda sztuka to konkretne 0,50 zł albo 1,00 zł."},
+      {label:"Zostaw torbę na później", hint:"Zero wysiłku dziś. Torba poczeka w kącie.",
+       fx:{m:0,r:-2,t:0.5},
+       outcome:"Torba dalej stoi w kącie i zbiera kurz. Kaucja nie ucieknie, ale bałagan rośnie, a sąsiedzi już komentują.",
+       explain:"Kaucja nie ma terminu ważności tak długo, jak działa system, ale opakowania zajmują miejsce. Regularne zwroty przy okazji zakupów kosztują najmniej czasu."}
+    ]};
+}
+
+function evZlom(mode){
+  var scale = mode==="firma" ? 1.8 : 1;
+  var copper=Math.round(rnd(16,30)*scale)/10, brass=Math.round(rnd(10,20)*scale)/10, steel=rnd(12,26)*scale;
+  steel=Math.round(steel);
+  var total=Math.round(copper*40+brass*24+steel*0.8);
+  var copperVal=Math.round(copper*40);
+  var where = mode==="firma" ? "Po remoncie zaplecza zostały stare rury i armatura." :
+                               "Po remoncie łazienki zostały stare rury i armatura.";
+  return {kind:"choice", tag:"Skup złomu", tagCls:"money", emoji:"🔩", title:"Złom po remoncie",
+    text:where+" Na wadze: <strong>"+fmtNum(copper)+" kg miedzi</strong>, <strong>"+fmtNum(brass)+" kg mosiądzu</strong> i <strong>"+steel+" kg stali</strong>. Skup jest 15 minut drogi stąd.",
+    table:[["Miedź: "+fmtNum(copper)+" kg x ok. 40 zł", fmtMoney(copperVal)],
+           ["Mosiądz: "+fmtNum(brass)+" kg x ok. 24 zł", fmtMoney(Math.round(brass*24))],
+           ["Stal: "+steel+" kg x ok. 0,80 zł", fmtMoney(Math.round(steel*0.8))],
+           ["Razem na skupie", "ok. "+fmtMoney(total)]],
+    options:[
+      {label:"Zawieź wszystko na skup", hint:"Około 2 godzin z załadunkiem. Pamiętaj o dowodzie osobistym.",
+       fx:{m:total,r:6,t:-2},
+       outcome:"Skup zważył metal, sprawdził dokument i wypłacił gotówkę. Miedź zrobiła większość kwoty, stal prawie nic.",
+       explain:"Ceny skupu: miedź ok. 40 zł/kg, mosiądz ok. 24 zł/kg, aluminium ok. 6 zł/kg, stal ok. 0,80 zł/kg. Segregowanie metali przed skupem podnosi wypłatę, bo czysty metal jest droższy."},
+      {label:"Sprzedaj tylko miedź, resztę oddaj do PSZOK", hint:"Szybciej, około 1 godziny, ale mniejsza kwota.",
+       fx:{m:copperVal,r:5,t:-1},
+       outcome:"Miedź poszła na skup, mosiądz i stal trafiły do PSZOK. Mniej pieniędzy, ale sprawa zamknięta w godzinę.",
+       explain:"Mosiądz po ok. 24 zł/kg też jest wart zachodu. Przy większych ilościach opłaca się zawieźć na skup wszystko za jednym razem."},
+      {label:"Wrzuć wszystko do kontenera na gruz", hint:"Bez zarobku i bez jazdy na skup.",
+       fx:{m:0,r:-5,t:0},
+       outcome:"Metal zniknął razem z gruzem, a razem z nim ok. "+fmtMoney(total)+". Kontener nie płaci za miedź.",
+       explain:"Metal z remontu to surowiec, nie odpad. Nawet kilka kilogramów miedzi przy cenie ok. 40 zł/kg daje odczuwalną kwotę."}
+    ]};
+}
+
+function evKara(mode){
+  var fine = mode==="firma" ? 450 : 180;
+  var who = mode==="firma" ? "Kontrola z gminy zajrzała do pojemników firmy i znalazła zmieszane odpady w żółtym pojemniku. Grozi podwyższona opłata "+fmtMoney(fine)+"." :
+                             "Administracja budynku sprawdziła śmietnik i znalazła źle posegregowane worki. Wspólnota grozi podwyższoną opłatą "+fmtMoney(fine)+" dla lokatorów, którzy nie segregują.";
+  return {kind:"choice", tag:"Zdarzenie losowe", tagCls:"random", emoji:"🧐", title:"Kontrola segregacji",
+    text:who+" Worki nie są twoje, ale pojemnik jest wspólny i sprawa dotyczy wszystkich.",
+    options:[
+      {label:"Posprzątaj i posegreguj wszystko sam", hint:"Około 2 godzin pracy, zero opłaty.",
+       fx:{m:0,r:9,t:-2},
+       outcome:"Po dwóch godzinach pojemniki wyglądają wzorowo. Kontrola odpuściła, a sąsiedzi zaczęli pytać, co gdzie wrzucać.",
+       explain:"Gmina może naliczyć podwyższoną opłatę za brak segregacji, zwykle od dwóch do czterech razy wyższą od podstawowej. Czyste pojemniki to najprostsza obrona."},
+      {label:"Zapłać podwyższoną opłatę i miej spokój", hint:"Koszt "+fmtMoney(fine)+", zero pracy.",
+       fx:{m:-fine,r:-6,t:0},
+       outcome:"Opłata poszła z konta, a pojemniki dalej wyglądają tak samo. Przy następnej kontroli historia może się powtórzyć.",
+       explain:"Podwyższona opłata za brak segregacji boli bardziej niż koszt worków i chwili uwagi. Płacenie nie naprawia przyczyny."},
+      {label:"Odwołaj się i pokaż, że segregujesz", hint:"Około 1 godziny na pismo i zdjęcia. Szansa powodzenia około 70%.",
+       fx:{m:0,r:6,t:-1}, chance:0.7,
+       outcome:"Odwołanie zadziałało. Zdjęcia twoich pojemników i paragonów za worki przekonały urzędnika, opłata cofnięta.",
+       failFx:{m:-fine,r:-3,t:-1},
+       failOutcome:"Odwołanie odrzucone. Bez dowodów na to, czyje były worki, opłata "+fmtMoney(fine)+" została do zapłaty.",
+       explain:"Przy wspólnych pojemnikach trudno wskazać winnego. Pomaga dokumentowanie własnej segregacji i rozmowa z administracją, zanim przyjdzie kontrola."}
+    ]};
+}
+
+function evGabaryty(mode){
+  var item = mode==="firma" ? "stary regał magazynowy" : "stara kanapa";
+  var cost = mode==="firma" ? 220 : 150;
+  return {kind:"choice", tag:"Gabaryty", tagCls:"", emoji:"🛋️", title:"Wielki mebel do wyrzucenia",
+    text:"W kącie stoi "+item+", który tylko zajmuje miejsce. Zbiórka odpadów wielkogabarytowych w twojej okolicy jest za tydzień, a firma wywozowa może przyjechać dziś.",
+    options:[
+      {label:"Wystaw w terminie zbiórki gabarytów", hint:"Za darmo w ramach opłaty za odpady, około 1 godziny na wyniesienie.",
+       fx:{m:0,r:6,t:-1},
+       outcome:"Mebel poczekał tydzień i zniknął w dniu zbiórki. Zero kosztów, a miejsce w końcu wolne.",
+       explain:"Odpady wielkogabarytowe, jak meble, gmina odbiera w wyznaczonych terminach albo przyjmuje w PSZOK. Wystawianie ich poza terminem grozi mandatem."},
+      {label:"Zamów wywóz na dziś", hint:"Koszt "+fmtMoney(cost)+", sprawa zamknięta od razu.",
+       fx:{m:-cost,r:3,t:-0.5},
+       outcome:"Ekipa przyjechała po południu i zabrała mebel. Drogo, ale kąt jest wolny już dziś.",
+       explain:"Płatny wywóz ma sens, gdy termin goni. W pozostałych przypadkach zbiórka gabarytów albo PSZOK robią to samo za darmo."},
+      {label:"Porzuć przy śmietniku i udaj, że to nie twój", hint:"Zero kosztów dziś. Ryzyko mandatu i wstydu.",
+       fx:{m:0,r:-4,t:0}, chance:0.55,
+       outcome:"Mebel zniknął po dwóch dniach, zabrany przez kogoś z okolicy. Udało się, ale sąsiedzi patrzą na ciebie podejrzliwie.",
+       failFx:{m:-300,r:-12,t:-1},
+       failOutcome:"Kamera przy śmietniku nagrała wynoszenie mebla. Mandat 300 zł i rozmowa ze strażą miejską zamknęły sprawę.",
+       explain:"Porzucanie gabarytów przy śmietniku poza terminem zbiórki to wykroczenie. Mandat potrafi kosztować więcej niż płatny wywóz."}
+    ]};
+}
+
+function evSprzedaz(mode){
+  var item = mode==="firma" ? "cztery krzesła biurowe po wymianie wyposażenia" : "rower, na którym nikt już nie jeździ";
+  var price = mode==="firma" ? rnd(220,320) : rnd(110,180);
+  var quick = Math.round(price*0.55);
+  return {kind:"choice", tag:"Ekonomia", tagCls:"money", emoji:"🏷️", title:"Sprzedać zamiast wyrzucić",
+    text:"Masz "+item+". Stan dobry, tylko kurz trzeba zetrzeć. Ogłoszenie w internecie może dać ok. <strong>"+fmtMoney(price)+"</strong>, a skup używanych rzeczy zapłaci od ręki "+fmtMoney(quick)+".",
+    options:[
+      {label:"Wystaw ogłoszenie i poczekaj na kupca", hint:"Około 2 godzin na zdjęcia, opis i spotkania.",
+       fx:{m:price,r:7,t:-2},
+       outcome:"Po trzech dniach kupiec przyjechał, zapłacił gotówką i jeszcze podziękował. Rzeczy dostały drugie życie.",
+       explain:"Sprzedaż używanych rzeczy to najprostsza ekonomia obiegu zamkniętego: pieniądze wracają do budżetu, a przedmiot nie trafia na składowisko."},
+      {label:"Sprzedaj od ręki w skupie używanych rzeczy", hint:"Szybko, około pół godziny, ale tylko "+fmtMoney(quick)+".",
+       fx:{m:quick,r:5,t:-0.5},
+       outcome:"Skup zapłacił od razu. Mniej niż z ogłoszenia, ale sprawa zamknięta w pół godziny.",
+       explain:"Różnica między ceną z ogłoszenia a skupem to cena twojego czasu. Przy drogich rzeczach ogłoszenie zwykle wygrywa."},
+      {label:"Oddaj za darmo komuś z okolicy", hint:"Około 1 godziny, zero pieniędzy, dużo dobrej energii.",
+       fx:{m:0,r:10,t:-1},
+       outcome:"Rzeczy trafiły do sąsiadów, którzy właśnie ich potrzebowali. Budżet bez zmian, reputacja w okolicy rośnie.",
+       explain:"Oddawanie sprawnych rzeczy to też zysk, tylko nie w złotówkach. Mniej odpadów i lepsze relacje z sąsiadami."}
+    ]};
+}
+
+function evBdo(){
+  return {kind:"choice", tag:"Firma i prawo", tagCls:"", emoji:"📋", title:"Czy twoja firma musi mieć BDO?",
+    text:"Klient pyta o kartę przekazania odpadów, a ty nie wiesz, czy twoja firma powinna być w rejestrze BDO. Firma wytwarza odpady opakowaniowe i czasem zużyty sprzęt. Kary za brak wpisu zaczynają się od 1000 zł.",
+    options:[
+      {label:"Sprawdź obowiązek i zarejestruj firmę, jeśli trzeba", hint:"Około 3 godzin z lekturą przepisów i wnioskiem. Pomoc księgowej 120 zł.",
+       fx:{m:-120,r:10,t:-3},
+       outcome:"Okazało się, że wpis jest potrzebny. Firma jest w rejestrze, ewidencja prowadzona, klient dostał dokumenty.",
+       explain:"BDO dotyczy między innymi wytwórców odpadów innych niż komunalne i firm wprowadzających produkty w opakowaniach. Część małych firm ma zwolnienia z ewidencji, ale obowiązek wpisu warto sprawdzić indywidualnie."},
+      {label:"Zleć obsługę BDO firmie zewnętrznej", hint:"Koszt 350 zł, około 1 godziny na umowę i przekazanie danych.",
+       fx:{m:-350,r:8,t:-1},
+       outcome:"Zewnętrzna firma ogarnęła rejestr i sprawozdania. Drożej, ale twój czas został na klientów.",
+       explain:"Outsourcing BDO ma sens, gdy odpadów jest dużo albo brakuje czasu. Odpowiedzialność za dane i tak zostaje po stronie firmy."},
+      {label:"Olej temat, jakoś to będzie", hint:"Zero kosztów dziś. Ryzyko kary przy kontroli.",
+       fx:{m:0,r:-5,t:0.5}, chance:0.5,
+       outcome:"Przez dwa tygodnie nikt nie pytał. Temat wraca jednak przy każdej większej umowie i dalej wisi nad firmą.",
+       failFx:{m:-1000,r:-12,t:-2},
+       failOutcome:"Kontrola znalazła brak wpisu do BDO. Kara 1000 zł i obowiązek uzupełnienia dokumentów w terminie.",
+       explain:"Brak wpisu do BDO, gdy jest wymagany, grozi karą administracyjną od 1000 zł. Sprawdzenie obowiązku kosztuje zwykle mniej niż kara."}
+    ]};
+}
+
+function evWspolnota(){
+  return {kind:"choice", tag:"Dom i sąsiedzi", tagCls:"", emoji:"🏢", title:"Przepełniony śmietnik wspólnoty",
+    text:"Pojemniki przy budynku są przepełnione, a kartony leżą obok, bo nikt ich nie zgniata. Administracja zapowiada podwyżkę opłat, jeśli tak dalej pójdzie.",
+    options:[
+      {label:"Zorganizuj sąsiadów i posprzątajcie razem", hint:"Około 2 godzin w sobotę, zero kosztów.",
+       fx:{m:0,r:10,t:-2},
+       outcome:"W godzinę śmietnik wyglądał jak nowy, a sąsiedzi umówili się na zgniatanie kartonów. Administracja wycofała zapowiedź podwyżki.",
+       explain:"Zgniecione kartony zajmują kilka razy mniej miejsca. Przy wspólnych pojemnikach to najprostszy sposób na uniknięcie przepełnienia."},
+      {label:"Zgłoś sprawę do administracji ze zdjęciami", hint:"Około pół godziny na wiadomość i zdjęcia.",
+       fx:{m:0,r:5,t:-0.5},
+       outcome:"Administracja zamówiła dodatkowy odbiór i powiesiła instrukcję segregacji. Pomogło, choć kartony dalej rosną w weekendy.",
+       explain:"Zdjęcia i konkretny opis działają lepiej niż narzekanie. Administracja może zmienić częstotliwość odbiorów albo wielkość pojemników."},
+      {label:"Wyrzucaj dalej jak wszyscy", hint:"Zero wysiłku. Podwyżka opłat coraz bliżej.",
+       fx:{m:-60,r:-7,t:0},
+       outcome:"Po miesiącu opłata za odpady wzrosła o 60 zł, bo gmina naliczyła stawkę za brak segregacji dla całego budynku.",
+       explain:"Przy wspólnych pojemnikach błędy jednych płacą wszyscy. Dlatego wspólnoty coraz częściej inwestują w zamykane wiaty śmietnikowe."}
+    ]};
+}
+
+/* ---- opcjonalne wydarzenia wyboru ---- */
+var OPTIONAL = [
+  {modes:["dom","firma"], make:function(mode){ return {kind:"choice", tag:"Po remoncie", tagCls:"", emoji:"🧱",
+    title:"Gruz, farby i stare rury",
+    text:(mode==="firma"?"Po remoncie lokalu":"Po remoncie łazienki")+" zostały: worek gruzu, puszki po farbie i kilka metalowych elementów. Wszystko kusi, żeby wrzucić do jednego pojemnika.",
+    options:[
+      {label:"Rozdziel i zawieź do PSZOK", hint:"Około 2 godzin. Gruz i farby przyjmą za darmo w ramach opłaty.",
+       fx:{m:0,r:9,t:-2},
+       outcome:"PSZOK przyjął gruz i farby bez dopłaty. Metal zostawiłeś na osobną sprzedaż na skupie.",
+       explain:"Gruz i odpady niebezpieczne, jak farby, trafiają do PSZOK. Mieszkańcy zwykle oddają je tam bez dodatkowej opłaty, w ramach opłaty za odpady."},
+      {label:"Zamów kontener na odpady poremontowe", hint:"Koszt 250 zł, zero jazdy.",
+       fx:{m:-250,r:5,t:-0.5},
+       outcome:"Kontener przyjechał, wszystko zniknęło w jeden dzień. Wygodnie, ale 250 zł poszło z budżetu.",
+       explain:"Kontener opłaca się przy dużych remontach. Przy jednym worku gruzu PSZOK robi to samo za darmo."},
+      {label:"Wrzuć wszystko do zmieszanych", hint:"Szybko i za darmo. Do czasu kontroli.",
+       fx:{m:0,r:-6,t:0}, chance:0.5,
+       outcome:"Worki zniknęły z pojemnikiem. Tym razem nikt nie zauważył, ale ekipa odbierająca odpady mogła odmówić odbioru.",
+       failFx:{m:-200,r:-12,t:-1},
+       failOutcome:"Firma odbierająca odpady odmówiła odbioru i zgłosiła sprawę. Kara 200 zł i obowiązek posprzątania pojemnika.",
+       explain:"Odpady budowlane i niebezpieczne w pojemniku na zmieszane mogą skończyć się odmową odbioru i karą. PSZOK jest od tego, żeby nie ryzykować."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(mode){ return {kind:"choice", tag:"Elektrośmieci", tagCls:"", emoji:"🔌",
+    title: mode==="firma" ? "Stara drukarka do wymiany" : "Stara lodówka do wymiany",
+    text:"Kupujesz nowy sprzęt, a stary nadal działa, tylko głośno i prądożernie. Sklep oferuje odbiór starego sprzętu przy dostawie nowego, za darmo.",
+    options:[
+      {label:"Oddaj stary sprzęt przy dostawie nowego", hint:"Za darmo, zero dodatkowego czasu.",
+       fx:{m:0,r:8,t:0},
+       outcome:"Ekipa zabrała stary sprzęt razem z opakowaniami. Sprzęt trafił do recyklingu, odzyskane zostaną metale i tworzywa.",
+       explain:"Przy zakupie nowego sprzętu sklep ma obowiązek przyjąć stary tego samego rodzaju, za darmo, w systemie jeden za jeden. Elektrośmieci można też oddać do PSZOK."},
+      {label:"Sprzedaj stary sprzęt przez ogłoszenie", hint:"Około 2 godzin, możliwy zysk 120 zł.",
+       fx:{m:120,r:6,t:-2},
+       outcome:"Kupiec znalazł się po kilku dniach i zapłacił 120 zł. Sprzęt działa dalej u kogoś innego.",
+       explain:"Sprawny sprzęt warto sprzedać albo oddać. Dopiero niesprawny powinien trafić do recyklingu jako elektroodpad."},
+      {label:"Wystaw przy śmietniku", hint:"Zero wysiłku, ryzyko mandatu.",
+       fx:{m:0,r:-6,t:0}, chance:0.5,
+       outcome:"Sprzęt zniknął w nocy. Nie wiadomo, czy trafił do recyklingu, czy do lasu.",
+       failFx:{m:-250,r:-12,t:-1},
+       failOutcome:"Straż miejska ustaliła właściciela po numerze seryjnym. Mandat 250 zł.",
+       explain:"Elektrośmieci zawierają substancje niebezpieczne i cenne metale. Porzucanie ich przy śmietniku grozi mandatem, a oddanie jest darmowe."}
+    ]}; }},
+  {modes:["dom"], make:function(){ return {kind:"choice", tag:"Jedzenie", tagCls:"", emoji:"🥘",
+    title:"Za dużo jedzenia przed wyjazdem",
+    text:"Wyjeżdżasz na tydzień, a w lodówce zostały ugotowane dania, jogurty i warzywa. Część da się zamrozić, część oddać do jadłodzielni.",
+    options:[
+      {label:"Zamroź, co się da, resztę zanieś do jadłodzielni", hint:"Około 1 godziny pracy.",
+       fx:{m:0,r:9,t:-1},
+       outcome:"Lodówka pusta, jedzenie uratowane. Po powrocie zamrożone dania czekają na gorszy dzień.",
+       explain:"Marnowanie jedzenia to strata pieniędzy i zasobów. Jadłodzielnie przyjmują żywność, która nadaje się jeszcze do spożycia."},
+      {label:"Wyrzuć wszystko do bio", hint:"Szybko, około kwadransa.",
+       fx:{m:0,r:2,t:-0.25},
+       outcome:"Bio pojemnik pełny, lodówka czysta. Jedzenie trafi do kompostu zamiast na talerz.",
+       explain:"Resztki jedzenia bez mięsa i kości trafiają do brązowego. Zasady co do resztek mięsnych różnią się w gminach, sprawdź lokalne wytyczne."},
+      {label:"Zostaw w lodówce, jakoś to będzie", hint:"Zero pracy dziś, zapach po powrocie gratis.",
+       fx:{m:-40,r:-6,t:-1},
+       outcome:"Po powrocie lodówka wymagała gruntownego mycia, a część produktów trzeba było dokupić. Koszt: 40 zł i godzina sprzątania.",
+       explain:"Przegląd lodówki przed wyjazdem oszczędza pieniądze i nerwy. Zamrażarka jest najlepszym przyjacielem wyjazdów."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(mode){ return {kind:"choice", tag:"Naprawa", tagCls:"money", emoji:"🛠️",
+    title: mode==="firma" ? "Ekspres w biurze przestał działać" : "Ekspres do kawy przestał działać",
+    text:"Serwis wycenia naprawę na 140 zł i daje rok gwarancji. Nowy ekspres kosztuje 450 zł, a używany z ogłoszenia 200 zł bez gwarancji.",
+    options:[
+      {label:"Napraw w serwisie", hint:"Koszt 140 zł, około 1 godziny na dowóz i odbiór.",
+       fx:{m:-140,r:8,t:-1},
+       outcome:"Ekspres działa jak nowy, a 310 zł zostało w budżecie. Serwisant wymienił tylko zużytą uszczelkę i pompę.",
+       explain:"Naprawa zwykle kosztuje ułamek ceny nowego sprzętu i ogranicza elektrośmieci. Warto pytać o kosztorys przed decyzją."},
+      {label:"Kup nowy ekspres", hint:"Koszt 450 zł, dostawa jutro.",
+       fx:{m:-450,r:0,t:-0.5},
+       outcome:"Nowy ekspres lśni na blacie, a stary czeka na oddanie do recyklingu. Budżet odczuł zakup wyraźnie.",
+       explain:"Nowy sprzęt ma sens, gdy naprawa zbliża się do połowy jego ceny albo stary model zużywa dużo energii."},
+      {label:"Kup używany z ogłoszenia", hint:"Koszt 200 zł, ryzyko ukrytych wad.",
+       fx:{m:-200,r:5,t:-1.5}, chance:0.65,
+       outcome:"Używany ekspres działa bez zarzutu. Oszczędność 250 zł wobec nowego i jeden sprzęt mniej na śmietniku.",
+       failFx:{m:-340,r:0,t:-2},
+       failOutcome:"Używany ekspres padł po tygodniu. Naprawa kosztowała kolejne 140 zł, razem wyszło prawie jak nowy.",
+       explain:"Kupując używany sprzęt, sprawdź go na miejscu i pytaj o historię napraw. Ryzyko jest częścią ceny."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(){ return {kind:"choice", tag:"Zdarzenie losowe", tagCls:"random", emoji:"📈",
+    title:"Ceny miedzi skaczą",
+    text:"Masz w garażu 4 kg miedzi po dawnych pracach. Dziś skup płaci ok. 40 zł/kg, czyli 160 zł. Znajomy mówi, że ceny rosną i za tydzień może być lepiej. Może też spaść.",
+    options:[
+      {label:"Sprzedaj dziś za ok. 160 zł", hint:"Około 1 godziny na skup.",
+       fx:{m:160,r:5,t:-1},
+       outcome:"Gotówka w kieszeni, garaż lżejszy. Pewne 160 zł zamiast zgadywania.",
+       explain:"Ceny złomu zmieniają się wraz z giełdą metali. Przy małych ilościach różnica kilku złotych na kilogramie rzadko wynagradza czekanie i kolejne wyjazdy."},
+      {label:"Poczekaj tydzień na lepszą cenę", hint:"Zero pracy dziś, wynik niepewny.",
+       fx:{m:196,r:5,t:-1}, chance:0.5,
+       outcome:"Cena wzrosła do 49 zł/kg. Sprzedałeś za 196 zł, czyli 36 zł więcej niż tydzień wcześniej.",
+       failFx:{m:124,r:3,t:-1},
+       failOutcome:"Cena spadła do 31 zł/kg. Dostałeś 124 zł, czyli 36 zł mniej niż przy sprzedaży od razu.",
+       explain:"Czekanie na lepszą cenę złomu to spekulacja. Przy 4 kg stawka jest mała, przy tonach metalu firmy robią to zawodowo."},
+      {label:"Zostaw miedź na później, przyda się", hint:"Zero pracy, zero pieniędzy.",
+       fx:{m:0,r:0,t:0},
+       outcome:"Miedź dalej leży w garażu. Może się przyda, a może za rok znów będziesz się zastanawiać.",
+       explain:"Surowiec w garażu nie pracuje. Jeśli nie masz planu na metal, skup zamienia go w budżet."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(mode){ return {kind:"choice", tag:"Puszki", tagCls:"money", emoji:"🥫",
+    title:"Worek puszek bez kaucji",
+    text:"Uzbierał się worek aluminiowych puszek bez oznaczenia kaucji, razem 3 kg. Skup płaci za puszki aluminiowe ok. 5,30 zł/kg, czyli ok. 15,90 zł. Żółty pojemnik stoi pod domem.",
+    options:[
+      {label:"Zawieź puszki na skup przy okazji", hint:"Około pół godziny, zysk ok. 16 zł.",
+       fx:{m:16,r:6,t:-0.5},
+       outcome:"Skup wypłacił 15,90 zł. Niewiele, ale worek zniknął, a aluminium wróci do obiegu.",
+       explain:"Puszki aluminiowe na skupie to ok. 5,30 zł/kg. Puszki z oznaczeniem kaucji są warte więcej w kaucjomacie, bo 0,50 zł za sztukę."},
+      {label:"Wrzuć puszki do żółtego pojemnika", hint:"Minuta pracy, zero złotych.",
+       fx:{m:0,r:4,t:0},
+       outcome:"Puszki trafiły do recyklingu. Aluminium odzyskane, tylko bez wypłaty dla ciebie.",
+       explain:"Żółty pojemnik też prowadzi puszki do recyklingu. Skup dokłada do tego kilka złotych za twój czas."},
+      {label:"Zbieraj dalej, aż worek będzie większy", hint:"Zero pracy dziś, worek rośnie w kącie.",
+       fx:{m:0,r:-2,t:0},
+       outcome:"Worek rośnie i zajmuje coraz więcej miejsca. Za miesiąc decyzja wróci, tylko z większym workiem.",
+       explain:"Zbieranie surowców ma sens do pewnej ilości. Potem koszt miejsca i bałaganu przewyższa zysk ze skupu."}
+    ]}; }},
+  {modes:["firma"], make:function(){ return {kind:"choice", tag:"Firma", tagCls:"", emoji:"📦",
+    title:"Kartony po dostawach zalewają zaplecze",
+    text:"Po tygodniu dostaw zaplecze jest pełne kartonów. Pojemnik na papier przepełniony, a część kartonów jest czysta i nadaje się do ponownego użycia przy wysyłkach.",
+    options:[
+      {label:"Zgnieć kartony i zostaw czyste do wysyłek", hint:"Około 2 godzin pracy, oszczędność na opakowaniach 90 zł.",
+       fx:{m:90,r:8,t:-2},
+       outcome:"Zaplecze odzyskane, a czyste kartony posłużą przy wysyłkach. Mniej kupowanych opakowań w tym miesiącu.",
+       explain:"Ponowne użycie kartonów to oszczędność i mniej odpadów. Reszta, zgnieciona, mieści się w pojemniku na papier."},
+      {label:"Zamów dodatkowy odbiór papieru", hint:"Koszt 120 zł, zero pracy.",
+       fx:{m:-120,r:4,t:0},
+       outcome:"Dodatkowy odbiór rozwiązał problem w jeden dzień. Budżet lżejszy o 120 zł.",
+       explain:"Dodatkowe odbiory warto porównać ze zmianą umowy na większy pojemnik. Przy regularnych dostawach większy pojemnik bywa tańszy."},
+      {label:"Wrzuć kartony do zmieszanych", hint:"Szybko, ale papier stracony i ryzyko kary.",
+       fx:{m:0,r:-8,t:-0.5},
+       outcome:"Pojemnik na zmieszane pełny kartonów, a kontrola mogłaby to źle ocenić. Papier, który mógł wrócić do obiegu, pojedzie na składowisko.",
+       explain:"Karton w zmieszanych to stracony surowiec. Firmy płacą za odbiór odpadów, więc segregacja zwykle obniża rachunki."}
+    ]}; }},
+  {modes:["firma"], make:function(){ return {kind:"choice", tag:"Firma", tagCls:"", emoji:"👥",
+    title:"Pracownicy mieszają odpady",
+    text:"W pojemnikach firmy znowu jest wszystko wymieszane. Klienci to widzą, a gmina może naliczyć podwyższoną opłatę. Zespół mówi, że nie wie, co gdzie wrzucać.",
+    options:[
+      {label:"Zrób krótkie szkolenie i powieś ściągę", hint:"Około 2 godzin, koszt wydruków 30 zł.",
+       fx:{m:-30,r:10,t:-2},
+       outcome:"Po szkoleniu pojemniki wyglądają porządnie, a ściąga przy śmietniku kończy dyskusje. Klienci zauważyli różnicę.",
+       explain:"W firmach segregacja działa, gdy zasady są proste i widoczne. Krótka ściąga przy pojemnikach robi więcej niż regulamin w szufladzie."},
+      {label:"Wyznacz jedną osobę do pilnowania pojemników", hint:"Koszt 200 zł premii miesięcznie, około pół godziny ustaleń.",
+       fx:{m:-200,r:7,t:-0.5},
+       outcome:"Pojemniki są pilnowane, ale zespół czuje się kontrolowany. Działa, choć drogo i bez budowania nawyku.",
+       explain:"Odpowiedzialność jednej osoby pomaga na start, ale nawyk całego zespołu jest tańszy w utrzymaniu."},
+      {label:"Zignoruj, klienci i tak kupują", hint:"Zero kosztów dziś, ryzyko kary i wizerunku.",
+       fx:{m:0,r:-9,t:0}, chance:0.5,
+       outcome:"Tym razem obyło się bez kontroli. Pojemniki dalej straszą przy wejściu.",
+       failFx:{m:-450,r:-12,t:-1},
+       failOutcome:"Kontrola gminy naliczyła podwyższoną opłatę 450 zł. Zdjęcie pojemników trafiło też do lokalnej grupy w internecie.",
+       explain:"Dla firmy segregacja to i koszty, i wizerunek. Podwyższona opłata za brak segregacji potrafi być kilkukrotnie wyższa od podstawowej."}
+    ]}; }},
+  {modes:["dom"], make:function(){ return {kind:"choice", tag:"Dom", tagCls:"", emoji:"🎉",
+    title:"Po domowej imprezie",
+    text:"Po urodzinach zostały butelki, puszki z kaucją, kartony po pizzy z tłustymi plamami i resztki jedzenia. Goście poszli, bałagan został.",
+    options:[
+      {label:"Posegreguj wszystko na spokojnie", hint:"Około 1 godziny. Kaucja z puszek i butelek wróci przy zakupach.",
+       fx:{m:14,r:9,t:-1},
+       outcome:"Butelki i puszki z kaucją dały 14 zł zwrotu, resztki trafiły do bio, a tłuste kartony po pizzy do zmieszanych. Mieszkanie czyste.",
+       explain:"Zatłuszczony karton po pizzy nie nadaje się do papieru, trafia do zmieszanych. Czyste wieczko pudełka może iść do niebieskiego."},
+      {label:"Wrzuć wszystko do jednego worka", hint:"Kwadrans pracy, zero zwrotu kaucji.",
+       fx:{m:0,r:-8,t:-0.25},
+       outcome:"Worek wylądował w zmieszanych razem z kaucją i szkłem. Szybko, ale surowce stracone.",
+       explain:"Po imprezie najwięcej traci się na kaucji. Puszki i butelki z oznaczeniem warto odłożyć osobno, to najszybsze pieniądze w segregacji."},
+      {label:"Zostaw sprzątanie na jutro", hint:"Zero pracy dziś, zapach jutro.",
+       fx:{m:0,r:-4,t:-1},
+       outcome:"Rano bałagan wyglądał gorzej niż wieczorem, a sprzątanie zajęło godzinę. Kaucja przynajmniej nie uciekła.",
+       explain:"Resztki jedzenia szybko psują się i przyciągają owady. Bioodpady po imprezie najlepiej wynieść tego samego wieczoru."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(){ return {kind:"choice", tag:"Olej kuchenny", tagCls:"", emoji:"🫙",
+    title:"Słoik zużytego oleju",
+    text:"Po smażeniu został słoik zużytego oleju. Zlew kusi, bo jest najbliżej, ale olej w kanalizacji robi zatory i szkodzi oczyszczalni.",
+    options:[
+      {label:"Oddaj olej do PSZOK albo punktu zbiórki", hint:"Około 1 godziny, przy okazji innych spraw.",
+       fx:{m:0,r:9,t:-1},
+       outcome:"Olej trafił do punktu zbiórki, skąd pojedzie do przetworzenia, między innymi na biopaliwo.",
+       explain:"Zużyty olej kuchenny oddaje się do PSZOK albo specjalnych pojemników. Jedna łyżka oleju potrafi zanieczyścić dużo wody."},
+      {label:"Wylej do zlewu z gorącą wodą", hint:"Minuta pracy, problem znika z oczu.",
+       fx:{m:-90,r:-10,t:0},
+       outcome:"Po miesiącu rury się zatkały, a hydraulik wziął 90 zł za udrożnienie. Olej w zlewie wraca jak bumerang.",
+       explain:"Olej zastyga w rurach i tworzy zatory. Koszt hydraulika zwykle przewyższa wysiłek oddania oleju do punktu zbiórki."},
+      {label:"Wrzuć słoik z olejem do zmieszanych", hint:"Szybko, ale szkło i olej zmarnowane.",
+       fx:{m:0,r:-5,t:0},
+       outcome:"Słoik wylądował w zmieszanych. Bez zatoru, ale też bez recyklingu szkła i oleju.",
+       explain:"Zamknięty słoik z olejem w zmieszanych to mniejsze zło niż zlew, ale punkt zbiórki odzyskuje i olej, i szkło."}
+    ]}; }},
+  {modes:["dom","firma"], make:function(mode){ return {kind:"choice", tag:"Zakupy", tagCls:"money", emoji:"🧺",
+    title:"Zakupy bez zbędnych opakowań",
+    text:(mode==="firma"?"Zaopatrzenie firmy":"Cotygodniowe zakupy")+" można zrobić na dwa sposoby: szybko i w jednorazowych opakowaniach, albo z własnymi torbami i pojemnikami, kupując część produktów na wagę.",
+    options:[
+      {label:"Własne torby i produkty na wagę", hint:"Około pół godziny dłużej, oszczędność ok. 35 zł na opakowaniach i promocjach.",
+       fx:{m:35,r:8,t:-0.5},
+       outcome:"Zakupy tańsze o 35 zł, a kosz na plastik prawie pusty w tym tygodniu.",
+       explain:"Produkty na wagę i własne opakowania ograniczają odpady u źródła. To jedyny odpad, którego nie trzeba potem segregować."},
+      {label:"Szybkie zakupy w jednorazówkach", hint:"Bez dodatkowego czasu, więcej opakowań do segregacji.",
+       fx:{m:-20,r:-3,t:0},
+       outcome:"Zakupy szybkie, ale torby i tacki zapełniły żółty pojemnik. Opłaty za torby zjadły 20 zł.",
+       explain:"Jednorazowe torby i opakowania kosztują przy kasie i potem w pojemniku. Własna torba zwraca się po kilku zakupach."},
+      {label:"Zamów z dostawą w kartonach", hint:"Koszt dostawy 25 zł, kartony do niebieskiego.",
+       fx:{m:-25,r:2,t:0.5},
+       outcome:"Dostawa przyjechała pod drzwi, a kartony po zgnieceniu zmieściły się w niebieskim. Wygodnie, za 25 zł.",
+       explain:"Dostawa oszczędza czas, ale dokłada kartonów. Zgniatanie ich przed wyrzuceniem chroni przed przepełnieniem pojemnika."}
+    ]}; }},
+  {modes:["dom"], make:function(){ return {kind:"choice", tag:"Bio", tagCls:"", emoji:"🌱",
+    title:"Kompostownik na balkon albo ogród",
+    text:"Bioodpady z kuchni to kilka kilogramów tygodniowo. Kompostownik kosztuje 80 zł, a gotowy kompost przyda się roślinom. Gmina w niektórych miejscach obniża opłatę za kompostowanie.",
+    options:[
+      {label:"Kup kompostownik i zacznij kompostować", hint:"Koszt 80 zł, około 1 godziny na ustawienie.",
+       fx:{m:-80,r:10,t:-1},
+       outcome:"Po kilku tygodniach pierwszy kompost trafił do doniczek. Brązowy pojemnik prawie pusty.",
+       explain:"Kompostowanie zamyka obieg bioodpadów w domu. Część gmin daje zniżkę w opłacie za odpady dla osób kompostujących."},
+      {label:"Zostań przy brązowym pojemniku", hint:"Zero kosztów i zero zmian.",
+       fx:{m:0,r:3,t:0},
+       outcome:"Bioodpady dalej jeżdżą do gminnej kompostowni. Też dobrze, tylko bez własnego kompostu.",
+       explain:"Brązowy pojemnik to pełnoprawna segregacja bio. Kompostownik dokłada oszczędność i nawóz, ale wymaga miejsca."},
+      {label:"Wrzucaj bio do zmieszanych, mniej chodzenia", hint:"Zero wysiłku, gorsza segregacja.",
+       fx:{m:0,r:-8,t:0},
+       outcome:"Zmieszane zaczęły pachnieć, a bioodpady straciły szansę na kompost. Sąsiedzi zauważyli pierwsi.",
+       explain:"Bioodpady w zmieszanych psują się i utrudniają recykling reszty. Brązowy pojemnik istnieje właśnie po to, żeby je oddzielić."}
+    ]}; }}
+];
+
+/* ================= stan gry ================= */
+var MODES = {
+  dom:   {label:"Gospodarstwo domowe", start:{m:500, r:50, t:6},  goal:{m:650,  r:70, t:5}, grades:{S:650,A:500,B:350,C:200}},
+  firma: {label:"Mała firma",          start:{m:1600,r:50, t:6},  goal:{m:1900, r:70, t:5}, grades:{S:820,A:640,B:440,C:260}}
+};
+var state = null;
+var selectedMode = "dom";
+
+function fmtMoney(v){
+  var neg = v<0; var a=Math.abs(v);
+  var s = (Math.round(a*100)/100).toFixed(2).replace(".",",").replace(/,00$/,"");
+  s = s.replace(/\B(?=(\d{3})+(?!\d))/g," ");
+  return (neg?"-":"")+s+" zł";
+}
+function fmtNum(v){ return String(v).replace(".",","); }
+function fmtTime(v){ return fmtNum(Math.round(v*10)/10)+" h"; }
+function fmtDeltaMoney(v){ return (v>0?"+":"")+fmtMoney(v); }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function buildDeck(mode){
+  var specials = shuffle(SORT_ITEMS.filter(function(i){return i.special;}));
+  var normal = shuffle(SORT_ITEMS.filter(function(i){return !i.special;}));
+  var sortPicks = specials.slice(0,2).concat(normal.slice(0,4));
+  var sortEvents = sortPicks.map(function(it){
+    return {kind:"sort", tag:"Segregacja", tagCls:"sort", emoji:it.emoji,
+      title:"Gdzie to wyrzucić?", item:it.item, scene:it.scene,
+      answer:it.answer, also:it.also||[], explain:it.explain};
+  });
+  var choice = [evKaucja(mode), evZlom(mode), evKara(mode), evGabaryty(mode), evSprzedaz(mode),
+                mode==="firma" ? evBdo() : evWspolnota()];
+  var optional = shuffle(OPTIONAL.filter(function(o){return o.modes.indexOf(mode)>=0;}))
+                   .slice(0,2).map(function(o){return o.make(mode);});
+  var deck = shuffle(sortEvents.concat(choice, optional));
+  deck.forEach(function(ev){ if(ev.kind==="choice") ev.options=shuffle(ev.options); });
+  /* dzien 1: latwa segregacja na rozgrzewke */
+  var firstSort = -1;
+  for(var i=0;i<deck.length;i++){ if(deck[i].kind==="sort" && deck[i].answer!=="pszok" && deck[i].answer!=="point"){ firstSort=i; break; } }
+  if(firstSort>0){ var t=deck[0]; deck[0]=deck[firstSort]; deck[firstSort]=t; }
+  return deck;
+}
+
+function startGame(mode){
+  var cfg = MODES[mode];
+  state = {mode:mode, day:0, m:cfg.start.m, r:cfg.start.r, t:cfg.start.t,
+           deck:buildDeck(mode), correct:0, wrong:0, streak:0, bestStreak:0,
+           earned:0, spent:0, log:[], morning:false};
+  document.getElementById("screen-start").classList.add("hidden");
+  document.getElementById("screen-game").classList.remove("hidden");
+  buildSegments();
+  renderHud(false);
+  renderEvent();
+  window.scrollTo(0,0);
+}
+
+function buildSegments(){
+  var seg=document.getElementById("segments"); seg.innerHTML="";
+  for(var i=0;i<14;i++){ seg.appendChild(document.createElement("span")); }
+}
+function renderHud(pulse){
+  var money=document.getElementById("val-money");
+  money.textContent=fmtMoney(state.m);
+  money.classList.toggle("negative", state.m<0);
+  document.getElementById("val-rep").textContent=state.r+"/100";
+  document.getElementById("rep-fill").style.width=state.r+"%";
+  document.getElementById("val-time").textContent=fmtTime(state.t);
+  document.getElementById("day-label").textContent="Dzień "+Math.min(state.day+1,14)+" z 14";
+  var seg=document.getElementById("segments").children;
+  for(var i=0;i<seg.length;i++){
+    seg[i].className = i<state.day ? "done" : (i===state.day ? "today" : "");
+  }
+  if(pulse){
+    ["res-money","res-rep","res-time"].forEach(function(id){
+      var el=document.getElementById(id);
+      el.classList.remove("pulse"); void el.offsetWidth; el.classList.add("pulse");
+    });
+  }
+  var chip=document.getElementById("morning-chip");
+  chip.classList.toggle("show", !!state.morning);
+}
+
+function applyFx(fx){
+  var before={m:state.m,r:state.r,t:state.t};
+  state.m=Math.round((state.m+(fx.m||0))*100)/100;
+  state.r=Math.max(0,Math.min(100,state.r+(fx.r||0)));
+  state.t=Math.max(0,Math.min(20,Math.round((state.t+(fx.t||0))*10)/10));
+  if((fx.m||0)>0) state.earned+=fx.m; if((fx.m||0)<0) state.spent+=-fx.m;
+  return {m:Math.round((state.m-before.m)*100)/100, r:state.r-before.r,
+          t:Math.round((state.t-before.t)*10)/10};
+}
+
+function deltaChips(d){
+  function chip(label,val,fmt){
+    var cls = val>0 ? "plus" : (val<0 ? "minus" : "zero");
+    var txt = val===0 ? label+": bez zmian" : label+": "+(val>0?"+":"")+fmt(val);
+    return '<span class="delta '+cls+'">'+txt+'</span>';
+  }
+  return '<div class="delta-row">'
+    + chip("Budżet", d.m, function(v){return fmtMoney(v);})
+    + chip("Reputacja", d.r, function(v){return String(v);})
+    + chip("Czas", d.t, function(v){return fmtTime(v);})
+    + '</div>';
+}
+
+/* ================= render wydarzenia ================= */
+function renderEvent(){
+  var ev=state.deck[state.day];
+  var slot=document.getElementById("event-slot");
+  var html='<article class="card event-card" id="event-card">'
+    + '<div class="event-top"><div class="event-emoji" aria-hidden="true">'+ev.emoji+'</div>'
+    + '<div><span class="tag '+ev.tagCls+'">'+esc(ev.tag)+'</span>'
+    + '<h2>'+esc(ev.title)+'</h2></div></div>';
+  if(ev.kind==="sort"){
+    html += '<p class="event-text">'+esc(ev.scene)+'</p>'
+      + '<p class="question">Przedmiot: '+esc(ev.item)+'. Gdzie trafia?</p>'
+      + '<div class="bins" role="group" aria-label="Wybierz pojemnik">'
+      + BINS.map(function(b){
+          return '<button type="button" class="bin-btn '+b.cls+'" data-bin="'+b.id+'" aria-label="'+b.color+' pojemnik: '+b.fraction+'">'
+            + '<span class="fraction">'+b.fraction+'</span><span class="color-name">'+b.color+'</span></button>';
+        }).join("")
+      + '</div>'
+      + '<div class="special-row">'
+      + '<button type="button" class="special-btn" data-bin="pszok">PSZOK<small>punkt selektywnego zbierania odpadów</small></button>'
+      + '<button type="button" class="special-btn" data-bin="point">Apteka albo punkt zbiórki<small>leki, baterie i podobne</small></button>'
+      + '</div>';
+  } else {
+    html += '<p class="event-text">'+ev.text+'</p>';
+    if(ev.table){
+      html += '<div class="price-table"><table>'
+        + ev.table.map(function(row){ return '<tr><td>'+esc(row[0])+'</td><td>'+esc(row[1])+'</td></tr>'; }).join("")
+        + '</table></div>';
+    }
+    html += '<p class="question">Co robisz?</p><div class="options">'
+      + ev.options.map(function(o,i){
+          return '<button type="button" class="option-btn" data-opt="'+i+'">'
+            + '<span class="opt-label">'+esc(o.label)+'</span>'
+            + '<span class="opt-hint">'+esc(o.hint)+'</span></button>';
+        }).join("")
+      + '</div>';
+  }
+  html += '</article>';
+  slot.innerHTML=html;
+  slot.querySelectorAll("[data-bin]").forEach(function(btn){
+    btn.addEventListener("click", function(){ answerSort(btn.getAttribute("data-bin")); });
+  });
+  slot.querySelectorAll("[data-opt]").forEach(function(btn){
+    btn.addEventListener("click", function(){ answerChoice(parseInt(btn.getAttribute("data-opt"),10)); });
+  });
+  renderHud(false);
+}
+
+function answerSort(chosen){
+  var ev=state.deck[state.day];
+  var ok = chosen===ev.answer || ev.also.indexOf(chosen)>=0;
+  var fx = ok ? {m:0,r:6,t:0} : {m:0,r:-10,t:-0.5};
+  if(ok){ state.correct++; state.streak++; state.bestStreak=Math.max(state.bestStreak,state.streak); }
+  else { state.wrong++; state.streak=0; }
+  var d=applyFx(fx);
+  state.log.push({day:state.day+1, title:ev.item, note: ok ? "dobra segregacja" : "zła segregacja, poprawnie: "+BIN_NAMES[ev.answer]});
+  var banner = ok
+    ? '<div class="result-banner good"><span class="mark">✓</span><span>Dobrze. '+esc(ev.item)+' trafia: '+BIN_NAMES[chosen]+'.</span></div>'
+    : '<div class="result-banner bad"><span class="mark">✕</span><span>Nie tym razem. '+esc(ev.item)+' trafia: '+BIN_NAMES[ev.answer]+'.</span></div>';
+  var outcome = ok
+    ? (state.streak>=3 ? "Seria "+state.streak+" dobrych decyzji z rzędu. Tak trzymaj." : "Pojemnik przyjęty bez uwag, a reputacja rośnie.")
+    : "Trzeba poprawić segregację, co kosztuje trochę czasu i reputacji. Następnym razem będzie łatwiej.";
+  var mini = '<div class="mini-bins" aria-hidden="true">' + BINS.map(function(b){
+      var cls = b.id===ev.answer ? "correct" : (b.id===chosen && !ok ? "chosen-wrong" : "");
+      return '<span class="'+b.cls+' '+cls+'">'+b.fraction+'</span>';
+    }).join("") + '</div>';
+  renderFeedback(banner, outcome, d, ev.explain, mini, !ok);
+}
+
+function answerChoice(idx){
+  var ev=state.deck[state.day];
+  var opt=ev.options[idx];
+  var failed=false;
+  if(opt.chance && Math.random()>opt.chance) failed=true;
+  var fx = failed ? opt.failFx : opt.fx;
+  var outcome = failed ? opt.failOutcome : opt.outcome;
+  var d=applyFx(fx);
+  state.log.push({day:state.day+1, title:ev.title, note:opt.label});
+  var good = (fx.r||0)>=5 && (fx.m||0)>=0;
+  var bad = failed || (fx.r||0)<=-6;
+  var bannerCls = bad ? "bad" : (good ? "good" : "neutral");
+  var mark = bad ? "!" : "✓";
+  var banner='<div class="result-banner '+bannerCls+'"><span class="mark">'+mark+'</span><span>'+esc(opt.label)+'</span></div>';
+  renderFeedback(banner, outcome, d, opt.explain, "", failed);
+}
+
+function renderFeedback(banner, outcome, d, explain, extra, shake){
+  var slot=document.getElementById("event-slot");
+  var last = state.day===13;
+  slot.innerHTML='<article class="card event-card'+(shake?" shake":"")+'" id="event-card">'
+    + banner
+    + '<p class="outcome-text">'+esc(outcome)+'</p>'
+    + deltaChips(d)
+    + extra
+    + '<div class="explain"><strong>Warto wiedzieć</strong>'+esc(explain)+'</div>'
+    + '<button type="button" class="next-btn" id="btn-next">'+(last ? "Zobacz finał po 14 dniach" : "Następny dzień")+'</button>'
+    + '</article>';
+  renderHud(true);
+  var btn=document.getElementById("btn-next");
+  btn.focus({preventScroll:true});
+  btn.addEventListener("click", nextDay);
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function nextDay(){
+  if(state.day>=13){ renderFinale(); return; }
+  state.day++;
+  state.morning=true;
+  state.t=Math.min(20, Math.round((state.t+1)*10)/10);
+  renderEvent();
+  window.scrollTo({top:0, behavior:"smooth"});
+  setTimeout(function(){ state.morning=false; renderHud(false); }, 2600);
+}
+
+/* ================= final ================= */
+function scoreOf(){
+  var cfg=MODES[state.mode];
+  return Math.round((state.m-cfg.start.m) + (state.r-50)*10 + state.t*10 + state.correct*20 - state.wrong*30);
+}
+function gradeOf(score){
+  var g=MODES[state.mode].grades;
+  if(score>=g.S) return "S"; if(score>=g.A) return "A";
+  if(score>=g.B) return "B"; if(score>=g.C) return "C"; return "D";
+}
+function bestKey(mode){ return "ktorykosz-gra-best-"+mode; }
+function loadBest(mode){
+  try{ var raw=localStorage.getItem(bestKey(mode)); return raw?JSON.parse(raw):null; }
+  catch(e){ return null; }
+}
+function saveBest(mode, data){
+  try{ localStorage.setItem(bestKey(mode), JSON.stringify(data)); }catch(e){}
+}
+
+function renderFinale(){
+  var cfg=MODES[state.mode];
+  var score=scoreOf(), grade=gradeOf(score);
+  var goals=[
+    {label:"Budżet co najmniej "+fmtMoney(cfg.goal.m), val:fmtMoney(state.m), met:state.m>=cfg.goal.m},
+    {label:"Eko-reputacja co najmniej "+cfg.goal.r, val:state.r+"/100", met:state.r>=cfg.goal.r},
+    {label:"Wolny czas co najmniej "+fmtTime(cfg.goal.t), val:fmtTime(state.t), met:state.t>=cfg.goal.t}
+  ];
+  var metCount=goals.filter(function(g){return g.met;}).length;
+  var prevBest=loadBest(state.mode);
+  var isRecord=!prevBest || score>prevBest.score;
+  if(isRecord) saveBest(state.mode,{score:score,grade:grade,money:state.m,rep:state.r});
+  var headlines={
+    S:"Mistrz segregacji i budżetu",
+    A:"Bardzo dobra robota",
+    B:"Solidne dwa tygodnie",
+    C:"Da się lepiej, ale początek jest",
+    D:"Pojemniki wygrały tę rundę"
+  };
+  var summary="Prowadziłeś: "+cfg.label.toLowerCase()+". Cele spełnione: "+metCount+" z 3. "
+    +"Budżet zmienił się o "+fmtDeltaMoney(state.m-cfg.start.m)+", a segregacja była poprawna w "
+    +state.correct+" z "+(state.correct+state.wrong)+" decyzji.";
+  var slot=document.getElementById("event-slot");
+  slot.innerHTML='<article class="card finale" id="finale-card">'
+    + '<div class="grade-badge"><span class="grade">'+grade+'</span><small>ocena końcowa</small></div>'
+    + '<h2>'+headlines[grade]+'</h2>'
+    + '<p class="summary">'+esc(summary)+'</p>'
+    + '<p class="record-line">'+(isRecord ? "Nowy najlepszy wynik: "+score+" punktów." :
+        "Wynik: "+score+" punktów. Najlepszy wynik: "+prevBest.score+" punktów, ocena "+prevBest.grade+".")+'</p>'
+    + '<div class="goals-check">'
+    + goals.map(function(g){
+        return '<div class="goal-row '+(g.met?"met":"missed")+'"><span class="mark">'+(g.met?"✓":"✕")+'</span>'
+          + '<span>'+esc(g.label)+'</span><span class="goal-val">'+esc(g.val)+'</span></div>';
+      }).join("")
+    + '</div>'
+    + '<div class="stats-grid">'
+    + '<div class="stat"><small>Końcowy budżet</small><strong>'+fmtMoney(state.m)+'</strong></div>'
+    + '<div class="stat"><small>Eko-reputacja</small><strong>'+state.r+'/100</strong></div>'
+    + '<div class="stat"><small>Wolny czas</small><strong>'+fmtTime(state.t)+'</strong></div>'
+    + '<div class="stat"><small>Dobra segregacja</small><strong>'+state.correct+'/'+(state.correct+state.wrong)+'</strong></div>'
+    + '<div class="stat"><small>Zarobione w grze</small><strong>'+fmtMoney(state.earned)+'</strong></div>'
+    + '<div class="stat"><small>Wydane w grze</small><strong>'+fmtMoney(state.spent)+'</strong></div>'
+    + '</div>'
+    + '<details class="recap"><summary>Przebieg 14 dni</summary><ol>'
+    + state.log.map(function(l){ return '<li><span class="r-day">Dzień '+l.day+':</span> '+esc(l.title)+' - '+esc(l.note)+'</li>'; }).join("")
+    + '</ol></details>'
+    + '<div class="finale-actions">'
+    + '<button type="button" class="next-btn" id="btn-again" style="margin-top:0">Zagraj jeszcze raz</button>'
+    + '<button type="button" class="ghost-btn" id="btn-change-mode">Zmień dom albo firmę</button>'
+    + '</div></article>';
+  state.day=14; renderHud(false);
+  document.getElementById("day-label").textContent="Finał po 14 dniach";
+  if(grade==="S"||grade==="A"||grade==="B") confetti();
+  document.getElementById("btn-again").addEventListener("click", function(){ startGame(state.mode); });
+  document.getElementById("btn-change-mode").addEventListener("click", backToStart);
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+function confetti(){
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var card=document.getElementById("finale-card"); if(!card) return;
+  var colors=["#1d6fd1","#1e9e57","#f5c400","#7a4a21","#b7e33d"];
+  for(var i=0;i<36;i++){
+    var p=document.createElement("span");
+    p.className="confetti";
+    p.style.left=(Math.random()*96)+"%";
+    p.style.background=colors[i%colors.length];
+    p.style.animationDuration=(1.6+Math.random()*1.4)+"s";
+    p.style.animationDelay=(Math.random()*0.5)+"s";
+    card.appendChild(p);
+    (function(el){ setTimeout(function(){ el.remove(); },3600); })(p);
+  }
+}
+
+function backToStart(){
+  document.getElementById("screen-game").classList.add("hidden");
+  document.getElementById("screen-start").classList.remove("hidden");
+  refreshStart();
+  window.scrollTo(0,0);
+}
+
+/* ================= ekran startowy ================= */
+function refreshStart(){
+  var cfg=MODES[selectedMode];
+  document.getElementById("mode-dom").setAttribute("aria-pressed", selectedMode==="dom" ? "true":"false");
+  document.getElementById("mode-firma").setAttribute("aria-pressed", selectedMode==="firma" ? "true":"false");
+  document.getElementById("goal-text").textContent=
+    "Przetrwaj 14 dni i skończ z budżetem co najmniej "+fmtMoney(cfg.goal.m)
+    +", eko-reputacją co najmniej "+cfg.goal.r+" i zapasem co najmniej "+fmtTime(cfg.goal.t)
+    +" wolnego czasu. Codziennie rano dostajesz 1 godzinę wolnego czasu. Dobre decyzje zwykle kosztują czas, szybkie skróty zwykle kosztują pieniądze albo reputację.";
+  document.getElementById("goal-list").innerHTML=
+    "<li>Budżet: min. "+fmtMoney(cfg.goal.m)+"</li>"
+    +"<li>Reputacja: min. "+cfg.goal.r+"/100</li>"
+    +"<li>Wolny czas: min. "+fmtTime(cfg.goal.t)+"</li>"
+    +"<li>14 dni decyzji</li>";
+  var best=loadBest(selectedMode);
+  document.getElementById("best-line").innerHTML = best
+    ? "Najlepszy wynik ("+cfg.label.toLowerCase()+"): <strong>"+best.score+" punktów, ocena "+best.grade+"</strong>"
+    : "Brak zapisanego wyniku dla tego trybu. Pierwsza gra ustawi poprzeczkę.";
+}
+document.getElementById("mode-dom").addEventListener("click", function(){ selectedMode="dom"; refreshStart(); });
+document.getElementById("mode-firma").addEventListener("click", function(){ selectedMode="firma"; refreshStart(); });
+document.getElementById("btn-start").addEventListener("click", function(){ startGame(selectedMode); });
+refreshStart();
+})();
+</script>
+</body>
+</html>
