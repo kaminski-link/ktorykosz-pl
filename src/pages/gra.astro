@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+
+const path = '/gra/';
+const title = 'Gra „14 dni do czystego konta”: segregacja i ekonomia | Który kosz';
+const description = 'Gra przygodowa edukacyjno-ekonomiczna: prowadź dom albo małą firmę przez 14 dni decyzji. Segreguj odpady, zwracaj kaucję, sprzedawaj złom i pilnuj budżetu, eko-reputacji i wolnego czasu.';
+const ld = [{
+  '@type': 'VideoGame',
+  '@id': `${SITE}${path}#gra`,
+  name: '14 dni do czystego konta',
+  description,
+  url: `${SITE}${path}`,
+  inLanguage: 'pl-PL',
+  genre: ['gra przygodowa', 'gra edukacyjna', 'gra ekonomiczna'],
+  gamePlatform: 'przeglądarka internetowa',
+  isPartOf: { '@id': `${SITE}/#serwis` },
+}];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Gra">
+  <section class="section section--tight"><div class="container">
+    <p class="eyebrow">Gra edukacyjno-ekonomiczna</p>
+    <div class="section__head" style="margin-bottom:var(--sp-5)">
+      <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">14 dni do czystego konta</h1>
+      <p>Gra przygodowa o segregacji i domowej ekonomii. To wstępna wersja, będziemy ją dopracowywać.</p>
+    </div>
+    <div class="gra-frame">
+      <iframe class="gra-frame__iframe" src="/gra-prototyp.html" title="Gra 14 dni do czystego konta" loading="eager"></iframe>
+    </div>
+    <p class="meta" style="margin-top:var(--sp-4)">Gra działa w przeglądarce, bez instalacji i bez konta. Najlepszy wynik zapisuje się tylko na Twoim urządzeniu. Zasady segregacji w grze są ogólne, Twoja gmina może mieć własne: szczegóły sprawdzisz w <a href="/poradnik/">poradniku</a> i na kartach <a href="/gdzie-wyrzucic/">przedmiotów</a>.</p>
+  </div></section>
+</Base>
+
+<style>
+  .gra-frame {
+    border: 3px solid var(--c-ink, #22282b);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 6px 6px 0 var(--c-ink, #22282b);
+    background: #f7f1dc;
+  }
+  .gra-frame__iframe {
+    display: block;
+    width: 100%;
+    height: clamp(620px, calc(100dvh - 140px), 980px);
+    border: 0;
+  }
+  @media (max-width: 560px) {
+    .gra-frame { border-radius: 16px; box-shadow: 4px 4px 0 var(--c-ink, #22282b); }
+    .gra-frame__iframe { height: clamp(560px, calc(100dvh - 110px), 900px); }
+  }
+</style>
