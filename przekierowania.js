@@ -65,11 +65,36 @@ export function redirect301(location) {
   return new Response(null, { status: 301, headers: { Location: location } });
 }
 
+// CSP strony (audyt broccoli 13.12.2026). Skrypty i style inline są w Astro i grze,
+// więc 'unsafe-inline' zostaje, ale zamykamy obiekty, bazę, formularze i ramkowanie.
+// Widget (/widget/) jest jedyną ścieżką do osadzania na stronach gmin: frame-ancestors https:.
+// API dostaje CSP zamykające wszystko, odpowiedź JSON nie jest dokumentem do ramkowania.
+const CSP_SITE = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' https://fonts.gstatic.com",
+  "img-src 'self' data:",
+  "connect-src 'self' https://cloudflareinsights.com",
+  "frame-src 'self'",
+  "frame-ancestors 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join('; ');
+const CSP_WIDGET = CSP_SITE.replace("frame-ancestors 'self'", 'frame-ancestors https:');
+const CSP_API = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
+
 /** Nagłówki bezpieczeństwa na każdej odpowiedzi z workera. HSTS tylko po https (przeglądarki ignorują go po http). */
 export function withSecurityHeaders(res, requestUrl, { preview = false, robots = null } = {}) {
   const headers = new Headers(res.headers);
   headers.set('X-Content-Type-Options', 'nosniff');
-  headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (!headers.has('Referrer-Policy')) headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  const pathname = new URL(requestUrl).pathname;
+  const isWidget = pathname === '/widget' || pathname.startsWith('/widget/');
+  const isApi = pathname.startsWith('/api/');
+  headers.set('Content-Security-Policy', isApi ? CSP_API : isWidget ? CSP_WIDGET : CSP_SITE);
+  if (!isWidget) headers.set('X-Frame-Options', isApi ? 'DENY' : 'SAMEORIGIN');
   if (new URL(requestUrl).protocol === 'https:') headers.set('Strict-Transport-Security', HSTS);
   if (preview) headers.set('X-Robots-Tag', 'noindex, nofollow');
   else if (robots) headers.set('X-Robots-Tag', robots);

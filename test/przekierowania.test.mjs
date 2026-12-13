@@ -3,6 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import prod from '../worker-prod.js';
+import { withSecurityHeaders } from '../przekierowania.js';
 import preview from '../worker-poprawki.js';
 
 const assets = {
@@ -75,4 +76,18 @@ test('podgląd workers.dev: ukośnik 301, bez przekierowania na produkcję, noin
   assert.equal(r.status, 200);
   assert.equal(r.headers.get('X-Robots-Tag'), 'noindex, nofollow');
   assert.equal(r.headers.get('Strict-Transport-Security'), 'max-age=31536000');
+});
+
+test('CSP i frame-ancestors: strona self, widget https, API none', () => {
+  const site = withSecurityHeaders(new Response('x'), 'https://ktorykosz.pl/');
+  assert.match(site.headers.get('Content-Security-Policy'), /frame-ancestors 'self'/);
+  assert.equal(site.headers.get('X-Frame-Options'), 'SAMEORIGIN');
+  const widget = withSecurityHeaders(new Response('x'), 'https://ktorykosz.pl/widget/?gmina=tomaszow-mazowiecki');
+  assert.match(widget.headers.get('Content-Security-Policy'), /frame-ancestors https:/);
+  assert.equal(widget.headers.get('X-Frame-Options'), null);
+  const api = withSecurityHeaders(new Response('{}'), 'https://ktorykosz.pl/api/v1/meta');
+  assert.match(api.headers.get('Content-Security-Policy'), /default-src 'none'/);
+  assert.equal(api.headers.get('X-Frame-Options'), 'DENY');
+  const gra = withSecurityHeaders(new Response('x'), 'https://ktorykosz.pl/gra/embed/');
+  assert.match(gra.headers.get('Content-Security-Policy'), /frame-ancestors 'self'/);
 });

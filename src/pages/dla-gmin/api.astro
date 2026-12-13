@@ -14,7 +14,6 @@ const ld = [{
   inLanguage: 'pl-PL',
   isPartOf: { '@id': `${SITE}/#serwis` },
 }];
-const demoKey = 'kk_demo_McSFRx8FscxxLxzEow31mehT';
 const endpoints = [
   { method: 'GET', path: '/api/v1/meta', auth: 'bez klucza', desc: 'Wersja API i danych, liczba przedmiotów, licencja.' },
   { method: 'GET', path: '/api/v1/openapi.json', auth: 'bez klucza', desc: 'Specyfikacja OpenAPI 3.1 do wczytania w narzędzia informatyka.' },
@@ -34,8 +33,9 @@ const endpoints = [
     </div>
 
     <h2 class="api-h2">Klucz dostępu</h2>
-    <p>Każda gmina dostaje własny klucz przy pilotażu. Klucz wysyłacie w nagłówku <code>X-Api-Key</code> albo <code>Authorization: Bearer</code>. Do testów służy jawny klucz demonstracyjny z niskim limitem:</p>
-    <pre class="api-code"><code>curl -H "X-Api-Key: {demoKey}" "https://ktorykosz.pl/api/v1/szukaj?q=styropian"</code></pre>
+    <p>Każda gmina dostaje własny klucz przy pilotażu. Klucz wysyłacie w nagłówku <code>X-Api-Key</code> albo <code>Authorization: Bearer</code>. Nie ma jawnego klucza demonstracyjnego na produkcji. Klucz testowy wydajemy na żądanie, tak jak klucz gminy, napiszcie do nas przed testami:</p>
+    <pre class="api-code"><code>curl -H "X-Api-Key: KLUCZ_GMINY" "https://ktorykosz.pl/api/v1/szukaj?q=styropian"</code></pre>
+    <p class="meta">Endpointy <code>/api/v1/meta</code> i <code>/api/v1/openapi.json</code> działają bez klucza. Trasy z kluczem są przeznaczone do wywołań serwer-serwer i nie wysyłają nagłówków CORS, klucz gminy nie powinien trafiać do przeglądarki mieszkańca.</p>
     <p class="meta">Klucz gminy traktujcie jak hasło: nie wpisujcie go w kod strony widoczny dla mieszkańców. Do integracji przeglądarkowej na stronie urzędu służy widget, API jest dla systemów serwerowych i aplikacji. Utracony albo ujawniony klucz odwołaszmy i wydajemy nowy, wystarczy zgłoszenie.</p>
 
     <h2 class="api-h2">Endpointy</h2>
@@ -69,13 +69,16 @@ const endpoints = [
 
     <h2 class="api-h2">Limity i zasady użycia</h2>
     <ul class="api-list">
-      <li>Limit zapytań na minutę zależy od klucza: demonstracyjny 60, gminy ustalamy przy pilotażu. Nagłówki <code>X-RateLimit-Limit</code>, <code>X-RateLimit-Remaining</code> i <code>X-RateLimit-Reset</code> mówią, ile zostało. Po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
+      <li>Limit zapytań na minutę zależy od klucza, ustalamy go przy pilotażu. Nagłówki <code>X-RateLimit-Limit</code>, <code>X-RateLimit-Remaining</code> i <code>X-RateLimit-Reset</code> mówią, ile zostało. Po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
       <li>Tylko odczyt. API nie przyjmuje danych mieszkańców i nie wymaga ich wysyłania. Zapytania wyszukiwania nie są zapisywane z kluczem gminy.</li>
       <li>Odpowiedzi można buforować po Waszej stronie. Wersję danych sprawdzicie w <code>/api/v1/meta</code>, pole <code>wersja_danych</code> zmienia się przy każdej aktualizacji bazy.</li>
       <li>Dane wyświetlajcie z podaniem źródła: „Dane: Który kosz, ktorykosz.pl”, z linkiem do karty przedmiotu. Masowe kopiowanie bazy wymaga umowy.</li>
       <li>Karty z flagą <code>roznice_lokalne</code> oznaczają, że zasady bywają różne w gminach. Zasady lokalne Waszej gminy zatwierdzamy razem przed publikacją.</li>
       <li>Format API v1 jest stabilny. Zmiany łamiące zapowiemy z wyprzedzeniem w nowej wersji adresu, na przykład <code>/api/v2/</code>.</li>
     </ul>
+
+    <h2 class="api-h2">Zgłaszanie podatności</h2>
+    <p>Znalazłeś problem bezpieczeństwa w API, widgecie albo serwisie? Napisz na <a href="mailto:wspolpraca@kaminski.link">wspolpraca@kaminski.link</a> z opisem i krokami odtworzenia. Nie testuj na danych mieszkańców i nie publikuj szczegółów przed naszą odpowiedzią. Aktualny kontakt jest też w pliku <a href="/.well-known/security.txt">security.txt</a>.</p>
 
     <h2 class="api-h2">Kontakt techniczny</h2>
     <p>Klucz dla gminy, wyższy limit albo pytanie o integrację: <a href="/dla-gmin/#kontakt">kontakt na stronie dla gmin</a>. Wydawca: Kaminski.link, autor: Konrad Kamiński, Tomaszów Mazowiecki.</p>

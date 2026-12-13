@@ -1,0 +1,5 @@
+Contact: mailto:wspolpraca@kaminski.link
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: pl, en
+Canonical: https://ktorykosz.pl/.well-known/security.txt
+Policy: https://ktorykosz.pl/dla-gmin/api/

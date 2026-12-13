@@ -1,15 +1,18 @@
 /* Publiczne API v1 Który kosz: tylko odczyt, bez danych osobowych.
    Endpointy danych wymagają klucza gminy w nagłówku X-Api-Key (albo Authorization: Bearer).
    W środowisku trzymamy wyłącznie hashe SHA-256 kluczy (sekret API_KEYS_HASHES, JSON:
-   {"<sha256hex>": {"gmina": "slug-gminy", "limit": 600}}). Klucz demonstracyjny jest jawny
-   w dokumentacji, ma niski limit i służy tylko do testów.
+   {"<sha256hex>": {"gmina": "slug-gminy", "limit": 600}}). Nie ma klucza demonstracyjnego:
+   po audycie bezpieczeństwa z 13.12.2026 demo zostało wyłączone także na produkcji,
+   a hash demo usunięty z kodu. Klucz testowy wydajemy na żądanie, jak klucz gminy.
+   CORS tylko na trasach bez klucza (/meta, /openapi.json); trasy z kluczem są
+   serwer-serwer i nie wysyłają nagłówków CORS. Wyszukiwanie i błędy autoryzacji
+   mają Cache-Control: no-store. Logujemy tylko czas, slug gminy, szablon ścieżki
+   i kod statusu, bez zapytania q, adresu IP, klucza i pełnego URL.
    Limity: okno 60 s, per klucz i per adres IP, w pamięci izolata Workera.
    To ochrona przed nadużyciem, nie rozliczenie: przy wielu izolatach limit jest przybliżony. */
 import { META, POJEMNIKI, PRZEDMIOTY } from './api-dane.js';
 
 export const API_PREFIX = '/api/v1';
-const DEMO_HASH = '0b195feff8b46ef2c64dea2bab9f1ff9436ecd3bc5db15fd0c3f3fa48615bad2';
-const DEMO_LIMIT = 60; // zapytań na minutę
 const DEFAULT_LIMIT = 600;
 const IP_LIMIT = 300;
 const WINDOW_MS = 60_000;
@@ -64,11 +67,10 @@ async function authenticate(request, env) {
   const key = (header || bearer).trim();
   if (!key || key.length > 200) return null;
   const hash = await sha256hex(key);
-  if (safeEqual(hash, DEMO_HASH)) return { gmina: 'demo', limit: DEMO_LIMIT, demo: true };
   for (const [h, info] of Object.entries(parseKeys(env))) {
     if (safeEqual(hash, h.toLowerCase())) {
       const limit = Number(info?.limit);
-      return { gmina: String(info?.gmina || 'gmina').slice(0, 64), limit: Number.isFinite(limit) && limit > 0 ? Math.min(limit, 100_000) : DEFAULT_LIMIT, demo: false };
+      return { gmina: String(info?.gmina || 'gmina').slice(0, 64), limit: Number.isFinite(limit) && limit > 0 ? Math.min(limit, 100_000) : DEFAULT_LIMIT };
     }
   }
   return null;
@@ -80,7 +82,7 @@ const CORS = {
   'Access-Control-Allow-Headers': 'X-Api-Key, Authorization, Content-Type',
   'Access-Control-Max-Age': '86400',
 };
-function json(status, body, extra = {}) {
+function json(status, body, extra = {}, cors = false) {
   return new Response(JSON.stringify(body), {
     status,
     headers: {
@@ -88,11 +90,22 @@ function json(status, body, extra = {}) {
       'Cache-Control': 'private, max-age=300',
       'X-Content-Type-Options': 'nosniff',
       'Referrer-Policy': 'no-referrer',
-      ...CORS, ...extra,
+      ...(cors ? CORS : {}), ...extra,
     },
   });
 }
-const error = (status, code, message, extra) => json(status, { error: { code, message } }, extra);
+// Błędy na trasach z kluczem: bez CORS i no-store, żeby odmowa nie została w cache.
+const error = (status, code, message, extra = {}, cors = false) =>
+  json(status, { error: { code, message } }, { 'Cache-Control': 'no-store', ...extra }, cors);
+
+// Szablon ścieżki do logów: bez slugów, zapytań i pełnego URL.
+function pathTemplate(path) {
+  if (/^\/api\/v1\/przedmioty\/[^/]+$/.test(path)) return '/api/v1/przedmioty/{slug}';
+  if (/^\/api\/v1\/gminy\/[^/]+\/punkty-lekow$/.test(path)) return '/api/v1/gminy/{slug}/punkty-lekow';
+  const known = ['/api/v1/meta', '/api/v1/openapi.json', '/api/v1/pojemniki', '/api/v1/przedmioty', '/api/v1/szukaj'];
+  return known.includes(path) ? path : '/api/v1/*';
+}
+const DATA_ETAG = `"${META.wersja_danych}"`;
 
 function intParam(url, name, def, min, max) {
   const raw = url.searchParams.get(name);
@@ -150,17 +163,37 @@ export function isApiPath(pathname) {
 }
 
 export async function handleApi(request, env = {}) {
+  const ctx = { gmina: null, template: '/api/v1/*' };
+  const res = await handleApiInner(request, env, ctx);
+  // Log zgodny z audytem: czas, slug gminy, szablon ścieżki, kod statusu.
+  // Bez zapytania q, adresu IP, klucza, hasha, nagłówków autoryzacji i pełnego URL.
+  // Liczby 401 i 429 wynikają z tych wpisów po stronie logów Workera.
+  console.log(JSON.stringify({ ts: new Date().toISOString(), api: 'v1', gmina: ctx.gmina, path: ctx.template, status: res.status }));
+  return res;
+}
+
+async function handleApiInner(request, env, ctx) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, '') || API_PREFIX;
-  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...CORS, 'Cache-Control': 'no-store' } });
-  if (request.method !== 'GET' && request.method !== 'HEAD') return error(405, 'method_not_allowed', 'API działa tylko do odczytu, używaj GET.');
+  ctx.template = pathTemplate(path);
+  const isPublic = path === `${API_PREFIX}/meta` || path === `${API_PREFIX}/openapi.json`;
+  if (request.method === 'OPTIONS') {
+    // Preflight: CORS tylko na trasach bez klucza. Trasy z kluczem są serwer-serwer.
+    return new Response(null, { status: 204, headers: { ...(isPublic ? CORS : {}), 'Cache-Control': 'no-store' } });
+  }
+  if (request.method !== 'GET' && request.method !== 'HEAD') return error(405, 'method_not_allowed', 'API działa tylko do odczytu, używaj GET.', {}, isPublic);
 
-  // Endpointy publiczne: metadane i specyfikacja, bez klucza.
-  if (path === `${API_PREFIX}/meta`) return json(200, { data: META }, { 'Cache-Control': 'public, max-age=3600' });
-  if (path === `${API_PREFIX}/openapi.json`) return json(200, OPENAPI, { 'Cache-Control': 'public, max-age=3600' });
+  // Endpointy publiczne: metadane i specyfikacja, bez klucza, z CORS i ETag.
+  if (isPublic) {
+    const etag = path.endsWith('/meta') ? DATA_ETAG : `"openapi-${META.wersja_api}-${META.wersja_danych}"`;
+    const headers = { 'Cache-Control': 'public, max-age=3600', ETag: etag };
+    if (request.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: { ...CORS, ...headers } });
+    return json(200, path.endsWith('/meta') ? { data: META } : OPENAPI, headers, true);
+  }
 
   const auth = await authenticate(request, env);
   if (!auth) return error(401, 'unauthorized', 'Brak lub nieprawidłowy klucz API. Klucz gminy dodaj w nagłówku X-Api-Key.');
+  ctx.gmina = auth.gmina;
 
   const ip = request.headers.get('CF-Connecting-IP') || 'brak-ip';
   const rlKey = rateLimit(`klucz:${auth.gmina}`, auth.limit);
@@ -174,7 +207,12 @@ export async function handleApi(request, env = {}) {
     const reset = Math.max(rlKey.reset, rlIp.reset);
     return error(429, 'rate_limited', 'Przekroczony limit zapytań. Spróbuj ponownie za chwilę.', { ...rlHeaders, 'Retry-After': String(Math.max(1, reset - Math.ceil(Date.now() / 1000))) });
   }
-  const ok = (body) => json(200, body, rlHeaders);
+  const ok = (body) => {
+    if (request.headers.get('If-None-Match') === DATA_ETAG) {
+      return new Response(null, { status: 304, headers: { ...rlHeaders, 'Cache-Control': 'private, max-age=300', ETag: DATA_ETAG } });
+    }
+    return json(200, body, { ...rlHeaders, ETag: DATA_ETAG });
+  };
 
   if (path === `${API_PREFIX}/pojemniki`) return ok({ data: POJEMNIKI });
 
@@ -206,7 +244,8 @@ export async function handleApi(request, env = {}) {
     const limit = intParam(url, 'limit', 10, 1, 50);
     if (q.length < 2 || q.length > 80) return error(400, 'bad_request', 'Parametr q musi mieć od 2 do 80 znaków.', rlHeaders);
     if (limit === null) return error(400, 'bad_request', 'Parametr limit musi być liczbą od 1 do 50.', rlHeaders);
-    return ok({ data: search(q, limit), meta: { q, limit } });
+    // Wyszukiwanie: no-store, odpowiedź zawiera zapytanie q.
+    return json(200, { data: search(q, limit), meta: { q, limit } }, { ...rlHeaders, 'Cache-Control': 'no-store' });
   }
 
   const lekiMatch = path.match(new RegExp(`^${API_PREFIX}/gminy/([^/]+)/punkty-lekow$`));
