@@ -26,8 +26,12 @@ Nie ma klucza demonstracyjnego na produkcji. Klucz testowy wydajemy tak samo jak
    stary przestaje działać przy zapisie sekretu, nowy działa po dopisaniu hasha.
    Jeśli gmina potrzebuje płynnej rotacji, dopisz najpierw nowy hash, poczekaj
    na potwierdzenie przełączenia, potem usuń stary.
-4. Czas od zapisu sekretu do skutku na produkcji: POMIAR w raporcie wdrożenia
-   poprawek z audytu, 13.12.2026. KV nie jest skrótem, propagacja nie jest natychmiastowa.
+4. Czas od zapisu sekretu do skutku na produkcji zmierzony 13.12.2026 na kluczu
+   testowym: komenda zapisu i usunięcia sekretu trwała około 4 s, a skutek był
+   widoczny w pierwszym zapytaniu po jej zakończeniu, poniżej sekundy.
+   Klucz testowy działał od razu po zapisie i dawał 401 od razu po usunięciu.
+   Po pomiarze sekret usunięto, produkcja wróciła do stanu bez sekretu.
+   KV nie jest skrótem, propagacja nie jest natychmiastowa.
 
 ## Bez sekretu
 

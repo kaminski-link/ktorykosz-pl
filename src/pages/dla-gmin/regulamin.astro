@@ -29,13 +29,13 @@ import { COMPANY } from '../../data/site';
       <li>Każda gmina lub instytucja dostaje własny klucz API przy pilotażu. Klucz wysyłany jest w nagłówku <code>X-Api-Key</code> albo <code>Authorization: Bearer</code>.</li>
       <li>Klucz traktujcie jak hasło. Nie wolno wpisywać klucza w kod strony widoczny dla mieszkańców, w aplikacje przeglądarkowe ani w publiczne repozytoria. Do integracji na stronie urzędu służy widget, API jest dla systemów serwerowych.</li>
       <li>Utracony albo ujawniony klucz zgłaszacie na adres e-mail usługodawcy. Odwołujemy go i wydajemy nowy.</li>
-      <li>Jawny klucz demonstracyjny z dokumentacji służy wyłącznie do testów i ma niski limit. Nie wolno budować na nim wdrożenia produkcyjnego.</li>
+      <li>Nie ma jawnego klucza demonstracyjnego. Klucz testowy wydajemy na żądanie, tak jak klucz gminy, i tylko do testów.</li>
       <li>Usługodawca może odwołać klucz używany niezgodnie z regulaminem, po uprzednim kontakcie, a przy nadużyciu zagrażającym usłudze także od razu.</li>
     </ul>
 
     <h2>4. Limity i uczciwe użycie</h2>
     <ul>
-      <li>Limit zapytań zależy od klucza: demonstracyjny 60 na minutę, gminy ustalamy przy pilotażu. Nagłówki <code>X-RateLimit-*</code> pokazują zużycie, po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
+      <li>Limit zapytań zależy od klucza i ustalamy go przy pilotażu. Nagłówki <code>X-RateLimit-*</code> pokazują zużycie, po przekroczeniu API zwraca 429 z nagłówkiem <code>Retry-After</code>.</li>
       <li>Odpowiedzi API wolno buforować po stronie gminy. Wersję danych sprawdzicie w <code>/api/v1/meta</code>.</li>
       <li>Zabronione jest obchodzenie limitów, masowe pobieranie bazy w celu jej skopiowania bez umowy, zakłócanie działania usługi oraz używanie API do wysyłania danych osobowych mieszkańców.</li>
       <li>Format API v1 jest stabilny. Zmiany łamiące zapowiadamy z wyprzedzeniem w nowej wersji adresu, na przykład <code>/api/v2/</code>.</li>
