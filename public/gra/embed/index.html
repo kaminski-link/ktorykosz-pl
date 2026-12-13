@@ -296,6 +296,96 @@
   .confetti{position:absolute; top:-12px; width:10px; height:16px; border:2px solid var(--ink); border-radius:3px; pointer-events:none; animation:fall linear forwards}
   @keyframes fall{to{transform:translateY(560px) rotate(560deg); opacity:.15}}
 
+
+  /* ---------- przygoda: przewodniczka, sciezka, match-3, ranking ---------- */
+  .guide{display:flex; gap:12px; align-items:flex-start; margin-top:18px; text-align:left}
+  .guide .guide-face{
+    flex:none; width:58px; height:58px; display:flex; align-items:center; justify-content:center;
+    font-size:2rem; background:var(--yellow); border:var(--border); border-radius:50%;
+    box-shadow:var(--shadow-sm); animation:bob 2.6s ease-in-out infinite;
+  }
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-5px) rotate(2deg)}}
+  .guide .guide-bubble{
+    background:#fff; border:var(--border); border-radius:18px; border-bottom-left-radius:4px;
+    box-shadow:var(--shadow-sm); padding:12px 16px; line-height:1.5; font-weight:600; flex:1;
+  }
+  .guide .guide-bubble strong{font-family:"Bricolage Grotesque",sans-serif}
+  .event-card .guide{margin-top:16px}
+  .trail{display:flex; align-items:center; gap:3px; margin-top:2px; padding-top:18px}
+  .segments{display:none}
+  .trail .node{
+    flex:1; min-width:0; height:30px; border:2.5px solid var(--ink); border-radius:10px; background:#fff;
+    display:flex; align-items:center; justify-content:center; font-weight:800; font-size:.78rem;
+    position:relative; transition:transform .25s ease, background .25s ease;
+  }
+  .trail .node.done{background:var(--lime)}
+  .trail .node.today{background:var(--yellow); transform:translateY(-3px) scale(1.12); z-index:1}
+  .trail .node.match{border-style:dashed}
+  .trail .node .pin{position:absolute; top:-17px; font-size:.95rem; animation:bob 1.8s ease-in-out infinite}
+  .sound-btn{
+    flex:none; border:2.5px solid var(--ink); background:#fff; border-radius:999px;
+    padding:4px 12px; font-weight:800; font-size:.85rem; box-shadow:2px 2px 0 var(--ink); min-height:2rem;
+  }
+  .match-head{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+  .match-chip{border:2.5px solid var(--ink); border-radius:999px; padding:6px 14px; font-weight:800; background:var(--lime-soft)}
+  .match-chip.warn{background:var(--red-soft); color:#b0302c}
+  .match-board{
+    display:grid; grid-template-columns:repeat(6,1fr); gap:7px; margin-top:16px;
+    background:var(--ink); border:var(--border); border-radius:18px; padding:10px;
+    touch-action:manipulation; user-select:none; -webkit-user-select:none;
+  }
+  .tile{
+    aspect-ratio:1; border:2.5px solid var(--ink); border-radius:13px; font-size:clamp(1.35rem,6.2vw,2rem);
+    display:flex; align-items:center; justify-content:center; padding:0; min-height:44px;
+    transition:transform .15s ease, opacity .2s ease, box-shadow .15s ease; line-height:1;
+  }
+  .tile.t-blue{background:#bcd9f7}.tile.t-green{background:#b7e6c8}.tile.t-yellow{background:#ffe98a}
+  .tile.t-brown{background:#e8c39a}.tile.t-black{background:#c9ced1}
+  .tile.selected{transform:scale(1.12) rotate(-3deg); box-shadow:0 0 0 3px #fff, 0 0 0 6px var(--ink); z-index:1}
+  .tile.clearing{transform:scale(1.25) rotate(8deg); opacity:0}
+  .tile.hint{animation:hintpulse .7s ease 2}
+  @keyframes hintpulse{50%{transform:scale(1.14)}}
+  .match-score-pop{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; color:var(--lime-dark)}
+  .ranking-card{margin-top:22px; padding:20px 22px; text-align:left}
+  .ranking-card h2{font-size:1.35rem; margin-bottom:6px}
+  .ranking-card .note{color:var(--ink-soft); font-weight:500; line-height:1.45; margin-bottom:12px}
+  .rank-filters{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px}
+  .rank-filters button{
+    border:2.5px solid var(--ink); border-radius:999px; background:#fff; padding:6px 16px;
+    font-weight:800; box-shadow:2px 2px 0 var(--ink); min-height:2.4rem;
+  }
+  .rank-filters button[aria-pressed="true"]{background:var(--lime)}
+  .rank-table{width:100%; border-collapse:collapse; font-weight:600}
+  .rank-table th{text-align:left; font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft); padding:6px 8px}
+  .rank-table td{padding:8px; border-top:2px dashed rgba(34,40,43,.22)}
+  .rank-table tr.me td{background:var(--lime-soft); font-weight:800}
+  .rank-table .pos{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; white-space:nowrap}
+  .rank-table .pts{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; text-align:right; white-space:nowrap}
+  .rank-empty{color:var(--ink-soft); font-weight:600; padding:10px 2px}
+  .rank-form{margin-top:20px; border:2.5px dashed var(--ink); border-radius:16px; padding:16px 18px; background:var(--lime-soft); text-align:left}
+  .rank-form h3{font-size:1.15rem; margin-bottom:6px}
+  .rank-form p{color:var(--ink-soft); font-weight:500; line-height:1.45; font-size:.95rem}
+  .rank-form-row{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap}
+  .rank-form input{
+    flex:1; min-width:160px; font:inherit; font-weight:700; padding:13px 16px;
+    border:var(--border); border-radius:14px; background:#fff; color:var(--ink);
+  }
+  .rank-form input:focus-visible{outline:3px solid var(--blue); outline-offset:2px}
+  .rank-save{
+    background:var(--lime); border:var(--border); border-radius:14px; box-shadow:var(--shadow-sm);
+    font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.05rem; padding:13px 20px;
+  }
+  .rank-save:disabled{opacity:.55; cursor:default}
+  .rank-msg{margin-top:10px; font-weight:800; min-height:1.3em}
+  .rank-msg.err{color:#b0302c}
+  @media (max-width:640px){
+    .trail .node{font-size:.66rem; height:26px; border-width:2px; border-radius:8px}
+    .guide .guide-face{width:48px; height:48px; font-size:1.65rem}
+    .match-board{gap:5px; padding:7px}
+    .tile{border-width:2px; border-radius:10px; min-height:42px}
+    .ranking-card{padding:16px}
+  }
+
   footer{margin-top:34px; text-align:center; color:var(--ink-soft); font-weight:600; line-height:1.6; font-size:.95rem}
   footer a{color:var(--lime-dark); font-weight:800; padding:6px 2px; display:inline-block}
   .hidden{display:none !important}
@@ -335,6 +425,10 @@
       <span class="kicker">Gra przygodowa ktorykosz.pl</span>
       <h1>14 dni do <span class="hl">czystego konta</span></h1>
       <p class="lead">Prowadź dom albo małą firmę przez dwa tygodnie decyzji. Segreguj, zwracaj kaucję, sprzedawaj złom i uważaj na kary. Każda decyzja rusza budżet, eko-reputację i wolny czas.</p>
+      <div class="guide" style="max-width:620px;margin-left:auto;margin-right:auto">
+        <div class="guide-face" aria-hidden="true">🦉</div>
+        <div class="guide-bubble"><strong>Koszela, Twoja przewodniczka:</strong> przejdź ze mną ścieżkę 14 dni. Co trzeci dzień czeka mini-gra w łączenie odpadów, a na końcu możesz zapisać wynik w rankingu graczy. Powodzenia!</div>
+      </div>
       <div class="hero-bins" aria-hidden="true">
         <div class="hero-bin"><div class="bin-body hb-blue"></div><small>Papier</small></div>
         <div class="hero-bin"><div class="bin-body hb-green"></div><small>Szkło</small></div>
@@ -372,8 +466,8 @@
 
     <div class="how">
       <div class="card"><span class="num">1</span><h3>Czytaj wydarzenie</h3><p>Każdego dnia jedno wydarzenie: przedmiot do segregacji albo decyzja z życia domu lub firmy.</p></div>
-      <div class="card"><span class="num">2</span><h3>Wybieraj i licz</h3><p>Kaucja, skup złomu i kary działają na prawdziwych stawkach z ktorykosz.pl. Czas też jest walutą.</p></div>
-      <div class="card"><span class="num">3</span><h3>Zbierz ocenę</h3><p>Po 14 dniach dostajesz podsumowanie i ocenę od D do S. Najlepszy wynik zapisuje się w przeglądarce.</p></div>
+      <div class="card"><span class="num">2</span><h3>Wybieraj i licz</h3><p>Kaucja, skup złomu i kary działają na prawdziwych stawkach z ktorykosz.pl. Czas też jest walutą, a co trzeci dzień czeka mini-gra w łączenie odpadów.</p></div>
+      <div class="card"><span class="num">3</span><h3>Zbierz ocenę i ranking</h3><p>Po 14 dniach dostajesz podsumowanie i ocenę od D do S. Wynik możesz zapisać pod nickiem w rankingu graczy poniżej.</p></div>
     </div>
 
     <div class="card price-card">
@@ -388,6 +482,16 @@
         <div class="price-item"><small>Skup: puszki aluminiowe</small><strong>ok. 5,30 zł/kg</strong></div>
         <div class="price-item"><small>Skup: stal</small><strong>ok. 0,80 zł/kg</strong></div>
       </div>
+    </div>
+    <div class="card ranking-card" id="ranking-start">
+      <h2>🏆 Ranking graczy</h2>
+      <p class="note">Najlepsze wyniki z 14 dni. Punkty liczą budżet, eko-reputację, wolny czas, dobrą segregację i bonusy z mini-gry, więc dom i firmę da się porównać.</p>
+      <div class="rank-filters" role="group" aria-label="Filtr rankingu">
+        <button type="button" data-rank-filter="" aria-pressed="true">Wszyscy</button>
+        <button type="button" data-rank-filter="dom" aria-pressed="false">Dom</button>
+        <button type="button" data-rank-filter="firma" aria-pressed="false">Firma</button>
+      </div>
+      <div id="ranking-start-table"><p class="rank-empty">Ładuję ranking...</p></div>
     </div>
   </section>
 
@@ -404,7 +508,9 @@
           <span class="day-label" id="day-label">Dzień 1 z 14</span>
           <div class="segments" id="segments" aria-hidden="true"></div>
           <span class="morning-chip" id="morning-chip">+1 h za nowy dzień</span>
+          <button type="button" class="sound-btn" id="btn-sound" aria-pressed="false" title="Dźwięki gry">🔇 Dźwięk</button>
         </div>
+        <div class="trail" id="trail" aria-label="Ścieżka przygody: 14 dni, mini-gra co trzeci dzień"></div>
       </div>
     </div>
     <div id="event-slot" aria-live="polite"></div>
@@ -929,13 +1035,80 @@ function startGame(mode){
   var cfg = MODES[mode];
   state = {mode:mode, day:0, m:cfg.start.m, r:cfg.start.r, t:cfg.start.t,
            deck:buildDeck(mode), correct:0, wrong:0, streak:0, bestStreak:0,
-           earned:0, spent:0, log:[], morning:false};
+           earned:0, spent:0, log:[], morning:false, matchDone:{}, matchPoints:0, matchRaw:0};
   document.getElementById("screen-start").classList.add("hidden");
   document.getElementById("screen-game").classList.remove("hidden");
   buildSegments();
   renderHud(false);
   renderEvent();
   window.scrollTo(0,0);
+}
+
+
+/* ================= przygoda: dzwiek, przewodniczka, sciezka ================= */
+var MATCH_DAYS = [3,6,9,12];
+var soundOn = false;
+try{ soundOn = localStorage.getItem("ktorykosz-gra-dzwiek")==="1"; }catch(e){}
+var audioCtx = null;
+function beep(freq, dur, delay){
+  if(!soundOn) return;
+  try{
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    var o=audioCtx.createOscillator(), g=audioCtx.createGain();
+    o.type="sine"; o.frequency.value=freq;
+    g.gain.setValueAtTime(0.12, audioCtx.currentTime+(delay||0));
+    g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime+(delay||0)+(dur||0.15));
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(audioCtx.currentTime+(delay||0)); o.stop(audioCtx.currentTime+(delay||0)+(dur||0.15)+0.02);
+  }catch(e){}
+}
+function soundGood(){ beep(660,.14,0); beep(880,.18,.12); }
+function soundBad(){ beep(220,.22,0); }
+function soundPop(){ beep(520,.09,0); }
+function refreshSoundBtn(){
+  var b=document.getElementById("btn-sound"); if(!b) return;
+  b.textContent = soundOn ? "🔊 Dźwięk" : "🔇 Dźwięk";
+  b.setAttribute("aria-pressed", soundOn ? "true" : "false");
+}
+function guideHtml(text){
+  return '<div class="guide"><div class="guide-face" aria-hidden="true">🦉</div>'
+    + '<div class="guide-bubble"><strong>Koszela:</strong> '+text+'</div></div>';
+}
+function guideForEvent(ev){
+  var day = state.day+1;
+  if(MATCH_DAYS.indexOf(day)>=0) return "Dziś po decyzji czeka mini-gra w łączenie odpadów. Zbierz siły!";
+  if(day===1) return "Zaczynamy przygodę. Pierwszy dzień jest na rozgrzewkę, dalej będzie ciekawiej.";
+  if(day===14) return "Ostatni dzień ścieżki. Jedna decyzja i widzimy finał oraz ranking.";
+  if(day===7) return "Połowa drogi za nami. Sprawdź budżet i reputację na górze ekranu.";
+  if(ev.kind==="sort") return "Przedmiot dnia. Zastanów się, z czego jest zrobiony, a pojemnik sam się znajdzie.";
+  if(ev.tagCls==="money") return "Tu pachnie pieniędzmi. Policz, ile wart jest Twój czas.";
+  if(ev.tagCls==="random") return "Los lubi płatać figle. Wybierz opcję, której nie będziesz żałować.";
+  return "Kolejny przystanek na ścieżce. Czytaj uważnie, podpowiedzi są w treści.";
+}
+function buildTrail(){
+  var trail=document.getElementById("trail"); if(!trail) return;
+  trail.innerHTML="";
+  for(var i=1;i<=14;i++){
+    var n=document.createElement("span");
+    n.className="node"+(MATCH_DAYS.indexOf(i)>=0 ? " match" : "");
+    n.textContent = MATCH_DAYS.indexOf(i)>=0 ? "🧩" : String(i);
+    n.title = "Dzień "+i+(MATCH_DAYS.indexOf(i)>=0 ? " (mini-gra)" : "");
+    trail.appendChild(n);
+  }
+}
+function renderTrail(){
+  var trail=document.getElementById("trail"); if(!trail || !state) return;
+  if(!trail.children.length) buildTrail();
+  for(var i=0;i<trail.children.length;i++){
+    var n=trail.children[i], day=i+1;
+    n.classList.toggle("done", day<=state.day);
+    n.classList.toggle("today", day===state.day+1);
+    var pin=n.querySelector(".pin");
+    if(day===state.day+1 && !pin){
+      pin=document.createElement("span"); pin.className="pin"; pin.textContent="🚶";
+      pin.setAttribute("aria-hidden","true"); n.appendChild(pin);
+    } else if(day!==state.day+1 && pin){ pin.remove(); }
+  }
 }
 
 function buildSegments(){
@@ -962,6 +1135,7 @@ function renderHud(pulse){
   }
   var chip=document.getElementById("morning-chip");
   chip.classList.toggle("show", !!state.morning);
+  renderTrail();
 }
 
 function applyFx(fx){
@@ -994,7 +1168,8 @@ function renderEvent(){
   var html='<article class="card event-card" id="event-card">'
     + '<div class="event-top"><div class="event-emoji" aria-hidden="true">'+ev.emoji+'</div>'
     + '<div><span class="tag '+ev.tagCls+'">'+esc(ev.tag)+'</span>'
-    + '<h2>'+esc(ev.title)+'</h2></div></div>';
+    + '<h2>'+esc(ev.title)+'</h2></div></div>'
+    + guideHtml(guideForEvent(ev));
   if(ev.kind==="sort"){
     html += '<p class="event-text">'+esc(ev.scene)+'</p>'
       + '<p class="question">Przedmiot: '+esc(ev.item)+'. Gdzie trafia?</p>'
@@ -1052,6 +1227,7 @@ function answerSort(chosen){
       var cls = b.id===ev.answer ? "correct" : (b.id===chosen && !ok ? "chosen-wrong" : "");
       return '<span class="'+b.cls+' '+cls+'">'+b.fraction+'</span>';
     }).join("") + '</div>';
+  if(ok) soundGood(); else soundBad();
   renderFeedback(banner, outcome, d, ev.explain, mini, !ok);
 }
 
@@ -1069,6 +1245,7 @@ function answerChoice(idx){
   var bannerCls = bad ? "bad" : (good ? "good" : "neutral");
   var mark = bad ? "!" : "✓";
   var banner='<div class="result-banner '+bannerCls+'"><span class="mark">'+mark+'</span><span>'+esc(opt.label)+'</span></div>';
+  if(bad) soundBad(); else soundGood();
   renderFeedback(banner, outcome, d, opt.explain, "", failed);
 }
 
@@ -1081,7 +1258,10 @@ function renderFeedback(banner, outcome, d, explain, extra, shake){
     + deltaChips(d)
     + extra
     + '<div class="explain"><strong>Warto wiedzieć</strong>'+esc(explain)+'</div>'
-    + '<button type="button" class="next-btn" id="btn-next">'+(last ? "Zobacz finał po 14 dniach" : "Następny dzień")+'</button>'
+    + guideHtml(shake ? "Nie martw się, każdy czasem wrzuci nie tam, gdzie trzeba. Idziemy dalej ścieżką."
+                      : "Dobra robota. Ścieżka prowadzi dalej, a budżet i reputacja są na górze ekranu.")
+    + '<button type="button" class="next-btn" id="btn-next">'+(last ? "Zobacz finał po 14 dniach" :
+        (MATCH_DAYS.indexOf(state.day+1)>=0 && !state.matchDone[state.day+1] ? "🧩 Czas na mini-grę" : "Następny dzień"))+'</button>'
     + '</article>';
   renderHud(true);
   var btn=document.getElementById("btn-next");
@@ -1090,8 +1270,188 @@ function renderFeedback(banner, outcome, d, explain, extra, shake){
   window.scrollTo({top:0, behavior:"smooth"});
 }
 
-function nextDay(){
-  if(state.day>=13){ renderFinale(); return; }
+
+/* ================= mini-gra match-3 ================= */
+var TILE_TYPES = [
+  {id:"blue",   emoji:"📰", label:"papier"},
+  {id:"green",  emoji:"🍾", label:"szkło"},
+  {id:"yellow", emoji:"🥫", label:"plastik i metal"},
+  {id:"brown",  emoji:"🍌", label:"bio"},
+  {id:"black",  emoji:"🗑️", label:"zmieszane"}
+];
+var M3_SIZE = 6, M3_MOVES = 12;
+var m3 = null;
+
+function m3RandomType(){ return Math.floor(Math.random()*TILE_TYPES.length); }
+function m3FindMatches(board){
+  var hit={}, r, c, i;
+  for(r=0;r<M3_SIZE;r++) for(c=0;c<M3_SIZE-2;c++){
+    i=r*M3_SIZE+c;
+    if(board[i]>=0 && board[i]===board[i+1] && board[i]===board[i+2]){ hit[i]=hit[i+1]=hit[i+2]=1; }
+  }
+  for(c=0;c<M3_SIZE;c++) for(r=0;r<M3_SIZE-2;r++){
+    i=r*M3_SIZE+c;
+    if(board[i]>=0 && board[i]===board[i+M3_SIZE] && board[i]===board[i+2*M3_SIZE]){ hit[i]=hit[i+M3_SIZE]=hit[i+2*M3_SIZE]=1; }
+  }
+  return Object.keys(hit).map(Number);
+}
+function m3HasMove(board){
+  function trySwap(a,b){
+    var t=board[a]; board[a]=board[b]; board[b]=t;
+    var ok=m3FindMatches(board).length>0;
+    t=board[a]; board[a]=board[b]; board[b]=t;
+    return ok;
+  }
+  for(var r=0;r<M3_SIZE;r++) for(var c=0;c<M3_SIZE;c++){
+    var i=r*M3_SIZE+c;
+    if(c<M3_SIZE-1 && trySwap(i,i+1)) return true;
+    if(r<M3_SIZE-1 && trySwap(i,i+M3_SIZE)) return true;
+  }
+  return false;
+}
+function m3NewBoard(){
+  var board, guard=0;
+  do{
+    board=[];
+    for(var i=0;i<M3_SIZE*M3_SIZE;i++){
+      var t;
+      do{ t=m3RandomType(); }
+      while((i%M3_SIZE>=2 && board[i-1]===t && board[i-2]===t) ||
+            (i>=2*M3_SIZE && board[i-M3_SIZE]===t && board[i-2*M3_SIZE]===t));
+      board.push(t);
+    }
+    guard++;
+  }while(!m3HasMove(board) && guard<60);
+  return board;
+}
+function renderMatch3(day){
+  m3 = {day:day, board:m3NewBoard(), moves:M3_MOVES, score:0, selected:-1, busy:false, downAt:null};
+  var slot=document.getElementById("event-slot");
+  slot.innerHTML='<article class="card event-card" id="event-card">'
+    + '<div class="event-top"><div class="event-emoji" aria-hidden="true">🧩</div>'
+    + '<div><span class="tag money">Mini-gra po dniu '+day+'</span><h2>Połącz trzy odpady</h2></div></div>'
+    + guideHtml("Zamieniaj sąsiednie kafelki, żeby połączyć co najmniej trzy takie same. Masz <strong>"+M3_MOVES+" ruchów</strong>. Im więcej punktów, tym większy bonus do budżetu i reputacji.")
+    + '<div class="match-head">'
+    + '<span class="match-chip" id="m3-moves">Ruchy: '+M3_MOVES+'</span>'
+    + '<span class="match-chip" id="m3-score">Punkty: 0</span>'
+    + '<span class="match-chip">📰 papier · 🍾 szkło · 🥫 plastik i metal · 🍌 bio · 🗑️ zmieszane</span>'
+    + '</div>'
+    + '<div class="match-board" id="m3-board" role="grid" aria-label="Plansza mini-gry: łącz trzy takie same odpady"></div>'
+    + '<button type="button" class="ghost-btn" id="m3-skip" style="width:100%;margin-top:14px">Pomiń mini-grę bez bonusu</button>'
+    + '</article>';
+  m3Draw();
+  document.getElementById("m3-skip").addEventListener("click", function(){ if(m3 && !m3.busy) finishMatch3(true); });
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function m3Draw(clearing){
+  var boardEl=document.getElementById("m3-board"); if(!boardEl || !m3) return;
+  boardEl.innerHTML = m3.board.map(function(t,i){
+    var type=TILE_TYPES[t];
+    var cls="tile t-"+type.id + (i===m3.selected ? " selected" : "")
+      + (clearing && clearing.indexOf(i)>=0 ? " clearing" : "");
+    return '<button type="button" class="'+cls+'" data-tile="'+i+'" role="gridcell" aria-label="'+type.label+'">'+type.emoji+'</button>';
+  }).join("");
+  boardEl.querySelectorAll("[data-tile]").forEach(function(btn){
+    var idx=parseInt(btn.getAttribute("data-tile"),10);
+    btn.addEventListener("click", function(){ m3Tap(idx); });
+    btn.addEventListener("pointerdown", function(e){ m3.downAt={idx:idx,x:e.clientX,y:e.clientY}; });
+    btn.addEventListener("pointerup", function(e){
+      if(!m3.downAt || m3.downAt.idx!==idx) return;
+      var dx=e.clientX-m3.downAt.x, dy=e.clientY-m3.downAt.y;
+      m3.downAt=null;
+      if(Math.max(Math.abs(dx),Math.abs(dy))<24) return;
+      var target = Math.abs(dx)>Math.abs(dy) ? idx+(dx>0?1:-1) : idx+(dy>0?M3_SIZE:-M3_SIZE);
+      if(target>=0 && target<M3_SIZE*M3_SIZE && m3Adjacent(idx,target)) m3Swap(idx,target);
+    });
+  });
+  var mv=document.getElementById("m3-moves"), sc=document.getElementById("m3-score");
+  if(mv){ mv.textContent="Ruchy: "+m3.moves; mv.classList.toggle("warn", m3.moves<=3); }
+  if(sc) sc.textContent="Punkty: "+m3.score;
+}
+function m3Adjacent(a,b){
+  var ra=Math.floor(a/M3_SIZE), ca=a%M3_SIZE, rb=Math.floor(b/M3_SIZE), cb=b%M3_SIZE;
+  return Math.abs(ra-rb)+Math.abs(ca-cb)===1;
+}
+function m3Tap(idx){
+  if(!m3 || m3.busy || m3.moves<=0) return;
+  if(m3.selected<0){ m3.selected=idx; soundPop(); m3Draw(); return; }
+  if(m3.selected===idx){ m3.selected=-1; m3Draw(); return; }
+  if(m3Adjacent(m3.selected, idx)){ var a=m3.selected; m3.selected=-1; m3Swap(a, idx); }
+  else { m3.selected=idx; soundPop(); m3Draw(); }
+}
+function m3Swap(a,b){
+  if(!m3 || m3.busy || m3.moves<=0) return;
+  var t=m3.board[a]; m3.board[a]=m3.board[b]; m3.board[b]=t;
+  if(m3FindMatches(m3.board).length===0){
+    t=m3.board[a]; m3.board[a]=m3.board[b]; m3.board[b]=t;
+    soundBad(); m3Draw();
+    var card=document.getElementById("event-card");
+    if(card){ card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake"); }
+    return;
+  }
+  m3.moves--; m3.busy=true; soundPop(); m3Draw();
+  setTimeout(function(){ m3Resolve(1); }, 180);
+}
+function m3Resolve(cascade){
+  var hits=m3FindMatches(m3.board);
+  if(hits.length===0){
+    m3.busy=false;
+    if(!m3HasMove(m3.board) && m3.moves>0){
+      m3.board=m3NewBoard();
+      var mv=document.getElementById("m3-moves");
+      if(mv) mv.textContent="Brak ruchów, tasuję planszę. Ruchy: "+m3.moves;
+    }
+    m3Draw();
+    if(m3.moves<=0) setTimeout(function(){ finishMatch3(false); }, 450);
+    return;
+  }
+  var gained=hits.length*10*cascade;
+  m3.score+=gained;
+  beep(520+cascade*120,.12,0);
+  m3Draw(hits);
+  setTimeout(function(){
+    hits.forEach(function(i){ m3.board[i]=-1; });
+    for(var c=0;c<M3_SIZE;c++){
+      var stack=[];
+      for(var r=M3_SIZE-1;r>=0;r--){ var v=m3.board[r*M3_SIZE+c]; if(v>=0) stack.push(v); }
+      for(var r2=M3_SIZE-1;r2>=0;r2--){
+        m3.board[r2*M3_SIZE+c] = stack.length ? stack.shift() : m3RandomType();
+      }
+    }
+    m3Draw();
+    setTimeout(function(){ m3Resolve(cascade+1); }, 200);
+  }, 260);
+}
+function finishMatch3(skipped){
+  if(!m3) return;
+  var raw = skipped ? 0 : m3.score;
+  var bonusMoney = Math.min(60, Math.round(raw/12));
+  var bonusRep = Math.min(6, Math.floor(raw/150));
+  var bonusPoints = Math.min(60, Math.round(raw/15));
+  state.matchRaw += raw;
+  state.matchPoints += bonusPoints;
+  var d = applyFx({m:bonusMoney, r:bonusRep, t:0});
+  state.log.push({day:m3.day, title:"Mini-gra po dniu "+m3.day,
+    note: skipped ? "pominięta" : raw+" punktów, bonus "+fmtMoney(bonusMoney)+" i reputacja +"+bonusRep});
+  var day=m3.day; m3=null;
+  if(!skipped && raw>0) soundGood();
+  var slot=document.getElementById("event-slot");
+  slot.innerHTML='<article class="card event-card" id="event-card">'
+    + '<div class="result-banner '+(skipped?"neutral":"good")+'"><span class="mark">🧩</span><span>'
+    + (skipped ? "Mini-gra pominięta" : "Mini-gra ukończona: "+raw+" punktów")+'</span></div>'
+    + '<p class="outcome-text">'+(skipped
+        ? "Bez bonusu, ale ścieżka prowadzi dalej. Następna mini-gra za trzy dni."
+        : "Odpady połączone i posegregowane. Bonus trafia do budżetu i eko-reputacji, a punkty mini-gry doliczają się do wyniku końcowego.")+'</p>'
+    + deltaChips(d)
+    + guideHtml(skipped ? "Czasem odpoczynek też jest decyzją. Idziemy dalej."
+                        : "Świetne łączenie. Tak właśnie działa segregacja: podobne do podobnego.")
+    + '<button type="button" class="next-btn" id="btn-next">Dzień '+(day+1)+' z 14</button>'
+    + '</article>';
+  renderHud(true);
+  document.getElementById("btn-next").addEventListener("click", proceedNextDay);
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function proceedNextDay(){
   state.day++;
   state.morning=true;
   state.t=Math.min(20, Math.round((state.t+1)*10)/10);
@@ -1100,10 +1460,21 @@ function nextDay(){
   setTimeout(function(){ state.morning=false; renderHud(false); }, 2600);
 }
 
+function nextDay(){
+  if(state.day>=13){ renderFinale(); return; }
+  var day=state.day+1;
+  if(MATCH_DAYS.indexOf(day)>=0 && !state.matchDone[day]){
+    state.matchDone[day]=true;
+    renderMatch3(day);
+    return;
+  }
+  proceedNextDay();
+}
+
 /* ================= final ================= */
 function scoreOf(){
   var cfg=MODES[state.mode];
-  return Math.round((state.m-cfg.start.m) + (state.r-50)*10 + state.t*10 + state.correct*20 - state.wrong*30);
+  return Math.round((state.m-cfg.start.m) + (state.r-50)*10 + state.t*10 + state.correct*20 - state.wrong*30 + (state.matchPoints||0));
 }
 function gradeOf(score){
   var g=MODES[state.mode].grades;
@@ -1117,6 +1488,76 @@ function loadBest(mode){
 }
 function saveBest(mode, data){
   try{ localStorage.setItem(bestKey(mode), JSON.stringify(data)); }catch(e){}
+}
+
+
+/* ================= ranking graczy ================= */
+var rankFilter = "";
+function rankTableHtml(rows, meNick, mePoints){
+  if(!rows || !rows.length) return '<p class="rank-empty">Ranking jest jeszcze pusty. Bądź pierwszą osobą na liście!</p>';
+  var medals=["🥇","🥈","🥉"];
+  return '<table class="rank-table"><thead><tr><th>Miejsce</th><th>Nick</th><th>Tryb</th><th>Ocena</th><th style="text-align:right">Punkty</th></tr></thead><tbody>'
+    + rows.map(function(r,i){
+        var me = meNick && r.nick===meNick && r.punkty===mePoints;
+        return '<tr'+(me?' class="me"':'')+'><td class="pos">'+(medals[i]||(i+1)+".")+'</td>'
+          + '<td>'+esc(r.nick)+'</td><td>'+(r.tryb==="firma"?"Firma":"Dom")+'</td>'
+          + '<td><strong>'+esc(r.ocena)+'</strong></td><td class="pts">'+r.punkty+'</td></tr>';
+      }).join("")
+    + '</tbody></table>';
+}
+function loadRankingInto(elId, tryb, meNick, mePoints){
+  var el=document.getElementById(elId); if(!el) return;
+  var url="/api/gra/ranking"+(tryb ? "?tryb="+encodeURIComponent(tryb) : "");
+  fetch(url, {headers:{"Accept":"application/json"}})
+    .then(function(res){ if(!res.ok) throw new Error("http"); return res.json(); })
+    .then(function(data){ el.innerHTML=rankTableHtml(data.ranking, meNick, mePoints); })
+    .catch(function(){ el.innerHTML='<p class="rank-empty">Ranking chwilowo niedostępny. Spróbuj odświeżyć stronę.</p>'; });
+}
+function refreshStartRanking(){ loadRankingInto("ranking-start-table", rankFilter); }
+document.querySelectorAll("[data-rank-filter]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    rankFilter=btn.getAttribute("data-rank-filter");
+    document.querySelectorAll("[data-rank-filter]").forEach(function(b){
+      b.setAttribute("aria-pressed", b===btn ? "true" : "false");
+    });
+    refreshStartRanking();
+  });
+});
+function submitRanking(score, grade){
+  var input=document.getElementById("rank-nick");
+  var btn=document.getElementById("rank-save");
+  var msg=document.getElementById("rank-msg");
+  var nick=(input.value||"").trim();
+  if(nick.length<2 || nick.length>16){
+    msg.textContent="Nick musi mieć od 2 do 16 znaków.";
+    msg.className="rank-msg err"; input.focus(); return;
+  }
+  btn.disabled=true; msg.textContent="Zapisuję wynik..."; msg.className="rank-msg";
+  fetch("/api/gra/ranking", {
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({nick:nick, tryb:state.mode, punkty:score, ocena:grade,
+                         budzet:Math.round(state.m), reputacja:state.r})
+  }).then(function(res){
+    return res.json().catch(function(){ return {}; }).then(function(data){
+      if(!res.ok) throw new Error(data.blad || "Nie udało się zapisać wyniku.");
+      return data;
+    });
+  }).then(function(data){
+    try{ localStorage.setItem("ktorykosz-gra-nick", nick); }catch(e){}
+    msg.textContent = data.pozycja
+      ? "Zapisano! Jesteś na miejscu "+data.pozycja+" w rankingu. 🏆"
+      : "Zapisano wynik w rankingu. 🏆";
+    msg.className="rank-msg";
+    soundGood();
+    var box=document.getElementById("ranking-finale-table");
+    if(box && data.ranking) box.innerHTML=rankTableHtml(data.ranking, nick, score);
+    input.disabled=true;
+  }).catch(function(err){
+    btn.disabled=false;
+    msg.textContent=err.message || "Nie udało się zapisać wyniku. Spróbuj ponownie.";
+    msg.className="rank-msg err";
+  });
 }
 
 function renderFinale(){
@@ -1161,6 +1602,15 @@ function renderFinale(){
     + '<div class="stat"><small>Dobra segregacja</small><strong>'+state.correct+'/'+(state.correct+state.wrong)+'</strong></div>'
     + '<div class="stat"><small>Zarobione w grze</small><strong>'+fmtMoney(state.earned)+'</strong></div>'
     + '<div class="stat"><small>Wydane w grze</small><strong>'+fmtMoney(state.spent)+'</strong></div>'
+    + '<div class="stat"><small>Punkty mini-gry</small><strong>'+(state.matchRaw||0)+'</strong></div>'
+    + '</div>'
+    + '<div class="rank-form">'
+    + '<h3>🏆 Zapisz wynik w rankingu graczy</h3>'
+    + '<p>Podaj nick, bez konta i bez e-maila. Zapisujemy tylko nick, tryb, punkty, ocenę, budżet i reputację.</p>'
+    + '<div class="rank-form-row"><input id="rank-nick" type="text" maxlength="16" autocomplete="nickname" placeholder="Twój nick, np. Eko Kasia" aria-label="Nick do rankingu">'
+    + '<button type="button" class="rank-save" id="rank-save">Zapisz wynik</button></div>'
+    + '<p class="rank-msg" id="rank-msg" aria-live="polite"></p>'
+    + '<div id="ranking-finale-table"><p class="rank-empty">Ładuję ranking...</p></div>'
     + '</div>'
     + '<details class="recap"><summary>Przebieg 14 dni</summary><ol>'
     + state.log.map(function(l){ return '<li><span class="r-day">Dzień '+l.day+':</span> '+esc(l.title)+' - '+esc(l.note)+'</li>'; }).join("")
@@ -1172,6 +1622,13 @@ function renderFinale(){
   state.day=14; renderHud(false);
   document.getElementById("day-label").textContent="Finał po 14 dniach";
   if(grade==="S"||grade==="A"||grade==="B") confetti();
+  var savedNick=""; try{ savedNick=localStorage.getItem("ktorykosz-gra-nick")||""; }catch(e){}
+  if(savedNick) document.getElementById("rank-nick").value=savedNick;
+  document.getElementById("rank-save").addEventListener("click", function(){ submitRanking(score, grade); });
+  document.getElementById("rank-nick").addEventListener("keydown", function(e){
+    if(e.key==="Enter") submitRanking(score, grade);
+  });
+  loadRankingInto("ranking-finale-table", "");
   document.getElementById("btn-again").addEventListener("click", function(){ startGame(state.mode); });
   document.getElementById("btn-change-mode").addEventListener("click", backToStart);
   window.scrollTo({top:0, behavior:"smooth"});
@@ -1222,7 +1679,16 @@ function refreshStart(){
 document.getElementById("mode-dom").addEventListener("click", function(){ selectedMode="dom"; refreshStart(); });
 document.getElementById("mode-firma").addEventListener("click", function(){ selectedMode="firma"; refreshStart(); });
 document.getElementById("btn-start").addEventListener("click", function(){ startGame(selectedMode); });
+document.getElementById("btn-sound").addEventListener("click", function(){
+  soundOn=!soundOn;
+  try{ localStorage.setItem("ktorykosz-gra-dzwiek", soundOn ? "1" : "0"); }catch(e){}
+  refreshSoundBtn();
+  if(soundOn) soundGood();
+});
+refreshSoundBtn();
+buildTrail();
 refreshStart();
+refreshStartRanking();
 })();
 </script>
 </body>
