@@ -102,7 +102,10 @@ export function withSecurityHeaders(res, requestUrl, { preview = false, robots =
   return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
 }
 
-/** Szablonowe strony miast: noindex do czasu prawdziwych treści lokalnych (przełącznik MIASTA_SZABLONOWE_NOINDEX w src/data/cities.ts). */
+/** Szablonowe strony miast: noindex do czasu prawdziwych treści lokalnych (przełącznik MIASTA_SZABLONOWE_NOINDEX w src/data/cities.ts).
+ * Miasta ze zweryfikowanymi danymi lokalnymi (pole lokalne w cities.ts) są wyłączone z noindex. */
+const MIASTA_Z_DANYMI_LOKALNYMI = new Set(['tomaszow-mazowiecki']);
 export function isCityPath(pathname) {
-  return /^\/miasto\/[^/]+\/?$/.test(pathname);
+  const m = /^\/miasto\/([^/]+)\/?$/.exec(pathname);
+  return Boolean(m) && !MIASTA_Z_DANYMI_LOKALNYMI.has(m[1]);
 }
