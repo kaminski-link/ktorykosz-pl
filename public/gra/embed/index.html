@@ -19,9 +19,10 @@
     --radius:22px;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth; overscroll-behavior-y:contain}
   body{
     margin:0; color:var(--ink);
+    overscroll-behavior-y:contain;
     font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
     background-color:var(--cream);
     background-image:radial-gradient(rgba(34,40,43,.10) 1.4px, transparent 1.5px);
@@ -392,7 +393,14 @@
 
   @media (max-width:640px){
     .wrap{padding:0 12px 48px}
-    .hud{margin:0 -12px; padding:10px 12px 9px}
+    .hud{margin:0 -12px; padding:8px 12px 7px}
+    .hud-resources{gap:7px}
+    .res{border-radius:13px; box-shadow:3px 3px 0 var(--ink)}
+    .res .val{font-size:1.12rem}
+    .progress-row{margin-top:7px}
+    .trail{padding-top:15px}
+    .event-card{margin-top:14px; padding:18px 16px 16px}
+    .event-card,.match-board,.ranking-card,.finale{scroll-margin-top:196px}
     .mode-grid{grid-template-columns:1fr}
     .how{grid-template-columns:1fr}
     .bins{grid-template-columns:repeat(3,1fr)}

@@ -18,16 +18,16 @@ const ld = [{
 }];
 ---
 <Base title={title} description={description} path={path} ld={ld} active="Gra">
-  <section class="section section--tight"><div class="container">
-    <p class="eyebrow">Gra edukacyjno-ekonomiczna</p>
-    <div class="section__head" style="margin-bottom:var(--sp-5)">
+  <section class="section section--tight gra-section"><div class="container">
+    <p class="eyebrow gra-eyebrow">Gra edukacyjno-ekonomiczna</p>
+    <div class="section__head gra-head" style="margin-bottom:var(--sp-5)">
       <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">14 dni do czystego konta</h1>
       <p>Gra przygodowa o segregacji i domowej ekonomii: ścieżka 14 dni z przewodniczką Koszelą, mini-gra w łączenie odpadów co trzeci dzień i ranking graczy na końcu.</p>
     </div>
     <div class="gra-frame">
       <iframe class="gra-frame__iframe" src="/gra/embed/" title="Gra 14 dni do czystego konta" loading="eager"></iframe>
     </div>
-    <p class="meta" style="margin-top:var(--sp-4)">Gra działa w przeglądarce, bez instalacji i bez konta. Najlepszy wynik zapisuje się na Twoim urządzeniu, a do rankingu graczy trafia tylko nick i wynik, jeśli sam go zapiszesz po finale. Zasady segregacji w grze są ogólne, Twoja gmina może mieć własne: szczegóły sprawdzisz w <a href="/poradnik/">poradniku</a> i na kartach <a href="/gdzie-wyrzucic/">przedmiotów</a>.</p>
+    <p class="meta gra-meta" style="margin-top:var(--sp-4)">Gra działa w przeglądarce, bez instalacji i bez konta. Najlepszy wynik zapisuje się na Twoim urządzeniu, a do rankingu graczy trafia tylko nick i wynik, jeśli sam go zapiszesz po finale. Zasady segregacji w grze są ogólne, Twoja gmina może mieć własne: szczegóły sprawdzisz w <a href="/poradnik/">poradniku</a> i na kartach <a href="/gdzie-wyrzucic/">przedmiotów</a>.</p>
   </div></section>
 </Base>
 
@@ -49,4 +49,43 @@ const ld = [{
     .gra-frame { border-radius: 16px; box-shadow: 4px 4px 0 var(--c-ink, #22282b); }
     .gra-frame__iframe { height: clamp(560px, calc(100dvh - 110px), 900px); }
   }
+  /* Telefon: tryb aplikacji. Strona nie przewija się wcale, przewija się tylko
+     gra w ramce, a pasek zasobów gry zostaje przyklejony u góry ramki.
+     Koniec scrolla w scrollu. Wysokość ramki dopasowuje skrypt poniżej. */
+  @media (max-width: 700px) {
+    :global(html.gra-app), :global(html.gra-app body) {
+      height: 100dvh;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+    :global(html.gra-app .site-footer) { display: none; }
+    .gra-section { padding-block: 10px 12px; }
+    .gra-eyebrow, .gra-head, .gra-meta { display: none; }
+    .gra-frame__iframe { height: calc(100dvh - 112px); }
+  }
 </style>
+
+<script>
+  // Dopasuj ramkę gry do wysokości ekranu telefonu, żeby jedynym scrollem
+  // był scroll wewnątrz gry. Na większych ekranach układ bez zmian.
+  const frame = document.querySelector('.gra-frame__iframe');
+  const phone = window.matchMedia('(max-width: 700px)');
+  function fitGame() {
+    if (!frame) return;
+    if (phone.matches) {
+      document.documentElement.classList.add('gra-app');
+      window.scrollTo(0, 0);
+      const top = frame.getBoundingClientRect().top;
+      const height = Math.max(420, window.innerHeight - top - 12);
+      frame.style.height = height + 'px';
+    } else {
+      document.documentElement.classList.remove('gra-app');
+      frame.style.height = '';
+    }
+  }
+  fitGame();
+  window.addEventListener('resize', fitGame);
+  window.addEventListener('orientationchange', fitGame);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', fitGame);
+  if (phone.addEventListener) phone.addEventListener('change', fitGame);
+</script>
