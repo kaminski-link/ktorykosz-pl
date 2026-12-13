@@ -23,7 +23,7 @@ const checks = [
 const top = ['karton-po-mleku', 'paragon', 'styropian', 'olej-kuchenny', 'baterie', 'ubrania'].map((s) => itemBySlug(s)!);
 const main = c.links[0];
 const ld = [
-  { '@type': 'WebPage', '@id': `${SITE}/miasto/${c.slug}/#strona`, url: `${SITE}/miasto/${c.slug}/`, name: `Segregacja odpadów ${wMiescie(c)}`, inLanguage: 'pl-PL', dateModified: UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
+  { '@type': 'WebPage', '@id': `${SITE}/miasto/${c.slug}/#strona`, url: `${SITE}/miasto/${c.slug}/`, name: `Segregacja odpadów ${wMiescie(c)}`, inLanguage: 'pl-PL', dateModified: lokalne ? lokalne.sprawdzono.split('.').reverse().join('-') : UPDATED, isPartOf: { '@id': `${SITE}/#serwis` }, author: { '@id': `${SITE}/#autor` }, publisher: { '@id': `${SITE}/#wydawca` } },
   { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Start', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Miasta', item: SITE + '/miasta/' }, { '@type': 'ListItem', position: 3, name: c.name }] },
 ];
 ---
