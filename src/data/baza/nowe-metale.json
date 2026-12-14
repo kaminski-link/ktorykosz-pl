@@ -2168,10 +2168,17 @@
   "name": "Plastikowe opakowanie po śmietanie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po śmietanie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe kubki po nabiale to opakowania z tworzywa.",
-  "aliases": [],
+  "details": "Plastikowe kubki po nabiale to opakowania z tworzywa. Aluminiowe wieczko oderwij i wrzuć osobno do żółtego.",
+  "aliases": [
+   "opakowanie po śmietanie tłustej",
+   "opakowanie po śmietanie",
+   "kubek po śmietanie tłustej",
+   "kubek po śmietanie",
+   "śmietana tłusta opakowanie"
+  ],
   "prep": [
-   "Wyskrob resztki śmietany do zmieszanych."
+   "Wyskrob resztki śmietany do zmieszanych.",
+   "Oderwij aluminiowe wieczko i wrzuć je osobno do żółtego."
   ],
   "related": [
    "plastikowe-pudelko-po-zywnosci",
