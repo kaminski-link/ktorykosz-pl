@@ -1,0 +1,138 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { GOV, SITE } from '../../data/site';
+
+const path = '/poradnik/choinka-po-swietach/';
+const title = 'Choinka po świętach: gdzie wyrzucić żywą i sztuczną? | Który kosz';
+const description = 'Gdzie wyrzucić choinkę po świętach? Żywa choinka to bioodpad albo PSZOK, sztuczna trafia do zmieszanych albo na gabaryty, a lampki to elektroodpady. Zasady krok po kroku.';
+const published = '2026-12-14';
+const faq = [
+  {
+    q: 'Czy żywą choinkę można wrzucić do brązowego pojemnika na bio?',
+    a: 'Tak, po zdjęciu wszystkich ozdób. Pocięte na mniejsze kawałki drzewko zmieści się w pojemniku na bioodpady. Wiele gmin odbiera też całe choinki w terminach odbioru bioodpadów albo organizuje styczniowe zbiórki, sprawdź harmonogram swojej gminy.',
+  },
+  {
+    q: 'Gdzie wyrzucić sztuczną choinkę?',
+    a: 'Małą sztuczną choinkę wyrzuć do odpadów zmieszanych. Duża, która nie mieści się w pojemniku, to odpad wielkogabarytowy: wystaw ją w terminie zbiórki gabarytów albo zawieź do PSZOK. Sprawną choinkę lepiej oddać komuś, kto jeszcze z niej skorzysta.',
+  },
+  {
+    q: 'Czy bombki szklane wrzuca się do zielonego pojemnika na szkło?',
+    a: 'Nie. Bombka nie jest opakowaniem szklanym, więc szklane bombki i ozdoby trafiają do odpadów zmieszanych. Do zielonego pojemnika wrzucamy tylko szkło opakowaniowe, na przykład butelki i słoiki.',
+  },
+  {
+    q: 'Co zrobić z lampkami choinkowymi, które przestały działać?',
+    a: 'Lampki choinkowe to elektroodpady. Oddaj je do PSZOK albo do sklepu, który przyjmuje zużyty sprzęt elektryczny. Nie wrzucaj ich do żółtego pojemnika ani do odpadów zmieszanych.',
+  },
+];
+const ld = [
+  {
+    '@type': 'Article',
+    '@id': `${SITE}${path}#artykul`,
+    headline: 'Choinka po świętach: gdzie wyrzucić żywą i sztuczną?',
+    description,
+    url: `${SITE}${path}`,
+    inLanguage: 'pl-PL',
+    datePublished: published,
+    dateModified: published,
+    author: { '@id': `${SITE}/#autor` },
+    publisher: { '@id': `${SITE}/#wydawca` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}${path}` },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${SITE}${path}#faq`,
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Poradnik">
+  <Prose eyebrow="Poradnik sezonowy" title="Choinka po świętach: gdzie wyrzucić żywą i sztuczną?">
+    <p class="lead">Żywa choinka po świętach to bioodpad: po zdjęciu ozdób pocięte drzewko trafia do brązowego pojemnika, a całe odbierze gmina w terminie bioodpadów albo przyjmie PSZOK. Sztuczna choinka idzie do odpadów zmieszanych albo na gabaryty, a lampki to elektroodpady.</p>
+
+    <h2>Szybka tabela: choinka i ozdoby</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Segregacja choinki i ozdób po świętach</caption>
+        <thead>
+          <tr>
+            <th scope="col">Przedmiot</th>
+            <th scope="col">Gdzie trafia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/choinka-zywa/">Żywa choinka</a>, bez ozdób, pocięta na kawałki</td>
+            <td>Brązowy, bioodpady</td>
+          </tr>
+          <tr>
+            <td>Żywa choinka w całości</td>
+            <td>Odbiór bioodpadów według harmonogramu gminy albo PSZOK</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/choinka-sztuczna-mala/">Mała sztuczna choinka</a></td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/choinka-sztuczna-duza/">Duża sztuczna choinka</a></td>
+            <td>Zbiórka wielkogabarytów albo PSZOK</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/lampki-choinkowe/">Lampki choinkowe</a></td>
+            <td>Elektroodpady: PSZOK albo sklep przyjmujący zużyty sprzęt</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/bombka-szklana/">Szklane bombki</a> i <a href="/gdzie-wyrzucic/ozdoby-i-dekoracje/">ozdoby choinkowe</a></td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/lancuch-choinkowy/">Łańcuch choinkowy</a> i <a href="/gdzie-wyrzucic/girlanda-choinkowa/">girlanda</a></td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/stroik-swiateczny/">Stroik świąteczny</a> z żywych gałązek, bez ozdób i drutu</td>
+            <td>Brązowy, bioodpady</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Żywa choinka krok po kroku</h2>
+    <ol class="article-steps">
+      <li><strong>Zdejmij wszystkie ozdoby.</strong> Bombki, łańcuchy, lampki i haczyki nie mogą zostać na drzewku, bo zanieczyszczą bioodpady.</li>
+      <li><strong>Sprawdź harmonogram gminy.</strong> Wiele gmin w styczniu odbiera całe choinki razem z bioodpadami albo wyznacza osobne terminy zbiórki. Wystaw drzewko w miejscu odbioru odpadów w wyznaczonym dniu.</li>
+      <li><strong>Albo potnij drzewko.</strong> Gałęzie i pień pocięte na mniejsze kawałki zmieszczą się w brązowym pojemniku na bioodpady.</li>
+      <li><strong>Nie zdążyłeś na odbiór?</strong> Choinkę zawieź do PSZOK. Mieszkańcy gminy oddają tam odpady zielone bezpłatnie w ramach opłaty za odpady.</li>
+    </ol>
+    <p>Choinki w doniczce, która ma korzenie, nie wyrzucaj od razu. Jeśli drzewko przetrwało święta w dobrej kondycji, możesz je posadzić w ogrodzie albo oddać komuś, kto ma ogród. Nie zostawiaj choinki pod śmietnikiem bez terminu odbioru i nie porzucaj jej w lesie ani w parku.</p>
+
+    <h2>Sztuczna choinka i ozdoby</h2>
+    <p>Sztuczna choinka jest zrobiona z tworzywa i metalu, więc nie trafia do bioodpadów ani do żółtego pojemnika. Małe drzewko wyrzuć do odpadów zmieszanych. Duże, które nie mieści się w pojemniku, oddaj jako odpad wielkogabarytowy albo zawieź do PSZOK.</p>
+    <p>Szklane bombki też nie trafiają do zielonego pojemnika, bo to nie jest szkło opakowaniowe. Stłuczone i całe bombki, łańcuchy i girlandy wyrzuć do odpadów zmieszanych. Lampki choinkowe to sprzęt elektryczny, więc oddaj je jako elektroodpady do PSZOK albo do sklepu przyjmującego zużyty sprzęt.</p>
+
+    <h2>Przykład: Tomaszów Mazowiecki</h2>
+    <p>W Tomaszowie Mazowieckim bioodpady, w tym rozdrobnione gałęzie, przyjmuje PSZOK przy ul. Henrykowskiej 2/4, a harmonogram odbioru prowadzi operator ZGWiK. Adres, godziny i listę przyjmowanych odpadów znajdziesz na <a href="/miasto/tomaszow-mazowiecki/">karcie Tomaszowa Mazowieckiego</a>.</p>
+
+    <h2>Najczęstsze pytania</h2>
+    <div class="accordion">
+      {faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}
+    </div>
+
+    <p>Zasady ogólne opieramy na <a href={GOV} rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>. Terminy odbioru choinek ustala gmina, dlatego sprawdź jej harmonogram albo wpisz nazwę przedmiotu w <a href="/">wyszukiwarce Który kosz</a>.</p>
+    <p class="meta">Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: 14 grudnia 2026.</p>
+  </Prose>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; border: 1.5px solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-surface); }
+  table { width: 100%; min-width: 34rem; border-collapse: collapse; }
+  caption { padding: var(--sp-4) var(--sp-5); text-align: left; font-weight: var(--fw-bold); }
+  th, td { padding: var(--sp-3) var(--sp-5); text-align: left; vertical-align: top; border-top: 1px solid var(--c-line); }
+  thead th { border-top: 0; background: var(--c-surface-2); }
+  tbody tr:nth-child(even) { background: var(--c-surface-2); }
+  .article-steps { display: grid; gap: var(--sp-3); padding-left: 1.4rem; }
+</style>
