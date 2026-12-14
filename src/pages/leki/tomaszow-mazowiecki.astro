@@ -1,0 +1,76 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { COMPANY } from '../../data/site';
+
+// Pilotaż lokalny: na mapie i liście są wyłącznie punkty oficjalnie potwierdzone
+// (strona urzędu miasta albo operatora) albo potwierdzone bezpośrednio przez placówkę.
+// Nie ma jednego otwartego rejestru aptek przyjmujących leki, więc niczego nie zgadujemy.
+const punkty = [
+  {
+    nazwa: 'PSZOK Tomaszów Mazowiecki',
+    adres: 'ul. Henrykowska 2/4, 97-200 Tomaszów Mazowiecki (zjazd z ul. Spalskiej w stronę Miejskiej Oczyszczalni Ścieków)',
+    godziny: 'mieszkańcy miasta: poniedziałek nieczynne; wtorek, środa i czwartek 7:30-15:00; piątek 10:30-18:00; sobota 9:00-14:00 tylko w II i IV sobotę miesiąca',
+    kontakt: 'tel. 607 427 976, e-mail pszok@zgwk.pl',
+    przyjmuje: 'przeterminowane leki i termometry rtęciowe, bezpłatnie dla mieszkańców objętych gminnym systemem gospodarowania odpadami',
+    zrodlo: 'https://tomaszow-maz.pl/urzad-miasta/wos-pszok',
+    zrodloLabel: 'Urząd Miasta: PSZOK, lista przyjmowanych odpadów',
+    mapa: 'https://www.openstreetmap.org/search?query=PSZOK%20Henrykowska%202%2F4%20Tomasz%C3%B3w%20Mazowiecki',
+    sprawdzono: '14.12.2026',
+  },
+];
+---
+<Base title="Gdzie oddać przeterminowane leki w Tomaszowie Mazowieckim | Który kosz" description="Pilotażowa lista zweryfikowanych punktów zwrotu leków w Tomaszowie Mazowieckim. Jedyny oficjalnie potwierdzony punkt to PSZOK przy ul. Henrykowskiej 2/4. Zasady zwrotu i plan weryfikacji aptek." path="/leki/tomaszow-mazowiecki/">
+  <Prose eyebrow="Pilotaż lokalny" title="Zwrot leków: Tomaszów Mazowiecki">
+    <p class="lead">Na tej stronie są tylko punkty oficjalnie potwierdzone. Dziś jest jeden: PSZOK przy ul. Henrykowskiej 2/4. Nie udajemy pełnej mapy aptek, bo nie ma jednego otwartego rejestru aptek przyjmujących leki, a listy z internetu często są nieaktualne.</p>
+
+    <h2>Zweryfikowane punkty</h2>
+    {punkty.map((p) => (
+      <div class="panel fact">
+        <h3>{p.nazwa} <span class="verified">Sprawdzono {p.sprawdzono}</span></h3>
+        <dl>
+          <dt>Adres</dt><dd>{p.adres}</dd>
+          <dt>Godziny</dt><dd>{p.godziny}</dd>
+          <dt>Kontakt</dt><dd>{p.kontakt}</dd>
+          <dt>Przyjmuje</dt><dd>{p.przyjmuje}</dd>
+          <dt>Źródło</dt><dd><a href={p.zrodlo} rel="noopener">{p.zrodloLabel}</a></dd>
+        </dl>
+        <p><a href={p.mapa} rel="noopener">Pokaż punkt na mapie (OpenStreetMap)</a></p>
+      </div>
+    ))}
+    <p>Operator ZGWiK potwierdza adres, godziny i kontakt PSZOK na swojej stronie: <a href="https://www.zgwk.pl/pszok/" rel="noopener">zgwk.pl/pszok</a>. Godziny i zasady mogą się zmienić, przed wyjazdem sprawdź źródło.</p>
+
+    <h2>Czego nie udało się potwierdzić</h2>
+    <p>Na stronach Urzędu Miasta i operatora ZGWiK nie ma listy aptek przyjmujących przeterminowane leki. Nie znaleźliśmy też takiej listy w oficjalnych źródłach powiatu ani izby aptekarskiej. To nie znaczy, że żadna apteka w Tomaszowie leków nie przyjmuje. Znaczy tylko tyle, że nie mamy oficjalnego potwierdzenia, więc żadnej apteki tu nie wpisujemy.</p>
+
+    <h2>Jak oddać leki</h2>
+    <ul>
+      <li>Tabletki i kapsułki zostaw w blistrach albo oryginalnych pojemnikach. Nie wysypuj ich luzem.</li>
+      <li>Syropy, krople i maści oddaj w szczelnie zamkniętych butelkach i tubkach. Nie wylewaj resztek.</li>
+      <li>Tekturowe opakowania bez leków wrzuć do niebieskiego pojemnika na papier.</li>
+      <li>Igły, lancety i strzykawki po domowych iniekcjach zabezpiecz w sztywnym, zamykanym pojemniku odpornym na przekłucie i zapytaj w PSZOK o zasady przyjęcia. Nie wrzucaj ich luzem do pojemnika na leki.</li>
+      <li>Termometry rtęciowe przyjmuje PSZOK. Zabezpiecz je przed stłuczeniem.</li>
+    </ul>
+
+    <h2>Czego nie robić</h2>
+    <ul>
+      <li>Nie wrzucaj leków do odpadów zmieszanych ani do żadnego pojemnika przydomowego.</li>
+      <li>Nie wylewaj leków do zlewu, toalety ani kanalizacji.</li>
+      <li>Nie oddawaj leków innym osobom i nie sprzedawaj ich.</li>
+    </ul>
+
+    <h2>Plan weryfikacji aptek</h2>
+    <p>Lista jest pilotażowa i rośnie tylko o potwierdzone punkty. Kolejne kroki:</p>
+    <ol>
+      <li>Pytamy Urząd Miasta i operatora ZGWiK, czy istnieje gminny wykaz aptek z pojemnikami na leki.</li>
+      <li>Kontaktujemy się bezpośrednio z aptekami w Tomaszowie Mazowieckim i prosimy o potwierdzenie: czy przyjmują leki od mieszkańców, w jakich godzinach i na jakich zasadach.</li>
+      <li>Aptekę wpisujemy dopiero po jej bezpośrednim potwierdzeniu, z datą weryfikacji przy punkcie.</li>
+      <li>Punkty sprawdzamy ponownie co kilka miesięcy i usuwamy te, które przestały przyjmować leki.</li>
+    </ol>
+
+    <h2>Zgłoś punkt: apteki i gminy</h2>
+    <p>Reprezentujesz aptekę albo gminę i przyjmujecie przeterminowane leki od mieszkańców? Napisz na <a href={`mailto:${COMPANY.email}?subject=Zg%C5%82oszenie%20punktu%20zwrotu%20lek%C3%B3w`}>{COMPANY.email}</a>. W wiadomości podaj nazwę i adres placówki, godziny przyjmowania, zasady oraz osobę do potwierdzenia danych. Nie zbieramy danych osobowych mieszkańców, zgłoszenia dotyczą tylko placówek i instytucji.</p>
+
+    <p class="meta">Źródła sprawdzone 14.12.2026: <a href="https://tomaszow-maz.pl/urzad-miasta/wos-pszok" rel="noopener">Urząd Miasta, PSZOK</a> oraz <a href="https://www.zgwk.pl/pszok/" rel="noopener">ZGWiK, operator PSZOK</a>. Zobacz też <a href="/miasto/tomaszow-mazowiecki/">kartę Tomaszowa Mazowieckiego</a> z lokalnymi zasadami segregacji.</p>
+  </Prose>
+</Base>

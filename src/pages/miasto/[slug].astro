@@ -81,6 +81,7 @@ const ld = [
     <div class="panel fact"><h3 style="font-size:var(--fs-lg)"><Ico n="pin" />PSZOK <span class="verified">Sprawdzono <span class="placeholder">[data]</span></span></h3><dl><dt>Adres</dt><dd><span class="placeholder">[ulica, numer]</span></dd><dt>Godziny</dt><dd><span class="placeholder">[dni i godziny]</span></dd><dt>Limity</dt><dd><span class="placeholder">[gruz, opony, meble]</span></dd><dt>Źródło</dt><dd><a href={main.url} rel="noopener">strona urzędu</a></dd></dl></div>
   </div>}</div></section>
   <section class="section section--tight"><div class="container container--narrow">
+    {tomaszow && <><div class="section__head"><h2>Zwrot leków</h2></div><p>Pilotażowa lista zweryfikowanych punktów zwrotu przeterminowanych leków: <a href="/leki/tomaszow-mazowiecki/">leki w Tomaszowie Mazowieckim</a>. Dziś jedynym oficjalnie potwierdzonym punktem jest PSZOK.</p></>}
     <div class="section__head"><h2>Oficjalne źródła</h2></div>
     <div class="linklist">{c.harmonogram && <a href={c.harmonogram} rel="noopener">{c.harmonogramLabel ?? 'Oficjalny harmonogram'}<Ico n="external" /></a>}{(lokalne ? lokalne.zrodla : c.links).map((l) => <a href={l.url} rel="noopener">{l.label}<Ico n="external" /></a>)}<a href="https://www.gov.pl/web/klimat/segregacjaodpadow" rel="noopener">Ministerstwo Klimatu i Środowiska: segregacja odpadów<Ico n="external" /></a></div>
   </div></section>
