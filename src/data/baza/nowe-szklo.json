@@ -5,7 +5,9 @@
   "bin": "szklo",
   "answer": "Szklany słoik po świeczce wyrzucasz do zielonego pojemnika, gdy jest oczyszczony z wosku.",
   "details": "Szklane opakowania trafiają do zielonego pojemnika. Słoik z resztką wosku Warszawa kieruje do zmieszanych, bo wosk psuje recykling szkła.",
-  "aliases": [],
+  "aliases": [
+   "słoik po świecy zapachowej"
+  ],
   "src": [
    "warszawa"
   ],
@@ -28,7 +30,9 @@
   "bin": "szklo",
   "answer": "Szklany słoik po kawie wyrzucasz do zielonego pojemnika na szkło.",
   "details": "Słoiki po żywności są na liście zielonego pojemnika. Nie trzeba go myć, wystarczy opróżnić. Metalową zakrętkę wrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "słoik po kawie rozpuszczalnej"
+  ],
   "prep": [
    "Zdejmij zakrętkę."
   ],
@@ -49,7 +53,10 @@
   "details": "Do zielonego trafiają butelki i słoiki, także stłuczone. Zbita szklanka, kubek czy talerz to szkło stołowe i idzie do zmieszanych.",
   "aliases": [
    "zbita butelka",
-   "zbity słoik"
+   "zbity słoik",
+   "stłuczony słoik",
+   "rozbita butelka szklana",
+   "potłuczony słoik po dżemie"
   ],
   "prep": [
    "Zawiń ostre kawałki w papier."
@@ -69,7 +76,10 @@
   "bin": "szklo",
   "answer": "Szklany balon na wino wyrzucasz do zielonego pojemnika, jeśli to szkło opakowaniowe, a duży oddajesz do PSZOK.",
   "details": "Butelki szklane są na liście zielonego pojemnika. Duży balon w koszu wiklinowym może być za duży do pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "szklany balon do wina domowego",
+   "gąsior szklany na wino"
+  ],
   "prep": [
    "Zdejmij kosz wiklinowy."
   ],
@@ -108,7 +118,9 @@
   "bin": "szklo",
   "answer": "Szklaną butelkę po ketchupie wyrzucasz do zielonego pojemnika.",
   "details": "Butelki szklane po żywności są na liście zielonego pojemnika. Nie trzeba jej myć.",
-  "aliases": [],
+  "aliases": [
+   "butelka po sosie pomidorowym szklana"
+  ],
   "prep": [
    "Zdejmij zakrętkę i wrzuć ją do żółtego."
   ],
@@ -127,7 +139,10 @@
   "bin": "szklo",
   "answer": "Szklany słoiczek po jedzeniu dla dzieci wyrzucasz do zielonego pojemnika.",
   "details": "Słoiki po żywności są na liście zielonego pojemnika. Metalową zakrętkę wrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "słoiczek po obiadku dla dziecka",
+   "słoiczek po deserku owocowym"
+  ],
   "mistakes": [
    "Wrzucanie zakrętki do szkła."
   ],
@@ -143,7 +158,9 @@
   "bin": "szklo",
   "answer": "Szklaną butelkę po syropie wyrzucasz do zielonego pojemnika, jeśli jest pusta.",
   "details": "Warszawa przyjmuje puste szklane opakowania po lekach w zielonym. Ministerstwo wyklucza opakowania po lekach ze szkła, więc w innych gminach mogą trafiać do apteki. Butelkę z resztką syropu oddaj do apteki.",
-  "aliases": [],
+  "aliases": [
+   "butelka po syropie malinowym szklana"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -165,7 +182,9 @@
   "bin": "szklo",
   "answer": "Szklany słoiczek po kremie wyrzucasz do zielonego pojemnika.",
   "details": "Szklane opakowania po kosmetykach są na liście zielonego pojemnika, jeśli nie są trwale połączone z innymi surowcami.",
-  "aliases": [],
+  "aliases": [
+   "słoiczek po kremie do twarzy szklany"
+  ],
   "prep": [
    "Wyjmij resztki kremu."
   ],
@@ -183,7 +202,9 @@
   "answer": "Szklaną butelkę po perfumach wyrzucasz do zielonego pojemnika, jeśli jest pusta i bez atomizera z tworzywa.",
   "details": "Szklane opakowania po kosmetykach są na liście zielonego pojemnika, jeśli nie są trwale połączone z innymi surowcami. Atomizer z tworzywa i metalu może sprawić, że butelka trafi do zmieszanych.",
   "aliases": [
-   "flakon po perfumach"
+   "flakon po perfumach",
+   "flakon po wodzie toaletowej",
+   "buteleczka po perfumach"
   ],
   "prep": [
    "Zdejmij atomizer, jeśli się da."
@@ -218,7 +239,10 @@
   "bin": "szklo",
   "answer": "Szklaną butelkę po oliwie lub oleju roślinnym wyrzucasz do zielonego pojemnika.",
   "details": "Ministerstwo wymienia butelki po olejach roślinnych na liście zielonego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po oliwie z oliwek szklana",
+   "butelka po oleju lnianym szklana"
+  ],
   "src": [
    "mkis"
   ],
@@ -240,7 +264,10 @@
   "bin": "szklo",
   "answer": "Puste szklane opakowanie po lekach w Warszawie wyrzucasz do zielonego pojemnika, a ministerstwo wyklucza opakowania po lekach ze szkła.",
   "details": "Ministerstwo wymienia opakowania po lekach wśród rzeczy, których nie wrzuca się do zielonego pojemnika. Warszawa przyjmuje puste szklane opakowania po lekach w zielonym. Opakowanie z resztką leku oddaj do apteki.",
-  "aliases": [],
+  "aliases": [
+   "buteleczka po lekach szklana pusta",
+   "słoiczek po lekach szklany"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -259,7 +286,10 @@
   "bin": "szklo",
   "answer": "Szklane opakowania po kosmetykach wyrzucasz do zielonego pojemnika, jeśli nie są trwale połączone z innymi materiałami.",
   "details": "Ministerstwo wymienia szklane opakowania po kosmetykach na liście zielonego pojemnika, o ile nie są wykonane z trwale połączonych kilku surowców.",
-  "aliases": [],
+  "aliases": [
+   "słoiczek po serum szklany",
+   "buteleczka po olejku do twarzy"
+  ],
   "src": [
    "mkis"
   ],
@@ -279,7 +309,9 @@
   "bin": "szklo",
   "answer": "Szklaną butelkę po toniku do twarzy wyrzucasz do zielonego pojemnika, jeśli jest pusta i bez trwale połączonego dozownika.",
   "details": "Ministerstwo dopuszcza w szkle opakowania po kosmetykach, jeśli nie są z trwale połączonych kilku surowców.",
-  "aliases": [],
+  "aliases": [
+   "butelka po toniku do twarzy szklana"
+  ],
   "src": [
    "mkis"
   ],

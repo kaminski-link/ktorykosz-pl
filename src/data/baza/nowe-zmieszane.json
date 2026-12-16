@@ -1233,7 +1233,9 @@
   "bin": "zmieszane",
   "answer": "Małą sztuczną choinkę wyrzucasz do zmieszanych.",
   "details": "Sztuczne choinki są z tworzywa i metalu. Warszawa kieruje małe sztuczne choinki do zmieszanych, a duże do odpadów wielkogabarytowych.",
-  "aliases": [],
+  "aliases": [
+   "mała sztuczna choinka zniszczona"
+  ],
   "src": [
    "warszawa"
   ],
@@ -4162,7 +4164,9 @@
   "bin": "zmieszane",
   "answer": "Jednorazową maszynkę do golenia wyrzucasz do zmieszanych.",
   "details": "Maszynka ma ostrza i tworzywo. Warszawa kieruje jednorazowe maszynki do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "zużyta jednorazowa maszynka do golenia"
+  ],
   "src": [
    "warszawa"
   ],
@@ -4182,7 +4186,9 @@
   "bin": "zmieszane",
   "answer": "Szklany znicz wyrzucasz do zmieszanych, jeśli ma resztki wosku.",
   "details": "Ministerstwo wyklucza z zielonego znicze z zawartością wosku. Oczyszczony szklany pojemnik może trafić do szkła, ale zasady różnią się między gminami.",
-  "aliases": [],
+  "aliases": [
+   "wypalony znicz szklany"
+  ],
   "src": [
    "mkis"
   ],
@@ -4353,7 +4359,9 @@
   "bin": "zmieszane",
   "answer": "Filtr do dzbanka na wodę wyrzucasz do zmieszanych.",
   "details": "Filtry zawierają węgiel i żywicę. Warszawa kieruje je do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "zużyty filtr do dzbanka filtrującego"
+  ],
   "src": [
    "warszawa"
   ],
@@ -4651,7 +4659,10 @@
   "bin": "zmieszane",
   "answer": "Szklaną bombkę choinkową wyrzucasz do zmieszanych.",
   "details": "Bombki to szkło dekoracyjne, nie opakowaniowe. Warszawa kieruje je do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "potłuczona bombka szklana",
+   "stara bombka choinkowa szklana"
+  ],
   "src": [
    "warszawa"
   ],
@@ -5225,7 +5236,9 @@
   "bin": "zmieszane",
   "answer": "Plastikowy znicz wyrzucasz do zmieszanych.",
   "details": "Znicze z zawartością wosku ministerstwo wyklucza ze szkła, a plastikowy znicz nie jest opakowaniem.",
-  "aliases": [],
+  "aliases": [
+   "wypalony znicz plastikowy"
+  ],
   "src": [
    "mkis"
   ],
@@ -6028,7 +6041,9 @@
   "bin": "zmieszane",
   "answer": "Plastikową szczoteczkę do zębów wyrzucasz do zmieszanych.",
   "details": "Szczoteczka to tworzywo z włosiem, a nie opakowanie.",
-  "aliases": [],
+  "aliases": [
+   "zużyta szczoteczka do zębów plastikowa"
+  ],
   "mistakes": [
    "Wrzucanie szczoteczki do żółtego."
   ],
@@ -6348,7 +6363,10 @@
   "bin": "zmieszane",
   "answer": "Gąbkę do mycia naczyń wyrzucasz do zmieszanych.",
   "details": "Gąbki są z pianki i zabrudzone resztkami jedzenia i detergentem. Warszawa kieruje gąbki do mycia naczyń do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "zużyta gąbka do naczyń",
+   "stara gąbka kuchenna"
+  ],
   "src": [
    "warszawa"
   ],
@@ -6661,7 +6679,10 @@
   "bin": "zmieszane",
   "answer": "Pusty blister po tabletkach wyrzucasz do zmieszanych.",
   "details": "Ministerstwo wyklucza opakowania po lekach z żółtego pojemnika, bo blister łączy tworzywo i aluminium. Blister z tabletkami oddaj do apteki.",
-  "aliases": [],
+  "aliases": [
+   "blister po witaminach pusty",
+   "listek po tabletkach pusty"
+  ],
   "src": [
    "mkis"
   ],

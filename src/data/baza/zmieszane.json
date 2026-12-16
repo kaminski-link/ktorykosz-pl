@@ -215,7 +215,11 @@
    "opakowanie po maści",
    "tubka po maści",
    "listek po tabletkach",
-   "ampułka pusta"
+   "ampułka pusta",
+   "blister po tabletkach przeciwbólowych",
+   "pusty blister po lekach",
+   "opakowanie po antybiotyku puste",
+   "buteleczka po kroplach pusta"
   ],
   "local": true,
   "prep": [
@@ -760,7 +764,8 @@
    "filtr do okapu",
    "filtr do dzbanka",
    "filtr węglowy",
-   "wkład filtrujący do wody"
+   "wkład filtrujący do wody",
+   "worek odkurzacza z kurzem"
   ],
   "prep": [
    "Zamknij worek, żeby kurz się nie wysypał."

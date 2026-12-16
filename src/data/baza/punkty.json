@@ -12,7 +12,10 @@
    "stary telefon",
    "telefon stacjonarny",
    "czytnik ebooków",
-   "słuchawki bezprzewodowe"
+   "słuchawki bezprzewodowe",
+   "stary smartfon",
+   "zepsuty telefon komórkowy",
+   "telefon z pękniętym ekranem"
   ],
   "kind": "elektro",
   "prep": [
@@ -50,7 +53,9 @@
    "głośniki komputerowe",
    "kamera internetowa",
    "pad do gier",
-   "zasilacz komputerowy"
+   "zasilacz komputerowy",
+   "stary komputer stacjonarny",
+   "jednostka centralna komputera"
   ],
   "kind": "elektro",
   "prep": [
@@ -197,7 +202,10 @@
    "zasilacz",
    "kabel HDMI",
    "kabel sieciowy",
-   "słuchawki przewodowe"
+   "słuchawki przewodowe",
+   "ładowarka do laptopa",
+   "zasilacz do laptopa",
+   "kabel sieciowy ethernet"
   ],
   "kind": "elektro",
   "prep": [
@@ -229,7 +237,9 @@
    "papieros elektroniczny jednorazowy",
    "vape",
    "podgrzewacz tytoniu",
-   "wkład do papierosa elektronicznego"
+   "wkład do papierosa elektronicznego",
+   "zużyty podgrzewacz tytoniu",
+   "wkład do e-papierosa zużyty"
   ],
   "kind": "elektro",
   "prep": [
@@ -328,7 +338,10 @@
    "bateria do telefonu",
    "bateria do aparatu słuchowego",
    "akumulator do wkrętarki",
-   "akumulator do roweru elektrycznego"
+   "akumulator do roweru elektrycznego",
+   "zużyty powerbank",
+   "stary powerbank",
+   "akumulatorki AA zużyte"
   ],
   "kind": "baterie",
   "prep": [
@@ -525,7 +538,9 @@
   "aliases": [
    "sandały",
    "buty zimowe",
-   "but narciarski"
+   "but narciarski",
+   "zużyte sandały",
+   "stare buty zimowe zniszczone"
   ],
   "kind": "odziez",
   "local": true,

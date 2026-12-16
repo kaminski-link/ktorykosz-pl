@@ -19,7 +19,9 @@
    "opakowanie po pudrze",
    "pojemnik po farbie do włosów",
    "opakowanie po szkłach kontaktowych",
-   "pompka od butelki"
+   "pompka od butelki",
+   "opakowanie po balsamie do ciała plastikowe",
+   "butelka po olejku do ciała plastikowa"
   ],
   "prep": [
    "Wyciśnij lub wylej resztki kosmetyku.",
@@ -58,7 +60,10 @@
    "butelka po żelu do prania",
    "opakowanie po detergencie",
    "opakowanie po żelu do toalet",
-   "butelka po środku do przetykania rur pusta"
+   "butelka po środku do przetykania rur pusta",
+   "butelka po płynie do płukania tkanin",
+   "butelka po żelu do prania kolorów",
+   "opakowanie po kapsułkach do prania plastikowe"
   ],
   "prep": [
    "Zużyj lub wylej resztki zgodnie z instrukcją producenta.",
@@ -97,7 +102,6 @@
    "opakowanie po jogurcie",
    "kubek po serku",
    "pojemnik po lodach plastikowy",
-   "kubek po śmietanie",
    "pudełko po margarynie",
    "opakowanie po maśle roślinnym",
    "pudełko po hummusie",
@@ -151,7 +155,9 @@
    "opakowanie po batonie",
    "opakowanie po wafelkach",
    "opakowanie po bakaliach",
-   "opakowanie po chusteczkach nawilżanych"
+   "opakowanie po chusteczkach nawilżanych",
+   "opakowanie po chipsach ziemniaczanych",
+   "opakowanie po cukierkach foliowe"
   ],
   "prep": [
    "Wysyp okruchy.",
@@ -301,7 +307,10 @@
    "siatka po ziemniakach",
    "woreczek na owoce",
    "woreczek foliowy na warzywa",
-   "siatka po mandarynkach"
+   "siatka po mandarynkach",
+   "worek po ziemniakach",
+   "worek siatkowy po cebuli",
+   "siatka po pomarańczach"
   ],
   "prep": [
    "Wytrzep ziemię i resztki łupin."
@@ -332,7 +341,9 @@
    "worek po karmie",
    "tacka po karmie dla kota",
    "opakowanie po przysmakach dla psa",
-   "worek po żwirku plastikowy"
+   "worek po żwirku plastikowy",
+   "opakowanie po przysmakach dla kota",
+   "worek po karmie dla królika"
   ],
   "prep": [
    "Wyskrob resztki karmy do zmieszanych.",
@@ -363,7 +374,9 @@
    "wiaderko po kapuście",
    "wiaderko po ogórkach",
    "pojemnik po smalcu",
-   "wiaderko po miodzie plastikowe"
+   "wiaderko po miodzie plastikowe",
+   "wiaderko po kapuście kiszonej",
+   "wiaderko po ogórkach kiszonych"
   ],
   "prep": [
    "Opróżnij i wyskrob resztki.",

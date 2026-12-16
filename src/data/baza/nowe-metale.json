@@ -32,7 +32,9 @@
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika ministerstwa. Nie trzeba ich myć, wystarczy opróżnić.",
   "aliases": [
    "pudełko po zupie",
-   "pudełko po mięsie"
+   "pudełko po mięsie",
+   "pudełko po sałatce jarzynowej plastikowe",
+   "pudełko po daniu gotowym plastikowe"
   ],
   "src": [
    "mkis"
@@ -83,7 +85,9 @@
   "aliases": [
    "opakowanie po szynce",
    "opakowanie po kiełbasie",
-   "opakowanie po parówkach"
+   "opakowanie po parówkach",
+   "opakowanie po szynce gotowanej",
+   "opakowanie po kiełbasie śląskiej"
   ],
   "src": [
    "mkis"
@@ -136,7 +140,9 @@
   "answer": "Opakowanie po musach owocowych w tubkach wyrzucasz do żółtego pojemnika.",
   "details": "To opakowanie z tworzywa po żywności, czyli żółty pojemnik według zasad ministerstwa. Resztki musu zostaw w środku tylko w minimalnej ilości.",
   "aliases": [
-   "tubka po musie owocowym"
+   "tubka po musie owocowym",
+   "tubka po musie owocowym dla dzieci",
+   "saszetka po musie owocowym"
   ],
   "src": [
    "mkis"
@@ -242,7 +248,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową buteleczkę po kremie wyrzucasz do żółtego pojemnika, nawet jeśli zostały w niej resztki.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika ministerstwa, a Warszawa dopuszcza buteleczkę z resztkami. Nie trzeba jej myć.",
-  "aliases": [],
+  "aliases": [
+   "buteleczka po kremie do rąk"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -360,7 +368,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy pojemnik po potrawach na wynos wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Nie trzeba go myć, wystarczy opróżnić.",
-  "aliases": [],
+  "aliases": [
+   "pojemnik po zupie plastikowy",
+   "pojemnik po obiedzie plastikowy"
+  ],
   "prep": [
    "Zeskrob resztki."
   ],
@@ -426,7 +437,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Tackę aluminiową, czystą lub zabrudzoną, wyrzucasz do żółtego pojemnika.",
   "details": "Folia aluminiowa i tacki są na liście żółtego pojemnika ministerstwa. Nadpalona tacka w Warszawie trafia do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "tacka aluminiowa po zapiekance czysta",
+   "foremka aluminiowa po cieście"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -499,7 +513,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po żelu do czyszczenia toalet wyrzucasz do żółtego pojemnika, jeśli jest puste.",
   "details": "Opakowania po środkach czystości są na liście żółtego pojemnika. Opakowanie z resztką żrącego środka oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "butelka po żelu do WC",
+   "opakowanie po płynie do toalet"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -519,7 +536,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Pompkę od butelki z kosmetykiem wyrzucasz do żółtego pojemnika.",
   "details": "Pompka to element opakowania z tworzywa, często z metalową sprężynką. Warszawa przyjmuje ją w żółtym.",
-  "aliases": [],
+  "aliases": [
+   "pompka od mydła w płynie",
+   "dozownik z butelki kosmetyku"
+  ],
   "src": [
    "warszawa"
   ],
@@ -649,7 +669,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po ciastkach wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po przekąskach to tworzywa, czyli żółty pojemnik.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po ciastkach plastikowe",
+   "opakowanie po herbatnikach plastikowe"
+  ],
   "mistakes": [
    "Wrzucanie opakowania do papieru."
   ],
@@ -711,7 +734,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Puszkę po mleku w proszku wyrzucasz do żółtego pojemnika.",
   "details": "Puszki po żywności są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "puszka po mleku modyfikowanym",
+   "puszka po odżywce dla niemowląt"
+  ],
   "prep": [
    "Opróżnij puszkę."
   ],
@@ -731,7 +757,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po śledziach wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Resztki ryby i oleju idą do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po śledziach w oleju"
+  ],
   "prep": [
    "Opróżnij opakowanie."
   ],
@@ -751,7 +779,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Worek raszlowy po warzywach wyrzucasz do żółtego pojemnika.",
   "details": "To siatka z tworzywa, czyli tworzywa sztuczne. Warszawa przyjmuje worki raszlowe w żółtym.",
-  "aliases": [],
+  "aliases": [
+   "worek raszlowy po warzywach",
+   "worek raszlowy po ziemniakach"
+  ],
   "src": [
    "warszawa"
   ],
@@ -794,7 +825,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową tubkę po maści wyrzucasz do żółtego pojemnika, jeśli jest pusta.",
   "details": "Warszawa przyjmuje w żółtym plastikowe tubki po kosmetykach i maściach. Tubka z resztką leku idzie do apteki.",
-  "aliases": [],
+  "aliases": [
+   "pusta tubka po maści leczniczej"
+  ],
   "src": [
    "warszawa"
   ],
@@ -929,7 +962,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po mydle w płynie wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po mydle w płynie z pompką",
+   "opakowanie po mydle antybakteryjnym"
+  ],
   "prep": [
    "Opróżnij pojemnik."
   ],
@@ -949,7 +985,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy pojemnik po farbie do włosów wyrzucasz do żółtego pojemnika, jeśli jest pusty.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po farbie do włosów plastikowe",
+   "butelka po farbie do włosów"
+  ],
   "prep": [
    "Opróżnij pojemnik."
   ],
@@ -1036,7 +1075,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową torbę po mrożonkach wyrzucasz do żółtego pojemnika.",
   "details": "Folie i torby z tworzywa są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "worek po mrożonych warzywach",
+   "torebka po mrożonce",
+   "opakowanie po frytkach mrożonych"
+  ],
   "mistakes": [
    "Wrzucanie torby do zmieszanych."
   ],
@@ -1053,7 +1096,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Folię po zgrzewce wody wyrzucasz do żółtego pojemnika.",
   "details": "Folie z tworzywa są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "folia po zgrzewce napojów",
+   "folia po butelkach wody"
+  ],
   "mistakes": [
    "Wrzucanie folii do zmieszanych."
   ],
@@ -1070,7 +1116,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy worek po karmie dla psa i kota wyrzucasz do żółtego pojemnika.",
   "details": "To opakowanie z tworzywa. Resztki karmy wyrzuć do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "worek po karmie suchej dla psa",
+   "worek po żwirku dla kota foliowy"
+  ],
   "prep": [
    "Wytrzep resztki."
   ],
@@ -1107,7 +1156,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową walizkę w Warszawie wyrzucasz do żółtego pojemnika, a dużą oddajesz do PSZOK.",
   "details": "Warszawa przyjmuje w żółtym plastikowe przedmioty. Walizka skórzana lub z tkaniny idzie do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "stara walizka plastikowa zniszczona"
+  ],
   "src": [
    "warszawa"
   ],
@@ -1193,7 +1244,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po sosie wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe butelki po żywności są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po sosie czosnkowym",
+   "butelka po majonezie plastikowa"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -1254,7 +1308,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po makaronie wyrzucasz do żółtego pojemnika.",
   "details": "Folie i tworzywa są na liście żółtego pojemnika. Papierowe opakowanie po makaronie idzie do papieru.",
-  "aliases": [],
+  "aliases": [
+   "torebka po makaronie spaghetti",
+   "opakowanie po makaronie świderki"
+  ],
   "mistakes": [
    "Wrzucanie folii do papieru."
   ],
@@ -1271,7 +1328,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do prania lub płukania wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po środkach czystości są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po płynie do prania czarnego"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -1291,7 +1350,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po wędlinie i serze w plastrach wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po szynce w plastrach",
+   "opakowanie po serze w plastrach"
+  ],
   "prep": [
    "Opróżnij z resztek."
   ],
@@ -1356,7 +1418,9 @@
   "answer": "Foliową torebkę po chipsach wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po przekąskach to tworzywa. Warszawa przyjmuje je w żółtym.",
   "aliases": [
-   "paczka po chrupkach"
+   "paczka po chrupkach",
+   "paczka po chipsach",
+   "torebka po chrupkach kukurydzianych"
   ],
   "src": [
    "warszawa"
@@ -1395,7 +1459,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Styropianową tackę po mięsie wyrzucasz do żółtego pojemnika, jeśli jest opróżniona, a w Warszawie brudna tacka może trafić do zmieszanych.",
   "details": "Styropian opakowaniowy to tworzywo. Warszawa przyjmuje czysty styropian w żółtym, a brudne opakowania styropianowe po jedzeniu kieruje do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "tacka po kurczaku styropianowa",
+   "tacka po mięsie mielonym"
+  ],
   "src": [
    "warszawa"
   ],
@@ -1437,7 +1504,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Reklamówkę foliową wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe torby i folie są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "reklamówka foliowa ze sklepu",
+   "jednorazowa reklamówka plastikowa"
+  ],
   "mistakes": [
    "Wrzucanie reklamówki do zmieszanych."
   ],
@@ -1482,7 +1552,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Tubkę po paście do zębów wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Tubki bywają z tworzywa i aluminium.",
-  "aliases": [],
+  "aliases": [
+   "tubka po paście do zębów wybielającej",
+   "pusta tubka po paście do zębów"
+  ],
   "prep": [
    "Wyciśnij resztki."
   ],
@@ -1499,7 +1572,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy dezodorant w sztyfcie lub kulce wyrzucasz do żółtego pojemnika, jeśli jest pusty.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po dezodorancie w sztyfcie",
+   "dezodorant w kulce plastikowy"
+  ],
   "mistakes": [
    "Wyrzucanie opakowania z resztką dezodorantu."
   ],
@@ -1516,7 +1592,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Puszkę po oliwie i oleju wyrzucasz do żółtego pojemnika.",
   "details": "Puszki metalowe są na liście żółtego pojemnika. Sam olej kuchenny oddaj do PSZOK lub sprawdź zasady gminy.",
-  "aliases": [],
+  "aliases": [
+   "puszka po oliwie z oliwek",
+   "puszka po oleju rzepakowym metalowa"
+  ],
   "local": true,
   "prep": [
    "Opróżnij puszkę."
@@ -1537,7 +1616,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po maśle i margarynie wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Papier po maśle, tłusty i powlekany, idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po margarynie plastikowe",
+   "opakowanie po maśle roślinnym plastikowe"
+  ],
   "prep": [
    "Zeskrob resztki."
   ],
@@ -1578,7 +1660,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po czekoladzie wyrzucasz do żółtego pojemnika.",
   "details": "Folie po słodyczach to tworzywa.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po czekoladkach plastikowe"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "opakowanie-po-kawie-aluminiowe",
@@ -1651,7 +1735,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliowy worek po proszku do prania wyrzucasz do żółtego pojemnika.",
   "details": "Folie są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "worek foliowy po proszku do prania",
+   "opakowanie po proszku do prania foliowe"
+  ],
   "prep": [
    "Wytrzep proszek."
   ],
@@ -1701,7 +1788,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kawie wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po kawie ziarnistej plastikowe"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "opakowanie-po-batonikach",
@@ -1715,7 +1804,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Puste opakowanie po piance do golenia wyrzucasz do żółtego pojemnika.",
   "details": "Pusta puszka po kosmetyku w sprayu to opakowanie metalowe. Pojemnik z zawartością oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "puszka po piance do golenia",
+   "opakowanie po żelu do golenia"
+  ],
   "related": [
    "pusty-aerozol",
    "dezodorant-w-sprayu-pusty",
@@ -1729,7 +1821,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Pusty dezodorant w sprayu wyrzucasz do żółtego pojemnika.",
   "details": "Pusta metalowa puszka po kosmetyku w sprayu to opakowanie metalowe. Dezodorant z zawartością oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "puszka po dezodorancie w sprayu",
+   "opakowanie po antyperspirancie w sprayu"
+  ],
   "prep": [
    "Potrząśnij, żeby sprawdzić, czy jest pusty."
   ],
@@ -1746,7 +1841,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po hummusie wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po hummusie plastikowe"
+  ],
   "prep": [
    "Wyskrob resztki."
   ],
@@ -1801,7 +1898,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe klocki w Warszawie wyrzucasz do żółtego pojemnika, a według ministerstwa zabawki nie trafiają do żółtego.",
   "details": "Ministerstwo wymienia plastikowe zabawki wśród rzeczy, których nie wrzuca się do żółtego pojemnika. Warszawa przyjmuje twarde plastikowe zabawki w żółtym. Sprawdź zasady gminy.",
-  "aliases": [],
+  "aliases": [
+   "stare klocki plastikowe"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -1823,7 +1922,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową zabawkę bez elektroniki w Warszawie wyrzucasz do żółtego pojemnika, a według ministerstwa zabawki nie trafiają do żółtego.",
   "details": "Ministerstwo wymienia plastikowe zabawki wśród rzeczy, których nie wrzuca się do żółtego pojemnika. Warszawa przyjmuje twarde plastikowe zabawki bez baterii w żółtym.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta zabawka plastikowa"
+  ],
   "src": [
    "mkis",
    "warszawa"
@@ -1864,7 +1965,9 @@
   "answer": "Karton po mleku wyrzucasz do żółtego pojemnika, nie do papieru.",
   "details": "To opakowanie wielomateriałowe z papieru, folii i aluminium. Ministerstwo wyklucza kartony po mleku i napojach z niebieskiego pojemnika.",
   "aliases": [
-   "tetrapak"
+   "tetrapak",
+   "kartonik po mleku",
+   "karton po mleku bez laktozy"
   ],
   "src": [
    "mkis"
@@ -1888,7 +1991,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Karton po soku wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia opakowania wielomateriałowe, na przykład kartony po mleku i sokach, na liście żółtego pojemnika. Słomkę, jeśli jest plastikowa, wrzuć osobno do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "karton po soku jabłkowym"
+  ],
   "src": [
    "mkis"
   ],
@@ -1940,7 +2045,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po nici dentystycznej wyrzucasz do żółtego pojemnika.",
   "details": "Małe opakowania z tworzywa po kosmetykach i artykułach higienicznych Warszawa przyjmuje w żółtym. Zużyta nić idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po nici dentystycznej"
+  ],
   "src": [
    "warszawa"
   ],
@@ -1957,7 +2064,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po mokrych chusteczkach wyrzucasz do żółtego pojemnika.",
   "details": "To opakowanie z tworzywa. Same mokre chusteczki idą do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "paczka po chusteczkach nawilżanych",
+   "opakowanie po chusteczkach dla niemowląt"
+  ],
   "mistakes": [
    "Wyrzucanie chusteczek razem z opakowaniem do żółtego."
   ],
@@ -1974,7 +2084,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po paluszkach wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po przekąskach to tworzywa sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "paczka po paluszkach słonych"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "opakowanie-po-zelkach",
@@ -1988,7 +2100,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po bakaliach wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "torebka po orzechach włoskich",
+   "opakowanie po migdałach",
+   "opakowanie po rodzynkach"
+  ],
   "prep": [
    "Wytrzep resztki."
   ],
@@ -2070,7 +2186,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kremie wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Szklany słoiczek po kremie idzie do zielonego.",
-  "aliases": [],
+  "aliases": [
+   "słoiczek po kremie plastikowy",
+   "opakowanie po kremie do twarzy plastikowe",
+   "opakowanie po balsamie do ciała"
+  ],
   "prep": [
    "Wyjmij resztki kremu."
   ],
@@ -2087,7 +2207,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po soczewkach kontaktowych, na przykład pojemniczek z płynem, wyrzucasz do żółtego pojemnika.",
   "details": "Małe opakowania z tworzywa Warszawa przyjmuje w żółtym. Same soczewki idą do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "blister po soczewkach kontaktowych",
+   "opakowanie po soczewkach jednodniowych"
+  ],
   "src": [
    "warszawa"
   ],
@@ -2104,7 +2227,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po ryżu wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po produktach spożywczych to tworzywa. Kartonik po ryżu idzie do papieru.",
-  "aliases": [],
+  "aliases": [
+   "torebka po ryżu basmati",
+   "opakowanie po kaszy gryczanej foliowe"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "tuba-po-chipsach",
@@ -2118,7 +2244,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po środkach czystości wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia opakowania po środkach czystości, na przykład po proszkach do prania, na liście żółtego pojemnika. Opakowania z resztkami silnej chemii oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "butelka po środku do czyszczenia",
+   "opakowanie po detergencie do prania"
+  ],
   "src": [
    "mkis"
   ],
@@ -2174,7 +2303,12 @@
    "opakowanie po śmietanie",
    "kubek po śmietanie tłustej",
    "kubek po śmietanie",
-   "śmietana tłusta opakowanie"
+   "śmietana tłusta opakowanie",
+   "opakowanie po śmietanie 18%",
+   "opakowanie po śmietanie 12%",
+   "kubek po śmietanie 18%",
+   "opakowanie po śmietanie kwaśnej",
+   "opakowanie po śmietanie 30%"
   ],
   "prep": [
    "Wyskrob resztki śmietany do zmieszanych.",
@@ -2193,7 +2327,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Aluminiowe wieczko po jogurcie wyrzucasz do żółtego pojemnika.",
   "details": "Folię aluminiową ministerstwo kieruje do żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "aluminiowe wieczko po śmietanie",
+   "foliowe wieczko po jogurcie"
+  ],
   "src": [
    "mkis"
   ],
@@ -2210,7 +2347,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową nakrętkę od butelki wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia nakrętki na liście żółtego pojemnika. Możesz zostawić nakrętkę na zgniecionej butelce.",
-  "aliases": [],
+  "aliases": [
+   "nakrętka po butelce wody",
+   "plastikowa zakrętka od butelki"
+  ],
   "src": [
    "mkis"
   ],
@@ -2230,7 +2370,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po żółtym serze wyrzucasz do żółtego pojemnika.",
   "details": "Folia po serze to tworzywo sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po serze żółtym",
+   "opakowanie po serze gouda",
+   "opakowanie po goudzie"
+  ],
   "related": [
    "plastikowe-pudelko-po-zywnosci",
    "opakowanie-po-serze-bialym",
@@ -2244,7 +2388,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kiszonej kapuście i ogórkach wyrzucasz do żółtego pojemnika.",
   "details": "Wiaderka po żywności to opakowania z tworzywa.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po ogórkach kiszonych plastikowe"
+  ],
   "prep": [
    "Wylej zalewę i wypłucz."
   ],
@@ -2261,7 +2407,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Zakrętkę od słoika wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia kapsle i zakrętki od słoików na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "metalowa zakrętka od słoika po dżemie",
+   "pokrywka od słoika po ogórkach"
+  ],
   "src": [
    "mkis"
   ],
@@ -2280,7 +2429,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po białym serze wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po twarogu",
+   "opakowanie po serze białym półtłustym"
+  ],
   "related": [
    "plastikowe-pudelko-po-zywnosci",
    "opakowanie-po-serku-wiejskim",
@@ -2311,7 +2463,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po oleju spożywczym lub oliwie wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Zużyty olej z butelki oddaj osobno do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "butelka po oleju rzepakowym",
+   "butelka po oliwie plastikowa"
+  ],
   "prep": [
    "Wylej resztki oleju do słoika na zużyty olej."
   ],
@@ -2331,7 +2486,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po serku wiejskim wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe kubki po nabiale to opakowania z tworzywa. Resztki serka idą do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "kubek po serku wiejskim",
+   "opakowanie po serku homogenizowanym"
+  ],
   "prep": [
    "Wyskrob resztki."
   ],
@@ -2348,7 +2506,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Aluminiowe opakowanie po kawie ziarnistej lub mielonej wyrzucasz do żółtego pojemnika.",
   "details": "Folię aluminiową i opakowania aluminiowe ministerstwo kieruje do żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po kawie mielonej aluminiowe"
+  ],
   "src": [
    "mkis"
   ],
@@ -2387,7 +2547,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Kapsel od butelki wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia kapsle i zakrętki od słoików na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "kapsel od butelki piwa",
+   "kapsel metalowy od napoju"
+  ],
   "src": [
    "mkis"
   ],
@@ -2406,7 +2569,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po tuszu do rzęs wyrzucasz do żółtego pojemnika, jeśli jest z tworzywa.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "tubka po mascarze",
+   "opakowanie po mascarze do rzęs"
+  ],
   "related": [
    "opakowanie-po-kosmetykach",
    "butelka-po-zelu-pod-prysznic",
@@ -2420,7 +2586,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po żelu pod prysznic wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika ministerstwa.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po żelu pod prysznic"
+  ],
   "src": [
    "mkis"
   ],
@@ -2457,7 +2625,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Foliową torebkę po przyprawach wyrzucasz do żółtego pojemnika.",
   "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "torebka po przyprawach foliowa",
+   "opakowanie po przyprawach foliowe"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "papierek-po-cukierku",
@@ -2508,7 +2679,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po szczoteczkach do zębów wyrzucasz do żółtego pojemnika, a kartonik do papieru.",
   "details": "Blister z tworzywa to opakowanie plastikowe. Jeśli opakowanie łączy karton i plastik, rozdziel je.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po szczoteczce do zębów plastikowe",
+   "blister po szczoteczce do zębów"
+  ],
   "prep": [
    "Rozdziel karton i blister."
   ],
@@ -2525,7 +2699,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Aluminiową puszkę po karmie dla kota wyrzucasz do żółtego pojemnika.",
   "details": "Puszki po żywności to opakowania metalowe.",
-  "aliases": [],
+  "aliases": [
+   "puszka po karmie dla psa"
+  ],
   "prep": [
    "Wypłucz resztki karmy."
   ],
@@ -2541,7 +2717,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Pusty pojemnik po lakierze do włosów wyrzucasz do żółtego pojemnika.",
   "details": "Pusta puszka po kosmetyku w sprayu to opakowanie metalowe. Pojemnik z lakierem w środku oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "puszka po lakierze do włosów",
+   "opakowanie po suchym szamponie"
+  ],
   "related": [
    "pusty-aerozol",
    "odswiezacz-powietrza-w-sprayu",
@@ -2572,7 +2751,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po jogurcie wyrzucasz do żółtego pojemnika.",
   "details": "To opakowanie po produkcie spożywczym z tworzywa.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po jogurcie naturalnym",
+   "butelka po jogurcie pitnym",
+   "opakowanie po jogurcie owocowym"
+  ],
   "prep": [
    "Oderwij aluminiowe wieczko."
   ],
@@ -2589,7 +2772,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Czysty styropian opakowaniowy, na przykład po sprzęcie AGD, wyrzucasz do żółtego pojemnika.",
   "details": "Styropian opakowaniowy to tworzywo sztuczne. Styropian budowlany to odpad budowlany do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "styropian opakowaniowy po telewizorze",
+   "styropian zabezpieczający z paczki"
+  ],
   "prep": [
    "Pokrusz duże kawałki."
   ],
@@ -2609,7 +2795,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po szamponie wyrzucasz do żółtego pojemnika.",
   "details": "Ministerstwo wymienia opakowania po szamponach wśród odpadów do żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po szamponie do włosów",
+   "opakowanie po szamponie"
+  ],
   "src": [
    "mkis"
   ],
@@ -2629,7 +2818,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po odżywce do włosów wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika ministerstwa.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po odżywce do włosów",
+   "butelka po masce do włosów"
+  ],
   "src": [
    "mkis"
   ],
@@ -2652,7 +2844,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie micelarnym wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Szklana butelka po toniku idzie do zielonego.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po płynie micelarnym",
+   "butelka po wodzie micelarnej"
+  ],
   "mistakes": [
    "Mylenie plastikowej i szklanej butelki po kosmetyku."
   ],
@@ -2669,7 +2864,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po płynie do płukania ust wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po płynie do płukania jamy ustnej"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -2686,7 +2883,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do naczyń wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po środkach czystości są na liście żółtego pojemnika ministerstwa.",
-  "aliases": [],
+  "aliases": [
+   "butelka po płynie do mycia naczyń",
+   "opakowanie po płynie do naczyń"
+  ],
   "src": [
    "mkis"
   ],
@@ -2706,7 +2906,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do mycia podłóg wyrzucasz do żółtego pojemnika.",
   "details": "To opakowanie po środkach czystości. Butelkę z resztkami silnych chemikaliów oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "butelka po płynie do mycia podłóg",
+   "butelka po płynie uniwersalnym"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -2723,7 +2926,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do mycia szyb wyrzucasz do żółtego pojemnika.",
   "details": "Opakowania po środkach czystości są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "butelka po płynie do mycia okien",
+   "butelka ze spryskiwaczem po płynie do szyb"
+  ],
   "prep": [
    "Odkręć spryskiwacz, jeśli jest osobny, i wrzuć go razem z butelką."
   ],
@@ -2740,7 +2946,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po tabletkach do zmywarki wyrzucasz do żółtego pojemnika, jeśli jest z folii lub tworzywa.",
   "details": "Opakowania po środkach czystości są na liście żółtego pojemnika. Kartonik po tabletkach idzie do papieru.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po tabletkach do zmywarki",
+   "worek po tabletkach do zmywarki"
+  ],
   "related": [
    "opakowanie-po-chemii-domowej",
    "butelka-po-plynie-do-spryskiwaczy",
@@ -2754,7 +2963,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do spryskiwaczy wyrzucasz do żółtego pojemnika, jeśli jest pusta.",
   "details": "Pusta butelka z tworzywa to opakowanie. Butelkę z resztką płynu z alkoholem lepiej oddać do PSZOK, bo to płyn samochodowy.",
-  "aliases": [],
+  "aliases": [
+   "kanister po płynie do spryskiwaczy",
+   "butelka po płynie zimowym do spryskiwaczy"
+  ],
   "prep": [
    "Opróżnij butelkę."
   ],
@@ -2771,7 +2983,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy kubek po jogurcie wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Aluminiowe wieczko wrzuć osobno do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "kubek po jogurcie greckim",
+   "kubek po jogurcie naturalnym",
+   "opakowanie po jogurcie greckim"
+  ],
   "prep": [
    "Wyskrob resztki jogurtu do zmieszanych."
   ],
@@ -2808,7 +3024,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy pojemnik po lodach wyrzucasz do żółtego pojemnika.",
   "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po lodach plastikowe",
+   "pojemnik po lodach waniliowych"
+  ],
   "prep": [
    "Wypłucz resztki lodów."
   ],
@@ -2825,7 +3044,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe pudełko po jedzeniu na wynos wyrzucasz do żółtego pojemnika, jeśli jest opróżnione.",
   "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Pudełko mocno zabrudzone tłuszczem wyrzuć do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po obiedzie na wynos",
+   "pojemnik po jedzeniu z restauracji"
+  ],
   "prep": [
    "Wyskrob resztki."
   ],
@@ -2842,7 +3064,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po orzeszkach wyrzucasz do żółtego pojemnika, jeśli jest z folii.",
   "details": "Foliowe opakowania po przekąskach to tworzywa. Łupiny orzeszków idą do bio.",
-  "aliases": [],
+  "aliases": [
+   "torebka po orzeszkach ziemnych",
+   "opakowanie po fistaszkach"
+  ],
   "mistakes": [
    "Wyrzucanie łupin razem z opakowaniem."
   ],
@@ -2859,7 +3084,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po żelkach wyrzucasz do żółtego pojemnika, jeśli jest z folii.",
   "details": "Foliowe opakowania po słodyczach to tworzywa sztuczne.",
-  "aliases": [],
+  "aliases": [
+   "paczka po żelkach owocowych"
+  ],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "opakowanie-po-musach-w-tubkach",
@@ -2873,7 +3100,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Aluminiową foremkę do pieczenia wyrzucasz do żółtego pojemnika.",
   "details": "Aluminium to metal, a folia aluminiowa i opakowania aluminiowe są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "foremka aluminiowa do pieczenia",
+   "foremka po muffinkach aluminiowa"
+  ],
   "prep": [
    "Zeskrob resztki ciasta."
   ],
@@ -2890,7 +3120,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Folię aluminiową po pieczeniu wyrzucasz do żółtego pojemnika, jeśli da się ją oczyścić z resztek.",
   "details": "Ministerstwo wymienia folię aluminiową na liście żółtego pojemnika. Folię mocno przypaloną lub z tłuszczem i resztkami jedzenia wyrzuć do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "folia aluminiowa po grillowaniu",
+   "sreberko po pieczeniu"
+  ],
   "src": [
    "mkis"
   ],
@@ -2930,7 +3163,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Saszetkę po karmie dla kota wyrzucasz do żółtego pojemnika.",
   "details": "Saszetki po karmie to opakowania z tworzywa, często z warstwą aluminium.",
-  "aliases": [],
+  "aliases": [
+   "saszetka po karmie mokrej dla kota"
+  ],
   "prep": [
    "Wypłucz resztki."
   ],
@@ -2946,7 +3181,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiaderko po śledziach wyrzucasz do żółtego pojemnika.",
   "details": "Wiaderka po żywności to opakowania z tworzywa.",
-  "aliases": [],
+  "aliases": [
+   "wiaderko po śledziach w occie"
+  ],
   "prep": [
    "Wypłucz zalewę."
   ],
@@ -2963,7 +3200,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiaderko po lodach wyrzucasz do żółtego pojemnika.",
   "details": "Wiaderka po żywności to opakowania z tworzywa.",
-  "aliases": [],
+  "aliases": [
+   "wiaderko po lodach śmietankowych"
+  ],
   "prep": [
    "Wypłucz resztki."
   ],
@@ -3165,7 +3404,11 @@
   "bin": "metale-i-tworzywa",
   "answer": "Karton po napoju roślinnym, na przykład owsianym lub sojowym, wyrzucasz do żółtego pojemnika.",
   "details": "Kartony po napojach to opakowania wielomateriałowe, które ministerstwo kieruje do żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "karton po mleku owsianym",
+   "karton po mleku sojowym",
+   "karton po mleku migdałowym"
+  ],
   "src": [
    "mkis"
   ],
@@ -3202,7 +3445,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Folię bąbelkową wyrzucasz do żółtego pojemnika.",
   "details": "Folia bąbelkowa to tworzywo sztuczne, a plastikowe folie są na liście żółtego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "folia bąbelkowa z paczki",
+   "folia bąbelkowa po przesyłce"
+  ],
   "prep": [
    "Zgnieć folię, żeby zajmowała mniej miejsca."
   ],
@@ -3219,7 +3465,10 @@
   "bin": "metale-i-tworzywa",
   "answer": "Woreczek strunowy wyrzucasz do żółtego pojemnika, jeśli jest czysty.",
   "details": "Folie są na liście żółtego pojemnika. Woreczek zabrudzony jedzeniem wyrzuć do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "woreczek strunowy plastikowy",
+   "woreczek zip plastikowy"
+  ],
   "related": [
    "torebka-foliowa",
    "folia-budowlana-brudna",

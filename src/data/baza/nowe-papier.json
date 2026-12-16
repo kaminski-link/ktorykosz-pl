@@ -26,7 +26,9 @@
   "bin": "papier",
   "answer": "Papierowe opakowanie po kostce mydła wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Jeśli papier jest powlekany folią lub tłusty, idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "kartonik po mydle w kostce"
+  ],
   "prep": [
    "Sprawdź, czy w środku nie ma foliowej warstwy."
   ],
@@ -46,7 +48,11 @@
   "bin": "papier",
   "answer": "Duży karton po meblach wyrzucasz do niebieskiego pojemnika na papier, po złożeniu na płasko.",
   "details": "Karton i tektura falista są na liście niebieskiego pojemnika. Karton mokry lub zabrudzony idzie do zmieszanych, a taśmę i styropian oddziel.",
-  "aliases": [],
+  "aliases": [
+   "karton po szafie",
+   "karton po łóżku",
+   "duży karton po przeprowadzce"
+  ],
   "prep": [
    "Usuń taśmę i zszywki, jeśli się da. Złóż karton."
   ],
@@ -66,7 +72,9 @@
   "bin": "papier",
   "answer": "Kartonik po paście do zębów wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Tubkę po paście wrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po paście do zębów kartonowe"
+  ],
   "mistakes": [
    "Wyrzucanie kartonika razem z tubką."
   ],
@@ -190,7 +198,10 @@
   "bin": "papier",
   "answer": "Papierową paczkę po papierosach wyrzucasz do niebieskiego pojemnika na papier, po wyjęciu folii.",
   "details": "Tekturowe opakowania są na liście niebieskiego pojemnika. Folię z opakowania wyrzuć do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "puste pudełko po papierosach",
+   "paczka po papierosach kartonowa"
+  ],
   "prep": [
    "Wyjmij folię i sreberko."
   ],
@@ -228,7 +239,10 @@
   "bin": "papier",
   "answer": "Tekturowe pudełko po herbacie wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Torebki herbaty w środku sprawdź: papierowe do bio, z tworzywa do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "kartonik po herbacie ekspresowej",
+   "pudełko po herbacie ziołowej"
+  ],
   "local": true,
   "prep": [
    "Wyjmij torebki herbaty."
@@ -249,7 +263,10 @@
   "bin": "papier",
   "answer": "Kartonik po ryżu i kaszy wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Foliowy woreczek z wnętrza wyrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "kartonik po kaszy gryczanej",
+   "pudełko po kaszy jęczmiennej"
+  ],
   "prep": [
    "Wyjmij foliowy woreczek."
   ],
@@ -269,7 +286,9 @@
   "bin": "papier",
   "answer": "Kartonik po syropie na kaszel wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Butelkę po syropie segreguj według materiału.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po syropie na kaszel kartonowe"
+  ],
   "prep": [
    "Wyjmij butelkę i ulotkę zostaw."
   ],
@@ -289,7 +308,10 @@
   "bin": "papier",
   "answer": "Tekturowe pudełko po butach wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Karton i tektura są na liście niebieskiego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "karton po butach sportowych",
+   "pudełko po butach zimowych"
+  ],
   "prep": [
    "Złóż pudełko na płasko."
   ],
@@ -343,7 +365,10 @@
   "bin": "papier",
   "answer": "Pudełko tekturowe wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Karton i tektura są na liście niebieskiego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "pudełko tekturowe po paczce",
+   "kartonik tekturowy mały"
+  ],
   "prep": [
    "Złóż na płasko."
   ],
@@ -414,7 +439,9 @@
   "bin": "papier",
   "answer": "Papierowe opakowanie po makaronie wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Foliowe opakowanie po makaronie idzie do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po makaronie spaghetti kartonowe"
+  ],
   "mistakes": [
    "Mylenie papierowego i foliowego opakowania."
   ],
@@ -474,7 +501,10 @@
   "bin": "papier",
   "answer": "Papierową torbę po cukrze wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Torby papierowe są na liście niebieskiego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "torebka po cukrze białym",
+   "opakowanie po cukrze papierowe"
+  ],
   "prep": [
    "Wytrzep resztki cukru."
   ],
@@ -493,7 +523,10 @@
   "bin": "papier",
   "answer": "Papierową torbę po mące wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Torby papierowe są na liście niebieskiego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "torebka po mące pszennej",
+   "opakowanie po mące papierowe"
+  ],
   "prep": [
    "Wytrzep mąkę."
   ],
@@ -509,7 +542,10 @@
   "bin": "papier",
   "answer": "Kopertę papierową bez okienka wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Papier jest na liście niebieskiego pojemnika. Koperta z okienkiem w Warszawie idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "koperta listowa papierowa",
+   "koperta A4 papierowa"
+  ],
   "src": [
    "warszawa"
   ],
@@ -545,7 +581,10 @@
   "bin": "papier",
   "answer": "Tekturowe pudełko po proszku do prania wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Plastikowy worek ze środka wrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "opakowanie po proszku do prania",
+   "opakowanie po proszku do prania kartonowe"
+  ],
   "prep": [
    "Wyjmij foliowy worek."
   ],
@@ -596,7 +635,10 @@
   "bin": "papier",
   "answer": "Książkę wyrzucasz do niebieskiego pojemnika na papier, po zdjęciu twardej okładki, jeśli jest z innego materiału.",
   "details": "Książki są na liście niebieskiego pojemnika. Dobre książki warto oddać do biblioteki lub bookcrossingu.",
-  "aliases": [],
+  "aliases": [
+   "stara książka w twardej okładce",
+   "książka zniszczona papierowa"
+  ],
   "mistakes": [
    "Wrzucanie książki z plastikową okładką."
   ],
@@ -634,7 +676,9 @@
   "answer": "Gazetę i czasopismo wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Gazety i czasopisma są na liście niebieskiego pojemnika. Gazeta mokra lub tłusta idzie do zmieszanych.",
   "aliases": [
-   "czasopismo"
+   "czasopismo",
+   "gazeta codzienna papierowa",
+   "czasopismo kolorowe"
   ],
   "prep": [
    "Zdejmij folię, jeśli gazeta była w folii."
@@ -669,7 +713,10 @@
   "bin": "papier",
   "answer": "Rolkę po ręczniku papierowym wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Kartonowa tuleja należy do papieru. Zużyty ręcznik papierowy idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "rolka po ręczniku kuchennym",
+   "gilza po ręczniku papierowym"
+  ],
   "related": [
    "tuleja-kartonowa",
    "rolka-po-papierze-toaletowym",
@@ -699,7 +746,10 @@
   "bin": "papier",
   "answer": "Rolkę po papierze toaletowym wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Tuleja to czysta tektura. Sam zużyty papier toaletowy idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "tekturowa rolka po papierze toaletowym",
+   "gilza po papierze toaletowym"
+  ],
   "related": [
    "tuleja-kartonowa",
    "tuba-kartonowa",
@@ -712,7 +762,9 @@
   "bin": "papier",
   "answer": "Papierowe opakowanie po cukrze wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Torby i worki papierowe są na liście niebieskiego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "torebka po cukrze pudrze"
+  ],
   "prep": [
    "Wytrzep resztki cukru."
   ],
@@ -742,7 +794,10 @@
   "bin": "papier",
   "answer": "Czysty papierowy pojemnik po jajkach wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Wytłaczanka z masy papierowej to opakowanie z papieru. Zabrudzony pojemnik po rozbitym jajku idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "wytłaczanka po jajkach papierowa czysta",
+   "kartonik po jajkach"
+  ],
   "related": [
    "wytlaczanka-po-jajkach",
    "pojemnik-po-jajkach-zabrudzony"
@@ -768,7 +823,10 @@
   "bin": "papier",
   "answer": "Zeszyt wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Ministerstwo wymienia zeszyty i książki wprost wśród odpadów papierowych.",
-  "aliases": [],
+  "aliases": [
+   "zeszyt w kratkę",
+   "zeszyt szkolny zapisany"
+  ],
   "src": [
    "mkis"
   ],
@@ -788,7 +846,10 @@
   "bin": "papier",
   "answer": "Papierową torebkę po przyprawach wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z papieru są na liście niebieskiego pojemnika. Torebka z okienkiem z folii: wytnij folię.",
-  "aliases": [],
+  "aliases": [
+   "torebka po przyprawach papierowa",
+   "opakowanie po przyprawach papierowe"
+  ],
   "related": [
    "papier-pakowy",
    "szary-papier",
@@ -821,7 +882,9 @@
   "bin": "papier",
   "answer": "Podręcznik wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Książki są na liście niebieskiego pojemnika. Podręcznik w dobrym stanie warto oddać młodszym uczniom lub do biblioteki.",
-  "aliases": [],
+  "aliases": [
+   "stary podręcznik szkolny"
+  ],
   "prep": [
    "Zdejmij foliową okładkę."
   ],
@@ -908,7 +971,10 @@
   "bin": "papier",
   "answer": "Papierową torbę z piekarni wyrzucasz do niebieskiego pojemnika na papier, jeśli nie jest tłusta.",
   "details": "Torby papierowe są na liście niebieskiego pojemnika. Tłusta torba po pączkach idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "torebka po bułkach papierowa",
+   "torba po chlebie papierowa"
+  ],
   "mistakes": [
    "Wrzucanie tłustej torby do papieru."
   ],
@@ -973,7 +1039,10 @@
   "bin": "papier",
   "answer": "Pudełko po płatkach śniadaniowych wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Foliowy worek ze środka wrzuć do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po płatkach kukurydzianych",
+   "kartonik po płatkach śniadaniowych"
+  ],
   "prep": [
    "Wyjmij foliowy worek."
   ],
@@ -990,7 +1059,10 @@
   "bin": "papier",
   "answer": "Kartonik po lekach wyrzucasz do niebieskiego pojemnika na papier.",
   "details": "Opakowania z tektury są na liście niebieskiego pojemnika. Blister z tabletkami oddaj do apteki, pusty blister do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "pudełko po lekach kartonowe",
+   "kartonik po tabletkach"
+  ],
   "prep": [
    "Wyjmij blister i ulotkę zostaw."
   ],

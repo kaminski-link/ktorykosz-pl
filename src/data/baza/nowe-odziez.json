@@ -59,7 +59,9 @@
   "aliases": [
    "adidasy",
    "trampki",
-   "tenisówki"
+   "tenisówki",
+   "zużyte buty do biegania",
+   "stare trampki zniszczone"
   ],
   "kind": "odziez",
   "src": [
@@ -109,7 +111,8 @@
   "answer": "Firanki oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
   "details": "Firany są na liście tekstyliów zbieranych selektywnie przez gminy od 2025 roku. Warszawa przyjmuje firanki w PSZOK.",
   "aliases": [
-   "firanka"
+   "firanka",
+   "stare firanki okienne"
   ],
   "kind": "odziez",
   "src": [
@@ -159,7 +162,9 @@
   "answer": "Poduszkę oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
   "details": "Poduszki to tekstylia z wypełnieniem. Warszawa przyjmuje poduszkę z wypełnieniem syntetycznym w PSZOK.",
   "aliases": [
-   "poduszka syntetyczna"
+   "poduszka syntetyczna",
+   "stara poduszka do spania",
+   "zniszczona poduszka syntetyczna"
   ],
   "kind": "odziez",
   "src": [
@@ -318,7 +323,10 @@
   "bin": "pszok",
   "answer": "Kołdrę oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
   "details": "Koce i kołdry to tekstylia zbierane selektywnie. Warszawa przyjmuje kołdrę w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "stara kołdra syntetyczna",
+   "zniszczona kołdra"
+  ],
   "kind": "odziez",
   "src": [
    "warszawa"
@@ -339,7 +347,9 @@
   "bin": "pszok",
   "answer": "Torebkę damską oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
   "details": "Torebki są na liście tekstyliów i galanterii zbieranych selektywnie. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "stara torebka damska zniszczona"
+  ],
   "kind": "odziez",
   "src": [
    "warszawa"
@@ -360,7 +370,9 @@
   "bin": "pszok",
   "answer": "Plecak oddajesz do PSZOK lub do punktu zbiórki tekstyliów.",
   "details": "Plecaki są na liście tekstyliów zbieranych selektywnie. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "stary plecak szkolny zniszczony"
+  ],
   "kind": "odziez",
   "src": [
    "warszawa"
@@ -383,7 +395,9 @@
   "details": "Pluszowe zabawki są na liście tekstyliów zbieranych selektywnie. Warszawa przyjmuje pluszaki w PSZOK.",
   "aliases": [
    "maskotka",
-   "miś pluszowy"
+   "miś pluszowy",
+   "stary pluszak zniszczony",
+   "maskotka pluszowa zniszczona"
   ],
   "kind": "odziez",
   "src": [
@@ -454,7 +468,9 @@
   "answer": "Stare ubrania oddajesz do punktu zbiórki tekstyliów lub do PSZOK.",
   "details": "Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Ubrania mokre, zaolejone lub spleśniałe idą do zmieszanych.",
   "aliases": [
-   "odzież"
+   "odzież",
+   "stare koszulki bawełniane",
+   "zniszczone ubrania dziecięce"
   ],
   "kind": "odziez",
   "related": [
@@ -519,7 +535,10 @@
   "bin": "pszok",
   "answer": "Zniszczone buty oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Od 1 stycznia 2025 gminy muszą zbierać selektywnie tekstylia, odzież i obuwie, co najmniej w PSZOK. Buty w dobrym stanie lepiej oddać dalej. Gumowe kalosze idą do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "zużyte buty",
+   "buty skórzane zużyte"
+  ],
   "kind": "odziez",
   "prep": [
    "Zwiąż buty parami."
@@ -537,7 +556,10 @@
   "bin": "pszok",
   "answer": "Kurtkę oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Od 1 stycznia 2025 gminy organizują selektywną zbiórkę tekstyliów. Kurtka w dobrym stanie może trafić do potrzebujących.",
-  "aliases": [],
+  "aliases": [
+   "stara kurtka zimowa",
+   "zniszczona kurtka"
+  ],
   "kind": "odziez",
   "prep": [
    "Opróżnij kieszenie."
@@ -556,7 +578,9 @@
   "answer": "Spodnie oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Stare ubrania, także zniszczone, trafiają do selektywnej zbiórki tekstyliów.",
   "aliases": [
-   "jeansy"
+   "jeansy",
+   "stare jeansy zniszczone",
+   "podarte spodnie"
   ],
   "kind": "odziez",
   "prep": [
@@ -575,7 +599,10 @@
   "bin": "pszok",
   "answer": "Sweter oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Swetry to odzież zbierana selektywnie od 2025 roku.",
-  "aliases": [],
+  "aliases": [
+   "stary sweter wełniany",
+   "zniszczony sweter"
+  ],
   "kind": "odziez",
   "related": [
    "ubrania",
@@ -622,7 +649,9 @@
   "details": "Ministerstwo wymienia pościel wśród tekstyliów zbieranych selektywnie od 2025 roku.",
   "aliases": [
    "poszewka",
-   "prześcieradło"
+   "prześcieradło",
+   "stara pościel bawełniana",
+   "zniszczone prześcieradło"
   ],
   "kind": "odziez",
   "src": [
@@ -641,7 +670,10 @@
   "bin": "pszok",
   "answer": "Ręcznik oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Ministerstwo wymienia ręczniki wśród tekstyliów zbieranych selektywnie.",
-  "aliases": [],
+  "aliases": [
+   "stare ręczniki kąpielowe",
+   "zniszczony ręcznik"
+  ],
   "kind": "odziez",
   "src": [
    "mkis"
@@ -677,7 +709,9 @@
   "bin": "pszok",
   "answer": "Zasłony oddajesz do zbiórki tekstyliów lub do PSZOK.",
   "details": "Ministerstwo wymienia zasłony i firany wśród tekstyliów zbieranych selektywnie.",
-  "aliases": [],
+  "aliases": [
+   "stare zasłony okienne"
+  ],
   "kind": "odziez",
   "src": [
    "mkis"

@@ -5,7 +5,9 @@
   "bin": "pszok",
   "answer": "Akumulator motocyklowy oddajesz do PSZOK lub do sklepu przy zakupie nowego.",
   "details": "Zużyte akumulatory to odpady niebezpieczne, których ministerstwo nie pozwala wrzucać do pojemników domowych. Warszawa przyjmuje akumulatory w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "stary akumulator motocyklowy"
+  ],
   "kind": "baterie",
   "src": [
    "mkis",
@@ -29,7 +31,10 @@
   "details": "Sklepy, które sprzedają baterie, mają obowiązek przyjąć zużyte. Nie wrzucaj ich do pojemników na odpady z domu.",
   "aliases": [
    "baterie AA",
-   "baterie AAA"
+   "baterie AAA",
+   "baterie AAA zużyte",
+   "paluszki AA zużyte",
+   "baterie do pilota"
   ],
   "kind": "baterie",
   "related": [
@@ -43,7 +48,10 @@
   "answer": "Baterię guzikową oddajesz do pojemnika na zużyte baterie w sklepie lub do PSZOK.",
   "details": "Małe baterie też zawierają metale ciężkie i nie mogą trafić do pojemników domowych. Baterie guzikowe są groźne dla dzieci, jeśli je połkną.",
   "aliases": [
-   "bateria do zegarka"
+   "bateria do zegarka",
+   "bateria guzikowa do zegarka",
+   "baterie CR2032",
+   "bateria do wagi łazienkowej"
   ],
   "kind": "baterie",
   "prep": [
@@ -63,7 +71,10 @@
   "bin": "pszok",
   "answer": "Baterię do laptopa oddajesz do pojemnika na zużyte baterie w sklepie lub do PSZOK.",
   "details": "Akumulatory litowe mogą się zapalić w śmieciarce. Punkty sprzedaży baterii przyjmują zużyte.",
-  "aliases": [],
+  "aliases": [
+   "zużyta bateria do laptopa",
+   "akumulator do laptopa"
+  ],
   "kind": "baterie",
   "mistakes": [
    "Wyrzucanie baterii z laptopa do zmieszanych."

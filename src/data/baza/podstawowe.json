@@ -15,7 +15,9 @@
    "opakowanie wielomateriałowe",
    "karton po bulionie",
    "karton po passacie",
-   "kartonik po soku"
+   "kartonik po soku",
+   "karton po soku pomarańczowym",
+   "karton po nektarze owocowym"
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Karton po mleku lub soku wyrzucasz do żółtego pojemnika na metale i tworzywa sztuczne.",
@@ -75,7 +77,9 @@
    "tacka styropianowa",
    "styropian z paczki",
    "kształtki styropianowe",
-   "płyta styropianowa"
+   "płyta styropianowa",
+   "styropian po sprzęcie AGD duży",
+   "kształtki styropianowe z paczki"
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Czysty styropian opakowaniowy (np. po sprzęcie AGD) wyrzucasz do żółtego pojemnika, a styropian budowlany oddajesz do PSZOK.",
@@ -201,7 +205,10 @@
    "czopki",
    "aerozol do inhalacji",
    "suplementy diety przeterminowane",
-   "fiolka po insulinie"
+   "fiolka po insulinie",
+   "przeterminowane tabletki przeciwbólowe",
+   "stare leki z apteczki",
+   "przeterminowany antybiotyk"
   ],
   "bin": "inne",
   "answer": "Przeterminowane leki oddaj do specjalnego pojemnika w aptece lub do punktu wskazanego przez gminę.",
@@ -223,7 +230,10 @@
    "bateria 9V",
    "bateria płaska",
    "bateria alkaliczna",
-   "zużyte baterie"
+   "zużyte baterie",
+   "zużyte baterie paluszki",
+   "stare baterie AA",
+   "bateria 9V zużyta"
   ],
   "bin": "inne",
   "answer": "Zużyte baterie oddaj do pojemnika w sklepie, szkole, urzędzie lub do PSZOK.",
@@ -241,7 +251,10 @@
    "żarówka",
    "halogen",
    "tradycyjna żarówka",
-   "lampa LED"
+   "lampa LED",
+   "zużyta żarówka LED",
+   "spalona żarówka",
+   "żarówka energooszczędna zużyta"
   ],
   "bin": "pszok",
   "answer": "Świetlówki i żarówki LED oddaj do PSZOK lub sklepu, a zwykłe żarówki żarowe wyrzuć do odpadów zmieszanych.",
@@ -280,7 +293,9 @@
    "ubranka dziecięce",
    "podarte ubrania",
    "t-shirt",
-   "koszulka"
+   "koszulka",
+   "stare ubrania zniszczone",
+   "ubrania do wyrzucenia tekstylia"
   ],
   "bin": "pszok",
   "answer": "Stare ubrania, obuwie i tekstylia oddajesz do punktu zbiórki tekstyliów lub PSZOK, nie do zmieszanych.",
@@ -391,7 +406,13 @@
    "butelka po napoju gazowanym",
    "butelka po wodzie mineralnej",
    "butelka po ketchupie",
-   "butelka po sosie"
+   "butelka po sosie",
+   "butelka po mleku",
+   "butelka po wodzie gazowanej",
+   "butelka po wodzie niegazowanej",
+   "butelka po soku plastikowa duża",
+   "butelka po kefirze",
+   "butelka po maślance"
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Butelki PET, nakrętki i plastikowe opakowania wyrzucasz do żółtego pojemnika.",
@@ -429,7 +450,14 @@
    "puszka po herbacie metalowa",
    "puszka po napoju energetycznym",
    "puszka po paprykarzu",
-   "puszka po pasztecie"
+   "puszka po pasztecie",
+   "puszka po tuńczyku w oleju",
+   "puszka po kukurydzy konserwowej",
+   "puszka po fasoli czerwonej",
+   "puszka po pomidorach krojonych",
+   "puszka po groszku konserwowym",
+   "puszka po ananasie",
+   "puszka po mleku kokosowym"
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Puszki po napojach i konserwach wyrzucasz do żółtego pojemnika.",
@@ -465,7 +493,12 @@
    "słoik po pulpetach",
    "słoik po majonezie",
    "słoik po kremie czekoladowym",
-   "słoiczek po jedzeniu dla dzieci"
+   "słoiczek po jedzeniu dla dzieci",
+   "słoik po ogórkach kiszonych",
+   "słoik po ogórkach konserwowych",
+   "słoik po dżemie truskawkowym",
+   "słoik po koncentracie pomidorowym",
+   "słoik po kapuście kiszonej"
   ],
   "bin": "szklo",
   "answer": "Słoiki wyrzucasz do zielonego pojemnika na szkło, a metalową zakrętkę do żółtego.",
@@ -493,7 +526,10 @@
    "butelka po syropie owocowym",
    "butelka po nalewce",
    "butelka po wodzie szklana",
-   "butelka po szampanie"
+   "butelka po szampanie",
+   "butelka po winie czerwonym",
+   "butelka po occie spirytusowym",
+   "butelka po soku pomidorowym szklana"
   ],
   "bin": "szklo",
   "answer": "Butelki szklane po napojach i alkoholu wyrzucasz do zielonego pojemnika.",
@@ -551,7 +587,10 @@
    "karton po sprzęcie",
    "karton po przeprowadzce",
    "pudełko po zabawce",
-   "opakowanie kartonowe"
+   "opakowanie kartonowe",
+   "karton po telewizorze",
+   "karton po lodówce",
+   "pudełko kartonowe po paczce"
   ],
   "bin": "papier",
   "answer": "Kartony i tekturę wyrzucasz do niebieskiego pojemnika, po spłaszczeniu.",
@@ -788,7 +827,10 @@
    "meble ogrodowe",
    "drzwi szafy",
    "krzesło ogrodowe plastikowe",
-   "duże elementy mebli"
+   "duże elementy mebli",
+   "stara komoda drewniana",
+   "zniszczony fotel",
+   "stary stół kuchenny"
   ],
   "bin": "pszok",
   "answer": "Meble, materace i inne duże przedmioty oddaj do PSZOK lub na zbiórkę gabarytów według harmonogramu gminy.",
@@ -824,7 +866,10 @@
    "stelaż podtynkowy",
    "ścianka prysznicowa",
    "podkład pod panele",
-   "pył budowlany"
+   "pył budowlany",
+   "gruz po remoncie łazienki",
+   "potłuczone płytki ceramiczne",
+   "gruz ceglany"
   ],
   "bin": "pszok",
   "answer": "Drobny gruz z remontu domowego oddaj do PSZOK, a większe ilości zamów kontener lub wywóz.",

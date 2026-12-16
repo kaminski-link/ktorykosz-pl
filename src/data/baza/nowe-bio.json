@@ -545,7 +545,10 @@
   "bin": "bio",
   "answer": "Żywą choinkę po świętach wystawiasz na zbiórkę odpadów zielonych lub oddajesz do PSZOK.",
   "details": "Warszawa pozwala zostawić choinkę bez ozdób w miejscu na odpady zielone lub oddać do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "żywa choinka po świętach bez ozdób",
+   "uschnięta choinka świąteczna"
+  ],
   "src": [
    "warszawa"
   ],

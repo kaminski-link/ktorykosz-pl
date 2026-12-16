@@ -71,7 +71,10 @@
   "bin": "pszok",
   "answer": "Gniazdko elektryczne, także z instalacji, oddajesz do PSZOK jako elektrośmieci.",
   "details": "Gniazdka i osprzęt elektryczny to zużyty sprzęt elektryczny. Warszawa traktuje gniazdko jak elektrośmieci.",
-  "aliases": [],
+  "aliases": [
+   "stare gniazdko elektryczne",
+   "włącznik światła stary"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -92,7 +95,10 @@
   "bin": "pszok",
   "answer": "Zepsuty laptop oddajesz do PSZOK lub do sklepu ze sprzętem elektronicznym.",
   "details": "Laptopy to zużyty sprzęt elektryczny i elektroniczny. Warszawa przyjmuje je w PSZOK. Przed oddaniem usuń dane z dysku.",
-  "aliases": [],
+  "aliases": [
+   "stary laptop zepsuty",
+   "laptop z uszkodzonym ekranem"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -138,7 +144,10 @@
   "bin": "pszok",
   "answer": "E-papieros, także jednorazowy, oddajesz do PSZOK jako elektrośmieci.",
   "details": "E-papieros ma baterię i elektronikę, a płyn może zawierać nikotynę. Warszawa przyjmuje e-papierosy w PSZOK. Sklepy z e-papierosami często mają pojemniki na zużyty sprzęt.",
-  "aliases": [],
+  "aliases": [
+   "jednorazowy e-papieros zużyty",
+   "zużyty vape jednorazowy"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -156,7 +165,9 @@
   "bin": "pszok",
   "answer": "Toster oddajesz do PSZOK lub do sklepu ze sprzętem AGD.",
   "details": "Toster to drobny sprzęt elektryczny, czyli elektrośmieci. Warszawa przyjmuje go w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty toster elektryczny"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -204,7 +215,10 @@
   "bin": "pszok",
   "answer": "Przewód elektryczny oddajesz do PSZOK jako elektrośmieci.",
   "details": "Kable i przewody to zużyty sprzęt elektryczny. Warszawa przyjmuje przewody w PSZOK. Sama izolacja zdjęta z przewodu idzie do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "stary przewód elektryczny",
+   "kabel elektryczny z remontu"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -228,7 +242,9 @@
   "bin": "pszok",
   "answer": "Przedłużacz oddajesz do PSZOK jako elektrośmieci.",
   "details": "Przedłużacze i listwy zasilające to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty przedłużacz elektryczny"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -253,7 +269,9 @@
   "answer": "Elektryczną lub soniczną szczoteczkę do zębów oddajesz do PSZOK jako elektrośmieci.",
   "details": "Szczoteczka elektryczna ma baterię lub akumulator. Warszawa przyjmuje ją w PSZOK. Zwykła szczoteczka plastikowa idzie do zmieszanych.",
   "aliases": [
-   "szczoteczka soniczna"
+   "szczoteczka soniczna",
+   "zepsuta szczoteczka elektryczna",
+   "szczoteczka soniczna zepsuta"
   ],
   "kind": "elektro",
   "src": [
@@ -320,7 +338,9 @@
   "bin": "pszok",
   "answer": "Suszarkę do włosów oddajesz do PSZOK jako elektrośmieci.",
   "details": "Suszarka to drobny sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK, a sklepy ze sprzętem przyjmują mały sprzęt przy zakupie nowego.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta suszarka do włosów"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -524,7 +544,10 @@
   "bin": "pszok",
   "answer": "Zegar ścienny na baterie oddajesz do PSZOK jako elektrośmieci.",
   "details": "Zegar z mechanizmem na baterie to sprzęt elektryczny. Warszawa przyjmuje go w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty zegar ścienny",
+   "zegar na baterie zepsuty"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -614,7 +637,9 @@
   "bin": "pszok",
   "answer": "Czajnik elektryczny oddajesz do PSZOK jako elektrośmieci.",
   "details": "Czajnik elektryczny ma grzałkę i przewód. Metalowy czajnik na kuchenkę w Warszawie idzie do żółtego.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty czajnik elektryczny"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -635,7 +660,10 @@
   "bin": "pszok",
   "answer": "Latarkę oddajesz do PSZOK jako elektrośmieci.",
   "details": "Latarka ma baterie i żarówkę lub diodę. Warszawa przyjmuje latarki w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta latarka LED",
+   "latarka na baterie zepsuta"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -659,7 +687,9 @@
   "bin": "pszok",
   "answer": "Klawiaturę oddajesz do PSZOK jako elektrośmieci.",
   "details": "Klawiatura to sprzęt komputerowy. Warszawa przyjmuje ją w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta klawiatura komputerowa"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -680,7 +710,10 @@
   "bin": "pszok",
   "answer": "Lampki choinkowe oddajesz do PSZOK jako elektrośmieci.",
   "details": "Lampki mają przewód i diody. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsute lampki choinkowe",
+   "stare lampki na choinkę"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -728,7 +761,10 @@
   "bin": "pszok",
   "answer": "Drukarkę oddajesz do PSZOK jako elektrośmieci.",
   "details": "Drukarka to sprzęt elektryczny. Warszawa przyjmuje ją w PSZOK. Kartridże wyjmij i oddaj osobno.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta drukarka atramentowa",
+   "stara drukarka laserowa"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -752,7 +788,11 @@
   "bin": "pszok",
   "answer": "Ładowarkę oddajesz do PSZOK jako elektrośmieci.",
   "details": "Ładowarki to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "ładowarka do telefonu",
+   "ładowarka USB",
+   "stara ładowarka do smartfona"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -773,7 +813,10 @@
   "bin": "pszok",
   "answer": "Kabel oddajesz do PSZOK jako elektrośmieci.",
   "details": "Kable to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "kabel zasilający zepsuty",
+   "stary kabel elektryczny"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -821,7 +864,10 @@
   "bin": "pszok",
   "answer": "Dysk twardy oddajesz do PSZOK jako elektrośmieci.",
   "details": "Dyski to sprzęt komputerowy. Przed oddaniem usuń dane.",
-  "aliases": [],
+  "aliases": [
+   "stary dysk twardy HDD",
+   "zepsuty dysk SSD"
+  ],
   "kind": "elektro",
   "mistakes": [
    "Wyrzucanie dysku do zmieszanych."
@@ -839,7 +885,9 @@
   "bin": "pszok",
   "answer": "Żelazko oddajesz do PSZOK jako elektrośmieci.",
   "details": "Żelazko to sprzęt elektryczny. Warszawa przyjmuje je w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsute żelazko parowe"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -863,7 +911,10 @@
   "bin": "pszok",
   "answer": "Odkurzacz oddajesz do PSZOK jako elektrośmieci.",
   "details": "Odkurzacz to sprzęt elektryczny. Warszawa przyjmuje go w PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty odkurzacz",
+   "stary odkurzacz workowy"
+  ],
   "kind": "elektro",
   "src": [
    "warszawa"
@@ -887,7 +938,10 @@
   "bin": "pszok",
   "answer": "Mikrofalówkę oddajesz do PSZOK jako elektrośmieci.",
   "details": "Mikrofalówka to sprzęt elektryczny.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta mikrofalówka",
+   "stara kuchenka mikrofalowa"
+  ],
   "kind": "elektro",
   "related": [
    "drobne-agd",
@@ -902,7 +956,10 @@
   "bin": "pszok",
   "answer": "Pralkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
   "details": "Pralka to duże AGD, czyli elektrośmieci.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta pralka automatyczna",
+   "stara pralka"
+  ],
   "kind": "elektro",
   "related": [
    "duze-agd",
@@ -917,7 +974,10 @@
   "bin": "pszok",
   "answer": "Lodówkę oddajesz do PSZOK albo sklepowi przy dostawie nowej.",
   "details": "Lodówki zawierają czynnik chłodniczy, który musi trafić do przetworzenia.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta lodówka",
+   "stara lodówka z zamrażalnikiem"
+  ],
   "kind": "elektro",
   "prep": [
    "Opróżnij lodówkę."
@@ -935,7 +995,10 @@
   "bin": "pszok",
   "answer": "Stary telewizor oddajesz do PSZOK lub do sklepu przy zakupie nowego.",
   "details": "Ministerstwo wymienia zużyty sprzęt RTV wśród odpadów, których nie wolno wyrzucać do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty telewizor LCD",
+   "stary telewizor płaski"
+  ],
   "kind": "elektro",
   "src": [
    "mkis"
@@ -953,7 +1016,10 @@
   "bin": "pszok",
   "answer": "Myszkę komputerową oddajesz do PSZOK jako elektrośmieci.",
   "details": "Myszka to sprzęt komputerowy. Bezprzewodowa ma baterie.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta myszka komputerowa",
+   "myszka bezprzewodowa zepsuta"
+  ],
   "kind": "elektro",
   "prep": [
    "Wyjmij baterie."
@@ -971,7 +1037,10 @@
   "bin": "pszok",
   "answer": "Słuchawki oddajesz do PSZOK jako elektrośmieci.",
   "details": "Słuchawki, także bezprzewodowe z baterią, to sprzęt elektroniczny.",
-  "aliases": [],
+  "aliases": [
+   "słuchawki przewodowe zepsute",
+   "słuchawki nauszne stare"
+  ],
   "kind": "elektro",
   "related": [
    "telefon-komorkowy",
@@ -985,7 +1054,10 @@
   "bin": "pszok",
   "answer": "Zabawki elektroniczne oddajesz do PSZOK jako elektrośmieci.",
   "details": "Zabawka z baterią, kablem lub dźwiękiem to sprzęt elektryczny.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta zabawka elektroniczna",
+   "zabawka grająca zepsuta"
+  ],
   "kind": "elektro",
   "prep": [
    "Wyjmij baterie."
@@ -1003,7 +1075,10 @@
   "bin": "pszok",
   "answer": "Tablet oddajesz do PSZOK jako elektrośmieci.",
   "details": "Tablet ma akumulator. Usuń dane przed oddaniem.",
-  "aliases": [],
+  "aliases": [
+   "stary tablet zepsuty",
+   "tablet z pękniętym ekranem"
+  ],
   "kind": "elektro",
   "related": [
    "telefon-komorkowy",
@@ -1018,7 +1093,9 @@
   "answer": "Smartwatch oddajesz do PSZOK jako elektrośmieci.",
   "details": "Smartwatch ma akumulator i elektronikę.",
   "aliases": [
-   "opaska sportowa"
+   "opaska sportowa",
+   "zepsuty smartwatch",
+   "stara opaska sportowa elektroniczna"
   ],
   "kind": "elektro",
   "related": [
@@ -1033,7 +1110,10 @@
   "bin": "pszok",
   "answer": "Monitor oddajesz do PSZOK jako elektrośmieci.",
   "details": "Monitor nie trafia do szkła. Ministerstwo wyklucza monitory i lampy telewizyjne z zielonego pojemnika.",
-  "aliases": [],
+  "aliases": [
+   "stary monitor komputerowy",
+   "zepsuty monitor LCD"
+  ],
   "kind": "elektro",
   "src": [
    "mkis"
@@ -1052,7 +1132,9 @@
   "answer": "Router oddajesz do PSZOK jako elektrośmieci.",
   "details": "Router to sprzęt elektroniczny z zasilaczem.",
   "aliases": [
-   "modem"
+   "modem",
+   "stary router wifi",
+   "zepsuty modem internetowy"
   ],
   "kind": "elektro",
   "prep": [
@@ -1071,7 +1153,10 @@
   "bin": "pszok",
   "answer": "Konsolę do gier oddajesz do PSZOK jako elektrośmieci.",
   "details": "Konsola to sprzęt elektroniczny.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta konsola do gier",
+   "stara konsola do gier"
+  ],
   "kind": "elektro",
   "prep": [
    "Odłącz zasilacz i kontrolery."
@@ -1090,7 +1175,9 @@
   "answer": "Mikser oddajesz do PSZOK jako elektrośmieci.",
   "details": "Mikser to drobne AGD z kablem.",
   "aliases": [
-   "blender"
+   "blender",
+   "zepsuty mikser kuchenny",
+   "stary blender kuchenny"
   ],
   "kind": "elektro",
   "prep": [
@@ -1109,7 +1196,10 @@
   "bin": "pszok",
   "answer": "Ekspres do kawy oddajesz do PSZOK jako elektrośmieci.",
   "details": "Ekspres to drobne AGD z kablem. Zużyty sprzęt elektryczny przyjmuje każdy PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty ekspres do kawy",
+   "stary ekspres ciśnieniowy"
+  ],
   "kind": "elektro",
   "prep": [
    "Opróżnij pojemnik na wodę i fusy."
@@ -1127,7 +1217,10 @@
   "bin": "pszok",
   "answer": "Golarkę elektryczną oddajesz do PSZOK jako elektrośmieci.",
   "details": "Golarka ma silnik i często akumulator.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta golarka elektryczna",
+   "maszynka elektryczna do golenia"
+  ],
   "kind": "elektro",
   "prep": [
    "Wyjmij akumulator, jeśli się da."
@@ -1181,7 +1274,9 @@
   "bin": "pszok",
   "answer": "Wentylator oddajesz do PSZOK jako elektrośmieci.",
   "details": "Wentylator ma silnik i kabel.",
-  "aliases": [],
+  "aliases": [
+   "zepsuty wentylator stojący"
+  ],
   "kind": "elektro",
   "related": [
    "drobne-agd",
@@ -1320,7 +1415,9 @@
   "bin": "pszok",
   "answer": "Listwę zasilającą oddajesz do PSZOK jako elektrośmieci.",
   "details": "Listwa i przedłużacz to części sprzętu elektrycznego.",
-  "aliases": [],
+  "aliases": [
+   "zepsuta listwa zasilająca"
+  ],
   "kind": "elektro",
   "related": [
    "kable-i-ladowarki",
@@ -1335,7 +1432,10 @@
   "bin": "pszok",
   "answer": "Kabel USB oddajesz do PSZOK lub do pojemnika na drobny sprzęt w sklepie z elektroniką.",
   "details": "Kable to części sprzętu elektrycznego, więc nie trafiają do żółtego ani do zmieszanych.",
-  "aliases": [],
+  "aliases": [
+   "kabel USB do ładowania",
+   "przewód USB zepsuty"
+  ],
   "kind": "elektro",
   "prep": [
    "Zwiń kabel."
