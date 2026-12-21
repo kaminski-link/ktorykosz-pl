@@ -1,0 +1,153 @@
+---
+import Base from '../../layouts/Base.astro';
+import Prose from '../../components/Prose.astro';
+import { GOV, SITE } from '../../data/site';
+
+const path = '/poradnik/sylwester-po-imprezie/';
+const title = 'Sylwester po imprezie: gdzie wyrzucić butelki, fajerwerki i konfetti? | Który kosz';
+const description = 'Sprzątanie po Sylwestrze krok po kroku: butelka po szampanie do zielonego pojemnika, wypalone fajerwerki po namoczeniu do zmieszanych, a niewypału nie dotykaj i dzwoń pod 112.';
+const published = '2026-12-21';
+const faq = [
+  {
+    q: 'Czy wypalone fajerwerki można wrzucić do pojemnika na papier?',
+    a: 'Nie. Obudowy po fajerwerkach miały kontakt z mieszaniną pirotechniczną i często zawierają elementy gliniane lub plastikowe, więc nie nadają się do recyklingu papieru. Całkowicie wypalone i ostygnięte pozostałości namocz wodą i wyrzuć do odpadów zmieszanych, najlepiej następnego dnia.',
+  },
+  {
+    q: 'Co zrobić z niewypałem po Sylwestrze?',
+    a: 'Nie dotykaj go, nie próbuj odpalać ponownie i nie wrzucaj do kosza. Odsuń się w bezpieczne miejsce, ostrzeż innych, jeśli możesz zrobić to bezpiecznie, i zadzwoń pod 112. Nie przewoź niewypału do PSZOK, na policję ani do straży pożarnej.',
+  },
+  {
+    q: 'Gdzie wyrzucić korek po szampanie?',
+    a: 'Plastikowy korek po szampanie trafia do żółtego pojemnika na metale i tworzywa sztuczne. Naturalny korek z korka wyrzuć do odpadów zmieszanych. Metalowy drucik i folia z szyjki butelki idą do żółtego pojemnika.',
+  },
+  {
+    q: 'Czy konfetti i balony wrzuca się do papieru albo żółtego pojemnika?',
+    a: 'Nie. Konfetti, także papierowe, wyrzuć do odpadów zmieszanych, bo jest drobne i często metalizowane. Balony lateksowe i foliowe też trafiają do zmieszanych, nie do żółtego pojemnika.',
+  },
+];
+const ld = [
+  {
+    '@type': 'Article',
+    '@id': `${SITE}${path}#artykul`,
+    headline: 'Sylwester po imprezie: gdzie wyrzucić butelki, fajerwerki i konfetti?',
+    description,
+    url: `${SITE}${path}`,
+    inLanguage: 'pl-PL',
+    datePublished: published,
+    dateModified: published,
+    author: { '@id': `${SITE}/#autor` },
+    publisher: { '@id': `${SITE}/#wydawca` },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}${path}` },
+  },
+  {
+    '@type': 'FAQPage',
+    '@id': `${SITE}${path}#faq`,
+    mainEntity: faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+<Base title={title} description={description} path={path} ld={ld} active="Poradnik">
+  <Prose eyebrow="Poradnik sezonowy" title="Sylwester po imprezie: gdzie wyrzucić butelki, fajerwerki i konfetti?">
+    <p class="lead">Butelka po szampanie trafia do zielonego pojemnika, puszki i kapsle do żółtego, a konfetti i balony do zmieszanych. Wypalone fajerwerki wyrzuć do zmieszanych dopiero po ostygnięciu i namoczeniu wodą. Niewypału nie dotykaj: odsuń się i dzwoń pod 112.</p>
+
+    <h2>Szybka tabela: odpady po Sylwestrze</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Segregacja odpadów po sylwestrowej imprezie</caption>
+        <thead>
+          <tr>
+            <th scope="col">Przedmiot</th>
+            <th scope="col">Gdzie trafia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/butelka-szklana/">Butelka po szampanie, winie i alkoholu</a>, opróżniona, bez korka</td>
+            <td>Zielony, szkło</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/kaucja-butelka/">Butelka ze znakiem kaucji</a></td>
+            <td>Zwrot do sklepu, nie zgniataj jej</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/korek-po-szampanie-plastikowy/">Plastikowy korek po szampanie</a>, metalowy drucik i folia z szyjki</td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/korek-po-winie/">Naturalny korek po winie lub szampanie</a></td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/puszka-po-napoju/">Puszki po napojach</a> i <a href="/gdzie-wyrzucic/kapsel-od-butelki/">kapsle</a></td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td>Całkowicie wypalone fajerwerki, petardy i zimne ognie, po ostygnięciu i namoczeniu</td>
+            <td>Zmieszane, najlepiej następnego dnia</td>
+          </tr>
+          <tr>
+            <td>Niewypał, fajerwerk częściowo spalony albo taki, co do którego nie masz pewności</td>
+            <td>Nie dotykaj, odsuń się i dzwoń pod 112</td>
+          </tr>
+          <tr>
+            <td>Konfetti i serpentyny</td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td><a href="/gdzie-wyrzucic/balon/">Balony</a> lateksowe i foliowe</td>
+            <td>Zmieszane</td>
+          </tr>
+          <tr>
+            <td>Czyste <a href="/gdzie-wyrzucic/kubek-plastikowy/">plastikowe kubki</a> i <a href="/gdzie-wyrzucic/talerz-plastikowy/">talerze</a></td>
+            <td>Żółty, metale i tworzywa sztuczne</td>
+          </tr>
+          <tr>
+            <td>Stłuczony <a href="/gdzie-wyrzucic/kieliszek/">kieliszek</a> i szklanka</td>
+            <td>Zmieszane, zawinięte tak, żeby nie pokaleczyć nikogo</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Fajerwerki krok po kroku</h2>
+    <ol class="article-steps">
+      <li><strong>Nie sprzątaj od razu po północy.</strong> Pozostałości mogą być gorące, a część wyrobów może zadziałać z opóźnieniem. Zostaw je na zewnątrz do rana, z dala od materiałów łatwopalnych.</li>
+      <li><strong>Rano sprawdź z daleka, czy wszystko wypaliło się w całości.</strong> Jeśli widzisz cały, niespalony wyrób, częściowo spalony lont albo nie masz pewności, traktuj go jak niewypał i przejdź do sekcji poniżej.</li>
+      <li><strong>Namocz wypalone pozostałości wodą.</strong> Przelej obudowy wodą z wiadra albo węża, żeby zgasić ewentualny żar i resztki prochu.</li>
+      <li><strong>Wyrzuć je do odpadów zmieszanych.</strong> Nie do papieru i nie do żółtego pojemnika, bo obudowy miały kontakt z mieszaniną pirotechniczną i nie nadają się do recyklingu.</li>
+    </ol>
+
+    <h2>Niewypał: nie dotykaj, dzwoń pod 112</h2>
+    <p>Jeśli petarda nie wybuchła, rakieta nie wystartowała albo fajerwerk spalił się tylko częściowo, nie podnoś go, nie próbuj odpalać ponownie i nie wrzucaj do żadnego kosza. Nie przewoź go też do PSZOK, na policję ani do straży pożarnej. Odsuń się w bezpieczne miejsce, ostrzeż inne osoby, jeśli możesz zrobić to bezpiecznie, i zadzwoń pod numer alarmowy 112, podając dokładną lokalizację.</p>
+    <p>To samo dotyczy fajerwerków nieużytych i przeterminowanych: nie odpalaj ich i nie wyrzucaj do pojemników na odpady. Zapytaj najpierw telefonicznie w gminie albo PSZOK, jak je przekazać, i postępuj według ich wskazówek.</p>
+
+    <h2>Butelki, korki i puszki</h2>
+    <p>Opróżnioną butelkę po szampanie, winie i innym alkoholu wyrzuć do zielonego pojemnika. Nie musisz jej myć ani zrywać etykiety, wystarczy wylać resztki. Plastikowy korek, metalowy drucik i folię z szyjki wrzuć do żółtego pojemnika, a naturalny korek do zmieszanych. Butelki ze znakiem kaucji oddaj do sklepu i ich nie zgniataj, bo zgnieciona butelka może nie zostać przyjęta. Puszki po napojach i kapsle trafiają do żółtego pojemnika.</p>
+    <p>Stłuczony kieliszek albo szklanka to nie szkło opakowaniowe, więc nie wrzucaj ich do zielonego pojemnika. Zawiń odłamki w papier albo włóż do kartonika i wyrzuć do odpadów zmieszanych.</p>
+
+    <h2>Konfetti, balony i naczynia jednorazowe</h2>
+    <p>Konfetti i serpentyny wyrzuć do odpadów zmieszanych, także te papierowe, bo drobne ścinki nie nadają się do recyklingu papieru, a część jest metalizowana. Balony lateksowe i foliowe też trafiają do zmieszanych. Czyste plastikowe kubki i talerze wrzuć do żółtego pojemnika, a mocno zabrudzone resztkami jedzenia, których nie da się opróżnić, do zmieszanych.</p>
+
+    <h2>Najczęstsze pytania</h2>
+    <div class="accordion">
+      {faq.map((f) => <details><summary>{f.q}</summary><div class="accordion__body"><p>{f.a}</p></div></details>)}
+    </div>
+
+    <p>Zasady segregacji opieramy na <a href={GOV} rel="noopener">serwisie Ministerstwa Klimatu i Środowiska</a>, a postępowanie z niewypałami na <a href="https://www.gov.pl/web/baza-zagrozen/zagrozenie-eksplozja" rel="noopener">rządowym poradniku o zagrożeniu eksplozją</a>. Zasady przyjmowania odpadów problemowych ustala gmina, dlatego przy wątpliwościach sprawdź jej stronę albo wpisz nazwę przedmiotu w <a href="/">wyszukiwarce Który kosz</a>.</p>
+    <p class="meta">Opracowanie: Konrad Kamiński, Kaminski.link. Ostatnia aktualizacja: 21 grudnia 2026.</p>
+  </Prose>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; border: 1.5px solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-surface); }
+  table { width: 100%; min-width: 34rem; border-collapse: collapse; }
+  caption { padding: var(--sp-4) var(--sp-5); text-align: left; font-weight: var(--fw-bold); }
+  th, td { padding: var(--sp-3) var(--sp-5); text-align: left; vertical-align: top; border-top: 1px solid var(--c-line); }
+  thead th { border-top: 0; background: var(--c-surface-2); }
+  tbody tr:nth-child(even) { background: var(--c-surface-2); }
+  .article-steps { display: grid; gap: var(--sp-3); padding-left: 1.4rem; }
+</style>
