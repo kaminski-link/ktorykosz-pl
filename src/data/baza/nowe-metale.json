@@ -2308,7 +2308,9 @@
    "opakowanie po śmietanie 12%",
    "kubek po śmietanie 18%",
    "opakowanie po śmietanie kwaśnej",
-   "opakowanie po śmietanie 30%"
+   "opakowanie po śmietanie 30%",
+   "pojemniczek po śmietanie tłustej",
+   "pojemniczek po śmietanie"
   ],
   "prep": [
    "Wyskrob resztki śmietany do zmieszanych.",
@@ -3328,7 +3330,9 @@
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiadro w Warszawie wyrzucasz do żółtego pojemnika.",
   "details": "Warszawa przyjmuje w żółtym plastikowe przedmioty domowe. Wiadro po farbie z resztkami oddaj do PSZOK.",
-  "aliases": [],
+  "aliases": [
+   "dziurawe wiadro"
+  ],
   "src": [
    "warszawa"
   ],

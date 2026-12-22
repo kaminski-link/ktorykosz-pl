@@ -115,7 +115,28 @@ function intParam(url, name, def, min, max) {
   return n >= min && n <= max ? n : null;
 }
 
+// Przymiotniki stanu przedmiotu („dziurawe kalosze”, „zużyta prezerwatywa”): usuwamy je
+// tylko awaryjnie, gdy pełna fraza nic nie znajduje. Gdy przymiotnik jest częścią nazwy
+// karty („brudny papier”, „dziurawe skarpetki”), pełna fraza trafia pierwsza.
+// Ta sama lista co w public/search.js, trzymaj je w zgodzie.
+const STATE_ADJ = new Set((
+  'zuzyty zuzyta zuzyte zuzytych zuzytego zuzytej zuzytym zuzytymi zuyta ' +
+  'dziurawy dziurawa dziurawe dziurawych dziurawego dziurawej dziurawym ' +
+  'podarty podarta podarte podartych podartego podartej podartym ' +
+  'zepsuty zepsuta zepsute zepsutych zepsutego zepsutej zepsutym ' +
+  'brudny brudna brudne brudnych brudnego brudnej brudnym ' +
+  'obsrany obsrana obsrane obsranych ' +
+  'stary stara stare starych starego starej starym').split(' '));
+
 function search(q, limit) {
+  const hits = searchRaw(q, limit);
+  if (hits.length) return hits;
+  const tokens = norm(q).split(' ').filter(Boolean);
+  const kept = tokens.filter((t) => !STATE_ADJ.has(t));
+  return kept.length && kept.length < tokens.length ? searchRaw(kept.join(' '), limit) : hits;
+}
+
+function searchRaw(q, limit) {
   const nq = norm(q);
   const tokens = nq.split(' ').filter(Boolean);
   const scored = [];

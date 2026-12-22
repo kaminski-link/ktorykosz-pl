@@ -73,7 +73,30 @@
   }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function badge(x, sm) { return '<span class="bin-badge' + (sm ? ' bin-badge--sm' : '') + '"><svg class="icon" aria-hidden="true"><use href="#g-' + x.k + '"/></svg>' + esc(x.l) + '</span>'; }
+  // Przymiotniki stanu przedmiotu („dziurawe kalosze”, „zużyta prezerwatywa”): usuwamy je
+  // tylko awaryjnie, gdy pełna fraza nic nie znajduje. Gdy przymiotnik jest częścią nazwy
+  // karty („brudny papier”, „dziurawe skarpetki”, „zepsute mleko”), pełna fraza trafia
+  // pierwsza i wynik się nie zmienia. „obsrane” i literówka „zuyta” są tu zamiast aliasów,
+  // bo aliasy pokazują się publicznie na karcie („Ta odpowiedź dotyczy też”) i w API.
+  var STATE_ADJ = {};
+  ('zuzyty zuzyta zuzyte zuzytych zuzytego zuzytej zuzytym zuzytymi zuyta ' +
+   'dziurawy dziurawa dziurawe dziurawych dziurawego dziurawej dziurawym ' +
+   'podarty podarta podarte podartych podartego podartej podartym ' +
+   'zepsuty zepsuta zepsute zepsutych zepsutego zepsutej zepsutym ' +
+   'brudny brudna brudne brudnych brudnego brudnej brudnym ' +
+   'obsrany obsrana obsrane obsranych ' +
+   'stary stara stare starych starego starej starym').split(' ').forEach(function (w) { STATE_ADJ[w] = 1; });
+  function stripStateAdj(v) {
+    var t = v.split(' '), kept = t.filter(function (w) { return !STATE_ADJ[w]; });
+    return kept.length && kept.length < t.length ? kept.join(' ') : '';
+  }
   function find(v) {
+    var h = findRaw(v);
+    if (h.length) return h;
+    var s = stripStateAdj(v);
+    return s ? findRaw(s) : h;
+  }
+  function findRaw(v) {
     var ts = v.split(/\s+/).map(function (t) { return t.length >= 5 ? t.slice(0, -2) : t; }), best = {};
     d.e.forEach(function (x) {
       for (var i = 0; i < ts.length; i++) if (x.t.indexOf(ts[i]) < 0) return;
