@@ -7559,5 +7559,185 @@
    "frytki",
    "zupa-z-miesem"
   ]
+ },
+ {
+  "slug": "fajerwerki-zuzyte",
+  "name": "Zużyte fajerwerki",
+  "bin": "zmieszane",
+  "answer": "Całkowicie wypalone fajerwerki, po ostygnięciu i namoczeniu wodą, wyrzucasz do odpadów zmieszanych.",
+  "details": "Obudowy po fajerwerkach miały kontakt z mieszaniną pirotechniczną i często zawierają elementy gliniane lub plastikowe, więc nie nadają się do recyklingu papieru ani tworzyw. Niewypału ani częściowo spalonego wyrobu nie dotykaj i nie przewoź: odsuń się i dzwoń pod 112. Fajerwerków nieużytych i przeterminowanych nie wrzucaj do kosza, najpierw zapytaj telefonicznie w gminie albo PSZOK, jak je przekazać.",
+  "aliases": [
+   "fajerwerki",
+   "wypalone fajerwerki",
+   "resztki po fajerwerkach",
+   "opakowania po fajerwerkach",
+   "zużyte rakiety sylwestrowe"
+  ],
+  "src": [
+   "mkis",
+   "zagrozenie"
+  ],
+  "prep": [
+   "Zostaw pozostałości na zewnątrz do rana, z dala od materiałów łatwopalnych.",
+   "Rano sprawdź z daleka, czy wszystko wypaliło się w całości.",
+   "Namocz wypalone obudowy wodą, żeby zgasić ewentualny żar i resztki prochu."
+  ],
+  "mistakes": [
+   "Wrzucanie obudów po fajerwerkach do pojemnika na papier.",
+   "Sprzątanie fajerwerków od razu po północy, gdy mogą być jeszcze gorące.",
+   "Wrzucanie niewypału do kosza albo przewożenie go do PSZOK."
+  ],
+  "variants": [
+   {
+    "when": "Niewypał albo fajerwerk częściowo spalony",
+    "bin": "inne",
+    "text": "Nie dotykaj, nie próbuj odpalać ponownie i nie przewoź. Odsuń się w bezpieczne miejsce i dzwoń pod 112."
+   },
+   {
+    "when": "Fajerwerki nieużyte lub przeterminowane",
+    "bin": "inne",
+    "text": "Nie odpalaj ich i nie wrzucaj do pojemników na odpady. Zapytaj najpierw telefonicznie w gminie albo PSZOK, jak je przekazać."
+   }
+  ],
+  "related": [
+   "petardy-zuzyte",
+   "zimne-ognie",
+   "konfetti",
+   "balon"
+  ]
+ },
+ {
+  "slug": "petardy-zuzyte",
+  "name": "Zużyte petardy",
+  "bin": "zmieszane",
+  "answer": "Całkowicie wypalone petardy, po ostygnięciu i namoczeniu wodą, wyrzucasz do odpadów zmieszanych.",
+  "details": "Resztki petard miały kontakt z mieszaniną pirotechniczną, więc nie trafiają do papieru ani żółtego pojemnika. Petardy, która nie wybuchła albo spaliła się tylko częściowo, nie dotykaj i nie przewoź: odsuń się i dzwoń pod 112. Petard nieużytych i przeterminowanych nie wrzucaj do kosza, najpierw zapytaj telefonicznie w gminie albo PSZOK, jak je przekazać.",
+  "aliases": [
+   "petardy",
+   "wypalone petardy",
+   "resztki po petardach"
+  ],
+  "src": [
+   "mkis",
+   "zagrozenie"
+  ],
+  "prep": [
+   "Nie zbieraj resztek od razu po odpaleniu, poczekaj, aż całkowicie ostygną.",
+   "Namocz wypalone resztki wodą przed wyrzuceniem."
+  ],
+  "mistakes": [
+   "Próba ponownego odpalenia petardy, która nie wybuchła.",
+   "Wrzucanie resztek petard do pojemnika na papier."
+  ],
+  "variants": [
+   {
+    "when": "Petarda nie wybuchła albo lont zgasł w połowie",
+    "bin": "inne",
+    "text": "Nie dotykaj, nie próbuj odpalać ponownie i nie przewoź. Odsuń się w bezpieczne miejsce i dzwoń pod 112."
+   },
+   {
+    "when": "Petardy nieużyte lub przeterminowane",
+    "bin": "inne",
+    "text": "Nie odpalaj ich i nie wrzucaj do pojemników na odpady. Zapytaj najpierw telefonicznie w gminie albo PSZOK, jak je przekazać."
+   }
+  ],
+  "related": [
+   "fajerwerki-zuzyte",
+   "zimne-ognie",
+   "konfetti",
+   "balon"
+  ]
+ },
+ {
+  "slug": "zimne-ognie",
+  "name": "Zimne ognie",
+  "bin": "zmieszane",
+  "answer": "Wypalone zimne ognie, po całkowitym ostygnięciu, wyrzucasz do odpadów zmieszanych.",
+  "details": "Zimny ogień to metalowy drut pokryty mieszaniną pirotechniczną. Po wypaleniu drut jest zanieczyszczony resztkami tej mieszaniny, więc nie trafia do żółtego pojemnika na metale. Zimnych ogni nieużytych nie wrzucaj do kosza: zapytaj telefonicznie w gminie albo PSZOK, jak je przekazać.",
+  "aliases": [
+   "zimny ogień",
+   "zużyte zimne ognie",
+   "wypalone zimne ognie"
+  ],
+  "src": [
+   "mkis",
+   "zagrozenie"
+  ],
+  "prep": [
+   "Poczekaj, aż druty całkowicie ostygną, najlepiej do następnego dnia.",
+   "Dla pewności przelej wypalone zimne ognie wodą."
+  ],
+  "mistakes": [
+   "Wrzucanie zimnych ogni do żółtego pojemnika tylko dlatego, że mają metalowy drut.",
+   "Wyrzucanie jeszcze gorących drutów do kosza."
+  ],
+  "variants": [
+   {
+    "when": "Zimne ognie nieużyte",
+    "bin": "inne",
+    "text": "Nie wrzucaj ich do pojemników na odpady. Zapytaj najpierw telefonicznie w gminie albo PSZOK, jak je przekazać."
+   }
+  ],
+  "related": [
+   "fajerwerki-zuzyte",
+   "petardy-zuzyte",
+   "konfetti",
+   "balon"
+  ]
+ },
+ {
+  "slug": "konfetti",
+  "name": "Konfetti",
+  "bin": "zmieszane",
+  "answer": "Konfetti, także papierowe, wyrzucasz do odpadów zmieszanych.",
+  "details": "Drobne ścinki nie nadają się do recyklingu papieru, a część konfetti jest metalizowana lub foliowa. Dotyczy to też konfetti z tuby i armatki konfetti, jeśli nie da się oddzielić czystego kartonu obudowy.",
+  "aliases": [
+   "konfetti papierowe",
+   "konfetti foliowe",
+   "armatka konfetti",
+   "tuba z konfetti"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zbierz konfetti do jednego worka, żeby nie rozsypało się po pojemniku."
+  ],
+  "mistakes": [
+   "Wrzucanie konfetti papierowego do niebieskiego pojemnika na papier."
+  ],
+  "related": [
+   "serpentyny",
+   "balon",
+   "ozdoby-i-dekoracje",
+   "girlanda-choinkowa"
+  ]
+ },
+ {
+  "slug": "serpentyny",
+  "name": "Serpentyny",
+  "bin": "zmieszane",
+  "answer": "Serpentyny papierowe i foliowe wyrzucasz do odpadów zmieszanych.",
+  "details": "Serpentyny to drobne, często barwione lub metalizowane paski, które nie nadają się do recyklingu papieru ani tworzyw. Podobnie jak konfetti trafiają do odpadów zmieszanych.",
+  "aliases": [
+   "serpentyna",
+   "serpentyny papierowe",
+   "serpentyny foliowe"
+  ],
+  "src": [
+   "mkis"
+  ],
+  "prep": [
+   "Zwiń serpentyny w kłębek, żeby nie zaplątały się w inne odpady."
+  ],
+  "mistakes": [
+   "Wrzucanie serpentyn papierowych do niebieskiego pojemnika na papier."
+  ],
+  "related": [
+   "konfetti",
+   "balon",
+   "ozdoby-i-dekoracje",
+   "girlanda-choinkowa"
+  ]
  }
 ]

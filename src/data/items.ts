@@ -43,4 +43,5 @@ export const SOURCES: Record<string, { label: string; url: string }> = {
   mkis: { label: 'gov.pl, zasady segregacji MKiŚ', url: 'https://www.gov.pl/web/klimat/segregacjaodpadow' },
   warszawa: { label: 'Warszawa, Segreguj na 5', url: 'https://segregujna5.um.warszawa.pl/' },
   krakow: { label: 'MPO Kraków, zasady segregacji', url: 'https://mpo.krakow.pl/wyszukiwarka-odpadow/' },
+  zagrozenie: { label: 'gov.pl, baza zagrożeń: zagrożenie eksplozją', url: 'https://www.gov.pl/web/baza-zagrozen/zagrozenie-eksplozja' },
 };
