@@ -59,6 +59,9 @@ test('prod: brak globalnego noindex, noindex na stronach miast', async () => {
   assert.equal((await prod.fetch(new Request('https://ktorykosz.pl/miasto/wroclaw/'), env)).headers.get('X-Robots-Tag'), 'noindex, follow');
   // Tomaszów Mazowiecki ma zweryfikowane dane lokalne (13.12.2026), więc bez noindex.
   assert.equal((await prod.fetch(new Request('https://ktorykosz.pl/miasto/tomaszow-mazowiecki/'), env)).headers.get('X-Robots-Tag'), null);
+  // Piotrków Trybunalski i Opoczno mają zweryfikowane dane lokalne (22.12.2026), więc bez noindex.
+  assert.equal((await prod.fetch(new Request('https://ktorykosz.pl/miasto/piotrkow-trybunalski/'), env)).headers.get('X-Robots-Tag'), null);
+  assert.equal((await prod.fetch(new Request('https://ktorykosz.pl/miasto/opoczno/'), env)).headers.get('X-Robots-Tag'), null);
   const h = (await prod.fetch(new Request('https://ktorykosz.pl/'), env)).headers;
   assert.equal(h.get('X-Content-Type-Options'), 'nosniff');
   assert.equal(h.get('Referrer-Policy'), 'strict-origin-when-cross-origin');
