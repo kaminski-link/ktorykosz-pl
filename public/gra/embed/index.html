@@ -1005,6 +1005,27 @@ var MODES = {
 };
 var state = null;
 var selectedMode = "dom";
+var rankingSessionToken = null;
+var rankingSessionMode = null;
+
+function requestRankingSession(mode){
+  rankingSessionToken = null;
+  rankingSessionMode = mode;
+  fetch("/api/gra/sesja", {
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({tryb:mode})
+  }).then(function(res){
+    if(!res.ok) throw new Error("sesja");
+    return res.json();
+  }).then(function(data){
+    if(state && state.mode===mode && rankingSessionMode===mode){
+      rankingSessionToken = data.token || null;
+    }
+  }).catch(function(){
+    if(rankingSessionMode===mode) rankingSessionToken = null;
+  });
+}
 
 function fmtMoney(v){
   var neg = v<0; var a=Math.abs(v);
@@ -1044,6 +1065,7 @@ function startGame(mode){
   state = {mode:mode, day:0, m:cfg.start.m, r:cfg.start.r, t:cfg.start.t,
            deck:buildDeck(mode), correct:0, wrong:0, streak:0, bestStreak:0,
            earned:0, spent:0, log:[], morning:false, matchDone:{}, matchPoints:0, matchRaw:0};
+  requestRankingSession(mode);
   document.getElementById("screen-start").classList.add("hidden");
   document.getElementById("screen-game").classList.remove("hidden");
   buildSegments();
@@ -1540,18 +1562,27 @@ function submitRanking(score, grade){
     msg.textContent="Nick musi mieć od 2 do 16 znaków.";
     msg.className="rank-msg err"; input.focus(); return;
   }
+  if(!rankingSessionToken || rankingSessionMode!==state.mode){
+    msg.textContent="Nie udało się rozpocząć sesji rankingu. Wynik zostaje na Twoim urządzeniu; zagraj jeszcze raz, żeby zapisać go w rankingu.";
+    msg.className="rank-msg err";
+    return;
+  }
   btn.disabled=true; msg.textContent="Zapisuję wynik..."; msg.className="rank-msg";
   fetch("/api/gra/ranking", {
     method:"POST",
     headers:{"Content-Type":"application/json"},
     body:JSON.stringify({nick:nick, tryb:state.mode, punkty:score, ocena:grade,
-                         budzet:Math.round(state.m), reputacja:state.r})
+                         budzet:state.m, reputacja:state.r, czas:state.t,
+                         poprawne:state.correct, bledne:state.wrong,
+                         punktyMini:state.matchPoints || 0,
+                         token:rankingSessionToken})
   }).then(function(res){
     return res.json().catch(function(){ return {}; }).then(function(data){
       if(!res.ok) throw new Error(data.blad || "Nie udało się zapisać wyniku.");
       return data;
     });
   }).then(function(data){
+    rankingSessionToken = null;
     try{ localStorage.setItem("ktorykosz-gra-nick", nick); }catch(e){}
     msg.textContent = data.pozycja
       ? "Zapisano! Jesteś na miejscu "+data.pozycja+" w rankingu. 🏆"

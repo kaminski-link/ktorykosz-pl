@@ -20,7 +20,7 @@ const LASTMOD: Record<string, string> = {
   '/dla-gmin/': '2026-12-12',
   '/dla-gmin/api/': '2026-12-12',
   '/dla-gmin/regulamin/': '2026-12-22',
-  '/gra/': '2026-12-13',
+  '/gra/': '2026-12-22',
   '/faq/': '2026-12-12',
   '/o-serwisie/': '2026-12-22',
   '/kontakt/': '2026-12-22',
