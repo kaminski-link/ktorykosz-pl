@@ -104,7 +104,7 @@ export function withSecurityHeaders(res, requestUrl, { preview = false, robots =
 
 /** Szablonowe strony miast: noindex do czasu prawdziwych treści lokalnych (przełącznik MIASTA_SZABLONOWE_NOINDEX w src/data/cities.ts).
  * Miasta ze zweryfikowanymi danymi lokalnymi (pole lokalne w cities.ts) są wyłączone z noindex. */
-const MIASTA_Z_DANYMI_LOKALNYMI = new Set(['tomaszow-mazowiecki', 'piotrkow-trybunalski', 'opoczno', 'rawa-mazowiecka']);
+const MIASTA_Z_DANYMI_LOKALNYMI = new Set(['tomaszow-mazowiecki', 'piotrkow-trybunalski', 'opoczno', 'rawa-mazowiecka', 'lodz']);
 export function isCityPath(pathname) {
   const m = /^\/miasto\/([^/]+)\/?$/.exec(pathname);
   return Boolean(m) && !MIASTA_Z_DANYMI_LOKALNYMI.has(m[1]);
