@@ -1,20 +1,69 @@
 ---
 import Base from '../layouts/Base.astro';
 import Prose from '../components/Prose.astro';
-import { GOV, UPDATED_PL, COMPANY } from '../data/site';
+import { GOV, COMPANY, SITE } from '../data/site';
+import { items } from '../data/items';
+import { cities, maDaneLokalne } from '../data/cities';
+
+const miastaZDdanymi = cities.filter(maDaneLokalne).length;
+const ld = [{
+  '@type': 'AboutPage',
+  '@id': `${SITE}/o-serwisie/#strona`,
+  url: `${SITE}/o-serwisie/`,
+  name: 'O serwisie Który kosz',
+  inLanguage: 'pl-PL',
+  dateModified: '2026-12-22',
+  isPartOf: { '@id': `${SITE}/#serwis` },
+  about: { '@id': `${SITE}/#serwis` },
+  author: { '@id': `${SITE}/#autor` },
+  publisher: { '@id': `${SITE}/#wydawca` },
+}];
 ---
-<Base title="O serwisie Który kosz | ktorykosz.pl" description="Kto prowadzi serwis Który kosz, skąd bierzemy zasady segregacji i jak sprawdzamy treści." path="/o-serwisie/">
+<Base title="O serwisie Który kosz | ktorykosz.pl" description="Kto prowadzi serwis Który kosz, skąd bierzemy zasady segregacji, jak sprawdzamy dane lokalne i jak zgłosić błąd." path="/o-serwisie/" ld={ld}>
   <Prose title="O serwisie">
-    <p class="lead">Który kosz to bezpłatny serwis informacyjny o segregacji odpadów komunalnych w Polsce. Pomaga odpowiedzieć na jedno pytanie: do którego kosza to wrzucić.</p>
-    <h2>Kto za tym stoi</h2>
-    <p>Wydawcą jest {COMPANY.owner}, <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, {COMPANY.street}, {COMPANY.city}. NIP: <span class="placeholder">{COMPANY.nip}</span>, REGON: <span class="placeholder">{COMPANY.regon}</span>. Kontakt: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, <a href={COMPANY.phoneHref}>{COMPANY.phone}</a>, szczegóły na stronie <a href="/kontakt/">Kontakt</a>.</p>
+    <p class="lead">Który kosz to bezpłatny serwis informacyjny o segregacji odpadów komunalnych w Polsce. Pomaga szybko odpowiedzieć na jedno pytanie: do którego kosza to wrzucić.</p>
+
+    <h2>Kto prowadzi Który kosz</h2>
+    <p>Serwis prowadzi <strong>Konrad Kamiński</strong>, właściciel <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, agencji interaktywnej z Tomaszowa Mazowieckiego. Strony internetowe tworzy od 2014 roku, a Kaminski.link działa jako jednoosobowa działalność gospodarcza od 2023 roku.</p>
+    <p>Który kosz powstał jako praktyczne narzędzie dla mieszkańców. Ogólne zasady segregacji są w Polsce wspólne, ale szczegóły potrafią różnić się między gminami: inne są godziny PSZOK, limity, zasady odbioru tekstyliów czy postępowania z popiołem. Serwis łączy więc proste odpowiedzi o przedmiotach z danymi lokalnymi tam, gdzie udało się je zweryfikować.</p>
+
+    <h2>Co znajdziesz w serwisie</h2>
+    <ul>
+      <li><a href="/gdzie-wyrzucic/">{items.length} kart przedmiotów</a> z odpowiedzią, przygotowaniem do wyrzucenia i najczęstszymi błędami;</li>
+      <li><a href="/miasta/">{cities.length} kart miast</a>, w tym {miastaZDdanymi} ze zweryfikowanymi danymi lokalnymi, zasadami i informacjami o PSZOK;</li>
+      <li><a href="/poradnik/">poradnik</a> z tematami sezonowymi i mniej oczywistymi odpadami;</li>
+      <li><a href="/kalkulator-kaucji/">kalkulator kaucji</a>, <a href="/harmonogram-wywozu/">linki do harmonogramów</a> i <a href="/ceny-zlomu/">ceny złomu</a>;</li>
+      <li><a href="/dla-gmin/">widget i API dla gmin</a>, zawsze bez reklam i bez linków afiliacyjnych.</li>
+    </ul>
+
     <h2>Skąd bierzemy zasady</h2>
-    <p>Zasady ogólne opieramy na Jednolitym Systemie Segregacji Odpadów opisanym przez <a href={GOV} rel="noopener">Ministerstwo Klimatu i Środowiska</a>. Zasady lokalne (PSZOK, harmonogramy) podajemy tylko z linkiem do oficjalnego źródła i datą sprawdzenia. Jeśli nie mamy sprawdzonych danych, piszemy o tym wprost.</p>
-    <h2>Ograniczenia</h2>
-    <p>Gmina może mieć własne zasady, które mają pierwszeństwo przed tym, co piszemy tutaj. Serwis nie jest oficjalną stroną żadnego urzędu. Widget i API dla gmin zawsze działają bez reklam i bez linków afiliacyjnych. W serwisie dla mieszkańców mogą pojawić się oznaczone linki afiliacyjne, które nie wpływają na odpowiedzi o segregacji.</p>
-    <h2>Wyszukiwane hasła</h2>
-    <p>Gdy wyszukiwarka nie znajdzie wpisanego hasła, zapisujemy anonimowo samo to hasło razem z datą i liczbą takich wyszukiwań. Nie zapisujemy adresu IP, cookies, informacji o przeglądarce ani żadnych innych danych, które pozwalałyby rozpoznać osobę. Haseł zawierających adres e-mail albo numer telefonu nie zapisujemy. Te dane służą wyłącznie do uzupełniania bazy przedmiotów.</p>
+    <p>Zasady ogólne opieramy na Jednolitym Systemie Segregacji Odpadów opisanym przez <a href={GOV} rel="noopener">Ministerstwo Klimatu i Środowiska</a> oraz na obowiązujących przepisach. Przy kartach przedmiotów podajemy źródło szczegółowe, jeśli było potrzebne do rozstrzygnięcia mniej oczywistego przypadku.</p>
+    <p>Dane lokalne publikujemy tylko po sprawdzeniu w oficjalnych źródłach gminy, miasta albo operatora. Na kartach miast pokazujemy źródła i datę weryfikacji. Jeśli urząd nie publikuje jakiejś informacji albo źródła są sprzeczne, piszemy o tym wprost zamiast zgadywać.</p>
+    <p>To samo dotyczy punktów zwrotu leków, godzin PSZOK i limitów. Brak potwierdzonej informacji jest dla nas informacją, a nie miejscem do wypełnienia prawdopodobną odpowiedzią.</p>
+
+    <h2>Czego serwis nie zastępuje</h2>
+    <p>Który kosz nie jest oficjalną stroną żadnego urzędu. Regulamin gminy i komunikaty lokalnego operatora mają pierwszeństwo przed odpowiedziami w serwisie, zwłaszcza przy odpadach niebezpiecznych, budowlanych, wielkogabarytowych i medycznych.</p>
+    <p>Widget i API dla gmin zawsze działają bez reklam i bez linków afiliacyjnych. W części dla mieszkańców mogą pojawić się oznaczone linki afiliacyjne, ale nie wpływają one na odpowiedzi o segregacji.</p>
+
+    <h2>Jak zgłosić błąd</h2>
+    <p>Jeśli znajdziesz błąd, nieaktualne godziny albo brakujący przedmiot, napisz na <a href={`mailto:${COMPANY.email}?subject=${encodeURIComponent('Który kosz: zgłoszenie błędu')}`}>{COMPANY.email}</a>. Najbardziej pomaga link do strony serwisu i link do oficjalnego źródła, które pokazuje inną zasadę.</p>
+    <p>Zgłoszenie sprawdzamy w źródle, a nie poprawiamy wyłącznie na podstawie samej wiadomości. Staramy się zweryfikować je w ciągu pięciu dni roboczych. Błędy, które mogłyby prowadzić do niebezpiecznego postępowania z odpadem, traktujemy jako pilne.</p>
+
+    <h2>Ostatnie istotne poprawki</h2>
+    <ul>
+      <li><strong>22 grudnia 2026:</strong> dodaliśmy zweryfikowane dane lokalne Piotrkowa Trybunalskiego, Opoczna, Rawy Mazowieckiej, Łodzi, Warszawy i Krakowa oraz karty zużytych fajerwerków, petard, zimnych ogni, konfetti i serpentyn.</li>
+      <li><strong>21 grudnia 2026:</strong> opublikowaliśmy poradnik o odpadach po Sylwestrze, z osobną instrukcją dla niewypałów.</li>
+      <li><strong>16 grudnia 2026:</strong> rozbudowaliśmy wyszukiwarkę o kolejne potoczne nazwy przedmiotów.</li>
+      <li><strong>14 grudnia 2026:</strong> opublikowaliśmy poradnik o choince po świętach.</li>
+    </ul>
+
+    <h2>Wydawca i kontakt</h2>
+    <p>Wydawcą jest {COMPANY.owner}, <a href="https://kaminski.link" rel="noopener">Kaminski.link</a>, {COMPANY.street}, {COMPANY.city}. NIP: {COMPANY.nip}, REGON: {COMPANY.regon}.</p>
+    <p>Kontakt: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>, <a href={COMPANY.phoneHref}>{COMPANY.phone}</a>. Szczegóły znajdziesz na stronie <a href="/kontakt/">Kontakt</a>.</p>
+
+    <h2>Dokumenty i prywatność</h2>
+    <p>Gdy wyszukiwarka nie znajdzie wpisanego hasła, zapisujemy anonimowo samo to hasło razem z datą i liczbą takich wyszukiwań. Nie zapisujemy adresu IP, cookies, informacji o przeglądarce ani innych danych, które pozwalałyby rozpoznać osobę. Haseł zawierających adres e-mail albo numer telefonu nie zapisujemy. Te dane służą wyłącznie do uzupełniania bazy przedmiotów.</p>
     <p>Jak przetwarzamy dane, opisuje <a href="/polityka-prywatnosci/">polityka prywatności</a>. Dostępność serwisu i widgetu opisuje <a href="/deklaracja-dostepnosci/">deklaracja dostępności</a>, a zasady współpracy z gminami <a href="/dla-gmin/regulamin/">regulamin API i widgetu</a>.</p>
-    <p class="meta">Ostatnia aktualizacja: {UPDATED_PL}.</p>
+    <p class="meta">Ostatnia aktualizacja tej strony: 22 grudnia 2026.</p>
   </Prose>
 </Base>

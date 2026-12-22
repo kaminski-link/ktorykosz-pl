@@ -9,12 +9,12 @@ interface Props { title: string; description: string; path: string; ld?: object[
 const { title, description, path, ld = [], active, noindex = false } = Astro.props;
 const canonical = SITE + path;
 // Schema tylko z prawdziwych danych serwisu (src/data/site.ts). Bez sameAs:
-// publiczne profile do wskazania przez Konrada, nic nie zgadujemy. NIP/REGON
-// dojdą jako taxID, gdy Konrad je poda.
+// publiczne profile do wskazania przez Konrada, nic nie zgadujemy.
 const org = {
   '@type': 'Organization', '@id': SITE + '/#wydawca', name: PUBLISHER.name, url: PUBLISHER.url,
   logo: { '@type': 'ImageObject', url: SITE + '/og.png', width: 1200, height: 630 },
-  email: COMPANY.email, telephone: COMPANY.phone,
+  email: COMPANY.email, telephone: COMPANY.phone, taxID: COMPANY.nip,
+  identifier: { '@type': 'PropertyValue', propertyID: 'REGON', value: COMPANY.regon },
   address: { '@type': 'PostalAddress', streetAddress: COMPANY.street, postalCode: '97-200', addressLocality: 'Tomaszów Mazowiecki', addressCountry: 'PL' },
   founder: { '@id': SITE + '/#autor' },
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: COMPANY.email, telephone: COMPANY.phone, areaServed: 'PL', availableLanguage: 'pl' },
