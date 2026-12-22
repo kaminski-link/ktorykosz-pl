@@ -209,6 +209,70 @@ export const cities: City[] = [
       ],
     },
   },
+  {
+    slug: 'rawa-mazowiecka', name: 'Rawa Mazowiecka', loc: 'Rawie Mazowieckiej', voivodeship: 'łódzkie', role: 'miasto powiatowe w województwie łódzkim',
+    links: [
+      { label: 'PSZOK w Pukininie (ZGO AQUARIUM, operator)', url: 'https://zgoaquarium.pl/skladowisko/pszok/' },
+      { label: 'Zasady przyjmowania odpadów do PSZOK (ZGO AQUARIUM)', url: 'https://zgoaquarium.pl/skladowisko/pszok/zasady-przyjmowania-odpadow-do-pszok/' },
+      { label: 'Harmonogram odbioru 2026/2027, zabudowa jednorodzinna (Urząd Miasta)', url: 'https://www.rawamazowiecka.pl/plik,20265,harmonogram-2026-2027-zabudowa-jednorodzinna-pdf.pdf' },
+      { label: 'Regulamin utrzymania czystości i porządku (Urząd Miasta)', url: 'https://www.rawamazowiecka.pl/plik,16986,regulamin-utrzymania-czystosci-i-porzadku-na-terenie-miasta-rawa-mazowiecka.pdf' },
+    ],
+    harmonogram: 'https://www.rawamazowiecka.pl/plik,20265,harmonogram-2026-2027-zabudowa-jednorodzinna-pdf.pdf', harmonogramLabel: 'Harmonogram odbioru 2026/2027, zabudowa jednorodzinna, rejony ulic (Urząd Miasta)',
+    // Dane zweryfikowane 22.12.2026 na stronach Urzędu Miasta, BIP i operatora ZGO AQUARIUM (linki w lokalne.zrodla).
+    // Uwaga: miasto i gmina wiejska Rawa Mazowiecka to osobne samorządy, karta dotyczy miasta.
+    pszok: {
+      adres: 'Pukinin 140, 96-200 Rawa Mazowiecka (Zakład ZGO Pukinin, poza granicami miasta, w gminie wiejskiej Rawa Mazowiecka)',
+      godziny: 'poniedziałek-piątek 7:00-18:00; sobota 7:00-15:00',
+      limity: 'bezpłatnie dla mieszkańców miasta oraz gmin wiejskiej Rawa Mazowiecka, Regnów i Kowiesy w ramach limitu z uchwały miasta; powyżej limitu przyjęcie odpłatne według cennika ZGO AQUARIUM; operator nie podaje liczbowego limitu dla opon, gruzu ani wielkogabarytów, obsługa może żądać dokumentu tożsamości lub oświadczenia o zamieszkaniu',
+      kontakt: 'tel. (46) 814 24 24 (Zakład ZGO Pukinin), e-mail odpady@zgoaquarium.pl',
+      zrodlo: 'https://zgoaquarium.pl/skladowisko/pszok/',
+      sprawdzono: '22.12.2026',
+      przyjmuje: [
+        'papier i tekturę',
+        'tworzywa sztuczne, metale i opakowania wielomateriałowe',
+        'szkło',
+        'drewno',
+        'zużyte opony',
+        'odpady betonu, gruz betonowy i ceglany z rozbiórek i remontów, odpady ceramiczne i elementy wyposażenia',
+        'środki ochrony roślin, farby, tusze drukarskie, kleje, lepiszcze, żywice i detergenty',
+        'przeterminowane leki',
+        'baterie i akumulatory',
+        'zużyty sprzęt elektryczny i elektroniczny',
+        'odpady tekstyliów i odzieży',
+        'odpady wielkogabarytowe (meble, skrzynie, wózki), opróżnione z zawartości',
+        'bioodpady zielone: trawę, liście, ścinki gałęzi i żywopłotów, w workach foliowych lub big bagach',
+      ],
+      niePrzyjmuje: [
+        'odpadów zawierających azbest',
+        'papy',
+        'zmieszanych odpadów komunalnych i odpadów zagrażających zdrowiu lub życiu',
+        'odpadów nieoznaczonych, bez możliwości wiarygodnej identyfikacji',
+        'odpadów w cieknących opakowaniach',
+        'odpadów wskazujących na pochodzenie z działalności gospodarczej',
+      ],
+    },
+    lokalne: {
+      sprawdzono: '22.12.2026',
+      roznice: [
+        { tytul: 'Szkło: jeden zielony worek, w PSZOK podział na białe i kolorowe', tresc: 'W Rawie Mazowieckiej szkło opakowaniowe odbierane jest sprzed posesji jedną frakcją, w zabudowie jednorodzinnej w zielonym worku, bez rozdzielania na bezbarwne i kolorowe. Przy dostawie do PSZOK w Pukininie operator dopuszcza podział opakowań szklanych na kolorowe i białe.' },
+        { tytul: 'Bio: brązowy worek, zielone odpady także do PSZOK', tresc: 'Odpady ulegające biodegradacji i odpady zielone to osobna frakcja, w zabudowie jednorodzinnej w brązowym worku, z osobną kolumną w harmonogramie. Zielone odpady, trawę, liście i ścinki gałęzi, przyjmuje też PSZOK w Pukininie, w workach foliowych lub big bagach. Urząd nie publikuje wprost zasady o mięsie i kościach w bio, więc przed wrzuceniem resztek kuchennych warto potwierdzić zasadę w urzędzie.' },
+        { tytul: 'Popiół: osobna frakcja', tresc: 'Popiół z palenisk domowych jest w Rawie Mazowieckiej osobną frakcją systemu, a harmonogram 2026/2027 dla zabudowy jednorodzinnej ma osobną kolumnę na popiół. Nie mieszaj go z bio ani z odpadami zmieszanymi. Koloru pojemnika na popiół urząd nie podaje wprost w sprawdzonych źródłach.' },
+        { tytul: 'Tekstylia: fioletowy worek raz w miesiącu albo PSZOK', tresc: 'Odzież i tekstylia odbierane są nie rzadziej niż raz w miesiącu: w zabudowie jednorodzinnej w fioletowych workach zgodnie z harmonogramem, w zabudowie wielorodzinnej z pojemników z napisem „Odzież i Tekstylia”. Tekstylia i odzież przyjmuje też PSZOK w Pukininie.' },
+        { tytul: 'Wielkogabaryty, opony i elektrośmieci: wystawka w czerwcu i listopadzie albo PSZOK', tresc: 'Harmonogram 2026/2027 dla zabudowy jednorodzinnej ma wspólną kolumnę „GABARYTY, OPONY, ELEKTRO” z terminami w czerwcu i listopadzie, dokładny dzień zależy od rejonu ulicy. Odpady wystawione po godzinie 7:00 mogą nie zostać odebrane. Przez cały rok wielkogabaryty, opony i sprzęt elektryczny i elektroniczny przyjmuje PSZOK w Pukininie.' },
+        { tytul: 'Leki, baterie i chemikalia: PSZOK', tresc: 'Przeterminowane leki, baterie i akumulatory, środki ochrony roślin, farby, kleje i detergenty przyjmuje PSZOK w Pukininie. Odpady płynne oddajesz tylko w szczelnych, nieuszkodzonych pojemnikach z etykietą. Urząd nie publikuje listy aptek przyjmujących leki, więc jedynym potwierdzonym punktem jest PSZOK.' },
+        { tytul: 'Gruz i odpady budowlane: PSZOK, bez podanego limitu liczbowego', tresc: 'Gruz betonowy i ceglany, odpady betonu, ceramiki i elementów wyposażenia oddasz w PSZOK w Pukininie. Operator nie podaje liczbowego limitu dla mieszkańców: bezpłatnie w ramach limitu z uchwały miasta, powyżej limitu przyjęcie jest odpłatne według cennika. PSZOK nie przyjmie azbestu ani papy.' },
+        { tytul: 'Kolory worków', tresc: 'W zabudowie jednorodzinnej worki do segregacji mają kolorystykę: papier niebieski, szkło zielony, metale i tworzywa sztuczne żółty, bio brązowy, a odzież i tekstylia fioletowy. Kolorów pojemników na odpady zmieszane i popiół urząd nie podaje wprost w sprawdzonych źródłach.' },
+        { tytul: 'Harmonogram odbioru: operator Eneris, miasto a gmina wiejska', tresc: 'Odbiór sprzed posesji w mieście obsługuje Eneris, harmonogram 2026/2027 dla zabudowy jednorodzinnej dzieli miasto na rejony ulic, termin dla swojego adresu sprawdzisz pod linkiem poniżej. Uwaga: miasto Rawa Mazowiecka i otaczająca je gmina wiejska to osobne samorządy z osobnymi harmonogramami i stawkami, wspólny jest PSZOK w Pukininie.' },
+      ],
+      zrodla: [
+        { label: 'PSZOK w Pukininie: adres i godziny (ZGO AQUARIUM)', url: 'https://zgoaquarium.pl/skladowisko/pszok/' },
+        { label: 'Zasady przyjmowania odpadów do PSZOK (ZGO AQUARIUM)', url: 'https://zgoaquarium.pl/skladowisko/pszok/zasady-przyjmowania-odpadow-do-pszok/' },
+        { label: 'Harmonogram odbioru 2026/2027, zabudowa jednorodzinna (Urząd Miasta)', url: 'https://www.rawamazowiecka.pl/plik,20265,harmonogram-2026-2027-zabudowa-jednorodzinna-pdf.pdf' },
+        { label: 'Regulamin utrzymania czystości i porządku (Urząd Miasta)', url: 'https://www.rawamazowiecka.pl/plik,16986,regulamin-utrzymania-czystosci-i-porzadku-na-terenie-miasta-rawa-mazowiecka.pdf' },
+        { label: 'Uchwała o tekstyliach w fioletowym worku (BIP Miasta)', url: 'https://bip.rawamazowiecka.pl/plik,20088,uchwala-nr-xx-145-26-z-dnia-29-stycznia-2026-r-pdf.pdf' },
+      ],
+    },
+  },
 ];
 export const cityBySlug = (s: string) => cities.find((c) => c.slug === s);
 
