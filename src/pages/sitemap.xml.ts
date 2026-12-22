@@ -27,6 +27,21 @@ const LASTMOD: Record<string, string> = {
   '/deklaracja-dostepnosci/': '2026-12-12',
   '/miasto/tomaszow-mazowiecki/': '2026-12-14',
   '/leki/tomaszow-mazowiecki/': '2026-12-14',
+  // Miasta z danymi lokalnymi dodane 22.12.2026 oraz listy, które je pokazują.
+  '/miasta/': '2026-12-22',
+  '/harmonogram-wywozu/': '2026-12-22',
+  '/miasto/piotrkow-trybunalski/': '2026-12-22',
+  '/miasto/opoczno/': '2026-12-22',
+  '/miasto/rawa-mazowiecka/': '2026-12-22',
+  '/miasto/lodz/': '2026-12-22',
+  '/miasto/warszawa/': '2026-12-22',
+  '/miasto/krakow/': '2026-12-22',
+  // Karty sylwestrowe dodane 22.12.2026.
+  '/gdzie-wyrzucic/fajerwerki-zuzyte/': '2026-12-22',
+  '/gdzie-wyrzucic/petardy-zuzyte/': '2026-12-22',
+  '/gdzie-wyrzucic/zimne-ognie/': '2026-12-22',
+  '/gdzie-wyrzucic/konfetti/': '2026-12-22',
+  '/gdzie-wyrzucic/serpentyny/': '2026-12-22',
 };
 
 export function GET() {

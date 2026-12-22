@@ -34,7 +34,11 @@ const buckets = new Map();
 function rateLimit(id, limit, now = Date.now()) {
   let b = buckets.get(id);
   if (!b || now - b.start > WINDOW_MS) {
-    if (buckets.size >= MAX_BUCKETS) buckets.clear();
+    if (buckets.size >= MAX_BUCKETS) {
+      // Zamiast zerować wszystkie liczniki, usuń wygasłe, a w ostateczności najstarsze.
+      for (const [k, v] of buckets) if (now - v.start > WINDOW_MS) buckets.delete(k);
+      while (buckets.size >= MAX_BUCKETS) buckets.delete(buckets.keys().next().value);
+    }
     b = { start: now, n: 0 };
     buckets.set(id, b);
   }

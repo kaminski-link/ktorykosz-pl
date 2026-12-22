@@ -1,5 +1,7 @@
 /* Logi wyszukiwań bez wyników (POST /api/brak-wyniku). Wspólne dla workera podglądu i produkcyjnego.
-   Zapisujemy tylko znormalizowany tekst zapytania, dzień i licznik. Bez IP, user-agenta, cookies i identyfikatorów. */
+   Zapisujemy tylko znormalizowany tekst zapytania, dzień i licznik. Bez IP, user-agenta, cookies i identyfikatorów.
+   Adres IP służy wyłącznie jako klucz licznika limitu w pamięci izolata (jak w rankingu gry),
+   nie trafia do bazy ani logów. */
 
 export const LOG_PATH = '/api/brak-wyniku';
 const MIN = 3, MAX = 80;
@@ -28,12 +30,29 @@ export function dayWarsaw(d = new Date()) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
 }
 
-// Prosty rate limit w pamięci izolata: globalny (bez klucza per użytkownik, więc bez IP).
+// Rate limit w pamięci izolata: globalny sufit zapisu plus limit per adres IP,
+// żeby jedna osoba nie zatruła logów braków ani nie wyczerpała limitu innym.
+// IP jest tylko kluczem kubełka w pamięci, nic nie zapisujemy. Przy wielu
+// izolatach limit jest przybliżony, to ochrona przed nadużyciem, nie rozliczenie.
 const RL = { windowMs: 60_000, max: 120, start: 0, n: 0 };
-function allow() {
+const RL_IP_MAX = 10; // zgłoszeń na minutę z jednego adresu; mieszkaniec tyle nie wygeneruje
+const ipBuckets = new Map();
+function allow(ip) {
   const now = Date.now();
   if (now - RL.start > RL.windowMs) { RL.start = now; RL.n = 0; }
-  return ++RL.n <= RL.max;
+  if (++RL.n > RL.max) return false;
+  if (!ip) return true;
+  let b = ipBuckets.get(ip);
+  if (!b || now - b.start > RL.windowMs) {
+    if (ipBuckets.size >= 10_000) {
+      // Zamiast zerować wszystkie liczniki, usuń wygasłe, a w ostateczności najstarsze.
+      for (const [k, v] of ipBuckets) if (now - v.start > RL.windowMs) ipBuckets.delete(k);
+      while (ipBuckets.size >= 10_000) ipBuckets.delete(ipBuckets.keys().next().value);
+    }
+    b = { start: now, n: 0 };
+    ipBuckets.set(ip, b);
+  }
+  return ++b.n <= RL_IP_MAX;
 }
 
 const noContent = (status = 204) => new Response(null, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -47,7 +66,7 @@ export async function handleBrak(request, env) {
   const sfs = request.headers.get('Sec-Fetch-Site');
   if (sfs && sfs !== 'same-origin' && sfs !== 'none') return noContent(403);
   if (Number(request.headers.get('Content-Length') || 0) > MAX_BODY) return noContent();
-  if (!allow()) return noContent();
+  if (!allow(request.headers.get('CF-Connecting-IP'))) return noContent();
   if (!env.LOGI) return noContent(); // brak podpiętej bazy: nic nie zapisujemy, strona działa dalej
   let text = '';
   try { text = await request.text(); } catch { return noContent(); }

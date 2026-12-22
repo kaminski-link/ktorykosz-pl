@@ -1,5 +1,8 @@
 ---
-import { cities } from '../data/cities';
-const { cur } = Astro.props;
+import { cities, maDaneLokalne } from '../data/cities';
+// tylkoLokalne: siatka wyłącznie miast ze zweryfikowanymi danymi lokalnymi
+// (karty przedmiotów z różnicami gminnymi). Bez tego wszystkie miasta z listy.
+const { cur, tylkoLokalne = false } = Astro.props;
+const lista = tylkoLokalne ? cities.filter(maDaneLokalne) : cities;
 ---
-<div class="citygrid">{cities.map((c) => <a href={`/miasto/${c.slug}/`} aria-current={c.slug === cur ? 'page' : undefined}>{c.name}</a>)}</div>
+<div class="citygrid">{lista.map((c) => <a href={`/miasto/${c.slug}/`} aria-current={c.slug === cur ? 'page' : undefined}>{c.name}</a>)}</div>

@@ -26,6 +26,23 @@ for (const i of raw) {
   slugs.add(i.slug);
 }
 
+// Powiązane jak na stronie: tylko wspólny rdzeń słowa w nazwie lub aliasie,
+// nie sam wspólny pojemnik (szczypiorek nie poleca śliwki). Zgodne z src/data/items.ts.
+const STOP = new Set(['opakowanie', 'opakowania', 'stary', 'stara', 'stare', 'zuzyty', 'zuzyta', 'zuzyte']);
+const rdzenie = (i) => new Set(
+  [i.name, ...(i.aliases ?? [])].join(' ').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l')
+    .split(/[^a-z0-9]+/).filter((t) => t.length >= 4 && !STOP.has(t)).map((t) => t.slice(0, 5)),
+);
+const rawBySlug = new Map(raw.map((i) => [i.slug, i]));
+const sensownePowiazane = (i) => {
+  const moje = rdzenie(i);
+  return (i.related ?? []).filter((s) => {
+    const x = rawBySlug.get(s);
+    return Boolean(x) && s !== i.slug && [...rdzenie(x)].some((r) => moje.has(r));
+  });
+};
+
 const items = raw.map((i) => ({
   slug: i.slug,
   nazwa: i.name,
@@ -38,7 +55,7 @@ const items = raw.map((i) => ({
   przygotowanie: i.prep ?? [],
   bledy: i.mistakes ?? [],
   warianty: (i.variants ?? []).map((v) => ({ kiedy: v.when, pojemnik: v.bin, tekst: v.text })),
-  powiazane: (i.related ?? []).filter((s) => slugs.has(s)),
+  powiazane: sensownePowiazane(i),
   roznice_lokalne: Boolean(i.local),
   zrodla: (i.src ?? []).map((k) => SOURCES[k]).filter(Boolean),
   url: `https://ktorykosz.pl/gdzie-wyrzucic/${i.slug}/`,

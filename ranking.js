@@ -66,7 +66,11 @@ function rateOk(ip, kind, now = Date.now()) {
   const id = kind + ':' + ip;
   let b = buckets.get(id);
   if (!b || now - b.start > windowMs) {
-    if (buckets.size >= 10_000) buckets.clear();
+    if (buckets.size >= 10_000) {
+      // Zamiast zerować wszystkie liczniki, usuń wygasłe, a w ostateczności najstarsze.
+      for (const [k, v] of buckets) if (now - v.start > windowMs) buckets.delete(k);
+      while (buckets.size >= 10_000) buckets.delete(buckets.keys().next().value);
+    }
     b = { start: now, n: 0 };
     buckets.set(id, b);
   }

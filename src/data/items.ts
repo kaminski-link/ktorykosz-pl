@@ -33,8 +33,23 @@ export interface Item {
 // Aliasy to inne nazwy i warianty tego samego przedmiotu: trafiają do wyszukiwarki, nie mają osobnych stron.
 const all = [podstawowe, papier, metale, szklo, bio, zmieszane, punkty, noweBio, noweMetale, nowePapier, noweSzklo, noweZmieszane, nowePszok, noweElektro, noweOdziez, noweBaterie, noweLeki, noweInne].flat() as Item[];
 const bySlug = new Map(all.map((i) => [i.slug, i]));
-const fallbackRelated = (i: Item) => all.filter((x) => x.bin === i.bin && x.slug !== i.slug).slice(0, 3).map((x) => x.slug);
-export const items: Item[] = all.map((i) => ({ ...i, related: (i.related ?? fallbackRelated(i)).filter((s) => bySlug.has(s)) }));
+// „Podobne przedmioty” tylko, gdy nazwa lub alias faktycznie łączy karty wspólnym
+// rdzeniem słowa (butelka szklana -> butelka po oliwie). Sam wspólny pojemnik to za
+// mało: szczypiorek nie poleca już śliwki. Karta bez sensownych powiązań nie ma sekcji.
+const STOP = new Set(['opakowanie', 'opakowania', 'stary', 'stara', 'stare', 'zuzyty', 'zuzyta', 'zuzyte']);
+const rdzenie = (i: Item) => new Set(
+  [i.name, ...(i.aliases ?? [])].join(' ').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l')
+    .split(/[^a-z0-9]+/).filter((t) => t.length >= 4 && !STOP.has(t)).map((t) => t.slice(0, 5)),
+);
+const sensowneRelated = (i: Item) => {
+  const moje = rdzenie(i);
+  return (i.related ?? []).filter((s) => {
+    const x = bySlug.get(s);
+    return Boolean(x) && s !== i.slug && [...rdzenie(x!)].some((r) => moje.has(r));
+  });
+};
+export const items: Item[] = all.map((i) => ({ ...i, related: sensowneRelated(i) }));
 const itemMap = new Map(items.map((i) => [i.slug, i]));
 export const itemBySlug = (s: string) => itemMap.get(s);
 export const SOURCES: Record<string, { label: string; url: string }> = {

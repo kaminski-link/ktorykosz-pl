@@ -8,9 +8,19 @@ import { cities } from '../data/cities';
 interface Props { title: string; description: string; path: string; ld?: object[]; active?: string; noindex?: boolean; }
 const { title, description, path, ld = [], active, noindex = false } = Astro.props;
 const canonical = SITE + path;
-const org = { '@type': 'Organization', '@id': SITE + '/#wydawca', name: PUBLISHER.name, url: PUBLISHER.url };
+// Schema tylko z prawdziwych danych serwisu (src/data/site.ts). Bez sameAs:
+// publiczne profile do wskazania przez Konrada, nic nie zgadujemy. NIP/REGON
+// dojdą jako taxID, gdy Konrad je poda.
+const org = {
+  '@type': 'Organization', '@id': SITE + '/#wydawca', name: PUBLISHER.name, url: PUBLISHER.url,
+  logo: { '@type': 'ImageObject', url: SITE + '/og.png', width: 1200, height: 630 },
+  email: COMPANY.email, telephone: COMPANY.phone,
+  address: { '@type': 'PostalAddress', streetAddress: COMPANY.street, postalCode: '97-200', addressLocality: 'Tomaszów Mazowiecki', addressCountry: 'PL' },
+  founder: { '@id': SITE + '/#autor' },
+  contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: COMPANY.email, telephone: COMPANY.phone, areaServed: 'PL', availableLanguage: 'pl' },
+};
 const person = { '@type': 'Person', '@id': SITE + '/#autor', name: AUTHOR.name, url: AUTHOR.url, worksFor: { '@id': SITE + '/#wydawca' }, homeLocation: { '@type': 'Place', name: 'Tomaszów Mazowiecki' } };
-const website = { '@type': 'WebSite', '@id': SITE + '/#serwis', name: NAME, url: SITE + '/', inLanguage: 'pl-PL', publisher: { '@id': SITE + '/#wydawca' }, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + '/?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } };
+const website = { '@type': 'WebSite', '@id': SITE + '/#serwis', name: NAME, url: SITE + '/', inLanguage: 'pl-PL', publisher: { '@id': SITE + '/#wydawca' }, author: { '@id': SITE + '/#autor' }, potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: SITE + '/?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } };
 const graph = { '@context': 'https://schema.org', '@graph': [org, person, website, ...ld] };
 const mark = logo.replace('width="64" height="64"', 'width="34" height="34"');
 const mark2 = logo.replace(/id="lm"/g, 'id="lm2"').replace(/url\(#lm\)/g, 'url(#lm2)').replace('width="64" height="64"', 'width="30" height="30"');
@@ -45,6 +55,16 @@ const stripe = ['papier', 'metale', 'szklo', 'bio', 'zmieszane'];
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:locale" content="pl_PL" />
+  <meta property="og:image" content={SITE + '/og.png'} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Który kosz: do którego pojemnika to wrzucić? Karty przedmiotów, miasta i PSZOK." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={SITE + '/og.png'} />
+  <meta name="twitter:image:alt" content="Który kosz: do którego pojemnika to wrzucić? Karty przedmiotów, miasta i PSZOK." />
   <script type="application/ld+json" set:html={JSON.stringify(graph)}></script>
 </head>
 <body>

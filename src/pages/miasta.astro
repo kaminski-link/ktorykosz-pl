@@ -1,13 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
-import { cities } from '../data/cities';
+import { cities, maDaneLokalne } from '../data/cities';
 import CityGrid from '../components/CityGrid.astro';
+const zDanymi = cities.filter(maDaneLokalne).length;
 ---
-<Base title="Segregacja odpadów w miastach: 16 miast wojewódzkich i Tomaszów | Który kosz" description="Gdzie szukać lokalnych zasad segregacji w stolicach województw i w Tomaszowie Mazowieckim: oficjalne strony urzędów i operatorów." path="/miasta/" active="Miasta">
+<Base title={`Segregacja odpadów w ${cities.length} miastach: zasady lokalne i PSZOK | Który kosz`} description={`Lokalne zasady segregacji, PSZOK i harmonogramy w ${cities.length} miastach. Dla ${zDanymi} miast mamy zweryfikowane dane lokalne ze źródeł urzędów i operatorów, pozostałe karty prowadzą do oficjalnych źródeł.`} path="/miasta/" active="Miasta">
   <section class="section"><div class="container">
-    <p class="eyebrow">{cities.length} miast</p>
+    <p class="eyebrow">{cities.length} miast, {zDanymi} z danymi lokalnymi</p>
     <h1 style="font-size:var(--fs-3xl);letter-spacing:var(--ls-tight);line-height:var(--lh-tight)">Miasta</h1>
-    <p class="lead">Zasady segregacji są wspólne w całym kraju, ale gminy ustalają szczegóły. Dla każdego miasta zebraliśmy oficjalne źródła, gdzie sprawdzisz harmonogramy, PSZOK i zasady dla szkła czy tekstyliów.</p>
+    <p class="lead">Zasady segregacji są wspólne w całym kraju, ale gminy ustalają szczegóły. Dla {zDanymi} miast zebraliśmy zweryfikowane dane lokalne: PSZOK, limity i różnice zasad. Dla pozostałych znajdziesz oficjalne źródła urzędów i operatorów.</p>
     <div style="margin-top:var(--sp-6)"><CityGrid /></div>
   </div></section>
 </Base>

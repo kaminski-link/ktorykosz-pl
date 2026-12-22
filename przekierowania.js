@@ -84,11 +84,19 @@ const CSP_SITE = [
 ].join('; ');
 const CSP_WIDGET = CSP_SITE.replace("frame-ancestors 'self'", 'frame-ancestors https:');
 const CSP_API = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
+// Serwis nie używa kamery, mikrofonu, lokalizacji ani płatności. Zamykamy te
+// uprawnienia także dla osadzonego widgetu, żeby strona gminy nie mogła ich
+// włączyć w jego imieniu. autoplay i fullscreen zostają domyślne (gra, wideo).
+const PERMISSIONS_POLICY = [
+  'accelerometer=()', 'camera=()', 'geolocation=()', 'gyroscope=()',
+  'interest-cohort=()', 'magnetometer=()', 'microphone=()', 'payment=()', 'usb=()',
+].join(', ');
 
 /** Nagłówki bezpieczeństwa na każdej odpowiedzi z workera. HSTS tylko po https (przeglądarki ignorują go po http). */
 export function withSecurityHeaders(res, requestUrl, { preview = false, robots = null } = {}) {
   const headers = new Headers(res.headers);
   headers.set('X-Content-Type-Options', 'nosniff');
+  headers.set('Permissions-Policy', PERMISSIONS_POLICY);
   if (!headers.has('Referrer-Policy')) headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   const pathname = new URL(requestUrl).pathname;
   const isWidget = pathname === '/widget' || pathname.startsWith('/widget/');
