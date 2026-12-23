@@ -165,7 +165,7 @@
   "name": "Styropian po sprzęcie AGD",
   "bin": "metale-i-tworzywa",
   "answer": "Styropian po sprzęcie AGD, jeśli jest czysty, wyrzucasz do żółtego pojemnika.",
-  "details": "Styropian opakowaniowy to tworzywo sztuczne. Duże kształtki pokrusz albo oddaj do PSZOK, żeby nie zajmowały całego pojemnika.",
+  "details": "Liczy się czysty styropian opakowaniowy; budowlany z zaprawą nie należy do tej frakcji.",
   "aliases": [],
   "prep": [
    "Pokrusz duże kawałki."
@@ -178,7 +178,11 @@
    "tacka-po-miesie-styropianowa",
    "tacka-styropianowa-czysta",
    "styropian-opakowaniowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka-po-sprayu-pusta",
@@ -367,7 +371,7 @@
   "name": "Plastikowy pojemnik po potrawach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy pojemnik po potrawach na wynos wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Nie trzeba go myć, wystarczy opróżnić.",
+  "details": "Nie trzeba go myć; wystarczy usunąć resztki potrawy.",
   "aliases": [
    "pojemnik po zupie plastikowy",
    "pojemnik po obiedzie plastikowy"
@@ -383,7 +387,11 @@
    "opakowanie-po-wedlinie-w-plastrach",
    "opakowanie-po-masle-plastikowe",
    "opakowanie-po-hummusie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "doniczka-plastikowa",
@@ -668,7 +676,7 @@
   "name": "Plastikowe opakowanie po ciastkach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po ciastkach wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po przekąskach to tworzywa, czyli żółty pojemnik.",
+  "details": "Foliowa torebka po ciastkach nie jest papierem, nawet gdy jest matowa.",
   "aliases": [
    "pudełko po ciastkach plastikowe",
    "opakowanie po herbatnikach plastikowe"
@@ -681,7 +689,11 @@
    "torebka-po-chipsach",
    "celofan",
    "opakowanie-po-czekoladzie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "naboje-do-syfonu",
@@ -733,7 +745,7 @@
   "name": "Puszka po mleku w proszku",
   "bin": "metale-i-tworzywa",
   "answer": "Puszkę po mleku w proszku wyrzucasz do żółtego pojemnika.",
-  "details": "Puszki po żywności są na liście żółtego pojemnika.",
+  "details": "Puszki po mleku w proszku nie trzeba myć; wystarczy ją opróżnić.",
   "aliases": [
    "puszka po mleku modyfikowanym",
    "puszka po odżywce dla niemowląt"
@@ -749,14 +761,18 @@
    "pudelko-po-pascie-do-butow",
    "puszka-po-napoju",
    "puszka-po-oliwie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-sledziach-plastikowe",
   "name": "Plastikowe opakowanie po śledziach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po śledziach wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Resztki ryby i oleju idą do zmieszanych.",
+  "details": "Resztki ryby i zalewy usuń przed wyrzuceniem opakowania.",
   "aliases": [
    "pudełko po śledziach w oleju"
   ],
@@ -771,20 +787,24 @@
    "wiaderko-po-masle-klarowanym",
    "opakowanie-po-kiszonkach",
    "wiaderko-po-sledziach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "worek-raszlowy",
   "name": "Worek raszlowy",
   "bin": "metale-i-tworzywa",
   "answer": "Worek raszlowy po warzywach wyrzucasz do żółtego pojemnika.",
-  "details": "To siatka z tworzywa, czyli tworzywa sztuczne. Warszawa przyjmuje worki raszlowe w żółtym.",
+  "details": "Siatka po warzywach jest opakowaniem z tworzywa, nie odpadem bio.",
   "aliases": [
    "worek raszlowy po warzywach",
    "worek raszlowy po ziemniakach"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie worka do bio razem z obierkami."
@@ -792,7 +812,8 @@
   "related": [
    "siatka-po-warzywach",
    "siatka-na-warzywa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "karton-po-przecierze",
@@ -846,7 +867,7 @@
   "name": "Folia stretch",
   "bin": "metale-i-tworzywa",
   "answer": "Folię stretch wyrzucasz do żółtego pojemnika.",
-  "details": "Folie i tworzywa sztuczne są na liście żółtego pojemnika.",
+  "details": "Czystą folię stretch zgnieć w kulkę, żeby nie zajmowała całego pojemnika.",
   "aliases": [],
   "prep": [
    "Zgnieć folię w kulkę."
@@ -859,7 +880,11 @@
    "worek-na-smieci",
    "worek-po-soku-z-kranikiem",
    "folia-po-zgrzewce-wody"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pudelko-po-pascie-do-butow",
@@ -942,7 +967,7 @@
   "name": "Metalowe wieczko od puszki",
   "bin": "metale-i-tworzywa",
   "answer": "Metalowe wieczko od puszki wyrzucasz do żółtego pojemnika.",
-  "details": "Metalowe zamknięcia są na liście żółtego pojemnika.",
+  "details": "Ostre wieczko włóż do środka puszki, żeby nie skaleczyło przy opróżnianiu pojemnika.",
   "aliases": [],
   "prep": [
    "Włóż wieczko do środka puszki, żeby nie skaleczyło."
@@ -954,14 +979,18 @@
    "kapsle-i-zakretki",
    "zakretka-od-sloika",
    "kapsel-od-butelki"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-mydle-w-plynie",
   "name": "Plastikowe opakowanie po mydle w płynie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po mydle w płynie wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
+  "details": "Butelki po mydle nie trzeba płukać; wystarczy ją opróżnić.",
   "aliases": [
    "butelka po mydle w płynie z pompką",
    "opakowanie po mydle antybakteryjnym"
@@ -977,7 +1006,11 @@
    "pojemnik-po-farbie-do-wlosow",
    "tubka-po-pascie-do-zebow",
    "dezodorant-w-sztyfcie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pojemnik-po-farbie-do-wlosow",
@@ -1007,10 +1040,10 @@
   "name": "Foliowy worek po soku z kranikiem",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowy worek po soku z kranikiem wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie z tworzywa. Warszawa przyjmuje je w żółtym. Kranik zostaje przy worku.",
+  "details": "Kranik zostaje przy foliowym worku po soku; nie trzeba go odcinać.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Opróżnij worek."
@@ -1023,7 +1056,8 @@
    "worek-po-ziemi-foliowy",
    "torebka-foliowa-reklamowka",
    "folia-spozywcza"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pojemnik-po-bitej-smietanie",
@@ -1074,7 +1108,7 @@
   "name": "Plastikowa torba po mrożonkach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową torbę po mrożonkach wyrzucasz do żółtego pojemnika.",
-  "details": "Folie i torby z tworzywa są na liście żółtego pojemnika.",
+  "details": "Torba po mrożonkach jest foliowym opakowaniem po żywności, nie papierem.",
   "aliases": [
    "worek po mrożonych warzywach",
    "torebka po mrożonce",
@@ -1088,14 +1122,18 @@
    "celofan",
    "opakowanie-po-czekoladzie-plastikowe",
    "opakowanie-po-kawie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "folia-po-zgrzewce-wody",
   "name": "Folia po zgrzewce wody",
   "bin": "metale-i-tworzywa",
   "answer": "Folię po zgrzewce wody wyrzucasz do żółtego pojemnika.",
-  "details": "Folie z tworzywa są na liście żółtego pojemnika.",
+  "details": "Folia zbiorcza po butelkach wody jest osobnym opakowaniem z tworzywa.",
   "aliases": [
    "folia po zgrzewce napojów",
    "folia po butelkach wody"
@@ -1108,14 +1146,18 @@
    "torebka-foliowa-reklamowka",
    "folia-spozywcza",
    "siatka-foliowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "worek-po-karmie",
   "name": "Plastikowy worek po karmie dla psa i kota",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy worek po karmie dla psa i kota wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie z tworzywa. Resztki karmy wyrzuć do zmieszanych.",
+  "details": "Resztki karmy wytrzep do zmieszanych, a pusty worek zostaw w żółtym.",
   "aliases": [
    "worek po karmie suchej dla psa",
    "worek po żwirku dla kota foliowy"
@@ -1130,7 +1172,11 @@
    "opakowanie-po-karmie",
    "puszka-po-karmie-aluminiowa",
    "saszetka-po-karmie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "sztucce-z-plastikowymi-raczkami",
@@ -1199,10 +1245,10 @@
   "name": "Plastikowy korek po szampanie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy korek po szampanie wyrzucasz do żółtego pojemnika.",
-  "details": "To tworzywo sztuczne. Korek naturalny z korka Warszawa kieruje do zmieszanych.",
+  "details": "Plastikowy korek różni się od naturalnego: naturalny trafia do zmieszanych, a druciany koszyczek do żółtego.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Zdejmij druciany koszyczek i wrzuć go do żółtego."
@@ -1215,7 +1261,8 @@
    "butelka-po-sosie-plastikowa",
    "opakowanie-po-ketchupie-plastikowe",
    "butelka-plastikowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "klucze",
@@ -1243,7 +1290,7 @@
   "name": "Plastikowa butelka po sosie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po sosie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe butelki po żywności są na liście żółtego pojemnika.",
+  "details": "Butelki po sosie nie trzeba myć; wystarczy ją opróżnić.",
   "aliases": [
    "butelka po sosie czosnkowym",
    "butelka po majonezie plastikowa"
@@ -1259,7 +1306,11 @@
    "opakowanie-po-ketchupie-plastikowe",
    "butelka-plastikowa",
    "korek-po-winie-plastikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "czajnik-metalowy",
@@ -1287,7 +1338,7 @@
   "name": "Puszka po napoju",
   "bin": "metale-i-tworzywa",
   "answer": "Puszkę po napoju wyrzucasz do żółtego pojemnika, chyba że ma znak kaucji.",
-  "details": "Aluminiowe puszki po napojach są na liście żółtego pojemnika. Puszki objęte systemem kaucyjnym oddaj do sklepu lub automatu.",
+  "details": "Znak kaucji zmienia drogę puszki: taką oddaj do sklepu lub automatu, nie do żółtego.",
   "aliases": [],
   "prep": [
    "Zgnieć puszkę."
@@ -1300,14 +1351,18 @@
    "puszka-po-oliwie",
    "tubka-po-zywnosci-metalowa",
    "puszka-aluminiowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-makaronie-foliowe",
   "name": "Foliowe opakowanie po makaronie",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po makaronie wyrzucasz do żółtego pojemnika.",
-  "details": "Folie i tworzywa są na liście żółtego pojemnika. Papierowe opakowanie po makaronie idzie do papieru.",
+  "details": "Decyduje materiał: foliowe opakowanie po makaronie do żółtego, papierowe do niebieskiego.",
   "aliases": [
    "torebka po makaronie spaghetti",
    "opakowanie po makaronie świderki"
@@ -1320,14 +1375,18 @@
    "opakowanie-po-kawie-plastikowe",
    "opakowanie-po-tiktakach",
    "opakowanie-po-mokrych-chusteczkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-plynie-do-prania",
   "name": "Plastikowa butelka po płynie do prania",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do prania lub płukania wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po środkach czystości są na liście żółtego pojemnika.",
+  "details": "Pustej butelki po płynie do prania nie trzeba płukać.",
   "aliases": [
    "butelka po płynie do prania czarnego"
   ],
@@ -1342,14 +1401,18 @@
    "worek-po-proszku-do-prania",
    "opakowanie-po-srodkach-czystosci",
    "butelka-po-plynie-do-naczyn"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-wedlinie-w-plastrach",
   "name": "Opakowanie po wędlinie i serze w plastrach",
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po wędlinie i serze w plastrach wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika.",
+  "details": "Folię po plastrach opróżnij z resztek; nie trzeba jej myć.",
   "aliases": [
    "opakowanie po szynce w plastrach",
    "opakowanie po serze w plastrach"
@@ -1365,17 +1428,21 @@
    "opakowanie-po-masle-plastikowe",
    "opakowanie-po-hummusie",
    "koszyk-po-owocach-plastikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "siatka-na-warzywa",
   "name": "Plastikowa siatka na owoce i warzywa",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową siatkę na owoce i warzywa wyrzucasz do żółtego pojemnika.",
-  "details": "To tworzywo sztuczne. Warszawa przyjmuje siatki w żółtym.",
+  "details": "Papierową etykietę zdejmij z plastikowej siatki przed wyrzuceniem.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Wyjmij etykietę, jeśli jest papierowa."
@@ -1386,7 +1453,8 @@
   "related": [
    "siatka-po-warzywach",
    "worek-raszlowy"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "worek-po-ziemi-foliowy",
@@ -1503,7 +1571,7 @@
   "name": "Reklamówka foliowa",
   "bin": "metale-i-tworzywa",
   "answer": "Reklamówkę foliową wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe torby i folie są na liście żółtego pojemnika.",
+  "details": "Czysta reklamówka jest folią z tworzywa; mocno zabrudzona trafia do zmieszanych.",
   "aliases": [
    "reklamówka foliowa ze sklepu",
    "jednorazowa reklamówka plastikowa"
@@ -1516,7 +1584,11 @@
    "siatka-foliowa",
    "folia-babelkowa",
    "woreczek-strunowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "folia-spozywcza",
@@ -1551,7 +1623,7 @@
   "name": "Tubka po paście do zębów",
   "bin": "metale-i-tworzywa",
   "answer": "Tubkę po paście do zębów wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Tubki bywają z tworzywa i aluminium.",
+  "details": "Tubkę wyciśnij do końca; nie trzeba jej rozcinać ani myć.",
   "aliases": [
    "tubka po paście do zębów wybielającej",
    "pusta tubka po paście do zębów"
@@ -1564,14 +1636,18 @@
    "dezodorant-w-sztyfcie",
    "opakowanie-po-nici-dentystycznej",
    "opakowanie-po-kremie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "dezodorant-w-sztyfcie",
   "name": "Plastikowy dezodorant w sztyfcie lub kulce",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy dezodorant w sztyfcie lub kulce wyrzucasz do żółtego pojemnika, jeśli jest pusty.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
+  "details": "Puste opakowanie po dezodorancie w sztyfcie lub kulce jest opakowaniem po kosmetyku.",
   "aliases": [
    "opakowanie po dezodorancie w sztyfcie",
    "dezodorant w kulce plastikowy"
@@ -1584,7 +1660,11 @@
    "opakowanie-po-nici-dentystycznej",
    "opakowanie-po-kremie-plastikowe",
    "opakowanie-po-szklach-kontaktowych"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka-po-oliwie",
@@ -1615,7 +1695,7 @@
   "name": "Plastikowe opakowanie po maśle i margarynie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po maśle i margarynie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika. Papier po maśle, tłusty i powlekany, idzie do zmieszanych.",
+  "details": "Plastikowe pudełko po maśle to nie to samo co tłusty papier po maśle, który trafia do zmieszanych.",
   "aliases": [
    "pudełko po margarynie plastikowe",
    "opakowanie po maśle roślinnym plastikowe"
@@ -1631,7 +1711,11 @@
    "opakowanie-po-hummusie",
    "koszyk-po-owocach-plastikowy",
    "opakowanie-po-smietanie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "nozyczki-metalowe",
@@ -1659,7 +1743,7 @@
   "name": "Plastikowe opakowanie po czekoladzie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po czekoladzie wyrzucasz do żółtego pojemnika.",
-  "details": "Folie po słodyczach to tworzywa.",
+  "details": "Foliowe opakowanie po czekoladzie nie jest papierem, nawet gdy ma papierowy wygląd.",
   "aliases": [
    "pudełko po czekoladkach plastikowe"
   ],
@@ -1668,7 +1752,11 @@
    "opakowanie-po-kawie-aluminiowe",
    "opakowanie-po-batonikach",
    "torebka-po-przyprawach-foliowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "kij-od-mopa",
@@ -1715,7 +1803,7 @@
   "name": "Metalowa tubka po żywności",
   "bin": "metale-i-tworzywa",
   "answer": "Metalową tubkę po żywności, na przykład po paście rybnej, wyrzucasz do żółtego pojemnika.",
-  "details": "Metalowe opakowania są na liście żółtego pojemnika.",
+  "details": "Metalową tubkę wyciśnij z resztek; nie trzeba jej myć.",
   "aliases": [
    "tubka po paście rybnej"
   ],
@@ -1727,14 +1815,18 @@
    "puszka-aluminiowa",
    "puszka-konserwa",
    "puszka-po-mleku-w-proszku"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "worek-po-proszku-do-prania",
   "name": "Foliowy worek po proszku do prania",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowy worek po proszku do prania wyrzucasz do żółtego pojemnika.",
-  "details": "Folie są na liście żółtego pojemnika.",
+  "details": "Foliowy worek po proszku wytrzep przed wyrzuceniem.",
   "aliases": [
    "worek foliowy po proszku do prania",
    "opakowanie po proszku do prania foliowe"
@@ -1747,14 +1839,18 @@
    "opakowanie-po-srodkach-czystosci",
    "butelka-po-plynie-do-naczyn",
    "butelka-po-plynie-do-podlog"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "wiaderko-po-masle-klarowanym",
   "name": "Plastikowe wiaderko po maśle klarowanym",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiaderko po maśle klarowanym wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po żywności są na liście żółtego pojemnika.",
+  "details": "Resztki masła zeskrob do zmieszanych; wiaderka nie trzeba myć.",
   "aliases": [],
   "prep": [
    "Zeskrob resztki."
@@ -1764,14 +1860,18 @@
    "opakowanie-po-kiszonkach",
    "wiaderko-po-sledziach",
    "wiaderko-po-lodach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "siatka-foliowa",
   "name": "Siatka foliowa",
   "bin": "metale-i-tworzywa",
   "answer": "Siatkę foliową na zakupy wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe torby i folie są na liście żółtego pojemnika.",
+  "details": "Czystą siatkę foliową na zakupy zgnieć, żeby zajmowała mniej miejsca.",
   "aliases": [
    "foliówka"
   ],
@@ -1780,14 +1880,18 @@
    "koszulka-na-dokumenty",
    "torba-z-polipropylenu",
    "folia-budowlana-brudna"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-kawie-plastikowe",
   "name": "Plastikowe opakowanie po kawie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kawie wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
+  "details": "Foliowe opakowanie po kawie nie trafia do papieru, nawet gdy jest matowe.",
   "aliases": [
    "opakowanie po kawie ziarnistej plastikowe"
   ],
@@ -1796,7 +1900,11 @@
    "opakowanie-po-batonikach",
    "torebka-po-przyprawach-foliowa",
    "opakowanie-po-parowkach-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-piance-do-golenia",
@@ -1840,7 +1948,7 @@
   "name": "Plastikowe opakowanie po hummusie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po hummusie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
+  "details": "Resztki hummusu wyskrob; pojemnika nie trzeba myć.",
   "aliases": [
    "pudełko po hummusie plastikowe"
   ],
@@ -1852,14 +1960,18 @@
    "koszyk-po-owocach-plastikowy",
    "opakowanie-po-smietanie-plastikowe",
    "opakowanie-po-serze-zolty-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-ketchupie-plastikowe",
   "name": "Plastikowe opakowanie po ketchupie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po ketchupie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Szklana butelka po ketchupie idzie do zielonego.",
+  "details": "Plastikowa butelka po ketchupie do żółtego, szklana do zielonego.",
   "aliases": [],
   "prep": [
    "Wypłucz resztki."
@@ -1869,7 +1981,11 @@
    "butelka-plastikowa",
    "korek-po-winie-plastikowy",
    "nakretka-plastikowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "naboj-co2",
@@ -2030,14 +2146,18 @@
   "name": "Opakowanie po tik takach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe pudełko po tik takach wyrzucasz do żółtego pojemnika.",
-  "details": "Małe pudełka z tworzywa po słodyczach to opakowania plastikowe.",
+  "details": "Małe plastikowe pudełko po słodyczach też jest opakowaniem z tworzywa.",
   "aliases": [],
   "related": [
    "opakowanie-foliowe-po-przekaskach",
    "opakowanie-po-parowkach-plastikowe",
    "opakowanie-po-orzeszkach",
    "opakowanie-po-zelkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-nici-dentystycznej",
@@ -2063,7 +2183,7 @@
   "name": "Foliowe opakowanie po mokrych chusteczkach",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po mokrych chusteczkach wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie z tworzywa. Same mokre chusteczki idą do zmieszanych.",
+  "details": "Opakowanie i zużyte chusteczki mają różne drogi: folia do żółtego, chusteczki do zmieszanych.",
   "aliases": [
    "paczka po chusteczkach nawilżanych",
    "opakowanie po chusteczkach dla niemowląt"
@@ -2076,14 +2196,18 @@
    "opakowanie-po-orzeszkach",
    "opakowanie-po-zelkach",
    "folia-po-cukierkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-paluszkach",
   "name": "Foliowe opakowanie po paluszkach",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po paluszkach wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po przekąskach to tworzywa sztuczne.",
+  "details": "Foliowa torebka po paluszkach nie jest papierem.",
   "aliases": [
    "paczka po paluszkach słonych"
   ],
@@ -2092,14 +2216,18 @@
    "opakowanie-po-zelkach",
    "folia-po-cukierkach",
    "tuba-po-chipsach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-bakaliach",
   "name": "Foliowe opakowanie po bakaliach",
   "bin": "metale-i-tworzywa",
   "answer": "Foliowe opakowanie po bakaliach wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
+  "details": "Resztki bakalii wytrzep z foliowego opakowania przed wyrzuceniem.",
   "aliases": [
    "torebka po orzechach włoskich",
    "opakowanie po migdałach",
@@ -2113,7 +2241,11 @@
    "folia-po-cukierkach",
    "tuba-po-chipsach",
    "folia-po-papierosach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka-aluminiowa",
@@ -2185,7 +2317,7 @@
   "name": "Plastikowe opakowanie po kremie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kremie wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Szklany słoiczek po kremie idzie do zielonego.",
+  "details": "Plastikowy słoiczek po kremie do żółtego, szklany do zielonego.",
   "aliases": [
    "słoiczek po kremie plastikowy",
    "opakowanie po kremie do twarzy plastikowe",
@@ -2199,7 +2331,11 @@
    "opakowanie-po-szklach-kontaktowych",
    "opakowanie-po-tuszu-do-rzes",
    "butelka-po-zelu-pod-prysznic"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-szklach-kontaktowych",
@@ -2226,7 +2362,7 @@
   "name": "Plastikowe opakowanie po ryżu",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po ryżu wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po produktach spożywczych to tworzywa. Kartonik po ryżu idzie do papieru.",
+  "details": "Foliowe opakowanie po ryżu do żółtego, kartonik po ryżu do niebieskiego.",
   "aliases": [
    "torebka po ryżu basmati",
    "opakowanie po kaszy gryczanej foliowe"
@@ -2236,7 +2372,11 @@
    "tuba-po-chipsach",
    "folia-po-papierosach",
    "oslonka-na-parowke"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-srodkach-czystosci",
@@ -2266,7 +2406,7 @@
   "name": "Plastikowy korek po winie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy korek po winie wyrzucasz do żółtego pojemnika.",
-  "details": "Korek z tworzywa to tworzywo sztuczne. Korek naturalny z korka idzie do zmieszanych.",
+  "details": "Plastikowy korek do żółtego, naturalny korek do zmieszanych.",
   "aliases": [],
   "mistakes": [
    "Mylenie korka plastikowego z naturalnym."
@@ -2276,21 +2416,29 @@
    "nakretka-plastikowa",
    "butelka-po-oleju-plastikowa",
    "korek-po-szampanie-plastikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "koszyk-po-owocach-plastikowy",
   "name": "Plastikowy koszyk po owocach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy koszyk po owocach, na przykład po truskawkach, wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
+  "details": "Plastikowy koszyk po truskawkach jest opakowaniem po żywności, nie odpadem bio.",
   "aliases": [],
   "related": [
    "plastikowe-pudelko-po-zywnosci",
    "opakowanie-po-smietanie-plastikowe",
    "opakowanie-po-serze-zolty-plastikowe",
    "opakowanie-po-serze-bialym"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-smietanie-plastikowe",
@@ -2321,7 +2469,11 @@
    "opakowanie-po-serze-zolty-plastikowe",
    "opakowanie-po-serze-bialym",
    "opakowanie-po-serku-wiejskim"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "wieczko-po-jogurcie",
@@ -2371,7 +2523,7 @@
   "name": "Plastikowe opakowanie po żółtym serze",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po żółtym serze wyrzucasz do żółtego pojemnika.",
-  "details": "Folia po serze to tworzywo sztuczne.",
+  "details": "Folię po serze opróżnij z resztek; nie trzeba jej myć.",
   "aliases": [
    "opakowanie po serze żółtym",
    "opakowanie po serze gouda",
@@ -2382,14 +2534,18 @@
    "opakowanie-po-serze-bialym",
    "opakowanie-po-serku-wiejskim",
    "tacka-plastikowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-kiszonkach",
   "name": "Plastikowe opakowanie po kiszonej kapuście i ogórkach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po kiszonej kapuście i ogórkach wyrzucasz do żółtego pojemnika.",
-  "details": "Wiaderka po żywności to opakowania z tworzywa.",
+  "details": "Zalewę wylej przed wyrzuceniem plastikowego opakowania po kiszonkach.",
   "aliases": [
    "opakowanie po ogórkach kiszonych plastikowe"
   ],
@@ -2401,7 +2557,11 @@
    "wiaderko-po-sledziach",
    "wiaderko-po-lodach",
    "opakowanie-po-sledziach-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "zakretka-od-sloika",
@@ -2430,7 +2590,7 @@
   "name": "Plastikowe opakowanie po białym serze",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po białym serze wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
+  "details": "Resztki białego sera usuń z opakowania; nie trzeba go myć.",
   "aliases": [
    "opakowanie po twarogu",
    "opakowanie po serze białym półtłustym"
@@ -2440,31 +2600,36 @@
    "opakowanie-po-serku-wiejskim",
    "tacka-plastikowa",
    "opakowanie-po-jogurcie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "tacka-styropianowa-czysta",
   "name": "Czysta tacka styropianowa",
   "bin": "metale-i-tworzywa",
   "answer": "Czystą tackę styropianową wyrzucasz do żółtego pojemnika.",
-  "details": "Styropian opakowaniowy to tworzywo. Brudną tackę po mięsie Warszawa kieruje do zmieszanych.",
+  "details": "Czysta tacka styropianowa jest opakowaniem z tworzywa; tacka z resztkami mięsa trafia do zmieszanych.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "styropian",
    "kulki-styropianowe",
    "opakowanie-styropianowe-brudne",
    "styropian-po-agd"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-oleju-plastikowa",
   "name": "Plastikowa butelka po oleju i oliwie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po oleju spożywczym lub oliwie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Zużyty olej z butelki oddaj osobno do PSZOK.",
+  "details": "Chodzi o olej spożywczy, nie silnikowy; zużyty olej oddaj osobno, nie wylewaj do zlewu.",
   "aliases": [
    "butelka po oleju rzepakowym",
    "butelka po oliwie plastikowa"
@@ -2480,14 +2645,18 @@
    "korek-po-szampanie-plastikowy",
    "butelka-po-sosie-plastikowa",
    "opakowanie-po-ketchupie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-serku-wiejskim",
   "name": "Plastikowe opakowanie po serku wiejskim",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po serku wiejskim wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe kubki po nabiale to opakowania z tworzywa. Resztki serka idą do zmieszanych.",
+  "details": "Resztki serka wyskrob do zmieszanych; kubka nie trzeba myć.",
   "aliases": [
    "kubek po serku wiejskim",
    "opakowanie po serku homogenizowanym"
@@ -2500,7 +2669,11 @@
    "tacka-plastikowa",
    "opakowanie-po-jogurcie-plastikowe",
    "kubek-po-jogurcie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-kawie-aluminiowe",
@@ -2570,7 +2743,7 @@
   "name": "Opakowanie po tuszu do rzęs",
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po tuszu do rzęs wyrzucasz do żółtego pojemnika, jeśli jest z tworzywa.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
+  "details": "Decyduje materiał opakowania: plastikowe po tuszu do rzęs trafia do żółtego.",
   "aliases": [
    "tubka po mascarze",
    "opakowanie po mascarze do rzęs"
@@ -2580,7 +2753,11 @@
    "butelka-po-zelu-pod-prysznic",
    "opakowanie-po-szczoteczce",
    "butelka-po-szamponie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-zelu-pod-prysznic",
@@ -2626,7 +2803,7 @@
   "name": "Foliowa torebka po przyprawach",
   "bin": "metale-i-tworzywa",
   "answer": "Foliową torebkę po przyprawach wyrzucasz do żółtego pojemnika.",
-  "details": "Foliowe opakowania po żywności to tworzywa sztuczne.",
+  "details": "Foliowa torebka po przyprawach nie jest zwykłym papierem.",
   "aliases": [
    "torebka po przyprawach foliowa",
    "opakowanie po przyprawach foliowe"
@@ -2636,7 +2813,11 @@
    "papierek-po-cukierku",
    "woreczek-po-ryzu",
    "sreberko-po-czekoladzie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka-konserwa",
@@ -2663,7 +2844,7 @@
   "name": "Plastikowe opakowanie po parówkach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po parówkach wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
+  "details": "Zalewę po parówkach wylej przed wyrzuceniem opakowania.",
   "aliases": [],
   "prep": [
    "Opróżnij z zalewy."
@@ -2673,14 +2854,18 @@
    "woreczek-po-ryzu",
    "sreberko-po-czekoladzie",
    "opakowanie-po-musach-w-tubkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-szczoteczce",
   "name": "Plastikowe opakowanie po szczoteczce do zębów",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po szczoteczkach do zębów wyrzucasz do żółtego pojemnika, a kartonik do papieru.",
-  "details": "Blister z tworzywa to opakowanie plastikowe. Jeśli opakowanie łączy karton i plastik, rozdziel je.",
+  "details": "Kartonową część opakowania rozdziel od plastikowego blistra.",
   "aliases": [
    "opakowanie po szczoteczce do zębów plastikowe",
    "blister po szczoteczce do zębów"
@@ -2693,14 +2878,18 @@
    "butelka-po-szamponie",
    "butelka-po-odzywce-do-wlosow",
    "butelka-po-plynie-micelarnym"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka-po-karmie-aluminiowa",
   "name": "Aluminiowa puszka po karmie dla kota",
   "bin": "metale-i-tworzywa",
   "answer": "Aluminiową puszkę po karmie dla kota wyrzucasz do żółtego pojemnika.",
-  "details": "Puszki po żywności to opakowania metalowe.",
+  "details": "Resztki karmy usuń z puszki przed wyrzuceniem.",
   "aliases": [
    "puszka po karmie dla psa"
   ],
@@ -2711,7 +2900,11 @@
    "opakowanie-po-karmie",
    "saszetka-po-karmie",
    "worek-po-karmie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pojemnik-po-lakierze-do-wlosow",
@@ -2735,7 +2928,7 @@
   "name": "Plastikowa tacka",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową tackę po mięsie lub warzywach wyrzucasz do żółtego pojemnika, jeśli jest czysta.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Tackę z resztkami mięsa i tłuszczu wyrzuć do zmieszanych.",
+  "details": "Czysta tacka po mięsie lub warzywach do żółtego; folię i pochłaniacz zdejmij wcześniej.",
   "aliases": [],
   "prep": [
    "Zdejmij folię i pochłaniacz."
@@ -2745,14 +2938,18 @@
    "kubek-po-jogurcie",
    "pudelko-po-salatce",
    "pojemnik-po-lodach-plastikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-jogurcie-plastikowe",
   "name": "Plastikowe opakowanie po jogurcie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po jogurcie wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie po produkcie spożywczym z tworzywa.",
+  "details": "Aluminiowe wieczko oderwij od plastikowego kubka i wrzuć osobno do żółtego.",
   "aliases": [
    "opakowanie po jogurcie naturalnym",
    "butelka po jogurcie pitnym",
@@ -2766,7 +2963,11 @@
    "pudelko-po-salatce",
    "pojemnik-po-lodach-plastikowy",
    "pudelko-po-jedzeniu-na-wynos"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "styropian-opakowaniowy",
@@ -2789,7 +2990,11 @@
    "opakowanie-styropianowe-brudne",
    "styropian-po-agd",
    "tacka-po-miesie-styropianowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-szamponie",
@@ -2845,7 +3050,7 @@
   "name": "Butelka po płynie micelarnym",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie micelarnym wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika. Szklana butelka po toniku idzie do zielonego.",
+  "details": "Plastikowa butelka po płynie micelarnym do żółtego, szklana po toniku do zielonego.",
   "aliases": [
    "opakowanie po płynie micelarnym",
    "butelka po wodzie micelarnej"
@@ -2858,14 +3063,18 @@
    "opakowanie-po-plynie-do-plukania-ust",
    "buteleczka-po-kremie-plastikowa",
    "opakowanie-po-mascarze"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-plynie-do-plukania-ust",
   "name": "Opakowanie po płynie do płukania ust",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe opakowanie po płynie do płukania ust wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po kosmetykach są na liście żółtego pojemnika.",
+  "details": "Butelki po płynie do płukania ust nie trzeba płukać; wystarczy ją opróżnić.",
   "aliases": [
    "butelka po płynie do płukania jamy ustnej"
   ],
@@ -2877,7 +3086,11 @@
    "buteleczka-po-kremie-plastikowa",
    "opakowanie-po-mascarze",
    "pompka-od-butelki"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-plynie-do-naczyn",
@@ -2907,7 +3120,7 @@
   "name": "Butelka po płynie do podłóg",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do mycia podłóg wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie po środkach czystości. Butelkę z resztkami silnych chemikaliów oddaj do PSZOK.",
+  "details": "Pustą butelkę po płynie do podłóg wrzuć do żółtego; resztki silnego środka oddaj do PSZOK.",
   "aliases": [
    "butelka po płynie do mycia podłóg",
    "butelka po płynie uniwersalnym"
@@ -2920,14 +3133,18 @@
    "butelka-po-plynie-do-szyb",
    "opakowanie-po-tabletkach-do-zmywarki",
    "butelka-po-plynie-do-spryskiwaczy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-plynie-do-szyb",
   "name": "Butelka po płynie do szyb",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikową butelkę po płynie do mycia szyb wyrzucasz do żółtego pojemnika.",
-  "details": "Opakowania po środkach czystości są na liście żółtego pojemnika.",
+  "details": "Spryskiwacz może zostać przy pustej butelce po płynie do szyb.",
   "aliases": [
    "butelka po płynie do mycia okien",
    "butelka ze spryskiwaczem po płynie do szyb"
@@ -2940,7 +3157,11 @@
    "opakowanie-po-tabletkach-do-zmywarki",
    "butelka-po-plynie-do-spryskiwaczy",
    "opakowanie-po-zelu-do-toalet"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-tabletkach-do-zmywarki",
@@ -2984,7 +3205,7 @@
   "name": "Kubek po jogurcie",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy kubek po jogurcie wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika. Aluminiowe wieczko wrzuć osobno do żółtego.",
+  "details": "Aluminiowe wieczko wrzuć osobno do żółtego, a resztki jogurtu usuń z kubka.",
   "aliases": [
    "kubek po jogurcie greckim",
    "kubek po jogurcie naturalnym",
@@ -3001,14 +3222,18 @@
    "pojemnik-po-lodach-plastikowy",
    "pudelko-po-jedzeniu-na-wynos",
    "pochlaniacz-z-tacki-po-miesie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pudelko-po-salatce",
   "name": "Pudełko po sałatce",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe pudełko po sałatce wyrzucasz do żółtego pojemnika.",
-  "details": "To opakowanie po żywności z tworzywa.",
+  "details": "Resztki sosu usuń z pudełka; nie trzeba go myć.",
   "aliases": [],
   "prep": [
    "Wypłucz sos."
@@ -3018,14 +3243,18 @@
    "pudelko-po-jedzeniu-na-wynos",
    "pochlaniacz-z-tacki-po-miesie",
    "pudelko-plastikowe-po-jedzeniu"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pojemnik-po-lodach-plastikowy",
   "name": "Plastikowy pojemnik po lodach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowy pojemnik po lodach wyrzucasz do żółtego pojemnika.",
-  "details": "Plastikowe opakowania po produktach spożywczych są na liście żółtego pojemnika.",
+  "details": "Resztki lodów usuń z pojemnika przed wyrzuceniem.",
   "aliases": [
    "pudełko po lodach plastikowe",
    "pojemnik po lodach waniliowych"
@@ -3038,7 +3267,11 @@
    "pochlaniacz-z-tacki-po-miesie",
    "pudelko-plastikowe-po-jedzeniu",
    "opakowanie-po-wedlinie-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pudelko-po-jedzeniu-na-wynos",
@@ -3058,14 +3291,18 @@
    "pudelko-plastikowe-po-jedzeniu",
    "opakowanie-po-wedlinie-plastikowe",
    "pojemnik-po-potrawach-plastikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-orzeszkach",
   "name": "Opakowanie po orzeszkach",
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po orzeszkach wyrzucasz do żółtego pojemnika, jeśli jest z folii.",
-  "details": "Foliowe opakowania po przekąskach to tworzywa. Łupiny orzeszków idą do bio.",
+  "details": "Foliowe opakowanie po orzeszkach do żółtego, łupiny do bio.",
   "aliases": [
    "torebka po orzeszkach ziemnych",
    "opakowanie po fistaszkach"
@@ -3078,14 +3315,18 @@
    "sreberko-po-czekoladzie",
    "opakowanie-po-musach-w-tubkach",
    "opakowanie-po-ciastkach-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "opakowanie-po-zelkach",
   "name": "Opakowanie po żelkach",
   "bin": "metale-i-tworzywa",
   "answer": "Opakowanie po żelkach wyrzucasz do żółtego pojemnika, jeśli jest z folii.",
-  "details": "Foliowe opakowania po słodyczach to tworzywa sztuczne.",
+  "details": "Foliowe opakowanie po żelkach nie jest papierem.",
   "aliases": [
    "paczka po żelkach owocowych"
   ],
@@ -3094,7 +3335,11 @@
    "opakowanie-po-musach-w-tubkach",
    "opakowanie-po-ciastkach-plastikowe",
    "torba-po-mrozonkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "foremka-aluminiowa",
@@ -3164,7 +3409,7 @@
   "name": "Saszetka po karmie dla kota",
   "bin": "metale-i-tworzywa",
   "answer": "Saszetkę po karmie dla kota wyrzucasz do żółtego pojemnika.",
-  "details": "Saszetki po karmie to opakowania z tworzywa, często z warstwą aluminium.",
+  "details": "Saszetka po karmie często łączy tworzywo z warstwą aluminium, więc jest opakowaniem wielomateriałowym.",
   "aliases": [
    "saszetka po karmie mokrej dla kota"
   ],
@@ -3175,14 +3420,18 @@
    "opakowanie-po-karmie",
    "worek-po-karmie",
    "puszka-po-karmie-aluminiowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "wiaderko-po-sledziach",
   "name": "Wiaderko po śledziach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiaderko po śledziach wyrzucasz do żółtego pojemnika.",
-  "details": "Wiaderka po żywności to opakowania z tworzywa.",
+  "details": "Zalewę po śledziach wylej przed wyrzuceniem wiaderka.",
   "aliases": [
    "wiaderko po śledziach w occie"
   ],
@@ -3194,14 +3443,18 @@
    "wiaderko-po-lodach",
    "opakowanie-po-sledziach-plastikowe",
    "wiaderko-po-masle-klarowanym"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "wiaderko-po-lodach",
   "name": "Wiaderko po lodach",
   "bin": "metale-i-tworzywa",
   "answer": "Plastikowe wiaderko po lodach wyrzucasz do żółtego pojemnika.",
-  "details": "Wiaderka po żywności to opakowania z tworzywa.",
+  "details": "Resztki lodów usuń z wiaderka przed wyrzuceniem.",
   "aliases": [
    "wiaderko po lodach śmietankowych"
   ],
@@ -3213,7 +3466,11 @@
    "opakowanie-po-sledziach-plastikowe",
    "wiaderko-po-masle-klarowanym",
    "opakowanie-po-kiszonkach"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "rondel",
@@ -3390,7 +3647,7 @@
   "name": "Karton po śmietanie",
   "bin": "metale-i-tworzywa",
   "answer": "Karton po śmietanie wyrzucasz do żółtego pojemnika.",
-  "details": "Kartony po mleku i napojach są opakowaniami wielomateriałowymi.",
+  "details": "Karton po śmietanie jest opakowaniem wielomateriałowym, jak karton po mleku, a nie zwykłym papierem.",
   "aliases": [],
   "prep": [
    "Wyskrob resztki śmietany do zmieszanych."
@@ -3400,7 +3657,11 @@
    "karton-po-napoju-roslinnym",
    "karton-po-przecierze",
    "karton-po-mleku-tetrapak"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "karton-po-napoju-roslinnym",
@@ -3441,14 +3702,18 @@
    "styropian-po-agd",
    "tacka-po-miesie-styropianowa",
    "tacka-styropianowa-czysta"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "folia-babelkowa",
   "name": "Folia bąbelkowa",
   "bin": "metale-i-tworzywa",
   "answer": "Folię bąbelkową wyrzucasz do żółtego pojemnika.",
-  "details": "Folia bąbelkowa to tworzywo sztuczne, a plastikowe folie są na liście żółtego pojemnika.",
+  "details": "Folię bąbelkową zgnieć, żeby zajmowała mniej miejsca.",
   "aliases": [
    "folia bąbelkowa z paczki",
    "folia bąbelkowa po przesyłce"
@@ -3461,14 +3726,18 @@
    "torba-z-polipropylenu",
    "folia-budowlana-brudna",
    "folia-stretch"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "woreczek-strunowy",
   "name": "Woreczek strunowy",
   "bin": "metale-i-tworzywa",
   "answer": "Woreczek strunowy wyrzucasz do żółtego pojemnika, jeśli jest czysty.",
-  "details": "Folie są na liście żółtego pojemnika. Woreczek zabrudzony jedzeniem wyrzuć do zmieszanych.",
+  "details": "Czysty woreczek strunowy do żółtego; zabrudzony jedzeniem do zmieszanych.",
   "aliases": [
    "woreczek strunowy plastikowy",
    "woreczek zip plastikowy"
@@ -3478,7 +3747,11 @@
    "folia-budowlana-brudna",
    "folia-stretch",
    "worek-na-smieci"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "koszulka-na-dokumenty",

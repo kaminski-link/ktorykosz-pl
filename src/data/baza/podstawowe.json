@@ -29,7 +29,11 @@
    "karton-po-mleku-tetrapak",
    "karton-po-soku",
    "karton-po-smietanie"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "paragon",
@@ -416,7 +420,7 @@
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Butelki PET, nakrętki i plastikowe opakowania wyrzucasz do żółtego pojemnika.",
-  "details": "Opróżnij, zgnieć i zakręć. Jeśli butelka ma znak systemu kaucyjnego, możesz ją zwrócić do sklepu i odzyskać kaucję.",
+  "details": "Znak kaucji zmienia drogę butelki: taką zwróć do sklepu lub automatu, pozostałe opróżnij i zgnieć.",
   "variants": [
    {
     "when": "Butelka ze znakiem kaucji",
@@ -431,7 +435,11 @@
    "butelka-po-sosie-plastikowa",
    "opakowanie-po-ketchupie-plastikowe",
    "butelka-plastikowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "puszka",
@@ -461,7 +469,7 @@
   ],
   "bin": "metale-i-tworzywa",
   "answer": "Puszki po napojach i konserwach wyrzucasz do żółtego pojemnika.",
-  "details": "Opróżnij, resztki jedzenia wylej. Puszka po napoju ze znakiem kaucji (aluminiowa do 1 l) jest objęta zwrotem.",
+  "details": "Znak kaucji zmienia drogę puszki po napoju: taką oddaj do sklepu lub automatu, pozostałe opróżnij.",
   "variants": [
    {
     "when": "Puszka ze znakiem kaucji",
@@ -476,7 +484,11 @@
    "puszka-po-napoju",
    "puszka-po-oliwie",
    "tubka-po-zywnosci-metalowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "sloik",
@@ -984,7 +996,11 @@
    "worek-na-smieci",
    "worek-po-soku-z-kranikiem",
    "folia-po-zgrzewce-wody"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "papier-kuchenny",
