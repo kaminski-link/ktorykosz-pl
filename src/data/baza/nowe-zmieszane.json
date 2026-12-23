@@ -1145,10 +1145,10 @@
   "name": "Nawilżany papier toaletowy",
   "bin": "zmieszane",
   "answer": "Nawilżany papier toaletowy wyrzucasz do zmieszanych.",
-  "details": "Mokre chusteczki i nawilżany papier zawierają tworzywa i nie rozkładają się jak papier toaletowy. Warszawa kieruje go do zmieszanych.",
+  "details": "Nawilżany papier zawiera tworzywa i nie rozkłada się jak zwykły papier toaletowy, więc nie spłukuj go w toalecie.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Spłukiwanie nawilżanego papieru w toalecie."
@@ -1158,7 +1158,8 @@
    "podklady-do-przewijania",
    "nozyki-do-golarki",
    "opakowanie-po-prezerwatywie"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "torebka-papierowo-foliowa",
@@ -1884,10 +1885,10 @@
   "name": "Podkłady do przewijania",
   "bin": "zmieszane",
   "answer": "Podkłady do przewijania wyrzucasz do zmieszanych.",
-  "details": "To artykuły higieniczne, często zabrudzone. Warszawa kieruje je do zmieszanych.",
+  "details": "Podkład do przewijania jest artykułem higienicznym, często zabrudzonym, więc nie trafia do papieru ani bio.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Zwiń podkład."
@@ -1900,7 +1901,8 @@
    "nozyki-do-golarki",
    "opakowanie-po-prezerwatywie",
    "paski-od-podpasek"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "papier-po-fast-foodzie",
@@ -2092,10 +2094,10 @@
   "name": "Maska na twarz w płachcie",
   "bin": "zmieszane",
   "answer": "Maskę na twarz w płachcie wyrzucasz do zmieszanych.",
-  "details": "To zużyty artykuł kosmetyczny nasączony płynem. Warszawa kieruje maski w płachcie do zmieszanych.",
+  "details": "Zużyta maska w płachcie jest nasączona płynem kosmetycznym, więc nie trafia do papieru ani bio.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie masek do bio."
@@ -2105,7 +2107,8 @@
    "rekawiczka-winylowa",
    "rekawiczka-foliowa",
    "rekawiczka-lateksowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "paznokcie",
@@ -2155,10 +2158,10 @@
   "name": "Rękawiczki winylowe",
   "bin": "zmieszane",
   "answer": "Rękawiczki winylowe wyrzucasz do zmieszanych.",
-  "details": "Zużyte rękawiczki jednorazowe Warszawa kieruje do zmieszanych.",
+  "details": "Zużyte rękawiczki jednorazowe są artykułem higienicznym, nie opakowaniem z tworzywa do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Zdejmij na lewą stronę."
@@ -2171,7 +2174,8 @@
    "rekawiczka-foliowa",
    "rekawiczka-lateksowa",
    "maseczka-ochronna"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "wklad-do-znicza",
@@ -2241,10 +2245,10 @@
   "name": "Frytki",
   "bin": "zmieszane",
   "answer": "Frytki i inne potrawy smażone w tłuszczu wyrzucasz do zmieszanych.",
-  "details": "Warszawa nie przyjmuje w bio resztek z tłuszczem. Opakowanie po frytkach, jeśli tłuste, też idzie do zmieszanych.",
+  "details": "Tłuszcz ze smażenia wyłącza frytki z bio; tłuste opakowanie po nich też nie nadaje się do papieru.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie frytek do bio."
@@ -2254,7 +2258,8 @@
    "zupa-z-miesem",
    "nalesnik",
    "bigos"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "zel-krzemionkowy",
@@ -2450,7 +2455,11 @@
    "kubek-po-napoju-papierowy",
    "slomka-papierowa",
    "talerz-papierowy-brudny"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "metka-samoprzylepna",
@@ -2524,13 +2533,13 @@
   "name": "Zupa z mięsem lub tłuszczem",
   "bin": "zmieszane",
   "answer": "Zupę z mięsem lub tłuszczem wyrzucasz do zmieszanych.",
-  "details": "Warszawa kieruje zupy z mięsem i tłuszczem do zmieszanych, a zupy wegetariańskie do bio.",
+  "details": "Mięso i tłuszcz w zupie wyłączają ją z bio; zupa czysto warzywna to inna karta.",
   "aliases": [
    "rosół",
    "krupnik z mięsem"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie rosołu z mięsem do bio."
@@ -2540,7 +2549,8 @@
    "nalesnik",
    "bigos",
    "zelatyna"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "torba-z-polipropylenu",
@@ -2849,10 +2859,10 @@
   "name": "Pergamin",
   "bin": "zmieszane",
   "answer": "Pergamin i papier pergaminowy wyrzucasz do zmieszanych.",
-  "details": "Pergamin jest powlekany, więc nie nadaje się do recyklingu papieru. Warszawa kieruje go do zmieszanych.",
+  "details": "Pergamin jest powlekany, więc nie nadaje się do recyklingu papieru.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie pergaminu do papieru."
@@ -2862,7 +2872,8 @@
    "podkladka-pod-tort",
    "torebka-po-budyniu",
    "papier-pomalowany"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "tasma-magnetofonowa",
@@ -3251,10 +3262,10 @@
   "name": "Rękawiczki foliowe",
   "bin": "zmieszane",
   "answer": "Rękawiczki foliowe wyrzucasz do zmieszanych.",
-  "details": "Zużyte rękawiczki jednorazowe Warszawa kieruje do zmieszanych.",
+  "details": "Zużyte rękawiczki foliowe są artykułem higienicznym, nie folią opakowaniową do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie rękawiczek do żółtego."
@@ -3264,17 +3275,18 @@
    "rekawiczka-lateksowa",
    "maseczka-ochronna",
    "rekawiczka-nitrylowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "rekawiczka-lateksowa",
   "name": "Rękawiczki lateksowe",
   "bin": "zmieszane",
   "answer": "Rękawiczki lateksowe wyrzucasz do zmieszanych.",
-  "details": "Zużyte rękawiczki Warszawa kieruje do zmieszanych.",
+  "details": "Zużyte rękawiczki jednorazowe są artykułem higienicznym, nie opakowaniem z tworzywa do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Zdejmij na lewą stronę."
@@ -3287,17 +3299,18 @@
    "maseczka-ochronna",
    "rekawiczka-nitrylowa",
    "rekawiczka-gumowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "maseczka-ochronna",
   "name": "Maseczka ochronna",
   "bin": "zmieszane",
   "answer": "Maseczkę ochronną wyrzucasz do zmieszanych.",
-  "details": "Maseczki są z włókniny i mają metalowy pasek. Warszawa kieruje je do zmieszanych.",
+  "details": "Maseczka z włókniny i metalowym paskiem jest zużytym artykułem higienicznym, nie opakowaniem do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Odetnij gumki, żeby nie zaplątały się zwierzęta."
@@ -3310,7 +3323,8 @@
    "rekawiczka-nitrylowa",
    "rekawiczka-gumowa",
    "test-ciazowy"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "smoczek",
@@ -3505,10 +3519,10 @@
   "name": "Bigos",
   "bin": "zmieszane",
   "answer": "Bigos i inne potrawy z mięsem wyrzucasz do zmieszanych.",
-  "details": "Warszawa nie przyjmuje w bio resztek z mięsem.",
+  "details": "Kapusta w bigosie nie zmienia zasady, bo potrawa zawiera mięso.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie bigosu do bio."
@@ -3518,7 +3532,8 @@
    "zelatyna",
    "ciasto",
    "czekolada"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "kubek-ceramiczny",
@@ -3759,10 +3774,10 @@
   "name": "Mokry papier",
   "bin": "zmieszane",
   "answer": "Mokry i rozmoczony papier wyrzucasz do zmieszanych.",
-  "details": "Mokry papier traci jakość surowca. Warszawa kieruje go do zmieszanych.",
+  "details": "Mokry i rozmoczony papier traci jakość surowca, więc nie trafia do niebieskiego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie mokrego papieru do niebieskiego pojemnika."
@@ -3772,7 +3787,8 @@
    "recznik-papierowy-zuzyty",
    "papier-toaletowy",
    "scierka-papierowa-na-rolce"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pilka-gumowa",
@@ -3824,10 +3840,10 @@
   "name": "Papier woskowany",
   "bin": "zmieszane",
   "answer": "Papier woskowany wyrzucasz do zmieszanych.",
-  "details": "Papier powleczony woskiem nie nadaje się do recyklingu papieru. Warszawa kieruje go do zmieszanych.",
+  "details": "Powłoka woskowa wyłącza papier z recyklingu papieru.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie papieru woskowanego do papieru."
@@ -3837,7 +3853,8 @@
    "papier-brudny",
    "obrus-jednorazowy",
    "papier-po-wedlinie"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "szminka",
@@ -3888,10 +3905,10 @@
   "name": "Kalka",
   "bin": "zmieszane",
   "answer": "Kalkę wyrzucasz do zmieszanych.",
-  "details": "Kalka ma warstwę tuszu lub wosku. Warszawa kieruje ją do zmieszanych.",
+  "details": "Kalka ma warstwę tuszu lub wosku, więc nie nadaje się do recyklingu papieru.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie kalki do papieru."
@@ -3901,7 +3918,8 @@
    "obrus-jednorazowy",
    "papier-po-wedlinie",
    "torebka-po-pieczywie-papierowo-foliowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "oslonka-na-parowke",
@@ -4141,12 +4159,12 @@
   "name": "Rolka kasowa",
   "bin": "zmieszane",
   "answer": "Rolka kasowa z papieru termicznego wyrzucasz do zmieszanych.",
-  "details": "Papier termiczny nie nadaje się do recyklingu papieru. Warszawa kieruje rolki kasowe do zmieszanych.",
+  "details": "Papier termiczny rolki kasowej ma powłokę, która nie nadaje się do recyklingu papieru.",
   "aliases": [
    "papier z kasy fiskalnej"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie rolki kasowej do papieru."
@@ -4156,7 +4174,8 @@
    "bilet-kartonikowy",
    "paragon-termiczny",
    "potwierdzenie-z-bankomatu"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "maszynka-do-golenia-jednorazowa",
@@ -4278,10 +4297,10 @@
   "name": "Chusteczki nawilżane",
   "bin": "zmieszane",
   "answer": "Chusteczki nawilżane wyrzucasz do zmieszanych.",
-  "details": "Nawilżane chusteczki zawierają tworzywa i nie rozkładają się jak papier. Warszawa kieruje je do zmieszanych.",
+  "details": "Nawilżane chusteczki zawierają tworzywa i nie rozkładają się jak papier, więc nie spłukuj ich w toalecie.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Spłukiwanie chusteczek w toalecie."
@@ -4291,7 +4310,8 @@
    "patyczki-kosmetyczne-papierowe",
    "nic-dentystyczna",
    "prezerwatywa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "chusteczka-papierowa-zuzyta",
@@ -4338,10 +4358,10 @@
   "name": "Papierowe patyczki kosmetyczne",
   "bin": "zmieszane",
   "answer": "Papierowe patyczki kosmetyczne wyrzucasz do zmieszanych.",
-  "details": "Zużyte patyczki higieniczne Warszawa kieruje do zmieszanych.",
+  "details": "Zużyty patyczek higieniczny nie trafia do papieru ani bio, nawet gdy trzonek jest papierowy.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Spłukiwanie patyczków w toalecie."
@@ -4351,7 +4371,8 @@
    "nic-dentystyczna",
    "prezerwatywa",
    "patyczki-kosmetyczne-drewniane"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "filtr-do-dzbanka",
@@ -4380,10 +4401,10 @@
   "name": "Rękawiczki nitrylowe",
   "bin": "zmieszane",
   "answer": "Rękawiczki nitrylowe wyrzucasz do zmieszanych.",
-  "details": "Zużyte rękawiczki Warszawa kieruje do zmieszanych.",
+  "details": "Zużyte rękawiczki jednorazowe są artykułem higienicznym, nie opakowaniem z tworzywa do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie do żółtego."
@@ -4393,7 +4414,8 @@
    "rekawiczka-gumowa",
    "test-ciazowy",
    "test-covid"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "bilet-kartonikowy",
@@ -4638,10 +4660,10 @@
   "name": "Jajecznica",
   "bin": "zmieszane",
   "answer": "Jajecznicę wyrzucasz do zmieszanych.",
-  "details": "Jajka i tłuszcz w Warszawie nie trafiają do bio. Skorupki jaj idą do bio.",
+  "details": "Jajko i tłuszcz wyłączają jajecznicę z bio, choć same skorupki jaj trafiają do bio.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie jajecznicy do bio."
@@ -4651,7 +4673,8 @@
    "pizza",
    "pierogi-z-miesem",
    "owsianka-z-jogurtem"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "bombka-szklana",
@@ -4850,17 +4873,21 @@
    "paluszki-krabowe",
    "malze",
    "ostryga"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pizza",
   "name": "Pizza",
   "bin": "zmieszane",
   "answer": "Pizzę wyrzucasz do zmieszanych.",
-  "details": "Pizza ma ser i często mięso, a Warszawa nie przyjmuje takich resztek w bio. Pudełko po pizzy, jeśli tłuste, też idzie do zmieszanych.",
+  "details": "Ser i mięso na pizzy wyłączają ją z bio; tłuste pudełko po pizzy też nie nadaje się do papieru.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie pizzy do bio."
@@ -4870,19 +4897,20 @@
    "pierogi-z-miesem",
    "owsianka-z-jogurtem",
    "popcorn"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "niedopalki-papierosow",
   "name": "Niedopałki papierosów",
   "bin": "zmieszane",
   "answer": "Niedopałki papierosów wyrzucasz do zmieszanych, gdy są zgaszone.",
-  "details": "Filtry zawierają tworzywo. Warszawa kieruje niedopałki do zmieszanych.",
+  "details": "Filtr niedopałka zawiera tworzywo, więc nie trafia do bio ani papieru; wyrzucaj tylko zgaszony.",
   "aliases": [
    "pety"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Upewnij się, że są zgaszone."
@@ -4894,7 +4922,8 @@
    "niedopalki",
    "pudelko-od-zapalek",
    "zapalka"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pierogi-z-miesem",
@@ -4911,7 +4940,11 @@
    "owsianka-z-jogurtem",
    "popcorn",
    "odzywka-bialkowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "owsianka-z-jogurtem",
@@ -4986,14 +5019,18 @@
    "malze",
    "ostryga",
    "slonina"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "malze",
   "name": "Małże",
   "bin": "zmieszane",
   "answer": "Małże i ich muszle wyrzucasz do zmieszanych.",
-  "details": "Owoce morza to produkty zwierzęce. Muszle nie są szkłem ani bioodpadem kuchennym w rozumieniu warszawskich zasad.",
+  "details": "Małże i ich muszle to resztki zwierzęce, nie bioodpad roślinny.",
   "aliases": [
    "mule"
   ],
@@ -5002,24 +5039,29 @@
    "ostryga",
    "slonina",
    "smalec"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "ostryga",
   "name": "Ostrygi",
   "bin": "zmieszane",
   "answer": "Ostrygi i ich muszle wyrzucasz do zmieszanych.",
-  "details": "Owoce morza i muszle nie trafiają do bio w Warszawie.",
+  "details": "Ostrygi i ich muszle to resztki zwierzęce, nie bioodpad roślinny.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "mieso-i-kosci",
    "slonina",
    "smalec",
    "osci-ryby"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pilnik-papierowy",
@@ -5106,17 +5148,18 @@
   "name": "Wata",
   "bin": "zmieszane",
   "answer": "Watę wyrzucasz do zmieszanych.",
-  "details": "Zużyta wata higieniczna Warszawa kieruje do zmieszanych.",
+  "details": "Zużyta wata higieniczna nie trafia do papieru ani bio.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "pieluchy",
    "pampersy",
    "pielucha-bambusowa",
    "pielucha-ekologiczna"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "twarog",
@@ -5318,7 +5361,11 @@
    "osci-ryby",
    "parowka",
    "owoce-morza"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "patyczek-po-lodach",
@@ -5394,7 +5441,11 @@
    "prezerwatywa",
    "patyczki-kosmetyczne-drewniane",
    "patyczki-kosmetyczne-plastikowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "plaster-opatrunkowy",
@@ -5479,7 +5530,11 @@
   "related": [
    "wytlaczanka-po-jajkach",
    "pojemnik-po-jajkach-czysty"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "pudelko-po-pizzy-brudne",
@@ -5503,17 +5558,18 @@
   "name": "Ości ryby",
   "bin": "zmieszane",
   "answer": "Ości ryby wyrzucasz do zmieszanych.",
-  "details": "Ości to części zwierzęce. Warszawa wymienia ości ryby wśród odpadów zmieszanych.",
+  "details": "Ości są resztką zwierzęcą, tak jak kości, więc nie trafiają do bio.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "mieso-i-kosci",
    "parowka",
    "owoce-morza",
    "kielbasa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "balon",
@@ -5703,17 +5759,18 @@
   "name": "Gumowe rękawiczki",
   "bin": "zmieszane",
   "answer": "Gumowe rękawiczki wyrzucasz do zmieszanych.",
-  "details": "Zużyte rękawiczki Warszawa kieruje do zmieszanych.",
+  "details": "Zużyte rękawiczki są artykułem higienicznym, nie opakowaniem z tworzywa do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "rekawiczki-jednorazowe",
    "test-ciazowy",
    "test-covid",
    "maska-w-plachcie"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "kalosz",
@@ -5740,14 +5797,18 @@
   "name": "Parówki",
   "bin": "zmieszane",
   "answer": "Parówki wyrzucasz do zmieszanych.",
-  "details": "Parówki to produkt mięsny.",
+  "details": "Parówka jest produktem mięsnym, więc nie trafia do bio mimo małej ilości.",
   "aliases": [],
   "related": [
    "mieso-i-kosci",
    "owoce-morza",
    "kielbasa",
    "mieso"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "okulary",
@@ -5778,7 +5839,11 @@
    "kielbasa",
    "mieso",
    "ryba"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "prezerwatywa",
@@ -5800,7 +5865,11 @@
    "patyczki-kosmetyczne-drewniane",
    "patyczki-kosmetyczne-plastikowe",
    "zyletka"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "lusterko",
@@ -5982,17 +6051,21 @@
    "ryba",
    "kosci",
    "podroby"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "patyczki-kosmetyczne-drewniane",
   "name": "Drewniane patyczki kosmetyczne",
   "bin": "zmieszane",
   "answer": "Drewniane patyczki kosmetyczne wyrzucasz do zmieszanych.",
-  "details": "Zużyte patyczki higieniczne Warszawa kieruje do zmieszanych.",
+  "details": "Zużyty patyczek higieniczny nie trafia do bio, nawet gdy trzonek jest drewniany.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Spłukiwanie patyczków w toalecie."
@@ -6002,7 +6075,8 @@
    "patyczki-kosmetyczne-plastikowe",
    "zyletka",
    "podpaska"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "patyczki-kosmetyczne-plastikowe",
@@ -6016,7 +6090,11 @@
    "zyletka",
    "podpaska",
    "tampon"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "worek-po-weglu-papierowy",
@@ -6065,7 +6143,11 @@
    "papier-do-pieczenia-zuzyty",
    "papier-po-masle",
    "papier-fotograficzny"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "majonez",
@@ -6108,13 +6190,13 @@
   "name": "Ryba",
   "bin": "zmieszane",
   "answer": "Rybę i resztki ryby wyrzucasz do zmieszanych.",
-  "details": "Warszawa wymienia rybę, ości i skórę ryby wśród odpadów zmieszanych.",
+  "details": "Ryba, ości i skóra ryby to resztki zwierzęce, nie bioodpad roślinny.",
   "aliases": [
    "śledź",
    "łosoś"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "prep": [
    "Zawiń."
@@ -6124,7 +6206,8 @@
    "kosci",
    "podroby",
    "krewetki"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "sznurek",
@@ -6230,19 +6313,20 @@
   "name": "Zdjęcie",
   "bin": "zmieszane",
   "answer": "Zdjęcie wyrzucasz do zmieszanych.",
-  "details": "Papier fotograficzny ma powłokę. Warszawa kieruje zdjęcia do zmieszanych.",
+  "details": "Papier fotograficzny zdjęcia ma powłokę, która przeszkadza w recyklingu papieru.",
   "aliases": [
    "fotografia"
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "papier-powlekany",
    "papier-fotograficzny",
    "zaproszenie-foliowane",
    "papier-lakierowany"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "klisza-rentgenowska",
@@ -6905,7 +6989,11 @@
    "potwierdzenie-z-bankomatu",
    "kupon-lotto",
    "rolka-kasowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "potwierdzenie-z-bankomatu",
@@ -6919,7 +7007,11 @@
    "kupon-lotto",
    "rolka-kasowa",
    "bilet-kartonikowy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "fajans",
@@ -7023,38 +7115,47 @@
    "scierka-papierowa-na-rolce",
    "scierka-kuchenna-na-rolce",
    "serwetki-brudne"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "podroby",
   "name": "Podroby",
   "bin": "zmieszane",
   "answer": "Podroby wyrzucasz do zmieszanych.",
-  "details": "Podroby to produkty mięsne.",
+  "details": "Podroby są resztką zwierzęcą, tak jak mięso i kości.",
   "aliases": [],
   "related": [
    "mieso-i-kosci",
    "krewetki",
    "konserwa-rybna-w-oleju",
    "resztki-karmy"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "krewetki",
   "name": "Krewetki",
   "bin": "zmieszane",
   "answer": "Krewetki i ich pancerze wyrzucasz do zmieszanych.",
-  "details": "Skorupiaki to produkty zwierzęce, których Warszawa nie przyjmuje w bio.",
+  "details": "Krewetki i ich pancerze to resztki zwierzęce, nie bioodpad roślinny.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "mieso-i-kosci",
    "konserwa-rybna-w-oleju",
    "resztki-karmy",
    "resztki-rybne"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "mleko-zepsute",
@@ -7086,7 +7187,7 @@
   "name": "Podpaska",
   "bin": "zmieszane",
   "answer": "Podpaskę wyrzucasz do zmieszanych.",
-  "details": "Podpaski to artykuły higieniczne.",
+  "details": "Zużyta podpaska jest artykułem higienicznym, więc nie trafia do papieru ani do toalety.",
   "aliases": [],
   "prep": [
    "Zawiń w papierek."
@@ -7099,14 +7200,18 @@
    "tampon",
    "platki-kosmetyczne",
    "papier-toaletowy-nawilzany"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "tampon",
   "name": "Tampon",
   "bin": "zmieszane",
   "answer": "Tampon wyrzucasz do zmieszanych.",
-  "details": "Tampony to artykuły higieniczne.",
+  "details": "Zużyty tampon jest artykułem higienicznym, więc nie trafia do papieru ani do toalety.",
   "aliases": [],
   "prep": [
    "Zawiń."
@@ -7119,7 +7224,11 @@
    "platki-kosmetyczne",
    "papier-toaletowy-nawilzany",
    "podklady-do-przewijania"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "platki-kosmetyczne",
@@ -7135,24 +7244,29 @@
    "papier-toaletowy-nawilzany",
    "podklady-do-przewijania",
    "nozyki-do-golarki"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "papier-fotograficzny",
   "name": "Papier fotograficzny",
   "bin": "zmieszane",
   "answer": "Papier fotograficzny i zdjęcia wyrzucasz do zmieszanych.",
-  "details": "Papier fotograficzny ma powłokę, która przeszkadza w recyklingu papieru. Warszawa kieruje zdjęcia do zmieszanych.",
+  "details": "Powłoka papieru fotograficznego przeszkadza w recyklingu papieru, tak jak przy zdjęciach.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "papier-powlekany",
    "tapeta",
    "opakowanie-po-zupie-w-proszku",
    "opakowanie-po-drozdzach"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "zaproszenie-foliowane",
@@ -7511,27 +7625,28 @@
   "name": "Kebab",
   "bin": "zmieszane",
   "answer": "Kebab wyrzucasz do zmieszanych, bo ma mięso i sos.",
-  "details": "Warszawa nie przyjmuje w bio resztek z mięsem i tłuszczem. Opakowanie po kebabie, jeśli foliowe i czyste, idzie do żółtego, a tłuste do zmieszanych.",
+  "details": "Mięso i sos w kebabie wyłączają go z bio; czyste foliowe opakowanie po nim idzie do żółtego, tłuste do zmieszanych.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "potrawy-z-miesem-i-tluszczem",
    "golabki",
    "placki-ziemniaczane",
    "zelki-owocowe"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "golabki",
   "name": "Gołąbki",
   "bin": "zmieszane",
   "answer": "Gołąbki wyrzucasz do zmieszanych, bo mają mięso.",
-  "details": "Warszawa nie przyjmuje w bio resztek z mięsem. Gołąbki wegetariańskie z ryżem bez mięsa mogą trafić do bio.",
+  "details": "Mięso w gołąbkach wyłącza je z bio; gołąbki czysto warzywne z ryżem to inna sytuacja.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "mistakes": [
    "Wrzucanie gołąbków z mięsem do bio."
@@ -7541,24 +7656,26 @@
    "placki-ziemniaczane",
    "zelki-owocowe",
    "frytki"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "placki-ziemniaczane",
   "name": "Placki ziemniaczane",
   "bin": "zmieszane",
   "answer": "Placki ziemniaczane wyrzucasz do zmieszanych, bo są smażone na tłuszczu.",
-  "details": "Warszawa nie przyjmuje w bio resztek z tłuszczem.",
+  "details": "Tłuszcz ze smażenia wyłącza placki z bio, choć ziemniak sam w sobie jest odpadem roślinnym.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "potrawy-z-miesem-i-tluszczem",
    "zelki-owocowe",
    "frytki",
    "zupa-z-miesem"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "fajerwerki-zuzyte",

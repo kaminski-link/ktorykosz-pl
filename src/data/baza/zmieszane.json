@@ -523,7 +523,7 @@
   "name": "Rękawiczki jednorazowe i maseczki",
   "bin": "zmieszane",
   "answer": "Zużyte rękawiczki jednorazowe, lateksowe, nitrylowe i foliowe oraz maseczki wyrzucasz do zmieszanych.",
-  "details": "To artykuły ochronne i higieniczne, często zabrudzone. Warszawa wymienia je wśród odpadów zmieszanych.",
+  "details": "Rękawiczki i maseczki po użyciu są artykułami higienicznymi, często zabrudzonymi, więc nie trafiają do żółtego pojemnika.",
   "aliases": [
    "rękawiczka foliowa",
    "rękawice gumowe",
@@ -537,7 +537,7 @@
    "Wrzucanie rękawiczek foliowych do żółtego razem z opakowaniami."
   ],
   "src": [
-   "warszawa"
+   "mkis"
   ],
   "related": [
    "paragon",
@@ -546,7 +546,8 @@
    "test-covid",
    "maska-w-plachcie",
    "rekawiczka-winylowa"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "kosmetyki-przeterminowane",

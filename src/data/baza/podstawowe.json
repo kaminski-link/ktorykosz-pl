@@ -61,7 +61,11 @@
    "rolka-kasowa",
    "bilet-kartonikowy",
    "paragon-termiczny"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "styropian",
@@ -343,7 +347,11 @@
    "paragon",
    "gazeta",
    "pudelko-po-pizzy-brudne"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "popiol",
@@ -812,7 +820,11 @@
    "wata",
    "pampersy",
    "pielucha-bambusowa"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "elektrosmieci",
