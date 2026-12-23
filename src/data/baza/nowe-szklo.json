@@ -29,7 +29,7 @@
   "name": "Szklany słoik po kawie",
   "bin": "szklo",
   "answer": "Szklany słoik po kawie wyrzucasz do zielonego pojemnika na szkło.",
-  "details": "Słoiki po żywności są na liście zielonego pojemnika. Nie trzeba go myć, wystarczy opróżnić. Metalową zakrętkę wrzuć do żółtego.",
+  "details": "Słoik po żywności wystarczy opróżnić, nie trzeba go myć; metalową zakrętkę segreguj osobno.",
   "aliases": [
    "słoik po kawie rozpuszczalnej"
   ],
@@ -43,7 +43,11 @@
    "sloik",
    "zbite-szklo-opakowaniowe",
    "sloiczek-po-jedzeniu-dla-dzieci"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "zbite-szklo-opakowaniowe",
@@ -117,7 +121,7 @@
   "name": "Szklana butelka po ketchupie",
   "bin": "szklo",
   "answer": "Szklaną butelkę po ketchupie wyrzucasz do zielonego pojemnika.",
-  "details": "Butelki szklane po żywności są na liście zielonego pojemnika. Nie trzeba jej myć.",
+  "details": "Szklana butelka po żywności wystarczy opróżnić, nie trzeba jej myć; zakrętkę segreguj osobno.",
   "aliases": [
    "butelka po sosie pomidorowym szklana"
   ],
@@ -131,14 +135,18 @@
    "butelka-szklana",
    "butelka-po-oliwie-szklana",
    "balon-na-wino"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "sloiczek-po-jedzeniu-dla-dzieci",
   "name": "Szklany słoiczek po jedzeniu dla dzieci",
   "bin": "szklo",
   "answer": "Szklany słoiczek po jedzeniu dla dzieci wyrzucasz do zielonego pojemnika.",
-  "details": "Słoiki po żywności są na liście zielonego pojemnika. Metalową zakrętkę wrzuć do żółtego.",
+  "details": "Szklany słoiczek po żywności należy do szkła; metalową zakrętkę segreguj osobno.",
   "aliases": [
    "słoiczek po obiadku dla dziecka",
    "słoiczek po deserku owocowym"
@@ -150,7 +158,11 @@
    "sloik",
    "sloik-po-kawie",
    "zbite-szklo-opakowaniowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-syropie-szklana",
@@ -181,7 +193,7 @@
   "name": "Szklany słoiczek po kremie",
   "bin": "szklo",
   "answer": "Szklany słoiczek po kremie wyrzucasz do zielonego pojemnika.",
-  "details": "Szklane opakowania po kosmetykach są na liście zielonego pojemnika, jeśli nie są trwale połączone z innymi surowcami.",
+  "details": "Szklane opakowanie po kosmetyku należy do szkła po opróżnieniu z resztek kremu.",
   "aliases": [
    "słoiczek po kremie do twarzy szklany"
   ],
@@ -193,7 +205,11 @@
    "butelka-po-perfumach",
    "buteleczka-po-olejku-zapachowym",
    "opakowania-po-kosmetykach-szklane"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-perfumach",
@@ -224,14 +240,18 @@
   "name": "Szklana buteleczka po olejku zapachowym",
   "bin": "szklo",
   "answer": "Szklaną buteleczkę po olejku zapachowym wyrzucasz do zielonego pojemnika, jeśli jest pusta.",
-  "details": "Szklane opakowania po kosmetykach są na liście zielonego pojemnika.",
+  "details": "Pusta szklana buteleczka po kosmetyku należy do szkła; elementy z tworzywa usuń, jeśli da się je oddzielić.",
   "aliases": [],
   "related": [
    "szklane-opakowanie-po-kosmetykach",
    "opakowania-po-kosmetykach-szklane",
    "butelka-po-toniku-szklana",
    "sloik-po-swieczce"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-po-oliwie-szklana",

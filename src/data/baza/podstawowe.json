@@ -509,7 +509,11 @@
    "sloik-po-kawie",
    "zbite-szklo-opakowaniowe",
    "sloiczek-po-jedzeniu-dla-dzieci"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "butelka-szklana",
@@ -572,7 +576,11 @@
    "karton",
    "paragon",
    "gazeta-codzienna"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "karton",
@@ -602,7 +610,11 @@
    "karton-oklejony-tasma",
    "pudelko-po-butach",
    "pudelko-tekturowe"
-  ]
+  ],
+  "src": [
+   "mkis"
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "obierki",
