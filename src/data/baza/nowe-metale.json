@@ -564,22 +564,47 @@
  {
   "slug": "etykieta-termokurczliwa",
   "name": "Etykieta termokurczliwa z butelki",
-  "bin": "metale-i-tworzywa",
-  "answer": "Etykietę termokurczliwą zdjętą z butelki wyrzucasz do żółtego pojemnika razem z butelką lub osobno.",
-  "details": "To cienka folia z tworzywa. Warszawa przyjmuje ją w żółtym.",
+  "bin": "zmieszane",
+  "answer": "Zdjętą etykietę termokurczliwą z PVC albo o nieznanym materiale wyrzucasz do odpadów zmieszanych.",
+  "details": "Materiał decyduje: gov.pl każe zdjąć etykietę PVC i wyrzucić ją do zmieszanych. Bez oznaczenia materiału nie zakładaj, że folia nadaje się do żółtego pojemnika.",
   "aliases": [],
   "src": [
-   "warszawa"
+   "mkis"
+  ],
+  "local": true,
+  "prep": [
+   "Sprawdź oznaczenie materiału na etykiecie albo opakowaniu.",
+   "Butelkę kaucyjną zwróć z etykietą, znakiem kaucji i kodem kreskowym; nie zgniataj jej."
   ],
   "mistakes": [
+   "Wrzucanie zdjętej etykiety PVC do żółtego pojemnika.",
+   "Zdejmowanie etykiety z butelki kaucyjnej przed zwrotem.",
    "Wrzucanie etykiety do papieru."
+  ],
+  "variants": [
+   {
+    "when": "Etykieta oznaczona jako PET, PETG albo OPS, zdjęta z opakowania",
+    "bin": "metale-i-tworzywa",
+    "text": "Wrzuć ją do żółtego pojemnika jako folię z tworzywa. Jeśli gmina podaje inną zasadę dla rękawów termokurczliwych, zastosuj zasadę gminy."
+   },
+   {
+    "when": "Etykieta bez oznaczenia PVC zostaje na butelce bez znaku kaucji",
+    "bin": "metale-i-tworzywa",
+    "text": "Nie musisz jej zdejmować tylko do segregacji. Butelkę z etykietą wrzuć do żółtego pojemnika; etykietę PVC zdejmij i wyrzuć do zmieszanych."
+   },
+   {
+    "when": "Butelka ma znak kaucji",
+    "bin": "inne",
+    "text": "Nie zdejmuj etykiety ani nie zgniataj butelki. Zwróć ją w punkcie zbiórki z czytelnym znakiem kaucji i kodem kreskowym."
+   }
   ],
   "related": [
    "tasma-i-naklejki",
    "papier-po-naklejkach",
    "zamek-blyskawiczny",
    "metka-samoprzylepna"
-  ]
+  ],
+  "zweryfikowano": "2026-12-23"
  },
  {
   "slug": "klamka-metalowa",
