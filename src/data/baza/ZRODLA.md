@@ -18,3 +18,9 @@ Pliki `nowe-*.json` to nowe osobne karty (każda ma własną stronę /gdzie-wyrz
 Pominięte jako duplikaty istniejących kart lub innych nowych kart: „Śliwki” (jest „Śliwka”), „Truskawka” (jest „Truskawki”), „Powerbank” (jest karta zbiorcza), „Skorupki jajek” (jest „Skorupki jaj”), „Telefon komórkowy” i „Uszkodzony smartfon” (jest „Telefon komórkowy i smartfon”), „Kapsułka z kawą” (jest „Kapsułka po kawie”), „Baterie i przenośne akumulatory” (jest „Baterie i akumulatory”).
 
 Przypadki sporne (karta ma `local: true`): plastikowe zabawki (ministerstwo: nie do żółtego, Warszawa: żółty), papier lakierowany (ministerstwo: nie do papieru, Warszawa: papier), puste szklane opakowania po lekach (ministerstwo: nie do szkła, Warszawa: szkło), żarówka halogenowa (Warszawa: PSZOK, inne źródła: zmieszane), biodegradowalne sztućce i opakowania (Warszawa: bio, jeśli oznaczone jako kompostowalne).
+
+## Daty weryfikacji kart
+
+Każda karta ma datę ostatniej weryfikacji zasady i źródeł. Brak pola `zweryfikowano` w JSON oznacza datę bazową 2026-12-04: źródła bazy sprawdzono 3 grudnia 2026 r., a rozbudowę do osobnych kart ukończono 4 grudnia 2026 r.
+
+Pole `zweryfikowano` w formacie `YYYY-MM-DD` dopisujemy albo aktualizujemy tylko po ponownym sprawdzeniu zasady konkretnej karty w źródle. Zmiana szablonu, aliasów, powiązań ani samego sformułowania bez sprawdzenia źródła daty nie podbija. Data trafia na kartę, do wyszukiwarki, widgetu, API i sitemapy.

@@ -1,4 +1,4 @@
-import { items } from '../data/items';
+import { items, verifiedOf } from '../data/items';
 import { cities, MIASTA_SZABLONOWE_NOINDEX, maDaneLokalne } from '../data/cities';
 import { bins } from '../data/bins';
 import { SITE, UPDATED } from '../data/site';
@@ -37,17 +37,12 @@ const LASTMOD: Record<string, string> = {
   '/miasto/lodz/': '2026-12-22',
   '/miasto/warszawa/': '2026-12-22',
   '/miasto/krakow/': '2026-12-22',
-  // Karty sylwestrowe dodane 22.12.2026.
-  '/gdzie-wyrzucic/fajerwerki-zuzyte/': '2026-12-22',
-  '/gdzie-wyrzucic/petardy-zuzyte/': '2026-12-22',
-  '/gdzie-wyrzucic/zimne-ognie/': '2026-12-22',
-  '/gdzie-wyrzucic/konfetti/': '2026-12-22',
-  '/gdzie-wyrzucic/serpentyny/': '2026-12-22',
 };
 
 export function GET() {
   const paths = ['/', '/jak-segregowac/', '/gdzie-wyrzucic/', '/miasta/', '/kaucja/', '/kalkulator-kaucji/', '/harmonogram-wywozu/', '/ceny-zlomu/', '/tekstylia/', '/poradnik/', '/poradnik/sylwester-po-imprezie/', '/poradnik/choinka-po-swietach/', '/poradnik/opakowania-po-prezentach/', '/poradnik/kiedy-trzeba-miec-bdo/', '/dla-gmin/', '/dla-gmin/api/', '/dla-gmin/regulamin/', '/gra/', '/leki/tomaszow-mazowiecki/', '/faq/', '/o-serwisie/', '/kontakt/', '/polityka-prywatnosci/', '/deklaracja-dostepnosci/',
     ...bins.map((b) => `/pojemnik/${b.id}/`), ...items.map((i) => `/gdzie-wyrzucic/${i.slug}/`), ...cities.filter((c) => !MIASTA_SZABLONOWE_NOINDEX || maDaneLokalne(c)).map((c) => `/miasto/${c.slug}/`)];
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD[p] ?? UPDATED}</lastmod></url>`).join('\n')}\n</urlset>\n`;
+  const itemLastmod = new Map(items.map((i) => [`/gdzie-wyrzucic/${i.slug}/`, verifiedOf(i)]));
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `<url><loc>${SITE}${p}</loc><lastmod>${LASTMOD[p] ?? itemLastmod.get(p) ?? UPDATED}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }

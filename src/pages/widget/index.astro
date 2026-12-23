@@ -83,6 +83,7 @@ const gminy = cities.map((c) => ({
     .badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; font-weight: 800; color: #fff; }
     .badge__dot { width: 12px; height: 12px; border-radius: 50%; background: currentColor; opacity: .85; }
     .result__answer { margin: 14px 0 0; font-size: 17px; }
+    .result__verified { margin: 14px 0 0; color: var(--ink-3); font-size: 14px; }
     .result__local { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; background: var(--warn-bg); color: var(--warn-ink); font-weight: 600; }
     .result__local a { color: inherit; }
     .result__foot { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
@@ -180,6 +181,11 @@ const gminy = cities.map((c) => ({
       function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l'); }
       function clean(s) { return norm(s).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
       function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+      var MONTHS_PL = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+      function verifiedPl(iso) {
+        var p = String(iso || '').split('-');
+        return p.length === 3 ? Number(p[2]) + ' ' + MONTHS_PL[Number(p[1]) - 1] + ' ' + p[0] : '';
+      }
 
       function sendHeight() {
         var h = Math.ceil(document.documentElement.getBoundingClientRect().height);
@@ -237,7 +243,7 @@ const gminy = cities.map((c) => ({
         });
         return Object.keys(best).map(function (k) {
           var c = d.c[k];
-          return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], al: best[k].al, sc: best[k].s };
+          return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], zw: c[6], al: best[k].al, sc: best[k].s };
         }).sort(function (a, b) { return a.sc - b.sc; }).slice(0, 5);
       }
       function localNote(t) {
@@ -275,6 +281,7 @@ const gminy = cities.map((c) => ({
             '<h2 class="result__title">' + esc(t.n) + '</h2>' +
             '<span class="badge" style="background:' + bg + ';color:' + fg + '"><span class="badge__dot" aria-hidden="true"></span>' + esc(t.l) + '</span>' +
             '<p class="result__answer">' + esc(t.ans) + '</p>' + localNote(t) +
+            (t.zw ? '<p class="result__verified">Zasadę zweryfikowano: ' + esc(verifiedPl(t.zw)) + '.</p>' : '') +
             '<div class="result__foot"><a class="btn-link" href="https://ktorykosz.pl/gdzie-wyrzucic/' + esc(t.s) + '/" target="_blank" rel="noopener">Jak przygotować i wyjątki</a></div></article>';
           if (h.length > 1) {
             o += '<ul class="w__list">' + h.slice(1).map(function (x) {

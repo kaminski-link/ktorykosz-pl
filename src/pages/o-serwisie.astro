@@ -2,10 +2,13 @@
 import Base from '../layouts/Base.astro';
 import Prose from '../components/Prose.astro';
 import { GOV, COMPANY, SITE } from '../data/site';
-import { items } from '../data/items';
+import { items, verifiedOf, verifiedPl } from '../data/items';
 import { cities, maDaneLokalne } from '../data/cities';
 
 const miastaZDdanymi = cities.filter(maDaneLokalne).length;
+const datyKart = items.map(verifiedOf).sort();
+const najstarszaKarta = items.find((i) => verifiedOf(i) === datyKart[0]);
+const najnowszaKarta = items.find((i) => verifiedOf(i) === datyKart[datyKart.length - 1]);
 const ld = [{
   '@type': 'AboutPage',
   '@id': `${SITE}/o-serwisie/#strona`,
@@ -39,6 +42,7 @@ const ld = [{
     <h2>Skąd bierzemy zasady</h2>
     <p>Zasady ogólne opieramy na Jednolitym Systemie Segregacji Odpadów opisanym przez <a href={GOV} rel="noopener">Ministerstwo Klimatu i Środowiska</a> oraz na obowiązujących przepisach. Przy kartach przedmiotów podajemy źródło szczegółowe, jeśli było potrzebne do rozstrzygnięcia mniej oczywistego przypadku.</p>
     <p>Dane lokalne publikujemy tylko po sprawdzeniu w oficjalnych źródłach gminy, miasta albo operatora. Na kartach miast pokazujemy źródła i datę weryfikacji. Jeśli urząd nie publikuje jakiejś informacji albo źródła są sprzeczne, piszemy o tym wprost zamiast zgadywać.</p>
+    <p>Każda karta przedmiotu ma też własną datę weryfikacji zasady i źródeł. Najstarsze karty pochodzą z {verifiedPl(najstarszaKarta)}, najnowsze z {verifiedPl(najnowszaKarta)}. Daty nie podbijamy przy zmianie wyglądu strony ani aliasów wyszukiwarki, tylko po ponownym sprawdzeniu zasady w źródle. Tę samą datę pokazujemy w wyszukiwarce, widgecie dla gmin i API.</p>
     <p>To samo dotyczy punktów zwrotu leków, godzin PSZOK i limitów. Brak potwierdzonej informacji jest dla nas informacją, a nie miejscem do wypełnienia prawdopodobną odpowiedzią.</p>
 
     <h2>Czego serwis nie zastępuje</h2>

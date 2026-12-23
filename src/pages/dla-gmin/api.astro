@@ -19,7 +19,7 @@ const endpoints = [
   { method: 'GET', path: '/api/v1/openapi.json', auth: 'bez klucza', desc: 'Specyfikacja OpenAPI 3.1 do wczytania w narzędzia informatyka.' },
   { method: 'GET', path: '/api/v1/pojemniki', auth: 'klucz', desc: 'Pięć pojemników oraz kategorie PSZOK i zwrotu: listy „tak” i „nie”, kolory, uwagi.' },
   { method: 'GET', path: '/api/v1/przedmioty?page=1&per_page=50&pojemnik=szklo', auth: 'klucz', desc: 'Lista kart przedmiotów z paginacją i filtrem po pojemniku. per_page maksymalnie 100.' },
-  { method: 'GET', path: '/api/v1/przedmioty/{slug}', auth: 'klucz', desc: 'Pełna karta: odpowiedź, opis, przygotowanie, częste błędy, warianty, aliasy, źródła, flaga różnic lokalnych.' },
+  { method: 'GET', path: '/api/v1/przedmioty/{slug}', auth: 'klucz', desc: 'Pełna karta: odpowiedź, opis, przygotowanie, częste błędy, warianty, aliasy, źródła, flaga różnic lokalnych i data weryfikacji zasady.' },
   { method: 'GET', path: '/api/v1/szukaj?q=styropian&limit=10', auth: 'klucz', desc: 'Wyszukiwanie po nazwach i aliasach, tak jak wyszukiwarka na stronie. q od 2 do 80 znaków, limit maksymalnie 50.' },
   { method: 'GET', path: '/api/v1/gminy/{slug}/punkty-lekow', auth: 'klucz', desc: 'Punkty oddawania leków w gminie. Dane lokalne budujemy gminami i weryfikujemy z urzędem, na start lista może być pusta.' },
 ];
@@ -60,6 +60,7 @@ const endpoints = [
       "etykieta": "Żółty pojemnik",
       "odpowiedz": "…",
       "roznice_lokalne": false,
+      "zweryfikowano": "2026-12-04",
       "url": "https://ktorykosz.pl/gdzie-wyrzucic/styropian-opakowaniowy/"
     }
   ],
@@ -74,6 +75,7 @@ const endpoints = [
       <li>Odpowiedzi można buforować po Waszej stronie. Wersję danych sprawdzicie w <code>/api/v1/meta</code>, pole <code>wersja_danych</code> zmienia się przy każdej aktualizacji bazy.</li>
       <li>Dane wyświetlajcie z podaniem źródła: „Dane: Który kosz, ktorykosz.pl”, z linkiem do karty przedmiotu. Masowe kopiowanie bazy wymaga umowy.</li>
       <li>Karty z flagą <code>roznice_lokalne</code> oznaczają, że zasady bywają różne w gminach. Zasady lokalne Waszej gminy zatwierdzamy razem przed publikacją.</li>
+      <li>Pole <code>zweryfikowano</code> pokazuje datę ostatniego sprawdzenia zasady i źródeł karty. Zmiana szablonu strony ani aliasów wyszukiwarki tej daty nie podbija.</li>
       <li>Format API v1 jest stabilny. Zmiany łamiące zapowiemy z wyprzedzeniem w nowej wersji adresu, na przykład <code>/api/v2/</code>.</li>
     </ul>
 

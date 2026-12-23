@@ -7562,6 +7562,7 @@
  },
  {
   "slug": "fajerwerki-zuzyte",
+  "zweryfikowano": "2026-12-22",
   "name": "Zużyte fajerwerki",
   "bin": "zmieszane",
   "answer": "Całkowicie wypalone fajerwerki, po ostygnięciu i namoczeniu wodą, wyrzucasz do odpadów zmieszanych.",
@@ -7608,6 +7609,7 @@
  },
  {
   "slug": "petardy-zuzyte",
+  "zweryfikowano": "2026-12-22",
   "name": "Zużyte petardy",
   "bin": "zmieszane",
   "answer": "Całkowicie wypalone petardy, po ostygnięciu i namoczeniu wodą, wyrzucasz do odpadów zmieszanych.",
@@ -7650,6 +7652,7 @@
  },
  {
   "slug": "zimne-ognie",
+  "zweryfikowano": "2026-12-22",
   "name": "Zimne ognie",
   "bin": "zmieszane",
   "answer": "Wypalone zimne ognie, po całkowitym ostygnięciu, wyrzucasz do odpadów zmieszanych.",
@@ -7687,6 +7690,7 @@
  },
  {
   "slug": "konfetti",
+  "zweryfikowano": "2026-12-22",
   "name": "Konfetti",
   "bin": "zmieszane",
   "answer": "Konfetti, także papierowe, wyrzucasz do odpadów zmieszanych.",
@@ -7715,6 +7719,7 @@
  },
  {
   "slug": "serpentyny",
+  "zweryfikowano": "2026-12-22",
   "name": "Serpentyny",
   "bin": "zmieszane",
   "answer": "Serpentyny papierowe i foliowe wyrzucasz do odpadów zmieszanych.",

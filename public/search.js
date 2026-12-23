@@ -72,6 +72,11 @@
     return loading;
   }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var MONTHS_PL = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+  function verifiedPl(iso) {
+    var p = String(iso || '').split('-');
+    return p.length === 3 ? Number(p[2]) + ' ' + MONTHS_PL[Number(p[1]) - 1] + ' ' + p[0] : '';
+  }
   function badge(x, sm) { return '<span class="bin-badge' + (sm ? ' bin-badge--sm' : '') + '"><svg class="icon" aria-hidden="true"><use href="#g-' + x.k + '"/></svg>' + esc(x.l) + '</span>'; }
   // Przymiotniki stanu przedmiotu („dziurawe kalosze”, „zużyta prezerwatywa”): usuwamy je
   // tylko awaryjnie, gdy pełna fraza nic nie znajduje. Gdy przymiotnik jest częścią nazwy
@@ -103,7 +108,7 @@
       var s = (x.t === v ? 0 : x.t.indexOf(v) === 0 ? 1 : 2) + (x.al ? 0.5 : 0) + x.t.length / 1000;
       if (!(x.c in best) || s < best[x.c].s) best[x.c] = { s: s, al: x.al };
     });
-    return Object.keys(best).map(function (k) { var c = d.c[k]; return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], al: best[k].al, sc: best[k].s }; })
+    return Object.keys(best).map(function (k) { var c = d.c[k]; return { s: c[0], n: c[1], k: c[2], l: c[3], ans: c[4], loc: c[5], zw: c[6], al: best[k].al, sc: best[k].s }; })
       .sort(function (a, b) { return a.sc - b.sc; }).slice(0, 5);
   }
   function render(reroll) {
@@ -126,7 +131,7 @@
       o = '<div class="search__state"><svg class="illu" aria-hidden="true"><use href="#illu-none"/></svg><div><h3>Nie mamy jeszcze hasła „' + esc(raw) + '”</h3><p>Dodamy tę rzecz do bazy. Spróbuj innego słowa albo sprawdź pełną listę. Gdy to coś niebezpiecznego lub dużego, zapytaj gminę o PSZOK.</p><a class="btn btn--secondary btn--sm" href="/gdzie-wyrzucic/">Wszystkie przedmioty</a></div></div>';
     } else {
       var t = h[0];
-      o = '<span class="sr-only">Znaleziono: ' + h.length + '</span><article class="result" data-bin="' + t.k + '"><p class="result__q">Najlepsze trafienie dla „' + esc(raw) + '”</p><h2 class="result__title">' + esc(t.n) + '</h2>' + badge(t) + '<p class="result__answer">' + esc(t.ans) + '</p><div class="result__foot"><a class="btn" href="/gdzie-wyrzucic/' + t.s + '/">Jak przygotować i wyjątki <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>' + (t.loc ? '<p class="result__warn">Zasady bywają różne w gminach.</p>' : '') + '</div></article>';
+      o = '<span class="sr-only">Znaleziono: ' + h.length + '</span><article class="result" data-bin="' + t.k + '"><p class="result__q">Najlepsze trafienie dla „' + esc(raw) + '”</p><h2 class="result__title">' + esc(t.n) + '</h2>' + badge(t) + '<p class="result__answer">' + esc(t.ans) + '</p><div class="result__foot"><a class="btn" href="/gdzie-wyrzucic/' + t.s + '/">Jak przygotować i wyjątki <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>' + (t.loc ? '<p class="result__warn">Zasady bywają różne w gminach.</p>' : '') + (t.zw ? '<p class="meta">Zasadę zweryfikowano: ' + esc(verifiedPl(t.zw)) + '.</p>' : '') + '</div></article>';
       if (h.length > 1) o += '<ul class="search__list">' + h.slice(1).map(function (x) { return '<li><a class="suggest" data-bin="' + x.k + '" href="/gdzie-wyrzucic/' + x.s + '/"><span class="suggest__swatch"></span><span class="suggest__name">' + esc(x.n) + '</span>' + badge(x, 1) + '</a></li>'; }).join('') + '</ul>';
     }
     p.innerHTML = o; p.hidden = false;

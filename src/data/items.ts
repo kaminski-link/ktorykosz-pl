@@ -26,6 +26,8 @@ export interface Item {
   /** Kroki „Jak przygotować”. Opcjonalne: sekcja pokazuje się tylko, gdy są dane. */ prep?: string[];
   /** „Częste błędy”. Opcjonalne, jak `prep`. */ mistakes?: string[];
   /** Źródła szczegółowe karty (klucze z SOURCES), poza zasadami ogólnymi MKiŚ. */ src?: string[];
+  /** Data ostatniej weryfikacji zasady i źródeł karty, ISO YYYY-MM-DD. Brak = data bazowa bazy. */
+  zweryfikowano?: string;
 }
 // Dane: src/data/baza/*.json. Zasady ogólne wg Jednolitego Systemu Segregacji Odpadów
 // (rozporządzenie MKiŚ z 10 maja 2021 r., Dz.U. 2021 poz. 906; gov.pl/web/klimat/segregacjaodpadow).
@@ -49,7 +51,29 @@ const sensowneRelated = (i: Item) => {
     return Boolean(x) && s !== i.slug && [...rdzenie(x!)].some((r) => moje.has(r));
   });
 };
-export const items: Item[] = all.map((i) => ({ ...i, related: sensowneRelated(i) }));
+// Uczciwa data bazowa: źródła bazy sprawdzono 3.12.2026, rozbudowę do osobnych
+// kart ukończono 4.12.2026 (src/data/baza/ZRODLA.md). Nie podbijamy tej daty
+// przy zmianach szablonu ani aliasów. Kartę odświeża dopiero ponowne sprawdzenie
+// jej zasady w źródle, zapisane jako `zweryfikowano` w JSON karty.
+export const VERIFIED_BASELINE = '2026-12-04';
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+export function verifiedOf(i: Pick<Item, 'slug' | 'zweryfikowano'>): string {
+  const date = i.zweryfikowano ?? VERIFIED_BASELINE;
+  if (!ISO_DATE.test(date) || Number.isNaN(Date.parse(`${date}T00:00:00Z`))) {
+    throw new Error(`Zła data weryfikacji karty ${i.slug}: ${date}`);
+  }
+  return date;
+}
+const MONTHS_PL = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca',
+  'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+export function verifiedPl(i: Pick<Item, 'slug' | 'zweryfikowano'>): string {
+  const [year, month, day] = verifiedOf(i).split('-').map(Number);
+  return `${day} ${MONTHS_PL[month - 1]} ${year}`;
+}
+export const items: Item[] = all.map((i) => {
+  verifiedOf(i);
+  return { ...i, related: sensowneRelated(i) };
+});
 const itemMap = new Map(items.map((i) => [i.slug, i]));
 export const itemBySlug = (s: string) => itemMap.get(s);
 export const SOURCES: Record<string, { label: string; url: string }> = {

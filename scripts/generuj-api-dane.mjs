@@ -12,6 +12,18 @@ const SOURCES = {
   mkis: { label: 'gov.pl, zasady segregacji MKiŚ', url: 'https://www.gov.pl/web/klimat/segregacjaodpadow' },
   warszawa: { label: 'Warszawa, Segreguj na 5', url: 'https://segregujna5.um.warszawa.pl/' },
   krakow: { label: 'MPO Kraków, zasady segregacji', url: 'https://mpo.krakow.pl/wyszukiwarka-odpadow/' },
+  zagrozenie: { label: 'gov.pl, baza zagrożeń: zagrożenie eksplozją', url: 'https://www.gov.pl/web/baza-zagrozen/zagrozenie-eksplozja' },
+};
+// Ta sama uczciwa data bazowa co w src/data/items.ts: źródła bazy sprawdzono
+// 3.12.2026, rozbudowę kart ukończono 4.12.2026. Datę karty podbija tylko
+// ponowna weryfikacja jej zasady w źródle.
+const VERIFIED_BASELINE = '2026-12-04';
+const verifiedOf = (i) => {
+  const date = i.zweryfikowano ?? VERIFIED_BASELINE;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(`${date}T00:00:00Z`))) {
+    throw new Error(`Zła data weryfikacji karty ${i.slug}: ${date}`);
+  }
+  return date;
 };
 const DEFAULT_SOURCE = { label: 'Zasady ogólne: rozporządzenie MKiŚ z 10 maja 2021 r. i gov.pl', url: 'https://www.gov.pl/web/klimat/segregacjaodpadow' };
 
@@ -57,6 +69,7 @@ const items = raw.map((i) => ({
   warianty: (i.variants ?? []).map((v) => ({ kiedy: v.when, pojemnik: v.bin, tekst: v.text })),
   powiazane: sensownePowiazane(i),
   roznice_lokalne: Boolean(i.local),
+  zweryfikowano: verifiedOf(i),
   zrodla: (i.src ?? []).map((k) => SOURCES[k]).filter(Boolean),
   url: `https://ktorykosz.pl/gdzie-wyrzucic/${i.slug}/`,
 })).sort((a, b) => a.slug.localeCompare(b.slug));
@@ -74,6 +87,10 @@ const meta = {
   wygenerowano: new Date().toISOString(),
   liczba_przedmiotow: items.length,
   liczba_aliasow: items.reduce((n, i) => n + i.aliasy.length, 0),
+  weryfikacja_kart: {
+    najstarsza: items.reduce((min, i) => i.zweryfikowano < min ? i.zweryfikowano : min, items[0].zweryfikowano),
+    najnowsza: items.reduce((max, i) => i.zweryfikowano > max ? i.zweryfikowano : max, items[0].zweryfikowano),
+  },
   zrodlo_domyslne: DEFAULT_SOURCE,
   licencja: 'Dane można wyświetlać z podaniem źródła: Dane: Który kosz, ktorykosz.pl, z linkiem do karty przedmiotu. Masowe kopiowanie bazy wymaga umowy.',
 };
